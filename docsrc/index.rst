@@ -48,7 +48,7 @@ Key Features
 
       **Nine-Corpus Concordance & Lexicon**
 
-      The :doc:`Concordance <concordance>` links Klein's theorems across Euclid, Kepler, Hilbert, Russell, Hoenen, Lemoine, Petersen, Pappus, and Wildberger, paired with **25 glossary entries**.
+      The :doc:`Concordance </concordance/index>` links Klein's theorems across Euclid, Kepler, Hilbert, Russell, Hoenen, Lemoine, Petersen, Pappus, and Wildberger, paired with **25 glossary entries**.
 
 Reference & Project
 -------------------
@@ -59,7 +59,7 @@ Reference & Project
 
       .. rubric:: Scholarly Apparatus
 
-      * :doc:`Concordance <concordance>` & :doc:`Glossary <glossary>` — Cross-corpus matrix and 25 algebraic/group-theoretic terms
+      * :doc:`Concordance </concordance/index>` & :doc:`Glossary <glossary>` — Cross-corpus matrix and 25 algebraic/group-theoretic terms
       * :doc:`People <people/index>` — Biographical profiles of 62 geometers, algebraists, and translators
       * :doc:`Bibliography </bibliography/index>` — 36 primary German/English editions and historical memoirs
 
@@ -84,3 +84,4 @@ Reference & Project
    log/index
    modules/index
    about/index
+   concordance/index

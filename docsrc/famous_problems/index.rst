@@ -54,7 +54,7 @@ Scholarly Apparatus
 
 * :doc:`People </people/index>` — Prosopographical register of 52 geometers, algebraists, and translators.
 * :doc:`Bibliography </bibliography/index>` — Systematic bibliography of 36 primary imprints, editions, and sister treatises.
-* :doc:`Concordance </concordance>` — Cross-corpus concordance across nine GEOMETOR sister repositories.
+* :doc:`Concordance </concordance/index>` — Cross-corpus concordance across nine GEOMETOR sister repositories.
 * :doc:`Glossary </glossary>` — Bilingual technical glossary defining foundational concepts.
 
 .. toctree::

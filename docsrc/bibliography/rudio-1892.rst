@@ -3,7 +3,7 @@
 :year_label: ca. 240 BCE
 :edition_year: 1892
 :citation_key: rudio_1892
-:description: Citation Key: rudio:1892 Publication / Locus: Leipzig: B. G. Teubner * Context: Historical source anthology underlying Famous Problems Part II, Ch. II.
+:description: Citation Key: rudio:1892 Publication / Locus: Leipzig: B. G. Teubner Context: Historical source anthology underlying Famous Problems Part II, Ch. II.
 
 .. _cite-rudio-1892:
 
@@ -11,7 +11,8 @@ Ferdinand Rudio — Archimedes, Huygens, Lambert, Legendre. Vier Abhandlungen ü
 ========================================================================================================
 
 **Citation Key:** ``rudio:1892``
-* **Publication / Locus:** Leipzig: B. G. Teubner
+**Publication / Locus:** Leipzig: B. G. Teubner
+
 * **Context:** Historical source anthology underlying Famous Problems Part II, Ch. II.
 
 .. citation-formats::

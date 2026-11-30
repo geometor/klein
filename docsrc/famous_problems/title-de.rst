@@ -50,5 +50,5 @@ Wissenschaftlicher Apparat
 
 * :doc:`Personenregister </people/index>`
 * :doc:`Bibliographie </bibliography/index>`
-* :doc:`Konkordanz </concordance>`
+* :doc:`Konkordanz </concordance/index>`
 * :doc:`Glossar </glossary>`
