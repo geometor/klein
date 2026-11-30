@@ -841,12 +841,12 @@
         "cite-wantzel-1837"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/klein/concordance.html",
+      "url": "https://geometor.github.io/klein/concordance/",
       "kicker": "GEOMETOR • klein",
       "description": "This master concordance maps the algebraic constructibility criteria, restricted-instrument theorems, transcendence proofs, and transformation-group hierarchies of Felix Klein across Famous Problems of Elementary Geometry (1895/1897) and…",
       "description_source": "fallback",
@@ -2699,7 +2699,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-de",
         "fp-part_1-ch_01-de",
         "fp-part1-ch_01-de",
         "fp-part1-ch1-square-roots-de"
@@ -2723,7 +2722,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-en",
         "fp-part_1-ch_01-en",
         "fp-part1-ch_01-en",
         "fp-part1-ch1-square-roots-en"
@@ -2747,7 +2745,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-notes",
         "fp-part_1-ch_01-notes",
         "fp-part1-ch_01-notes",
         "fp-part1-ch1-square-roots-notes"
@@ -2840,6 +2837,7 @@
         ]
       },
       "labels": [
+        "fp-ch_02-notes",
         "fp-part_1-ch_02-notes",
         "fp-part1-ch_02-notes",
         "fp-part1-ch2-delian-trisection-notes"
@@ -2863,6 +2861,7 @@
         ]
       },
       "labels": [
+        "fp-ch_02-summary",
         "fp-part_1-ch_02-summary",
         "fp-part1-ch_02-summary",
         "fp-part1-ch2-delian-trisection-summary"
@@ -2887,6 +2886,7 @@
         ]
       },
       "labels": [
+        "fp-ch_03-de",
         "fp-part_1-ch_03-de",
         "fp-part1-ch_03-de",
         "fp-part1-ch3-cyclotomy-de"
@@ -2911,6 +2911,7 @@
         ]
       },
       "labels": [
+        "fp-ch_03-en",
         "fp-part_1-ch_03-en",
         "fp-part1-ch_03-en",
         "fp-part1-ch3-cyclotomy-en"
@@ -2935,6 +2936,7 @@
         ]
       },
       "labels": [
+        "fp-ch_03-notes",
         "fp-part_1-ch_03-notes",
         "fp-part1-ch_03-notes",
         "fp-part1-ch3-cyclotomy-notes"
@@ -2959,6 +2961,7 @@
         ]
       },
       "labels": [
+        "fp-ch_03-summary",
         "fp-part_1-ch_03-summary",
         "fp-part1-ch_03-summary",
         "fp-part1-ch3-cyclotomy-summary"
@@ -2983,6 +2986,7 @@
         ]
       },
       "labels": [
+        "fp-ch_04-de",
         "fp-part_1-ch_04-de",
         "fp-part1-ch_04-de",
         "fp-part1-ch4-heptadecagon-de"
@@ -3007,6 +3011,7 @@
         ]
       },
       "labels": [
+        "fp-ch_04-en",
         "fp-part_1-ch_04-en",
         "fp-part1-ch_04-en",
         "fp-part1-ch4-heptadecagon-en"
@@ -3031,6 +3036,7 @@
         ]
       },
       "labels": [
+        "fp-ch_04-notes",
         "fp-part_1-ch_04-notes",
         "fp-part1-ch_04-notes",
         "fp-part1-ch4-heptadecagon-notes"
@@ -3055,6 +3061,7 @@
         ]
       },
       "labels": [
+        "fp-ch_04-summary",
         "fp-part_1-ch_04-summary",
         "fp-part1-ch_04-summary",
         "fp-part1-ch4-heptadecagon-summary"
@@ -3194,6 +3201,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-de",
         "fp-part_2-ch_01-de",
         "fp-part2-ch_01-de",
         "fp-part2-ch1-cantor-de"
@@ -3217,6 +3225,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-en",
         "fp-part_2-ch_01-en",
         "fp-part2-ch_01-en",
         "fp-part2-ch1-cantor-en"
@@ -3240,6 +3249,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-notes",
         "fp-part_2-ch_01-notes",
         "fp-part2-ch_01-notes",
         "fp-part2-ch1-cantor-notes"
@@ -3335,7 +3345,6 @@
         ]
       },
       "labels": [
-        "fp-ch_02-notes",
         "fp-part_2-ch_02-notes",
         "fp-part2-ch_02-notes",
         "fp-part2-ch2-history-pi-notes"
@@ -3359,7 +3368,6 @@
         ]
       },
       "labels": [
-        "fp-ch_02-summary",
         "fp-part_2-ch_02-summary",
         "fp-part2-ch_02-summary",
         "fp-part2-ch2-history-pi-summary"
@@ -3383,7 +3391,6 @@
         ]
       },
       "labels": [
-        "fp-ch_03-de",
         "fp-part_2-ch_03-de",
         "fp-part2-ch_03-de",
         "fp-part2-ch3-hermite-e-de"
@@ -3407,7 +3414,6 @@
         ]
       },
       "labels": [
-        "fp-ch_03-en",
         "fp-part_2-ch_03-en",
         "fp-part2-ch_03-en",
         "fp-part2-ch3-hermite-e-en"
@@ -3431,7 +3437,6 @@
         ]
       },
       "labels": [
-        "fp-ch_03-notes",
         "fp-part_2-ch_03-notes",
         "fp-part2-ch_03-notes",
         "fp-part2-ch3-hermite-e-notes"
@@ -3455,7 +3460,6 @@
         ]
       },
       "labels": [
-        "fp-ch_03-summary",
         "fp-part_2-ch_03-summary",
         "fp-part2-ch_03-summary",
         "fp-part2-ch3-hermite-e-summary"
@@ -3480,7 +3484,6 @@
         ]
       },
       "labels": [
-        "fp-ch_04-de",
         "fp-part_2-ch_04-de",
         "fp-part2-ch_04-de",
         "fp-part2-ch4-lindemann-pi-de"
@@ -3505,7 +3508,6 @@
         ]
       },
       "labels": [
-        "fp-ch_04-en",
         "fp-part_2-ch_04-en",
         "fp-part2-ch_04-en",
         "fp-part2-ch4-lindemann-pi-en"
@@ -3530,7 +3532,6 @@
         ]
       },
       "labels": [
-        "fp-ch_04-notes",
         "fp-part_2-ch_04-notes",
         "fp-part2-ch_04-notes",
         "fp-part2-ch4-lindemann-pi-notes"
@@ -3555,7 +3556,6 @@
         ]
       },
       "labels": [
-        "fp-ch_04-summary",
         "fp-part_2-ch_04-summary",
         "fp-part2-ch_04-summary",
         "fp-part2-ch4-lindemann-pi-summary"
@@ -5142,6 +5142,9 @@
           "German"
         ]
       },
+      "bib": {
+        "citation_key": "klein_1872_erlangen"
+      },
       "labels": [
         "source-klein-1872-erlangen"
       ]
@@ -5223,15 +5226,15 @@
     "cite-steiner-1833": "bibliography/steiner-1833",
     "cite-sundara-row-1893": "bibliography/sundara-row-1893",
     "cite-wantzel-1837": "bibliography/wantzel-1837",
-    "concordance": "concordance",
-    "conc-euclidean-postulates-square-roots": "concordance",
-    "conc-delian-trisection-solid-problems": "concordance",
-    "conc-cyclotomy-heptagon-heptadecagon": "concordance",
-    "conc-restricted-instruments-geometrography": "concordance",
-    "conc-cantor-continuum-transcendence-pi": "concordance",
-    "conc-erlangen-principal-projective-hierarchy": "concordance",
-    "conc-cayley-klein-non-euclidean-metrics": "concordance",
-    "conc-reciprocal-radii-lie-contact": "concordance",
+    "concordance": "concordance/index",
+    "conc-euclidean-postulates-square-roots": "concordance/index",
+    "conc-delian-trisection-solid-problems": "concordance/index",
+    "conc-cyclotomy-heptagon-heptadecagon": "concordance/index",
+    "conc-restricted-instruments-geometrography": "concordance/index",
+    "conc-cantor-continuum-transcendence-pi": "concordance/index",
+    "conc-erlangen-principal-projective-hierarchy": "concordance/index",
+    "conc-cayley-klein-non-euclidean-metrics": "concordance/index",
+    "conc-reciprocal-radii-lie-contact": "concordance/index",
     "ep-index": "erlangen_program/index",
     "ep-notes-index": "erlangen_program/notes/index",
     "ep-notes-i-vii": "erlangen_program/notes/index",
@@ -5429,15 +5432,12 @@
     "fp-intro-en": "famous_problems/intro/index",
     "fp-intro-notes": "famous_problems/intro/notes",
     "fp-intro-summary": "famous_problems/intro/summary",
-    "fp-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part_1-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part1-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part1-ch1-square-roots-de": "famous_problems/part_1/ch_01/de",
-    "fp-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part_1-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part1-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part1-ch1-square-roots-en": "famous_problems/part_1/ch_01/index",
-    "fp-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part_1-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part1-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part1-ch1-square-roots-notes": "famous_problems/part_1/ch_01/notes",
@@ -5450,33 +5450,43 @@
     "fp-part_1-ch_02-en": "famous_problems/part_1/ch_02/index",
     "fp-part1-ch_02-en": "famous_problems/part_1/ch_02/index",
     "fp-part1-ch2-delian-trisection-en": "famous_problems/part_1/ch_02/index",
+    "fp-ch_02-notes": "famous_problems/part_1/ch_02/notes",
     "fp-part_1-ch_02-notes": "famous_problems/part_1/ch_02/notes",
     "fp-part1-ch_02-notes": "famous_problems/part_1/ch_02/notes",
     "fp-part1-ch2-delian-trisection-notes": "famous_problems/part_1/ch_02/notes",
+    "fp-ch_02-summary": "famous_problems/part_1/ch_02/summary",
     "fp-part_1-ch_02-summary": "famous_problems/part_1/ch_02/summary",
     "fp-part1-ch_02-summary": "famous_problems/part_1/ch_02/summary",
     "fp-part1-ch2-delian-trisection-summary": "famous_problems/part_1/ch_02/summary",
+    "fp-ch_03-de": "famous_problems/part_1/ch_03/de",
     "fp-part_1-ch_03-de": "famous_problems/part_1/ch_03/de",
     "fp-part1-ch_03-de": "famous_problems/part_1/ch_03/de",
     "fp-part1-ch3-cyclotomy-de": "famous_problems/part_1/ch_03/de",
+    "fp-ch_03-en": "famous_problems/part_1/ch_03/index",
     "fp-part_1-ch_03-en": "famous_problems/part_1/ch_03/index",
     "fp-part1-ch_03-en": "famous_problems/part_1/ch_03/index",
     "fp-part1-ch3-cyclotomy-en": "famous_problems/part_1/ch_03/index",
+    "fp-ch_03-notes": "famous_problems/part_1/ch_03/notes",
     "fp-part_1-ch_03-notes": "famous_problems/part_1/ch_03/notes",
     "fp-part1-ch_03-notes": "famous_problems/part_1/ch_03/notes",
     "fp-part1-ch3-cyclotomy-notes": "famous_problems/part_1/ch_03/notes",
+    "fp-ch_03-summary": "famous_problems/part_1/ch_03/summary",
     "fp-part_1-ch_03-summary": "famous_problems/part_1/ch_03/summary",
     "fp-part1-ch_03-summary": "famous_problems/part_1/ch_03/summary",
     "fp-part1-ch3-cyclotomy-summary": "famous_problems/part_1/ch_03/summary",
+    "fp-ch_04-de": "famous_problems/part_1/ch_04/de",
     "fp-part_1-ch_04-de": "famous_problems/part_1/ch_04/de",
     "fp-part1-ch_04-de": "famous_problems/part_1/ch_04/de",
     "fp-part1-ch4-heptadecagon-de": "famous_problems/part_1/ch_04/de",
+    "fp-ch_04-en": "famous_problems/part_1/ch_04/index",
     "fp-part_1-ch_04-en": "famous_problems/part_1/ch_04/index",
     "fp-part1-ch_04-en": "famous_problems/part_1/ch_04/index",
     "fp-part1-ch4-heptadecagon-en": "famous_problems/part_1/ch_04/index",
+    "fp-ch_04-notes": "famous_problems/part_1/ch_04/notes",
     "fp-part_1-ch_04-notes": "famous_problems/part_1/ch_04/notes",
     "fp-part1-ch_04-notes": "famous_problems/part_1/ch_04/notes",
     "fp-part1-ch4-heptadecagon-notes": "famous_problems/part_1/ch_04/notes",
+    "fp-ch_04-summary": "famous_problems/part_1/ch_04/summary",
     "fp-part_1-ch_04-summary": "famous_problems/part_1/ch_04/summary",
     "fp-part1-ch_04-summary": "famous_problems/part_1/ch_04/summary",
     "fp-part1-ch4-heptadecagon-summary": "famous_problems/part_1/ch_04/summary",
@@ -5498,12 +5508,15 @@
     "fp-part1-ch5-higher-constructions-summary": "famous_problems/part_1/ch_05/summary",
     "fp-part_1-index": "famous_problems/part_1/index",
     "fp-part-1-index": "famous_problems/part_1/index",
+    "fp-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part_2-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part2-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part2-ch1-cantor-de": "famous_problems/part_2/ch_01/de",
+    "fp-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part_2-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part2-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part2-ch1-cantor-en": "famous_problems/part_2/ch_01/index",
+    "fp-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part_2-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part2-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part2-ch1-cantor-notes": "famous_problems/part_2/ch_01/notes",
@@ -5519,43 +5532,33 @@
     "fp-part_2-ch_02-en": "famous_problems/part_2/ch_02/index",
     "fp-part2-ch_02-en": "famous_problems/part_2/ch_02/index",
     "fp-part2-ch2-history-pi-en": "famous_problems/part_2/ch_02/index",
-    "fp-ch_02-notes": "famous_problems/part_2/ch_02/notes",
     "fp-part_2-ch_02-notes": "famous_problems/part_2/ch_02/notes",
     "fp-part2-ch_02-notes": "famous_problems/part_2/ch_02/notes",
     "fp-part2-ch2-history-pi-notes": "famous_problems/part_2/ch_02/notes",
-    "fp-ch_02-summary": "famous_problems/part_2/ch_02/summary",
     "fp-part_2-ch_02-summary": "famous_problems/part_2/ch_02/summary",
     "fp-part2-ch_02-summary": "famous_problems/part_2/ch_02/summary",
     "fp-part2-ch2-history-pi-summary": "famous_problems/part_2/ch_02/summary",
-    "fp-ch_03-de": "famous_problems/part_2/ch_03/de",
     "fp-part_2-ch_03-de": "famous_problems/part_2/ch_03/de",
     "fp-part2-ch_03-de": "famous_problems/part_2/ch_03/de",
     "fp-part2-ch3-hermite-e-de": "famous_problems/part_2/ch_03/de",
-    "fp-ch_03-en": "famous_problems/part_2/ch_03/index",
     "fp-part_2-ch_03-en": "famous_problems/part_2/ch_03/index",
     "fp-part2-ch_03-en": "famous_problems/part_2/ch_03/index",
     "fp-part2-ch3-hermite-e-en": "famous_problems/part_2/ch_03/index",
-    "fp-ch_03-notes": "famous_problems/part_2/ch_03/notes",
     "fp-part_2-ch_03-notes": "famous_problems/part_2/ch_03/notes",
     "fp-part2-ch_03-notes": "famous_problems/part_2/ch_03/notes",
     "fp-part2-ch3-hermite-e-notes": "famous_problems/part_2/ch_03/notes",
-    "fp-ch_03-summary": "famous_problems/part_2/ch_03/summary",
     "fp-part_2-ch_03-summary": "famous_problems/part_2/ch_03/summary",
     "fp-part2-ch_03-summary": "famous_problems/part_2/ch_03/summary",
     "fp-part2-ch3-hermite-e-summary": "famous_problems/part_2/ch_03/summary",
-    "fp-ch_04-de": "famous_problems/part_2/ch_04/de",
     "fp-part_2-ch_04-de": "famous_problems/part_2/ch_04/de",
     "fp-part2-ch_04-de": "famous_problems/part_2/ch_04/de",
     "fp-part2-ch4-lindemann-pi-de": "famous_problems/part_2/ch_04/de",
-    "fp-ch_04-en": "famous_problems/part_2/ch_04/index",
     "fp-part_2-ch_04-en": "famous_problems/part_2/ch_04/index",
     "fp-part2-ch_04-en": "famous_problems/part_2/ch_04/index",
     "fp-part2-ch4-lindemann-pi-en": "famous_problems/part_2/ch_04/index",
-    "fp-ch_04-notes": "famous_problems/part_2/ch_04/notes",
     "fp-part_2-ch_04-notes": "famous_problems/part_2/ch_04/notes",
     "fp-part2-ch_04-notes": "famous_problems/part_2/ch_04/notes",
     "fp-part2-ch4-lindemann-pi-notes": "famous_problems/part_2/ch_04/notes",
-    "fp-ch_04-summary": "famous_problems/part_2/ch_04/summary",
     "fp-part_2-ch_04-summary": "famous_problems/part_2/ch_04/summary",
     "fp-part2-ch_04-summary": "famous_problems/part_2/ch_04/summary",
     "fp-part2-ch4-lindemann-pi-summary": "famous_problems/part_2/ch_04/summary",

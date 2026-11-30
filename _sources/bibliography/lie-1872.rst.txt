@@ -2,7 +2,7 @@
 :year: 1872
 :edition_year: 1893
 :citation_key: lie_1872
-:description: Citation Key: lie:1872 Publication / Locus: Mathematische Annalen 5, pp. 145–256 * Context: Lie's contact transformations and line-to-sphere correspondence featured in §§ 7 & 9 of the Erlangen Program.
+:description: Citation Key: lie:1872 Publication / Locus: Mathematische Annalen 5, pp. 145–256 Context: Lie's contact transformations and line-to-sphere correspondence featured in §§ 7 & 9 of the Erlangen Program.
 
 .. _cite-lie-1872:
 
@@ -10,7 +10,8 @@ Sophus Lie — Über Complexe, insbesondere Linien- und Kugel-Complexe, mit Anwe
 =============================================================================================================
 
 **Citation Key:** ``lie:1872``
-* **Publication / Locus:** Mathematische Annalen 5, pp. 145–256
+**Publication / Locus:** Mathematische Annalen 5, pp. 145–256
+
 * **Context:** Lie's contact transformations and line-to-sphere correspondence featured in §§ 7 & 9 of the Erlangen Program.
 
 .. citation-formats::
