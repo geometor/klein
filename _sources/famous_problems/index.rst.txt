@@ -12,6 +12,9 @@
 :edition_year: 1897
 :tracks: English: index | German: title-de
 :excerpt: Klein's celebrated lectures establishing the algebraic criteria for geometric constructibility and proving the transcendence of e and π.
+:kicker: First Editions · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II · 4 Tracks
+:description: Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon (including Poncelet.
+:card_image: _static/figures/fig_gauss_17gon_circle.svg
 
 .. _fp-index:
 
