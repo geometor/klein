@@ -61,7 +61,7 @@ Reference & Project
 
       * :doc:`Concordance <concordance>` & :doc:`Glossary <glossary>` — Cross-corpus matrix and 25 algebraic/group-theoretic terms
       * :doc:`People <people/index>` — Biographical profiles of 62 geometers, algebraists, and translators
-      * :doc:`Bibliography <bibliography>` — 36 primary German/English editions and historical memoirs
+      * :doc:`Bibliography </bibliography/index>` — 36 primary German/English editions and historical memoirs
 
    .. container:: home-col
 
@@ -79,7 +79,7 @@ Reference & Project
    famous_problems/index
    erlangen_program/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    log/index
    modules/index
