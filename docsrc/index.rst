@@ -19,45 +19,13 @@ Felix Klein
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: famous_problems/index
+   :layout: hero
+   :highlights: Part I: Algebraic Expressions <famous_problems/part_1/index>, Part II: Transcendental Numbers <famous_problems/part_2/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_gauss_17gon_circle.svg
-         :alt: Gauss's Regular 17-Gon on a Single Circle in Felix Klein's Famous Problems
-         :target: famous_problems/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: First Editions · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II · 4 Tracks
-
-      **Famous Problems of Elementary Geometry (Vorträge über ausgewählte Fragen der Elementargeometrie)** — Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon (including Poncelet–Steiner single-circle construction), and Gordan's transcendence proofs for :math:`e` and :math:`\pi`.
-
-      .. container:: home-actions
-
-         * :doc:`Open Famous Problems → <famous_problems/index>`
-         * :doc:`Part I: Algebraic Expressions → <famous_problems/part_1/index>`
-         * :doc:`Part II: Transcendental Numbers → <famous_problems/part_2/index>`
-
-.. container:: home-book-hero
-
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/fig_cayley_klein_metric.svg
-         :alt: Cayley–Klein Projective Metric and Group Hierarchy in The Erlangen Program
-         :target: erlangen_program/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Inaugural Monograph · 1872 (Erlangen) / tr. Haskell 1893 · §§ 1–10 & Notes · 4 Tracks
-
-      **The Erlangen Program (Vergleichende Betrachtungen über neuere geometrische Forschungen)** — Klein's program classifying Euclidean, affine, projective, conformal (Möbius), Cayley–Klein non-Euclidean, and topological (*analysis situs*) geometries as invariant theories of transformation groups.
-
-      .. container:: home-actions
-
-         * :doc:`Open The Erlangen Program → <erlangen_program/index>`
-         * :doc:`§ 1: Groups of Transformations → <erlangen_program/sec_01/index>`
-         * :doc:`§ 5: Transfer Principles → <erlangen_program/sec_05/index>`
+.. card:: erlangen_program/index
+   :layout: hero
+   :highlights: § 1: Groups of Transformations <erlangen_program/sec_01/index>, § 5: Transfer Principles <erlangen_program/sec_05/index>
 
 Key Features
 ------------

@@ -12,6 +12,9 @@
 :edition_year: 1893
 :tracks: English: index | German: title-de
 :excerpt: Klein's landmark inaugural monograph synthesizing geometry through the invariant theory of transformation groups.
+:kicker: Inaugural Monograph · 1872 (Erlangen) / tr. Haskell 1893 · §§ 1–10 & Notes · 4 Tracks
+:description: Klein's program classifying Euclidean, affine, projective, conformal (Möbius), Cayley–Klein non-Euclidean.
+:card_image: _static/figures/fig_cayley_klein_metric.svg
 
 .. _ep-index:
 
