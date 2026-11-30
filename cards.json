@@ -27,55 +27,818 @@
         "about-index"
       ]
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/abakanowicz-1889": {
+      "id": "bibliography/abakanowicz-1889",
+      "docname": "bibliography/abakanowicz-1889",
+      "type": "reference",
+      "title": "Bruno Abdank-Abakanowicz (trans. Emil Bitterli) — Die Integraphen: Die Integralkurve und ihre Anwendungen (1889)",
+      "url": "https://geometor.github.io/klein/bibliography/abakanowicz-1889.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: abakanowicz:1889 Publication / Locus: Leipzig: B. G. Teubner (French original: Paris, Gauthier-Villars, 1886) Context: Mechanical continuous-motion quadrature of the circle analyzed in Famous…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Bruno Abdank-Abakanowicz (trans. Emil Bitterli) — Die Integraphen: Die Integralkurve und ihre Anwendungen (1889)",
+      "facets": {
+        "year": "1886",
+        "year_sort": 1886,
+        "year_display": "1886",
+        "edition_year": "1889"
+      },
+      "bib": {
+        "citation_key": "abakanowicz_1889"
+      },
+      "labels": [
+        "cite-abakanowicz-1889"
+      ]
+    },
+    "bibliography/bachmann-1872": {
+      "id": "bibliography/bachmann-1872",
+      "docname": "bibliography/bachmann-1872",
+      "type": "reference",
+      "title": "Paul Bachmann — Die Lehre von der Kreistheilung und ihre Beziehungen zur Zahlentheorie (1872)",
+      "url": "https://geometor.github.io/klein/bibliography/bachmann-1872.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: bachmann:1872 Publication / Locus: Leipzig: B. G. Teubner Context: Standard cyclotomy treatise recommended by Klein in Famous Problems Part I, Ch. III–IV.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Paul Bachmann — Die Lehre von der Kreistheilung und ihre Beziehungen zur Zahlentheorie (1872)",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "bachmann_1872"
+      },
+      "labels": [
+        "cite-bachmann-1872"
+      ]
+    },
+    "bibliography/cantor-1874": {
+      "id": "bibliography/cantor-1874",
+      "docname": "bibliography/cantor-1874",
+      "type": "reference",
+      "title": "Georg Cantor — Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen (and Über eine elementare Frage der",
+      "url": "https://geometor.github.io/klein/bibliography/cantor-1874.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: cantor:1874 Publication / Locus: Crelle’s Journal 77, pp. 258–262; Jahresbericht der DMV 1, pp. 75–78 Context: Countability of algebraic numbers by height N and diagonal proof of uncountability…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Georg Cantor — Über eine Eigenschaft des Inbegriffes aller reellen algebraischen Zahlen (and Über eine elementare Frage der",
+      "facets": {
+        "year": "1874",
+        "year_sort": 1874,
+        "year_display": "1874",
+        "edition_year": "1891"
+      },
+      "bib": {
+        "citation_key": "cantor_1874"
+      },
+      "labels": [
+        "cite-cantor-1874"
+      ]
+    },
+    "bibliography/cayley-1859": {
+      "id": "bibliography/cayley-1859",
+      "docname": "bibliography/cayley-1859",
+      "type": "reference",
+      "title": "Arthur Cayley — A Sixth Memoir upon Quantics (1859)",
+      "url": "https://geometor.github.io/klein/bibliography/cayley-1859.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: cayley:1859 Publication / Locus: Philosophical Transactions of the Royal Society of London 149, pp. 61–90 Context: Subsumed metrical geometry under projective invariants relative to the Absolute…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Arthur Cayley — A Sixth Memoir upon Quantics (1859)",
+      "facets": {
+        "year": "1859",
+        "year_sort": 1859,
+        "year_display": "1859"
+      },
+      "bib": {
+        "citation_key": "cayley_1859"
+      },
+      "labels": [
+        "cite-cayley-1859"
+      ]
+    },
+    "bibliography/eisenstein-1850": {
+      "id": "bibliography/eisenstein-1850",
+      "docname": "bibliography/eisenstein-1850",
+      "type": "reference",
+      "title": "Gotthold Eisenstein — Über die Irreductibilität und einige andere Eigenschaften der Gleichung, von welcher die Theilung der",
+      "url": "https://geometor.github.io/klein/bibliography/eisenstein-1850.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: eisenstein:1850 Publication / Locus: Journal für die reine und angewandte Mathematik (Crelle) 39, pp. 160–179 (p. 167) Context: Source of Eisenstein’s p-divisibility irreducibility criterion…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Gotthold Eisenstein — Über die Irreductibilität und einige andere Eigenschaften der Gleichung, von welcher die Theilung der",
+      "facets": {
+        "year": "1850",
+        "year_sort": 1850,
+        "year_display": "1850"
+      },
+      "bib": {
+        "citation_key": "eisenstein_1850"
+      },
+      "labels": [
+        "cite-eisenstein-1850"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Euclid (trans. Sir Thomas L. Heath) — The Thirteen Books of Euclid’s Elements (c. 300 BC / 1908)",
+      "url": "https://geometor.github.io/klein/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: euclid:elements Publication / Locus: Cambridge University Press, Books I & IV Context: Classical straightedge-and-compass postulates and regular polygon constructions (geometor/euclid…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Euclid (trans. Sir Thomas L. Heath) — The Thirteen Books of Euclid’s Elements (c. 300 BC / 1908)",
+      "facets": {
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1908"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/gauss-1801": {
+      "id": "bibliography/gauss-1801",
+      "docname": "bibliography/gauss-1801",
+      "type": "reference",
+      "title": "Carl Friedrich Gauss — Disquisitiones Arithmeticae, Sectio Septima: De aequationibus circuli sectiones definientibus (1801)",
+      "url": "https://geometor.github.io/klein/bibliography/gauss-1801.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: gauss:1801 Publication / Locus: Leipzig: Gerhard Fleischer, §§ 335–366 Context: Proved constructibility of regular polygons of Fermat-prime order p = 2^(2^mu) + 1 and gave the explicit period…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Carl Friedrich Gauss — Disquisitiones Arithmeticae, Sectio Septima: De aequationibus circuli sectiones definientibus (1801)",
+      "facets": {
+        "year": "1801",
+        "year_sort": 1801,
+        "year_display": "1801"
+      },
+      "bib": {
+        "citation_key": "gauss_1801"
+      },
+      "labels": [
+        "cite-gauss-1801"
+      ]
+    },
+    "bibliography/gordan-1893": {
+      "id": "bibliography/gordan-1893",
+      "docname": "bibliography/gordan-1893",
+      "type": "reference",
+      "title": "Paul Gordan — Transcendenz von e und π (1893)",
+      "url": "https://geometor.github.io/klein/bibliography/gordan-1893.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: gordan:1893 Publication / Locus: Mathematische Annalen 43, pp. 222–224 ( alongside Hilbert pp. 216–219 & Hurwitz pp. 220–221) Context: Purely algebraic operator proof (h^r = r!) of Hermite’s and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Paul Gordan — Transcendenz von e und π (1893)",
+      "facets": {
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893"
+      },
+      "bib": {
+        "citation_key": "gordan_1893"
+      },
+      "labels": [
+        "cite-gordan-1893"
+      ]
+    },
+    "bibliography/hermes-1894": {
+      "id": "bibliography/hermes-1894",
+      "docname": "bibliography/hermes-1894",
+      "type": "reference",
+      "title": "Johann Gustav Hermes — Über die Teilung des Kreises in 65537 gleiche Teile (1894)",
+      "url": "https://geometor.github.io/klein/bibliography/hermes-1894.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: hermes:1894 Publication / Locus: Nachrichten von der Kgl. Gesellschaft der Wissenschaften zu Göttingen, Math.-phys. Klasse 1894, Nr. 3, pp. 170–186 Context: Summary of Hermes’s ten-year period…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Johann Gustav Hermes — Über die Teilung des Kreises in 65537 gleiche Teile (1894)",
+      "facets": {
+        "year": "1894",
+        "year_sort": 1894,
+        "year_display": "1894"
+      },
+      "bib": {
+        "citation_key": "hermes_1894"
+      },
+      "labels": [
+        "cite-hermes-1894"
+      ]
+    },
+    "bibliography/hermite-1873": {
+      "id": "bibliography/hermite-1873",
+      "docname": "bibliography/hermite-1873",
+      "type": "reference",
+      "title": "Charles Hermite — Sur la fonction exponentielle (1873)",
+      "url": "https://geometor.github.io/klein/bibliography/hermite-1873.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: hermite:1873 Publication / Locus: Comptes Rendus de l’Académie des Sciences 77, pp. 18–24, 74–79, 226–233, 285–293 Context: First proof of the transcendence of Euler’s constant e.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Charles Hermite — Sur la fonction exponentielle (1873)",
+      "facets": {
+        "year": "1873",
+        "year_sort": 1873,
+        "year_display": "1873"
+      },
+      "bib": {
+        "citation_key": "hermite_1873"
+      },
+      "labels": [
+        "cite-hermite-1873"
+      ]
+    },
+    "bibliography/hilbert-1899": {
+      "id": "bibliography/hilbert-1899",
+      "docname": "bibliography/hilbert-1899",
+      "type": "reference",
+      "title": "David Hilbert — Grundlagen der Geometrie (1899 / 1902)",
+      "url": "https://geometor.github.io/klein/bibliography/hilbert-1899.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: hilbert:1899 Publication / Locus: Leipzig: B. G. Teubner (Ch. VII, §§ 36–39) Context: Axiomatic characterization of problems solvable with straightedge and segment-transferrer (Eichmass) over…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "David Hilbert — Grundlagen der Geometrie (1899 / 1902)",
+      "facets": {
+        "year": "1899",
+        "year_sort": 1899,
+        "year_display": "1899",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "hilbert_1899"
+      },
+      "labels": [
+        "cite-hilbert-1899"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/klein/bibliography.html",
+      "url": "https://geometor.github.io/klein/bibliography/",
       "kicker": "GEOMETOR • klein",
-      "description": "This bibliography catalogues 36 primary editions, classical memoirs, and sister-corpus treatises referenced across the dual 4-track Book Codices. Every inline :cite: role resolves directly to its corresponding entry below.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1925).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
-        "cite-klein-1895",
-        "cite-klein-1897",
-        "cite-klein-1872",
-        "cite-klein-1893-erlangen",
-        "cite-klein-1871-noneuclid",
-        "cite-klein-1872-linien",
-        "cite-gauss-1801",
-        "cite-wantzel-1837",
-        "cite-eisenstein-1850",
-        "cite-richelot-1832",
-        "cite-hermes-1894",
-        "cite-bachmann-1872",
-        "cite-petersen-1879",
-        "cite-lemoine-1902",
-        "cite-mascheroni-1797",
-        "cite-poncelet-1822",
-        "cite-steiner-1833",
-        "cite-staudt-1842",
-        "cite-schroeter-1872",
-        "cite-sundara-row-1893",
-        "cite-cantor-1874",
-        "cite-rudio-1892",
-        "cite-hermite-1873",
-        "cite-lindemann-1882",
-        "cite-gordan-1893",
-        "cite-abakanowicz-1889",
-        "cite-cayley-1859",
-        "cite-riemann-1854",
-        "cite-lie-1872",
-        "cite-euclid-elements",
-        "cite-kepler-1619",
-        "cite-hilbert-1899",
-        "cite-russell-1897",
-        "cite-hoenen-1954",
-        "cite-pappus-collection",
-        "cite-wildberger-2005"
+        "bibliography"
+      ]
+    },
+    "bibliography/kepler-1619": {
+      "id": "bibliography/kepler-1619",
+      "docname": "bibliography/kepler-1619",
+      "type": "reference",
+      "title": "Johannes Kepler — Harmonices Mundi, Liber I: De figuris regularibus harmonicis (1619)",
+      "url": "https://geometor.github.io/klein/bibliography/kepler-1619.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: kepler:1619 Publication / Locus: Linz: Johann Planck (Props. XLV–XLVII) Context: Philosophico-geometric analysis of constructible (‘knowable’) vs. non-constructible (‘unknowable’) regular…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Johannes Kepler — Harmonices Mundi, Liber I: De figuris regularibus harmonicis (1619)",
+      "facets": {
+        "year": "1619",
+        "year_sort": 1619,
+        "year_display": "1619"
+      },
+      "bib": {
+        "citation_key": "kepler_1619"
+      },
+      "labels": [
+        "cite-kepler-1619"
+      ]
+    },
+    "bibliography/klein-1871-noneuclid": {
+      "id": "bibliography/klein-1871-noneuclid",
+      "docname": "bibliography/klein-1871-noneuclid",
+      "type": "reference",
+      "title": "Felix Klein — Über die sogenannte Nicht-Euklidische Geometrie (1871–1873)",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1871-noneuclid.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1871:noneuclid Publication / Locus: Mathematische Annalen 4 (1871), pp. 573–625; 6 (1873), pp. 112–145 Context: Established the projective Cayley–Klein models of hyperbolic, elliptic, and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein — Über die sogenannte Nicht-Euklidische Geometrie (1871–1873)",
+      "facets": {
+        "year": "1871",
+        "year_sort": 1871,
+        "year_display": "1871",
+        "edition_year": "1873"
+      },
+      "bib": {
+        "citation_key": "klein_1871_noneuclid"
+      },
+      "labels": [
+        "cite-klein-1871-noneuclid"
+      ]
+    },
+    "bibliography/klein-1872": {
+      "id": "bibliography/klein-1872",
+      "docname": "bibliography/klein-1872",
+      "type": "reference",
+      "title": "Felix Klein — Vergleichende Betrachtungen über neuere geometrische Forschungen (1872)",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1872.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1872 Publication / Locus: Erlangen: Verlag von Andreas Deichert (48 S.); reprinted in Mathematische Annalen 43 (1893), pp. 63–100 Context: Klein’s inaugural Erlangen Program monograph…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein — Vergleichende Betrachtungen über neuere geometrische Forschungen (1872)",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "klein_1872"
+      },
+      "labels": [
+        "cite-klein-1872"
+      ]
+    },
+    "bibliography/klein-1872-linien": {
+      "id": "bibliography/klein-1872-linien",
+      "docname": "bibliography/klein-1872-linien",
+      "type": "reference",
+      "title": "Felix Klein — Über Liniengeometrie und metrische Geometrie (1872)",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1872-linien.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1872:linien Publication / Locus: Mathematische Annalen 5, pp. 257–277 Context: Connected Plücker’s 4D line quadric in P^5 with Lie’s sphere geometry and non-Euclidean metric transformations…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein — Über Liniengeometrie und metrische Geometrie (1872)",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "klein_1872_linien"
+      },
+      "labels": [
+        "cite-klein-1872-linien"
+      ]
+    },
+    "bibliography/klein-1893-erlangen": {
+      "id": "bibliography/klein-1893-erlangen",
+      "docname": "bibliography/klein-1893-erlangen",
+      "type": "reference",
+      "title": "Felix Klein (trans. M. W. Haskell) — A Comparative Review of Recent Researches in Geometry (1893)",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1893-erlangen.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1893:erlangen Publication / Locus: Bulletin of the New York Mathematical Society 2 (10), July 1893, pp. 215–249 Context: Authorized English translation of the Erlangen Program with Klein’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein (trans. M. W. Haskell) — A Comparative Review of Recent Researches in Geometry (1893)",
+      "facets": {
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893"
+      },
+      "bib": {
+        "citation_key": "klein_1893_erlangen"
+      },
+      "labels": [
+        "cite-klein-1893-erlangen"
+      ]
+    },
+    "bibliography/klein-1895": {
+      "id": "bibliography/klein-1895",
+      "docname": "bibliography/klein-1895",
+      "type": "reference",
+      "title": "Felix Klein (ausgearbeitet von F. Tägert) — Vorträge über ausgewählte Fragen der Elementargeometrie (1895)",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1895.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1895 Publication / Locus: Leipzig: B. G. Teubner (v + 66 S., 10 Fig., 2 lithogr. Tafeln) Context: First German edition; Festschrift prepared for the Elberfeld Oberlehrer gathering from…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein (ausgearbeitet von F. Tägert) — Vorträge über ausgewählte Fragen der Elementargeometrie (1895)",
+      "facets": {
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "bib": {
+        "citation_key": "klein_1895"
+      },
+      "labels": [
+        "cite-klein-1895"
+      ]
+    },
+    "bibliography/klein-1897": {
+      "id": "bibliography/klein-1897",
+      "docname": "bibliography/klein-1897",
+      "type": "reference",
+      "title": "Felix Klein (trans. W. W. Beman & D. E. Smith) — Famous Problems of Elementary Geometry: The Duplication of the Cube, The",
+      "url": "https://geometor.github.io/klein/bibliography/klein-1897.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: klein:1897 Publication / Locus: Boston and London: Ginn & Company (ix + 80 pp.) Context: Authorized first English translation from Teubner’s 1895 German text (unencumbered by Archibald’s 1930…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Felix Klein (trans. W. W. Beman & D. E. Smith) — Famous Problems of Elementary Geometry: The Duplication of the Cube, The",
+      "facets": {
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895",
+        "edition_year": "1930"
+      },
+      "bib": {
+        "citation_key": "klein_1897"
+      },
+      "labels": [
+        "cite-klein-1897"
+      ]
+    },
+    "bibliography/lemoine-1902": {
+      "id": "bibliography/lemoine-1902",
+      "docname": "bibliography/lemoine-1902",
+      "type": "reference",
+      "title": "Émile Lemoine — Géométrographie, ou Art des constructions géométriques (1902)",
+      "url": "https://geometor.github.io/klein/bibliography/lemoine-1902.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: lemoine:1902 Publication / Locus: Paris: C. Naud (Collection Scientia No. 18) Context: Quantitative complexity calculus of compass-and-straightedge constructions complementing Klein’s…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Émile Lemoine — Géométrographie, ou Art des constructions géométriques (1902)",
+      "facets": {
+        "year": "1902",
+        "year_sort": 1902,
+        "year_display": "1902"
+      },
+      "bib": {
+        "citation_key": "lemoine_1902"
+      },
+      "labels": [
+        "cite-lemoine-1902"
+      ]
+    },
+    "bibliography/lie-1872": {
+      "id": "bibliography/lie-1872",
+      "docname": "bibliography/lie-1872",
+      "type": "reference",
+      "title": "Sophus Lie — Über Complexe, insbesondere Linien- und Kugel-Complexe, mit Anwendung auf die Theorie partieller",
+      "url": "https://geometor.github.io/klein/bibliography/lie-1872.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: lie:1872 Publication / Locus: Mathematische Annalen 5, pp. 145–256 Context: Lie’s contact transformations and line-to-sphere correspondence featured in §§ 7 & 9 of the Erlangen Program.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Sophus Lie — Über Complexe, insbesondere Linien- und Kugel-Complexe, mit Anwendung auf die Theorie partieller",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872",
+        "edition_year": "1893"
+      },
+      "bib": {
+        "citation_key": "lie_1872"
+      },
+      "labels": [
+        "cite-lie-1872"
+      ]
+    },
+    "bibliography/lindemann-1882": {
+      "id": "bibliography/lindemann-1882",
+      "docname": "bibliography/lindemann-1882",
+      "type": "reference",
+      "title": "Ferdinand Lindemann — Über die Zahl π (1882)",
+      "url": "https://geometor.github.io/klein/bibliography/lindemann-1882.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: lindemann:1882 Publication / Locus: Mathematische Annalen 20, pp. 213–225 Context: Proved the transcendence of pi and impossibility of squaring the circle via 1 + e^(ipi) = 0.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Ferdinand Lindemann — Über die Zahl π (1882)",
+      "facets": {
+        "year": "1882",
+        "year_sort": 1882,
+        "year_display": "1882"
+      },
+      "bib": {
+        "citation_key": "lindemann_1882"
+      },
+      "labels": [
+        "cite-lindemann-1882"
+      ]
+    },
+    "bibliography/mascheroni-1797": {
+      "id": "bibliography/mascheroni-1797",
+      "docname": "bibliography/mascheroni-1797",
+      "type": "reference",
+      "title": "Lorenzo Mascheroni — La Geometria del Compasso (1797)",
+      "url": "https://geometor.github.io/klein/bibliography/mascheroni-1797.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: mascheroni:1797 Publication / Locus: Pavia: Eredi di Pietro Galeazzi Context: Proved compass-only constructibility of all Euclidean points (Famous Problems Part I, Ch. IV, § 7).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Lorenzo Mascheroni — La Geometria del Compasso (1797)",
+      "facets": {
+        "year": "1797",
+        "year_sort": 1797,
+        "year_display": "1797"
+      },
+      "bib": {
+        "citation_key": "mascheroni_1797"
+      },
+      "labels": [
+        "cite-mascheroni-1797"
+      ]
+    },
+    "bibliography/pappus-collection": {
+      "id": "bibliography/pappus-collection",
+      "docname": "bibliography/pappus-collection",
+      "type": "reference",
+      "title": "Pappus of Alexandria — Synagoge (Collection), Books III, IV & VII (c. 340 AD)",
+      "url": "https://geometor.github.io/klein/bibliography/pappus-collection.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: pappus:collection Publication / Locus: Hultsch ed. (1876–1878) Context: Ancient classification of plane, solid, and linear constructions and projective cross-ratio invariance (geometor/pappus).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Pappus of Alexandria — Synagoge (Collection), Books III, IV & VII (c. 340 AD)",
+      "facets": {
+        "year": "340",
+        "year_sort": 340,
+        "year_label": "ca. 340 CE",
+        "year_display": "ca. 340 CE",
+        "edition_year": "1878"
+      },
+      "bib": {
+        "citation_key": "pappus_collection"
+      },
+      "labels": [
+        "cite-pappus-collection"
+      ]
+    },
+    "bibliography/petersen-1879": {
+      "id": "bibliography/petersen-1879",
+      "docname": "bibliography/petersen-1879",
+      "type": "reference",
+      "title": "Julius Petersen — Methods and Theories for the Solution of Problems of Geometrical Constructions (and Theorie der",
+      "url": "https://geometor.github.io/klein/bibliography/petersen-1879.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: petersen:1879 Publication / Locus: Copenhagen: Andr. Fred. Høst & Søn / London: Sampson Low Context: Praised by Klein in Famous Problems Introduction (p. 2) for elementary algebraic proofs of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Julius Petersen — Methods and Theories for the Solution of Problems of Geometrical Constructions (and Theorie der",
+      "facets": {
+        "year": "1878",
+        "year_sort": 1878,
+        "year_display": "1878",
+        "edition_year": "1879"
+      },
+      "bib": {
+        "citation_key": "petersen_1879"
+      },
+      "labels": [
+        "cite-petersen-1879"
+      ]
+    },
+    "bibliography/poncelet-1822": {
+      "id": "bibliography/poncelet-1822",
+      "docname": "bibliography/poncelet-1822",
+      "type": "reference",
+      "title": "Jean-Victor Poncelet — Traité des propriétés projectives des figures (1822)",
+      "url": "https://geometor.github.io/klein/bibliography/poncelet-1822.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: poncelet:1822 Publication / Locus: Paris: Bachelier Context: Foundational treatise on central projection, ideal elements, and single-circle straightedge constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Jean-Victor Poncelet — Traité des propriétés projectives des figures (1822)",
+      "facets": {
+        "year": "1822",
+        "year_sort": 1822,
+        "year_display": "1822"
+      },
+      "bib": {
+        "citation_key": "poncelet_1822"
+      },
+      "labels": [
+        "cite-poncelet-1822"
+      ]
+    },
+    "bibliography/richelot-1832": {
+      "id": "bibliography/richelot-1832",
+      "docname": "bibliography/richelot-1832",
+      "type": "reference",
+      "title": "Friedrich Julius Richelot — De resolutione algebraica aequationis X^257 = 1, sive de divisione circuli per bisectionem anguli",
+      "url": "https://geometor.github.io/klein/bibliography/richelot-1832.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: richelot:1832 Publication / Locus: Journal für die reine und angewandte Mathematik (Crelle) 9, pp. 1–26, 146–161, 209–230, 337–357 Context: Explicit cyclotomic resolution of the regular 257-gon…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Friedrich Julius Richelot — De resolutione algebraica aequationis X^257 = 1, sive de divisione circuli per bisectionem anguli",
+      "facets": {
+        "year": "1832",
+        "year_sort": 1832,
+        "year_display": "1832"
+      },
+      "bib": {
+        "citation_key": "richelot_1832"
+      },
+      "labels": [
+        "cite-richelot-1832"
+      ]
+    },
+    "bibliography/riemann-1854": {
+      "id": "bibliography/riemann-1854",
+      "docname": "bibliography/riemann-1854",
+      "type": "reference",
+      "title": "Bernhard Riemann — Über die Hypothesen, welche der Geometrie zu Grunde liegen (1854 (pub. 1867))",
+      "url": "https://geometor.github.io/klein/bibliography/riemann-1854.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: riemann:1854 Publication / Locus: Abhandlungen der Kgl. Gesellschaft der Wissenschaften zu Göttingen 13 Context: Introduced n-dimensional manifolds and constant-curvature metrics contrasted and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Bernhard Riemann — Über die Hypothesen, welche der Geometrie zu Grunde liegen (1854 (pub. 1867))",
+      "facets": {
+        "year": "1854",
+        "year_sort": 1854,
+        "year_display": "1854",
+        "edition_year": "1867"
+      },
+      "bib": {
+        "citation_key": "riemann_1854"
+      },
+      "labels": [
+        "cite-riemann-1854"
+      ]
+    },
+    "bibliography/rudio-1892": {
+      "id": "bibliography/rudio-1892",
+      "docname": "bibliography/rudio-1892",
+      "type": "reference",
+      "title": "Ferdinand Rudio — Archimedes, Huygens, Lambert, Legendre. Vier Abhandlungen über die Kreismessung (1892)",
+      "url": "https://geometor.github.io/klein/bibliography/rudio-1892.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: rudio:1892 Publication / Locus: Leipzig: B. G. Teubner Context: Historical source anthology underlying Famous Problems Part II, Ch. II.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Ferdinand Rudio — Archimedes, Huygens, Lambert, Legendre. Vier Abhandlungen über die Kreismessung (1892)",
+      "facets": {
+        "year": "-240",
+        "year_sort": -240,
+        "year_label": "ca. 240 BCE",
+        "year_display": "ca. 240 BCE",
+        "edition_year": "1892"
+      },
+      "bib": {
+        "citation_key": "rudio_1892"
+      },
+      "labels": [
+        "cite-rudio-1892"
+      ]
+    },
+    "bibliography/russell-1897": {
+      "id": "bibliography/russell-1897",
+      "docname": "bibliography/russell-1897",
+      "type": "reference",
+      "title": "Bertrand Russell — An Essay on the Foundations of Geometry (and The Principles of Mathematics, 1903) (1897 / 1903)",
+      "url": "https://geometor.github.io/klein/bibliography/russell-1897.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: russell:1897 Publication / Locus: Cambridge University Press Context: Philosophical and logicist reception of Klein’s Cayley–Klein metageometry and Erlangen hierarchy (geometor/bertrand-russell).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Bertrand Russell — An Essay on the Foundations of Geometry (and The Principles of Mathematics, 1903) (1897 / 1903)",
+      "facets": {
+        "year": "1897",
+        "year_sort": 1897,
+        "year_display": "1897",
+        "edition_year": "1903"
+      },
+      "bib": {
+        "citation_key": "russell_1897"
+      },
+      "labels": [
+        "cite-russell-1897"
+      ]
+    },
+    "bibliography/schroeter-1872": {
+      "id": "bibliography/schroeter-1872",
+      "docname": "bibliography/schroeter-1872",
+      "type": "reference",
+      "title": "Heinrich Schröter — Zur v. Staudtschen Construction des regulären Siebzehnecks (1872)",
+      "url": "https://geometor.github.io/klein/bibliography/schroeter-1872.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: schroeter:1872 Publication / Locus: Journal für die reine und angewandte Mathematik (Crelle) 75, pp. 13–24 Context: Direct geometric model for Klein’s fixed-circle quadratic period solver in…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Heinrich Schröter — Zur v. Staudtschen Construction des regulären Siebzehnecks (1872)",
+      "facets": {
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "bib": {
+        "citation_key": "schroeter_1872"
+      },
+      "labels": [
+        "cite-schroeter-1872"
+      ]
+    },
+    "bibliography/staudt-1842": {
+      "id": "bibliography/staudt-1842",
+      "docname": "bibliography/staudt-1842",
+      "type": "reference",
+      "title": "Karl Georg Christian von Staudt — Construction des regulären Siebzehnecks (1842)",
+      "url": "https://geometor.github.io/klein/bibliography/staudt-1842.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: staudt:1842 Publication / Locus: Journal für die reine und angewandte Mathematik (Crelle) 24, p. 252 (also Geometrie der Lage, 1847) Context: Original single-circle straightedge construction of…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Karl Georg Christian von Staudt — Construction des regulären Siebzehnecks (1842)",
+      "facets": {
+        "year": "1842",
+        "year_sort": 1842,
+        "year_display": "1842",
+        "edition_year": "1847"
+      },
+      "bib": {
+        "citation_key": "staudt_1842"
+      },
+      "labels": [
+        "cite-staudt-1842"
+      ]
+    },
+    "bibliography/steiner-1833": {
+      "id": "bibliography/steiner-1833",
+      "docname": "bibliography/steiner-1833",
+      "type": "reference",
+      "title": "Jakob Steiner — Die geometrischen Konstruktionen, ausgeführt mittelst der geraden Linie und eines festen Kreises (1833)",
+      "url": "https://geometor.github.io/klein/bibliography/steiner-1833.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: steiner:1833 Publication / Locus: Berlin: Ferdinand Dümmler Context: Proved sufficiency of straightedge + one fixed circle with known center for all quadratic constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Jakob Steiner — Die geometrischen Konstruktionen, ausgeführt mittelst der geraden Linie und eines festen Kreises (1833)",
+      "facets": {
+        "year": "1833",
+        "year_sort": 1833,
+        "year_display": "1833"
+      },
+      "bib": {
+        "citation_key": "steiner_1833"
+      },
+      "labels": [
+        "cite-steiner-1833"
+      ]
+    },
+    "bibliography/sundara-row-1893": {
+      "id": "bibliography/sundara-row-1893",
+      "docname": "bibliography/sundara-row-1893",
+      "type": "reference",
+      "title": "T. Sundara Row — Geometrical Exercises in Paper Folding (1893)",
+      "url": "https://geometor.github.io/klein/bibliography/sundara-row-1893.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: sundara-row:1893 Publication / Locus: Madras: Addison & Co. Context: Cited by Klein in Famous Problems Part I, Ch. V, § 1 on origami constructions.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "T. Sundara Row — Geometrical Exercises in Paper Folding (1893)",
+      "facets": {
+        "year": "1893",
+        "year_sort": 1893,
+        "year_display": "1893"
+      },
+      "bib": {
+        "citation_key": "sundara_row_1893"
+      },
+      "labels": [
+        "cite-sundara-row-1893"
+      ]
+    },
+    "bibliography/wantzel-1837": {
+      "id": "bibliography/wantzel-1837",
+      "docname": "bibliography/wantzel-1837",
+      "type": "reference",
+      "title": "Pierre Laurent Wantzel — Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle",
+      "url": "https://geometor.github.io/klein/bibliography/wantzel-1837.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: wantzel:1837 Publication / Locus: Journal de Mathématiques Pures et Appliquées (Liouville) 2, pp. 366–372 Context: First complete algebraic proof of the degree-2^h necessity criterion, settling…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Pierre Laurent Wantzel — Recherches sur les moyens de reconnaître si un problème de Géométrie peut se résoudre avec la règle",
+      "facets": {
+        "year": "1837",
+        "year_sort": 1837,
+        "year_display": "1837"
+      },
+      "bib": {
+        "citation_key": "wantzel_1837"
+      },
+      "labels": [
+        "cite-wantzel-1837"
       ]
     },
     "concordance": {
@@ -1936,6 +2699,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-de",
         "fp-part_1-ch_01-de",
         "fp-part1-ch_01-de",
         "fp-part1-ch1-square-roots-de"
@@ -1959,6 +2723,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-en",
         "fp-part_1-ch_01-en",
         "fp-part1-ch_01-en",
         "fp-part1-ch1-square-roots-en"
@@ -1982,6 +2747,7 @@
         ]
       },
       "labels": [
+        "fp-ch_01-notes",
         "fp-part_1-ch_01-notes",
         "fp-part1-ch_01-notes",
         "fp-part1-ch1-square-roots-notes"
@@ -2428,7 +3194,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-de",
         "fp-part_2-ch_01-de",
         "fp-part2-ch_01-de",
         "fp-part2-ch1-cantor-de"
@@ -2452,7 +3217,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-en",
         "fp-part_2-ch_01-en",
         "fp-part2-ch_01-en",
         "fp-part2-ch1-cantor-en"
@@ -2476,7 +3240,6 @@
         ]
       },
       "labels": [
-        "fp-ch_01-notes",
         "fp-part_2-ch_01-notes",
         "fp-part2-ch_01-notes",
         "fp-part2-ch1-cantor-notes"
@@ -4320,6 +5083,29 @@
         "person-wildberger"
       ]
     },
+    "sources/hoenen-1954": {
+      "id": "sources/hoenen-1954",
+      "docname": "sources/hoenen-1954",
+      "type": "source_record",
+      "title": "Petrus H. J. Hoenen, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (1954)",
+      "url": "https://geometor.github.io/klein/sources/hoenen-1954.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: hoenen:1954 Publication / Locus: Analecta Gregoriana Vol. LXIII, Rome: Pontificia Universitas Gregoriana Context: Epistemological examination of Klein’s group-theoretic structuralism and…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Petrus H. J. Hoenen, S.J. — De Noetica Geometriae: Origine Theoriae Cognitionis (1954)",
+      "facets": {
+        "year": "1954",
+        "year_sort": 1954,
+        "year_display": "1954"
+      },
+      "bib": {
+        "citation_key": "hoenen_1954"
+      },
+      "labels": [
+        "cite-hoenen-1954"
+      ]
+    },
     "sources/index": {
       "id": "sources/index",
       "docname": "sources/index",
@@ -4360,6 +5146,29 @@
         "source-klein-1872-erlangen"
       ]
     },
+    "sources/wildberger-2005": {
+      "id": "sources/wildberger-2005",
+      "docname": "sources/wildberger-2005",
+      "type": "source_record",
+      "title": "Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005)",
+      "url": "https://geometor.github.io/klein/sources/wildberger-2005.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "Citation Key: wildberger:2005 Publication / Locus: Sydney: Wild Egg Books Context: Algebraic invariant formulation of Euclidean and Cayley–Klein geometries via quadrance and spread (geometor/wildberger).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Norman J. Wildberger — Divine Proportions: Rational Trigonometry to Universal Geometry (2005)",
+      "facets": {
+        "year": "2005",
+        "year_sort": 2005,
+        "year_display": "2005"
+      },
+      "bib": {
+        "citation_key": "wildberger_2005"
+      },
+      "labels": [
+        "cite-wildberger-2005"
+      ]
+    },
     "usage/index": {
       "id": "usage/index",
       "docname": "usage/index",
@@ -4379,43 +5188,41 @@
   "labels": {
     "about": "about/index",
     "about-index": "about/index",
-    "bibliography": "bibliography",
-    "cite-klein-1895": "bibliography",
-    "cite-klein-1897": "bibliography",
-    "cite-klein-1872": "bibliography",
-    "cite-klein-1893-erlangen": "bibliography",
-    "cite-klein-1871-noneuclid": "bibliography",
-    "cite-klein-1872-linien": "bibliography",
-    "cite-gauss-1801": "bibliography",
-    "cite-wantzel-1837": "bibliography",
-    "cite-eisenstein-1850": "bibliography",
-    "cite-richelot-1832": "bibliography",
-    "cite-hermes-1894": "bibliography",
-    "cite-bachmann-1872": "bibliography",
-    "cite-petersen-1879": "bibliography",
-    "cite-lemoine-1902": "bibliography",
-    "cite-mascheroni-1797": "bibliography",
-    "cite-poncelet-1822": "bibliography",
-    "cite-steiner-1833": "bibliography",
-    "cite-staudt-1842": "bibliography",
-    "cite-schroeter-1872": "bibliography",
-    "cite-sundara-row-1893": "bibliography",
-    "cite-cantor-1874": "bibliography",
-    "cite-rudio-1892": "bibliography",
-    "cite-hermite-1873": "bibliography",
-    "cite-lindemann-1882": "bibliography",
-    "cite-gordan-1893": "bibliography",
-    "cite-abakanowicz-1889": "bibliography",
-    "cite-cayley-1859": "bibliography",
-    "cite-riemann-1854": "bibliography",
-    "cite-lie-1872": "bibliography",
-    "cite-euclid-elements": "bibliography",
-    "cite-kepler-1619": "bibliography",
-    "cite-hilbert-1899": "bibliography",
-    "cite-russell-1897": "bibliography",
-    "cite-hoenen-1954": "bibliography",
-    "cite-pappus-collection": "bibliography",
-    "cite-wildberger-2005": "bibliography",
+    "cite-abakanowicz-1889": "bibliography/abakanowicz-1889",
+    "cite-bachmann-1872": "bibliography/bachmann-1872",
+    "cite-cantor-1874": "bibliography/cantor-1874",
+    "cite-cayley-1859": "bibliography/cayley-1859",
+    "cite-eisenstein-1850": "bibliography/eisenstein-1850",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-gauss-1801": "bibliography/gauss-1801",
+    "cite-gordan-1893": "bibliography/gordan-1893",
+    "cite-hermes-1894": "bibliography/hermes-1894",
+    "cite-hermite-1873": "bibliography/hermite-1873",
+    "cite-hilbert-1899": "bibliography/hilbert-1899",
+    "bibliography": "bibliography/index",
+    "cite-kepler-1619": "bibliography/kepler-1619",
+    "cite-klein-1871-noneuclid": "bibliography/klein-1871-noneuclid",
+    "cite-klein-1872": "bibliography/klein-1872",
+    "cite-klein-1872-linien": "bibliography/klein-1872-linien",
+    "cite-klein-1893-erlangen": "bibliography/klein-1893-erlangen",
+    "cite-klein-1895": "bibliography/klein-1895",
+    "cite-klein-1897": "bibliography/klein-1897",
+    "cite-lemoine-1902": "bibliography/lemoine-1902",
+    "cite-lie-1872": "bibliography/lie-1872",
+    "cite-lindemann-1882": "bibliography/lindemann-1882",
+    "cite-mascheroni-1797": "bibliography/mascheroni-1797",
+    "cite-pappus-collection": "bibliography/pappus-collection",
+    "cite-petersen-1879": "bibliography/petersen-1879",
+    "cite-poncelet-1822": "bibliography/poncelet-1822",
+    "cite-richelot-1832": "bibliography/richelot-1832",
+    "cite-riemann-1854": "bibliography/riemann-1854",
+    "cite-rudio-1892": "bibliography/rudio-1892",
+    "cite-russell-1897": "bibliography/russell-1897",
+    "cite-schroeter-1872": "bibliography/schroeter-1872",
+    "cite-staudt-1842": "bibliography/staudt-1842",
+    "cite-steiner-1833": "bibliography/steiner-1833",
+    "cite-sundara-row-1893": "bibliography/sundara-row-1893",
+    "cite-wantzel-1837": "bibliography/wantzel-1837",
     "concordance": "concordance",
     "conc-euclidean-postulates-square-roots": "concordance",
     "conc-delian-trisection-solid-problems": "concordance",
@@ -4622,12 +5429,15 @@
     "fp-intro-en": "famous_problems/intro/index",
     "fp-intro-notes": "famous_problems/intro/notes",
     "fp-intro-summary": "famous_problems/intro/summary",
+    "fp-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part_1-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part1-ch_01-de": "famous_problems/part_1/ch_01/de",
     "fp-part1-ch1-square-roots-de": "famous_problems/part_1/ch_01/de",
+    "fp-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part_1-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part1-ch_01-en": "famous_problems/part_1/ch_01/index",
     "fp-part1-ch1-square-roots-en": "famous_problems/part_1/ch_01/index",
+    "fp-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part_1-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part1-ch_01-notes": "famous_problems/part_1/ch_01/notes",
     "fp-part1-ch1-square-roots-notes": "famous_problems/part_1/ch_01/notes",
@@ -4688,15 +5498,12 @@
     "fp-part1-ch5-higher-constructions-summary": "famous_problems/part_1/ch_05/summary",
     "fp-part_1-index": "famous_problems/part_1/index",
     "fp-part-1-index": "famous_problems/part_1/index",
-    "fp-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part_2-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part2-ch_01-de": "famous_problems/part_2/ch_01/de",
     "fp-part2-ch1-cantor-de": "famous_problems/part_2/ch_01/de",
-    "fp-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part_2-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part2-ch_01-en": "famous_problems/part_2/ch_01/index",
     "fp-part2-ch1-cantor-en": "famous_problems/part_2/ch_01/index",
-    "fp-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part_2-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part2-ch_01-notes": "famous_problems/part_2/ch_01/notes",
     "fp-part2-ch1-cantor-notes": "famous_problems/part_2/ch_01/notes",
@@ -4845,8 +5652,10 @@
     "person-weierstrass": "people/weierstrass",
     "person-wiener": "people/wiener",
     "person-wildberger": "people/wildberger",
+    "cite-hoenen-1954": "sources/hoenen-1954",
     "sources": "sources/index",
     "source-klein-1872-erlangen": "sources/klein-1872-erlangen",
+    "cite-wildberger-2005": "sources/wildberger-2005",
     "usage": "usage/index"
   }
 }

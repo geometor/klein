@@ -49,6 +49,6 @@ Wissenschaftlicher Apparat
 --------------------------
 
 * :doc:`Personenregister </people/index>`
-* :doc:`Bibliographie </bibliography>`
+* :doc:`Bibliographie </bibliography/index>`
 * :doc:`Konkordanz </concordance>`
 * :doc:`Glossar </glossary>`
