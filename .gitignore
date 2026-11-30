@@ -27,3 +27,4 @@ resources/**/*.png
 # Media master renders
 *.mp4
 *.wav
+docsrc/_static/social/*.png.sha
