@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/klein/about/",
+      "kicker": "GEOMETOR • klein",
       "description": "geometor.klein is a dual-treatise bilingual Digital Scriptorium Book Codex, semantic knowledge graph, and exact symbolic verification engine for two landmark geometric works of Felix Klein (1849–1925): Vorträge über ausgewählte Fragen der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -32,6 +33,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/klein/bibliography.html",
+      "kicker": "GEOMETOR • klein",
       "description": "This bibliography catalogues 36 primary editions, classical memoirs, and sister-corpus treatises referenced across the dual 4-track Book Codices. Every inline :cite: role resolves directly to its corresponding entry below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -82,6 +84,7 @@
       "type": "article",
       "title": "Concordance",
       "url": "https://geometor.github.io/klein/concordance.html",
+      "kicker": "GEOMETOR • klein",
       "description": "This master concordance maps the algebraic constructibility criteria, restricted-instrument theorems, transcendence proofs, and transformation-group hierarchies of Felix Klein across Famous Problems of Elementary Geometry (1895/1897) and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -105,7 +108,7 @@
       "title": "The Erlangen Program",
       "url": "https://geometor.github.io/klein/erlangen_program/",
       "subtitle": "Vergleichende Betrachtungen über neuere geometrische Forschungen — Felix Klein (1872 / tr. M. W. Haskell, 1893)",
-      "kicker": "Inaugural Monograph · 1872 (Erlangen) / tr. Haskell 1893 · §§ 1–10 & Notes · 4 Tracks",
+      "kicker": "GEOMETOR • klein",
       "hero_kicker": "Inaugural Monograph · 1872 (Erlangen) / tr. Haskell 1893 · §§ 1–10 & Notes · 4 Tracks",
       "description": "Klein’s program classifying Euclidean, affine, projective, conformal (Möbius), Cayley–Klein non-Euclidean.",
       "description_source": "meta",
@@ -117,7 +120,11 @@
         "year": "1872",
         "year_sort": 1872,
         "year_display": "1872",
-        "edition_year": "1893"
+        "edition_year": "1893",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "ep-index"
@@ -129,6 +136,7 @@
       "type": "section",
       "title": "Notes I–VII: Historical & Foundational Appendices",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/",
+      "kicker": "GEOMETOR • klein",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
@@ -144,10 +152,17 @@
       "type": "de",
       "title": "Note I: Gegensatz der synthetischen und analytischen Richtung (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_01/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Den Unterschied zwischen neuerer Synthese und neuerer analytischer Geometrie hat man zur Zeit nicht mehr als einen wesentlichen zu betrachten, da der gedankliche Inhalt sowohl als die Schlussweise sich auf beiden Seiten allmählich ganz…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note I: Gegensatz der synthetischen und analytischen Richtung (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_01-de",
         "ep-note-01-de",
@@ -161,10 +176,17 @@
       "type": "section",
       "title": "Note I: Synthetic vs. Analytic Method in Modern Geometry (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_01/",
+      "kicker": "GEOMETOR • klein",
       "description": "The distinction between modern synthesis and modern analytic geometry must no longer be regarded as essential, inasmuch as both subject-matter and methods of reasoning have gradually taken a similar form in both. We choose therefore in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note I: Synthetic vs. Analytic Method in Modern Geometry (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_01-en",
         "ep-note-01-en",
@@ -178,10 +200,17 @@
       "type": "notes",
       "title": "Note I: Synthetic vs. Analytic Method — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_01/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In Note I, Klein addresses the sharp nineteenth-century division between:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note I: Synthetic vs. Analytic Method — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_01-notes",
         "ep-notes-i-vii-notes",
@@ -195,10 +224,17 @@
       "type": "summary",
       "title": "Note I: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_01/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note I — Synthesis vs. Analysis: Reconciles the nineteenth-century rivalry between synthetic geometers (Poncelet, Steiner, von Staudt) and algebraic analysts (Plücker, Hesse, Clebsch) under the unified banner of projective geometry…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note I: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_01-summary",
         "ep-note-01-summary",
@@ -212,10 +248,17 @@
       "type": "de",
       "title": "Note II: Trennung der heutigen Geometrie in Disciplinen (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_02/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Wenn man z. B. beachtet, wie der mathematische Physiker sich durchgängig der Vortheile entschlägt, die ihm eine nur einigermaßen ausgebildete projectivische Anschauung in vielen Fällen gewähren kann, wie auf der anderen Seite der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note II: Trennung der heutigen Geometrie in Disciplinen (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_02-de",
         "ep-note-02-de",
@@ -228,10 +271,17 @@
       "type": "section",
       "title": "Note II: Division of Modern Geometry into Theories (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_02/",
+      "kicker": "GEOMETOR • klein",
       "description": "When we consider, for instance, how persistently the mathematical physicist disregards the advantages afforded him in many cases by only a moderate cultivation of the projective view, and how, on the other hand, the student of projective…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note II: Division of Modern Geometry into Theories (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_02-en",
         "ep-note-02-en",
@@ -244,10 +294,17 @@
       "type": "notes",
       "title": "Note II: Cross-Disciplinary Unity — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_02/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein laments the mutual isolation of three great branches of nineteenth-century mathematics:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note II: Cross-Disciplinary Unity — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_02-notes",
         "ep-note-02-notes",
@@ -260,10 +317,17 @@
       "type": "summary",
       "title": "Note II: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_02/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note II — Overcoming Disciplinary Fragmentation: Calls for mutual fertilization between mathematical physics, projective geometry, and differential surface curvature.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note II: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_02-summary",
         "ep-note-02-summary",
@@ -276,10 +340,17 @@
       "type": "de",
       "title": "Note III: Ueber den Werth räumlicher Anschauung (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_03/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Wenn wir im Texte die räumliche Anschauung als etwas Beiläufiges bezeichnen, so ist dies mit Bezug auf den rein mathematischen Inhalt der zu formulirenden Betrachtungen gemeint. Die Anschauung hat für ihn nur den Werth der…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note III: Ueber den Werth räumlicher Anschauung (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_03-de",
         "ep-note-03-de",
@@ -292,10 +363,17 @@
       "type": "section",
       "title": "Note III: On the Value of Space-Perception (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_03/",
+      "kicker": "GEOMETOR • klein",
       "description": "When in the text we designated space-perception as something incidental, we meant this with regard to the purely mathematical contents of the ideas to be formulated. Space-perception has then only the value of illustration, which is to be…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note III: On the Value of Space-Perception (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_03-en",
         "ep-note-03-en",
@@ -308,10 +386,17 @@
       "type": "notes",
       "title": "Note III: The Value of Space-Perception — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_03/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "While abstract mathematics treats spatial figures merely as illustrative diagrams, Klein establishes the epistemic legitimacy of an autonomous intuitive geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note III: The Value of Space-Perception — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_03-notes",
         "ep-note-03-notes",
@@ -324,10 +409,17 @@
       "type": "summary",
       "title": "Note III: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_03/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note III — Autonomous Value of Spatial Intuition (Anschauung): Clarifies that while abstract group theory treats spatial figures merely as pedagogical illustrations, there exists an autonomous anschauliche Geometrie for which physical or…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note III: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_03-summary",
         "ep-note-03-summary",
@@ -340,10 +432,17 @@
       "type": "de",
       "title": "Note IV: Mannigfaltigkeiten von beliebig vielen Dimensionen (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_04/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Dass der Raum, als Ort für Puncte aufgefasst, nur drei Dimensionen hat, braucht vom mathematischen Standpuncte aus nicht discutirt zu werden; ebenso wenig kann man aber vom mathematischen Standpuncte aus Jemanden hindern, zu behaupten…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note IV: Mannigfaltigkeiten von beliebig vielen Dimensionen (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_04-de",
         "ep-note-04-de",
@@ -356,10 +455,17 @@
       "type": "section",
       "title": "Note IV: On Manifoldnesses of Any Number of Dimensions (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_04/",
+      "kicker": "GEOMETOR • klein",
       "description": "That space, regarded as the locus of points, has only three dimensions, does not need to be discussed from the mathematical point of view; but just as little can anybody be prevented from that point of view from claiming that space really…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note IV: On Manifoldnesses of Any Number of Dimensions (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_04-en",
         "ep-note-04-en",
@@ -372,10 +478,17 @@
       "type": "notes",
       "title": "Note IV: Manifolds of Arbitrary Dimensions — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_04/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In Note IV, Klein sharply separates rigorous mathematics from popular spiritualist claims about a physical fourth dimension:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note IV: Manifolds of Arbitrary Dimensions — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_04-notes",
         "ep-note-04-notes",
@@ -388,10 +501,17 @@
       "type": "summary",
       "title": "Note IV: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_04/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note IV — n-Dimensional Manifolds Without Mysticism: Sharply separates the mathematical theory of n-dimensional manifolds (Grassmann 1844, Riemann 1854) and parameter spaces (Plücker) from popular metaphysical or spiritualist claims about…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note IV: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_04-summary",
         "ep-note-04-summary",
@@ -404,11 +524,18 @@
       "type": "de",
       "title": "Note V: Ueber die sogenannte Nicht-Euklidische Geometrie (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_05/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Die im Texte gemeinte projectivische Maßgeometrie (Cayley 1859, Klein 1871) coincidirt, wie neuere Untersuchungen gelehrt haben, dem Wesen nach mit der Maßgeometrie, welche unter Nicht-Annahme des Parallelen-Axioms (Lobatschewsky, Bolyai)…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_05-de",
         "ep-note-05-de",
@@ -421,11 +548,18 @@
       "type": "section",
       "title": "Note V: On the So-Called Non-Euclidean Geometry (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_05/",
+      "kicker": "GEOMETOR • klein",
       "description": "The projective metrical geometry alluded to in the text (Cayley 1859, Klein 1871) is essentially coincident, as recent investigations have shown, with the metrical geometry which can be developed under non-acceptance of the axiom of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_05-en",
         "ep-note-05-en",
@@ -438,11 +572,18 @@
       "type": "notes",
       "title": "Note V: Cayley–Klein Metrics & Axiom Independence — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_05/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In geometor.klein.erlangen.verify_cayley_klein_additivity(), we verify exact projective metric additivity in SymPy over \\mathbb{Q} on the diameter (-1, 0) to (1, 0) of the real unit-circle Absolute x^2 + y^2 - 1 = 0:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_05-notes",
         "ep-note-05-notes",
@@ -455,11 +596,18 @@
       "type": "summary",
       "title": "Note V: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_05/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note V — Non-Euclidean Geometry & Axiom Independence: Explains why the main text avoided the polemical label non-Euclidean geometry, then highlights its two permanent mathematical achievements: 1. Proving independence of the Parallel…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_05-summary",
         "ep-note-05-summary",
@@ -472,10 +620,17 @@
       "type": "de",
       "title": "Note VI: Liniengeometrie als Mannigfaltigkeit von constantem Krümmungsmaße (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_06/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Wenn wir Liniengeometrie mit der projectivischen Maßbestimmung in einer fünffach ausgedehnten Mannigfaltigkeit in Verbindung setzen, müssen wir beachten, dass wir in den geraden Linien nur die (im Sinne der Maßbestimmung) unendlich fernen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VI: Liniengeometrie als Mannigfaltigkeit von constantem Krümmungsmaße (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_06-de",
         "ep-note-06-de",
@@ -488,10 +643,17 @@
       "type": "section",
       "title": "Note VI: Line Geometry as a Manifoldness of Constant Curvature (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_06/",
+      "kicker": "GEOMETOR • klein",
       "description": "In combining line geometry with the projective measurement in a manifoldness of five dimensions, we must remember that the straight lines represent elements of the manifoldness which, metrically speaking, are at infinity. It then becomes…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VI: Line Geometry as a Manifoldness of Constant Curvature (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_06-en",
         "ep-note-06-en",
@@ -504,10 +666,17 @@
       "type": "notes",
       "title": "Note VI: Line Geometry & Quadric Metrics — Critical Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_06/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In Note VI, Klein explains the subtle metrical geometry of quadric surfaces and Plücker’s line-space:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VI: Line Geometry & Quadric Metrics — Critical Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_06-notes",
         "ep-note-06-notes",
@@ -520,10 +689,17 @@
       "type": "summary",
       "title": "Note VI: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_06/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note VI — Metric Geometry on Quadrics and Line Complexes: Shows that the ambient Cayley–Klein cross-ratio vanishes identically on the boundary quadric itself; inducing an intrinsic constant- or zero-curvature metric on the quadric (or on…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VI: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_06-summary",
         "ep-note-06-summary",
@@ -536,10 +712,17 @@
       "type": "de",
       "title": "Note VII: Zur Interpretation der binären Formen (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_07/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Es mag hier der übersichtlichen Gestalt gedacht werden, welche, unter Zugrundelegung der Interpretation von x + iy auf der Kugelfläche, dem Formensysteme der cubischen und der biquadratischen binären Form ertheilt werden kann.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VII: Zur Interpretation der binären Formen (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_07-de",
         "ep-note-07-de",
@@ -552,10 +735,17 @@
       "type": "section",
       "title": "Note VII: On the Interpretation of Binary Forms (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_07/",
+      "kicker": "GEOMETOR • klein",
       "description": "We shall now consider the graphic illustration which can be given to the theory of invariants of binary cubics and biquadratics by taking advantage of the representation of x + iy on the sphere.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VII: On the Interpretation of Binary Forms (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_07-en",
         "ep-note-07-en",
@@ -568,10 +758,17 @@
       "type": "notes",
       "title": "Note VII: Spherical Binary Forms & Quartic Resolvents — Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_07/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein’s tetrahedral configuration (x,y,z), (x,-y,-z), (-x,y,-z), (-x,-y,z) on the Riemann sphere in Note VII gives the geometric heart of geometor.klein.constructibility.cubic_resolvent: the Klein four-group V_4 = \\{1, R_x, R_y, R_z\\}…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VII: Spherical Binary Forms & Quartic Resolvents — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_07-notes",
         "ep-note-07-notes",
@@ -584,10 +781,17 @@
       "type": "summary",
       "title": "Note VII: Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/notes/note_07/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Note VII — Spherical Symmetry of Binary Cubics & Quartics: Visualizes binary invariants on the Riemann sphere: a cubic f, its Hessian \\Delta (north/south poles), and cubic covariant Q (60^\\circ-rotated equator); and a quartic pencil i H +…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Note VII: Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-note_07-summary",
         "ep-note-07-summary",
@@ -600,10 +804,17 @@
       "type": "de",
       "title": "Vorbemerkung & Einleitung (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/prefatory-intro/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Unter den Leistungen der letzten fünfzig Jahre auf dem Gebiete der Geometrie nimmt die Ausbildung der projectivischen 1 Geometrie die erste Stelle ein. Wenn es anfänglich schien, als sollten die sogenannten metrischen Beziehungen ihrer…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Vorbemerkung & Einleitung (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-prefatory-intro-de"
       ]
@@ -614,10 +825,17 @@
       "type": "section",
       "title": "Prefatory Note & Introduction (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/prefatory-intro/",
+      "kicker": "GEOMETOR • klein",
       "description": "My 1872 Programme (Erlangen, A. Deichert), appearing as a separate publication, had but a limited circulation at first. With this I could be satisfied more easily, as the views developed in the Programme could not be expected at first to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefatory Note & Introduction (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-prefatory-intro-en"
       ]
@@ -628,10 +846,17 @@
       "type": "notes",
       "title": "Prefatory Note & Introduction — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/prefatory-intro/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1893 Author’s Prefatory Note & Square Brackets: In his 1893 Prefatory Note, Klein explicitly flags every post-1872 clarification inside square brackets [ ]. In the Introduction itself, the 1872 German text and 1893 English translation…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefatory Note & Introduction — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-prefatory-intro-notes"
       ]
@@ -642,10 +867,17 @@
       "type": "summary",
       "title": "Prefatory Note & Introduction — Analytical Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/prefatory-intro/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In October 1872, at age twenty-three, Felix Klein entered the Philosophical Faculty and Senate of the University of Erlangen. As a companion publication to his formal oral Antrittsrede on mathematical education, he issued the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefatory Note & Introduction — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-prefatory-intro-summary"
       ]
@@ -656,10 +888,17 @@
       "type": "de",
       "title": "§ 1: Gruppen von Raumtransformationen & Hauptgruppe (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_01/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Der wesentlichste Begriff, der bei den folgenden Auseinandersetzungen nothwendig ist, ist der einer Gruppe von räumlichen Aenderungen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 1: Gruppen von Raumtransformationen & Hauptgruppe (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_01-de",
         "ep-sec-01-de",
@@ -672,10 +911,17 @@
       "type": "section",
       "title": "§ 1: Groups of Space-Transformations & Principal Group (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_01/",
+      "kicker": "GEOMETOR • klein",
       "description": "The most essential idea required in the following discussion is that of a group of space-transformations.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 1: Groups of Space-Transformations & Principal Group (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_01-en",
         "ep-sec-01-en",
@@ -688,10 +934,17 @@
       "type": "notes",
       "title": "§ 1: Principal Group & The Group Concept — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_01/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In § 1, Felix Klein formulates his celebrated program:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 1: Principal Group & The Group Concept — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_01-notes",
         "ep-sec-01-notes",
@@ -704,10 +957,17 @@
       "type": "summary",
       "title": "§ 1: Groups of Transformations & The Principal Group — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_01/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Axiomatic Group Closure (and Inverses): Klein defines a transformation group G on space (or on an n-dimensional manifold M) as a family of transformations closed under composition—adding in his famous 1893 bracketed footnote that for…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 1: Groups of Transformations & The Principal Group — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_01-summary",
         "ep-sec-01-summary",
@@ -720,11 +980,18 @@
       "type": "de",
       "title": "§ 2: Stufenweise Adjunktion & Einteilung der Geometrien (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_02/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Da die geometrischen Eigenschaften räumlicher Dinge durch alle Transformationen der Hauptgruppe ungeändert bleiben, so ist es an und für sich absurd, nach solchen Eigenschaften derselben zu fragen, bei denen dies nur gegenüber einem…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_erlangen_hierarchy.svg",
       "image_alt": "Stufenweise Adjunktion der Transformationsgruppen im Erlanger Programm (Hauptgruppe, Affin, Projectiv)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_02-de",
         "ep-sec-02-de"
@@ -736,11 +1003,18 @@
       "type": "section",
       "title": "§ 2: Adjunction of Transformation Groups & Invariant Hierarchy (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_02/",
+      "kicker": "GEOMETOR • klein",
       "description": "As the geometrical properties of configurations in space remain unaltered under all the transformations of the principal group, it is by the nature of the question absurd to inquire for such properties as would remain unaltered under only…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_erlangen_hierarchy.svg",
       "image_alt": "Nested Transformation Group Hierarchy of the Erlangen Program (Similarity, Affine, Projective)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_02-en",
         "ep-sec-02-en"
@@ -752,11 +1026,18 @@
       "type": "notes",
       "title": "§ 2: Erlangen Subsumption Ladder & Exact Invariant Survival — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_02/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In geometor.klein.erlangen.verify_erlangen_invariants(), we instantiate rational test configurations inside geometor.model.Model (with zero floating-point approximations) and apply exact representatives of Klein’s four planar groups:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_erlangen_hierarchy.svg",
       "image_alt": "Klein's Erlangen Hierarchy: Principal Group, Affine Group, Projective Group, and Reciprocal Radii",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_02-notes",
         "ep-sec-02-notes"
@@ -768,11 +1049,18 @@
       "type": "summary",
       "title": "§ 2: Adjoined Transformation Hierarchy & Stabilizer Subgroups — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_02/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein establishes the Galois-style duality between restricting the group and adjoining a fixed geometric locus:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_erlangen_hierarchy.svg",
       "image_alt": "Nested Transformation Group Hierarchy of the Erlangen Program (Similarity, Affine, Projective)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_02-summary",
         "ep-sec-02-summary"
@@ -784,10 +1072,17 @@
       "type": "de",
       "title": "§ 3: Die projectivische Geometrie (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_03/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Jede räumliche Umformung, die nicht gerade der Hauptgruppe angehört, kann dazu benutzt werden, um Eigenschaften bekannter Gebilde auf neue Gebilde zu übertragen. So verwerthen wir die Geometrie der Ebene für die Geometrie der Flächen, die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 3: Die projectivische Geometrie (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_03-de",
         "ep-sec-03-de",
@@ -800,10 +1095,17 @@
       "type": "section",
       "title": "§ 3: Projective Geometry (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_03/",
+      "kicker": "GEOMETOR • klein",
       "description": "Every space-transformation not belonging to the principal group can be used to transfer the properties of known configurations to new ones. Thus we apply the results of plane geometry to the geometry of surfaces that can be represented…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 3: Projective Geometry (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_03-en",
         "ep-sec-03-en",
@@ -816,10 +1118,17 @@
       "type": "notes",
       "title": "§ 3: Projective Geometry & The Absolute Conic — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_03/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Group Inclusions & Projective Extension: The projective group \\operatorname{PGL}_4(\\mathbb{R}) (15 parameters) encompasses the 7-parameter principal group \\operatorname{Sim}(\\mathbb{R}^3) by adjoining transformations that move the plane…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 3: Projective Geometry & The Absolute Conic — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_03-notes",
         "ep-sec-03-notes",
@@ -832,10 +1141,17 @@
       "type": "summary",
       "title": "§ 3: Projective Geometry — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_03/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Genesis of Projective Geometry: Projective geometry emerged when projection ceased to be merely a heuristic trick for transferring properties between individual figures and became the defining equivalence relation under the group of all…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 3: Projective Geometry — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_03-summary",
         "ep-sec-03-summary",
@@ -848,10 +1164,17 @@
       "type": "de",
       "title": "§ 4: Uebertragung durch Abbildung (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_04/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Ehe wir in der Besprechung der geometrischen Methoden, die sich neben die elementare und die projectivische Geometrie stellen, weiter gehen, mögen allgemein einige Betrachtungen entwickelt werden, die im Folgenden immer wieder vorkommen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 4: Uebertragung durch Abbildung (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_04-de",
         "ep-sec-04-de"
@@ -863,10 +1186,17 @@
       "type": "section",
       "title": "§ 4: Transfer of Properties by Representation (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_04/",
+      "kicker": "GEOMETOR • klein",
       "description": "Before going further in the discussion of the geometrical methods which present themselves beside the elementary and the projective geometry, let us develop in a general form certain considerations which will continually recur in the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 4: Transfer of Properties by Representation (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_04-en",
         "ep-sec-04-en"
@@ -878,10 +1208,17 @@
       "type": "notes",
       "title": "§ 4: Representation & Lie Group Isomorphisms — Critical Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_04/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein’s geometric transference arguments establish low-dimensional exceptional isomorphisms of classical Lie algebras and algebraic groups without matrix computations:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 4: Representation & Lie Group Isomorphisms — Critical Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_04-notes",
         "ep-sec-04-notes"
@@ -893,10 +1230,17 @@
       "type": "summary",
       "title": "§ 4: Transfer of Properties by Representation — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_04/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Whenever a bijection f : A \\to A' conjugates a group action (A, B) into (A', B' = f B f^{-1}), the two geometries (A, B) and (A', B') are isomorphic. Klein illustrates this by two canonical isomorphisms:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 4: Transfer of Properties by Representation — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_04-summary",
         "ep-sec-04-summary"
@@ -908,10 +1252,17 @@
       "type": "de",
       "title": "§ 5: Willkürlichkeit in der Wahl des Raumelements (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_05/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Als Element der geraden Linie, der Ebene, des Raumes, überhaupt einer zu untersuchenden Mannigfaltigkeit kann statt des Punctes jedes in der Mannigfaltigkeit enthaltene Gebilde: die Punctgruppe, ev. die Curve, die Fläche u. s. w. verwandt…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 5: Willkürlichkeit in der Wahl des Raumelements (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_05-de",
         "ep-sec-05-de"
@@ -923,10 +1274,17 @@
       "type": "section",
       "title": "§ 5: Choice of Space-Element & Hesse’s Principle (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_05/",
+      "kicker": "GEOMETOR • klein",
       "description": "As element of the straight line, of the plane, of space, or of any manifoldness to be investigated, we may use instead of the point any configuration contained in the manifoldness, — a group of points, a curve or surface 1, etc. As there…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 5: Choice of Space-Element & Hesse’s Principle (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_05-en",
         "ep-sec-05-en"
@@ -938,10 +1296,17 @@
       "type": "notes",
       "title": "§ 5: Space-Element & Plücker Quadric — Symbolic Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_05/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "\\operatorname{PGL}_4(\\mathbb{C}) \\rtimes \\mathbb{Z}_2 \\;\\cong\\; \\operatorname{PO}_6(\\mathbb{C}) (The Plücker–Klein Quadric): Representing a line joining X = (x_0 : x_1 : x_2 : x_3) and Y = (y_0 : y_1 : y_2 : y_3) in \\mathbb{P}^3 by its…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 5: Space-Element & Plücker Quadric — Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_05-notes",
         "ep-sec-05-notes"
@@ -953,10 +1318,17 @@
       "type": "summary",
       "title": "§ 5: Choice of Space-Element & Hesse’s Principle — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_05/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Dimension Is Relative to the Space-Element: Taking points (\\infty^3), lines (\\infty^4, Plücker), planes (\\infty^3), or general quadrics (\\infty^9) as the primary space-element changes the dimension of space at will, while preserving the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 5: Choice of Space-Element & Hesse’s Principle — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_05-summary",
         "ep-sec-05-summary"
@@ -968,10 +1340,17 @@
       "type": "de",
       "title": "§ 6: Die Geometrie der reciproken Radien & x + iy (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_06/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Wir kehren mit diesem Paragraphen zur Besprechung der verschiedenen Richtungen der geometrischen Forschung zurück, wie sie in §§. 2, 3 begonnen wurde.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 6: Die Geometrie der reciproken Radien & x + iy (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_06-de",
         "ep-sec-06-de",
@@ -984,10 +1363,17 @@
       "type": "section",
       "title": "§ 6: Geometry of Reciprocal Radii & Complex Variables (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_06/",
+      "kicker": "GEOMETOR • klein",
       "description": "With this section we return to the discussion of the various lines of geometric research, which was begun in §§ 2 and 3.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 6: Geometry of Reciprocal Radii & Complex Variables (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_06-en",
         "ep-sec-06-en",
@@ -1000,10 +1386,17 @@
       "type": "notes",
       "title": "§ 6: Conformal Möbius Geometry & Complex Variables — Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_06/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In § 6, Klein highlights the geometry of reciprocal radii:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 6: Conformal Möbius Geometry & Complex Variables — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_06-notes",
         "ep-sec-06-notes",
@@ -1016,10 +1409,17 @@
       "type": "summary",
       "title": "§ 6: Geometry of Reciprocal Radii & Complex Variables — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_06/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Structural Parallel Between Projective and Inversion Geometry: Whereas projective geometry adjoins a plane (or line) at infinity and treats circles/spheres as special conics/quadrics relative to the imaginary circle at infinity, the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 6: Geometry of Reciprocal Radii & Complex Variables — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_06-summary",
         "ep-sec-06-summary",
@@ -1032,10 +1432,17 @@
       "type": "de",
       "title": "§ 7: Erweiterungen & Lies Kugelgeometrie (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_07/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "An die Theorie der binären Formen, die Geometrie der reciproken Radien und die Liniengeometrie, welche im Vorstehenden coordinirt und nur durch die Zahl der Veränderlichen unterschieden scheinen, lassen sich gewisse Erweiterungen knüpfen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 7: Erweiterungen & Lies Kugelgeometrie (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_07-de",
         "ep-sec-07-de"
@@ -1047,10 +1454,17 @@
       "type": "section",
       "title": "§ 7: Lie’s Sphere Geometry & Contact Transformations (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_07/",
+      "kicker": "GEOMETOR • klein",
       "description": "With the theory of binary forms, the geometry of reciprocal radii, and line geometry, which in the foregoing pages appear co-ordinated and only distinguished by the number of variables, may be connected certain further developments, which…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 7: Lie’s Sphere Geometry & Contact Transformations (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_07-en",
         "ep-sec-07-en"
@@ -1062,10 +1476,17 @@
       "type": "notes",
       "title": "§ 7: Lie’s Sphere Geometry & Pentaspherical Coordinates — Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_07/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In § 7, Klein celebrates Sophus Lie’s discovery that line geometry in \\mathbb{P}^3 and sphere geometry in \\mathbb{R}^3 are isomorphic manifestations of the same 6-variable quadratic projective geometry:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 7: Lie’s Sphere Geometry & Pentaspherical Coordinates — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_07-notes",
         "ep-sec-07-notes"
@@ -1077,10 +1498,17 @@
       "type": "summary",
       "title": "§ 7: Lie’s Sphere Geometry & Contact Transformations — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_07/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Transferring planar circles to spatial planes cutting the unit sphere x_1^2 + x_2^2 + x_3^2 + x_4^2 = 0, Klein extends inversion geometry in two distinct ways:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 7: Lie’s Sphere Geometry & Contact Transformations — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_07-summary",
         "ep-sec-07-summary"
@@ -1092,10 +1520,17 @@
       "type": "de",
       "title": "§ 8: Weitere Methoden mit Punkttransformationsgruppen (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_08/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Elementare Geometrie, Geometrie der reciproken Radien und auch projectivische Geometrie, sofern man von den mit Wechsel des Raumelements verknüpften dualistischen Umformungen absieht, subsumiren sich als einzelne Glieder unter die grosse…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 8: Weitere Methoden mit Punkttransformationsgruppen (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_08-de",
         "ep-sec-08-de",
@@ -1108,10 +1543,17 @@
       "type": "section",
       "title": "§ 8: Point-Transformation Groups: Birational & Topology (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_08/",
+      "kicker": "GEOMETOR • klein",
       "description": "Elementary geometry, the geometry of reciprocal radii, and likewise projective geometry, if we disregard the dualistic transformations connected with the interchange of the space-element, are included as special cases among the large…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 8: Point-Transformation Groups: Birational & Topology (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_08-en",
         "ep-sec-08-en",
@@ -1124,10 +1566,17 @@
       "type": "notes",
       "title": "§ 8: Infinite Continuous Groups & Topology — Critical Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_08/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "In § 8, Klein steps beyond finite-parameter Lie groups to infinite-dimensional transformation groups:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 8: Infinite Continuous Groups & Topology — Critical Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_08-notes",
         "ep-sec-08-notes",
@@ -1140,10 +1589,17 @@
       "type": "summary",
       "title": "§ 8: Birational & Topological Groups — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_08/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Moving beyond finite-parameter Lie groups, Klein examines three infinite-dimensional hierarchies of point-transformations:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 8: Birational & Topological Groups — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_08-summary",
         "ep-sec-08-summary",
@@ -1156,10 +1612,17 @@
       "type": "de",
       "title": "§ 9: Die Gruppe aller Berührungstransformationen (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_09/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Berührungstransformationen sind zwar in einzelnen Fällen schon lange betrachtet; auch hat Jacobi bei analytischen Untersuchungen bereits von den allgemeinsten Berührungstransformationen Gebrauch gemacht; aber in die lebendige geometrische…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 9: Die Gruppe aller Berührungstransformationen (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_09-de",
         "ep-sec-09-de"
@@ -1171,10 +1634,17 @@
       "type": "section",
       "title": "§ 9: The Group of All Contact-Transformations (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_09/",
+      "kicker": "GEOMETOR • klein",
       "description": "Particular cases of contact-transformations have been long known; Jacobi has even made use of the most general contact-transformations in analytical investigations, but an effective geometrical interpretation has only been given them by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 9: The Group of All Contact-Transformations (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_09-en",
         "ep-sec-09-en"
@@ -1186,10 +1656,17 @@
       "type": "notes",
       "title": "§ 9: Jet-Bundle Hierarchy & Contact Invariance — Critical Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_09/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "At the close of § 9 (crediting Sophus Lie and Alfred Clebsch), Klein formulates a remarkably modern jet-manifold characterization of the three overarching transformation hierarchies on 3-space:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 9: Jet-Bundle Hierarchy & Contact Invariance — Critical Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_09-notes",
         "ep-sec-09-notes"
@@ -1201,10 +1678,17 @@
       "type": "summary",
       "title": "§ 9: Group of Contact-Transformations — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_09/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Under general contact-transformations of \\mathbb{R}^3, points, curves, and surfaces mix into one another; hence points do not form a transitive body.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 9: Group of Contact-Transformations — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_09-summary",
         "ep-sec-09-summary"
@@ -1216,10 +1700,17 @@
       "type": "de",
       "title": "§ 10 & Schlussbemerkungen: Beliebig ausgedehnte Mannigfaltigkeiten (1872 Deutsch)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_10/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Es wurde bereits wiederholt hervorgehoben, wie bei der Anknüpfung der bisherigen Auseinandersetzungen an die räumliche Vorstellung nur der Wunsch maßgebend war, die abstracten Begriffe durch Anlehnung an anschauliche Beispiele leichter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 10 & Schlussbemerkungen: Beliebig ausgedehnte Mannigfaltigkeiten (1872 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_10-de",
         "ep-sec-10-de"
@@ -1231,10 +1722,17 @@
       "type": "section",
       "title": "§ 10 & Concluding Remarks: Manifolds & Continuous Galois Theory (1893 English)",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_10/",
+      "kicker": "GEOMETOR • klein",
       "description": "We have already repeatedly laid stress on the fact that in connecting the expositions thus far with space-perception we have only been influenced by the desire to be able to develop abstract ideas more easily through dependence on graphic…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 10 & Concluding Remarks: Manifolds & Continuous Galois Theory (1893 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_10-en",
         "ep-sec-10-en"
@@ -1246,10 +1744,17 @@
       "type": "notes",
       "title": "§ 10: Galois Parallel & Transformation Theory — Notes",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_10/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein’s Concluding Remarks provide the exact architectural keystone uniting Book 2 (The Erlangen Program, 1872/1893) and Book 1 (Famous Problems of Elementary Geometry, 1895/1897):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 10: Galois Parallel & Transformation Theory — Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_10-notes",
         "ep-sec-10-notes"
@@ -1261,10 +1766,17 @@
       "type": "summary",
       "title": "§ 10 & Concluding Remarks: Manifolds & Galois Analogy — Summary",
       "url": "https://geometor.github.io/klein/erlangen_program/sec_10/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "n-Manifolds (§ 10): Projective invariant theory (\\operatorname{PGL}_{n+1}), constant-curvature Riemannian/Cayley–Klein manifolds (stabilizing a quadric), and flat Euclidean manifolds (stabilizing adegenerate hyperplane-quadric pair) unify…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "§ 10 & Concluding Remarks: Manifolds & Galois Analogy — Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "ep-sec_10-summary",
         "ep-sec-10-summary"
@@ -1277,12 +1789,17 @@
       "title": "Das Erlanger Programm",
       "url": "https://geometor.github.io/klein/erlangen_program/title-de.html",
       "subtitle": "Vergleichende Betrachtungen über neuere geometrische Forschungen — Felix Klein (Erlangen, 1872)",
+      "kicker": "GEOMETOR • klein",
       "description": "„Es ist eine Mannigfaltigkeit und in derselben eine Transformationsgruppe gegeben; man soll die der Mannigfaltigkeit angehörigen Gebilde hinsichtlich solcher Eigenschaften untersuchen, die durch die Transformationen der Gruppe nicht…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Das Erlanger Programm",
       "facets": {
-        "author": "Felix Klein"
+        "author": "Felix Klein",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "ep-title-de"
@@ -1295,7 +1812,7 @@
       "title": "Famous Problems of Elementary Geometry",
       "url": "https://geometor.github.io/klein/famous_problems/",
       "subtitle": "Vorträge über ausgewählte Fragen der Elementargeometrie — Felix Klein (1895 / tr. Beman & Smith, 1897)",
-      "kicker": "First Editions · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II · 4 Tracks",
+      "kicker": "GEOMETOR • klein",
       "hero_kicker": "First Editions · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II · 4 Tracks",
       "description": "Klein’s Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss’s constructible 17-gon (including Poncelet.",
       "description_source": "meta",
@@ -1307,7 +1824,11 @@
         "year": "1895",
         "year_sort": 1895,
         "year_display": "1895",
-        "edition_year": "1897"
+        "edition_year": "1897",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "fp-index"
@@ -1319,10 +1840,17 @@
       "type": "de",
       "title": "Vorwort & Einleitung (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/intro/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Zu Ostern 1895 fand in Göttingen der übliche Ferienkursus für Lehrer der Mathematik und Physik an höheren Schulen statt. Ich habe in den Vorträgen, welche ich bei dieser Gelegenheit hielt, ausgewählte Fragen der Elementargeometrie…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Vorwort & Einleitung (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-intro-de"
       ]
@@ -1333,10 +1861,17 @@
       "type": "section",
       "title": "Prefaces & Introduction (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/intro/",
+      "kicker": "GEOMETOR • klein",
       "description": "At Easter, 1895, the usual holiday course for teachers of mathematics and physics in the higher schools was held in Göttingen. In my lectures in connection with this course I discussed certain famous problems of elementary geometry, with…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefaces & Introduction (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-intro-en"
       ]
@@ -1347,10 +1882,17 @@
       "type": "notes",
       "title": "Prefaces & Introduction — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/intro/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Pure Public-Domain Witnesses: Both the German editio princeps (Teubner, 1895, v + 66 S.) and the authorized first English translation by W. W. Beman and D. E. Smith (Ginn & Co., 1897, ix + 80 pp.) are strictly public-domain…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefaces & Introduction — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-intro-notes"
       ]
@@ -1361,10 +1903,17 @@
       "type": "summary",
       "title": "Prefaces & Introduction — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/intro/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "At Easter 1895, Felix Klein delivered a holiday lecture series at Göttingen for secondary-school mathematics and physics teachers (Oberlehrer). Redacted by Friedrich Tägert as a Festschrift for the Whitsuntide 1895 Göttingen convention of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Prefaces & Introduction — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-intro-summary"
       ]
@@ -1375,10 +1924,17 @@
       "type": "de",
       "title": "I. Teil, Kap. I: Durch Quadratwurzeln lösbare Gleichungen (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_01/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Es sei x eine algebraische Größe, welche sich aus gegebenen Strecken mit Zirkel und Lineal konstruieren lässt. Nach unserem Hauptsatze (Einleitung) entsteht x aus den gegebenen Größen—die wir nach Wahl einer Längeneinheit als rationale…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "I. Teil, Kap. I: Durch Quadratwurzeln lösbare Gleichungen (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_01-de",
         "fp-part1-ch_01-de",
@@ -1391,10 +1947,17 @@
       "type": "section",
       "title": "Part I, Ch. I: Algebraic Equations Solvable by Square Roots (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_01/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Consider an algebraic expression x capable of being constructed with straightedge and compasses from given segments. By our fundamental theorem (Introduction), x is derived from known quantities—which, upon choosing a unit segment, we…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. I: Algebraic Equations Solvable by Square Roots (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_01-en",
         "fp-part1-ch_01-en",
@@ -1407,10 +1970,17 @@
       "type": "notes",
       "title": "Part I, Ch. I: Square-Root Equations — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_01/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein’s proof of § 10 (A + B Q_\\mu = 0 \\implies A = B = 0) hinges directly on § 4: no Q_k may lie in the field generated by the remaining radicals. Consider, for instance, a hidden dependency:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. I: Square-Root Equations — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_01-notes",
         "fp-part1-ch_01-notes",
@@ -1423,10 +1993,17 @@
       "type": "summary",
       "title": "Part I, Ch. I: Square-Root Equations — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_01/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Without invoking abstract Galois group machinery prematurely, Klein proves Wantzel’s (1837) theorem entirely by elementary polynomial algebra over a domain of rationality K_0:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. I: Square-Root Equations — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_01-summary",
         "fp-part1-ch_01-summary",
@@ -1439,10 +2016,17 @@
       "type": "de",
       "title": "I. Teil, Kap. II: Delisches Problem & Winkeldreiteilung (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_02/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Wir machen von dem im ersten Kapitel bewiesenen allgemeinen Satze sogleich die Anwendung auf das altberühmte Delische Problem, d. h. die Verdoppelung des Würfels. Der Überlieferung zufolge verlangte das Orakel zu Delos zur Abwendung…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "I. Teil, Kap. II: Delisches Problem & Winkeldreiteilung (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_02-de",
         "fp-part1-ch_02-de",
@@ -1455,10 +2039,17 @@
       "type": "section",
       "title": "Part I, Ch. II: The Delian Problem & Angle Trisection (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_02/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Let us apply the general theorem established in Chapter I immediately to the celebrated Delian problem: the duplication of the cube. Legend relates that during a plague at Athens, the oracle of Apollo at Delos commanded the citizens to…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. II: The Delian Problem & Angle Trisection (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_02-en",
         "fp-part1-ch_02-en",
@@ -1471,10 +2062,17 @@
       "type": "notes",
       "title": "Part I, Ch. II: Delian Problem & Angle Trisection — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_02/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Characteristically for the author of Lectures on the Icosahedron (1884) and the Erlangen Program, Klein proves the impossibility of angle trisection in § 3 via Riemann-surface monodromy: as z = e^{i\\varphi} winds once around the unit…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. II: Delian Problem & Angle Trisection — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_02-notes",
         "fp-part1-ch_02-notes",
@@ -1487,10 +2085,17 @@
       "type": "summary",
       "title": "Part I, Ch. II: Delian Problem & Angle Trisection — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_02/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Numerical Impossibility of the Delian Cube (§ 1): Doubling the unit cube requires x^3 - 2 = 0. Parity descent on p^3 = 2q^3 proves no rational root exists; for a cubic polynomial, absence of a linear factor is equivalent to irreducibility…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part I, Ch. II: Delian Problem & Angle Trisection — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_02-summary",
         "fp-part1-ch_02-summary",
@@ -1503,11 +2108,18 @@
       "type": "de",
       "title": "I. Teil, Kap. III: Die Kreisteilung (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_03/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Die Aufgabe, einen gegebenen Kreis in n gleiche Teile zu teilen, stammt bereits aus dem klassischen Altertum; lange Zeit hindurch kannte man ihre Ausführbarkeit mit Zirkel und Lineal nur für die Zahlen n = 2^h, 3, 5 sowie deren…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_constructibility_polygons.svg",
       "image_alt": "Gauss-Wantzel Kreisteilung (n = 3..18): Konstruierbare reguläre Vielecke im Vergleich zu unlösbaren Fällen",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_03-de",
         "fp-part1-ch_03-de",
@@ -1520,11 +2132,18 @@
       "type": "section",
       "title": "Part I, Ch. III: The Division of the Circle into Equal Parts (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_03/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. The problem of dividing a given circle into n equal parts has come down from antiquity; for more than two millennia mathematicians knew the possibility of solving it with straightedge and compasses only when n = 2^h, 3, 5, or the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_constructibility_polygons.svg",
       "image_alt": "Gauss-Wantzel Polygon Constructibility (n = 3..18): Euler totient powers of 2 vs odd prime obstructions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_03-en",
         "fp-part1-ch_03-en",
@@ -1537,11 +2156,18 @@
       "type": "notes",
       "title": "Part I, Ch. III: Cyclotomy & Fermat Primes — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_03/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Combining §§ 2, 7, and 8 yields the complete Gauss–Wantzel Theorem: a regular n-gon (n \\ge 3) is constructible with straightedge and compasses if and only if Euler’s totient \\varphi(n) = \\deg \\Phi_n(z) is a power of 2:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_constructibility_polygons.svg",
       "image_alt": "Gauss-Wantzel Polygon Constructibility (n = 3..18): Euler totient powers of 2 vs odd prime obstructions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_03-notes",
         "fp-part1-ch_03-notes",
@@ -1554,11 +2180,18 @@
       "type": "summary",
       "title": "Part I, Ch. III: Cyclotomy & Fermat Primes — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_03/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Historical Trajectory (§ 1): From Euclid’s ancient polygons (n = 2^a, 3, 5, 15) to Gauss’s 1796/1801 discovery of Fermat-prime cyclotomy (p = 3, 5, 17, 257, 65537), Richelot’s 1832 resolution of the 257-gon, and Hermes’s 1894 Göttingen…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_constructibility_polygons.svg",
       "image_alt": "Gauss-Wantzel Polygon Constructibility (n = 3..18): Euler totient powers of 2 vs odd prime obstructions",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_03-summary",
         "fp-part1-ch_03-summary",
@@ -1571,11 +2204,18 @@
       "type": "de",
       "title": "I. Teil, Kap. IV: Die Konstruktion des regulären Siebzehnecks (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Nachdem wir im III. Kapitel eingesehen haben, dass nur für die Gauss’schen Fermat-Primzahlen die Kreisteilung in eine ungerade Primzahl gleicher Teile durch Zirkel und Lineal möglich sein kann, soll es Aufgabe dieses Kapitels sein, in…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_gauss_17gon_circle.svg",
       "image_alt": "Die 16 Einheitswurzeln des regulären 17-Ecks auf dem Einheitskreis und die Sehnen S_k",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_04-de",
         "fp-part1-ch_04-de",
@@ -1588,11 +2228,18 @@
       "type": "section",
       "title": "Part I, Ch. IV: The Construction of the Regular Polygon of 17 Sides (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Having seen in Chapter III that division of the circle into an odd prime number of equal parts by straightedge and compasses is possible only for Gauss’s Fermat primes, we shall now show in an elementary way how to actually inscribe…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_gauss_17gon_circle.svg",
       "image_alt": "Regular Heptadecagon Roots eps_k on the Unit Circle and Semicircle Chords S_k",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_04-en",
         "fp-part1-ch_04-en",
@@ -1605,11 +2252,18 @@
       "type": "notes",
       "title": "Part I, Ch. IV: Regular 17-Gon — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Collating the 1895 German Editio Princeps (S. 19–32) against Beman and Smith’s 1897 English translation (pp. 24–41) reveals three noteworthy editorial refinements:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_gauss_17gon_circle.svg",
       "image_alt": "Regular Heptadecagon Roots eps_k on the Unit Circle and Semicircle Chords S_k",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_04-notes",
         "fp-part1-ch_04-notes",
@@ -1622,11 +2276,18 @@
       "type": "summary",
       "title": "Part I, Ch. IV: Regular 17-Gon Construction — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Chapter IV is the constructive centerpiece of Part I, turning Gauss’s algebraic discovery of March 30, 1796 (1801) into a complete single-circle straightedge construction governed by the Poncelet–Steiner theorem.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_gauss_17gon_circle.svg",
       "image_alt": "Regular Heptadecagon Roots eps_k on the Unit Circle and Semicircle Chords S_k",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_04-summary",
         "fp-part1-ch_04-summary",
@@ -1639,11 +2300,18 @@
       "type": "de",
       "title": "I. Teil, Kap. V: Allgemeines über algebraische Konstruktionen (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_05/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Indem wir die Konstruktionen mit Zirkel und Lineal nunmehr verlassen, erwähnen wir noch der Merkwürdigkeit halber eine neuerdings vorgeschlagene einfache Konstruktionsart: das Falten von Papier. Hermann Wiener hat angegeben (vgl. W.…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_conchoid_cissoid.svg",
       "image_alt": "Die Cissoide des Diokles zur Würfelverdoppelung und die Conchoide des Nikomedes zur Winkeldreiteilung",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_05-de",
         "fp-part1-ch_05-de",
@@ -1657,11 +2325,18 @@
       "type": "section",
       "title": "Part I, Ch. V: General Considerations on Algebraic Constructions (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_05/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. We now lay aside constructions restricted to straightedge and compasses. Before leaving elementary methods altogether, however, we mention a new and remarkably simple geometric procedure: paper folding. Hermann Wiener showed how by…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_conchoid_cissoid.svg",
       "image_alt": "Classical Higher Curves: Cissoid of Diocles for Cube Duplication and Conchoid of Nicomedes for Angle Trisection",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_05-en",
         "fp-part1-ch_05-en",
@@ -1675,11 +2350,18 @@
       "type": "notes",
       "title": "Part I, Ch. V: Higher Algebraic Constructions — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_05/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Sundara Row Citation (1895 DE vs. 1897 EN): In 1895 DE (S. 33), Klein cited T. Sundara Row’s book from memory as „On paper folding“ (London, Macmillan, 1893). In preparing the 1897 English translation (p. 42), Beman and Smith procured a…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_conchoid_cissoid.svg",
       "image_alt": "Classical Higher Curves: Cissoid of Diocles for Cube Duplication and Conchoid of Nicomedes for Angle Trisection",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_05-notes",
         "fp-part1-ch_05-notes",
@@ -1693,11 +2375,18 @@
       "type": "summary",
       "title": "Part I, Ch. V: Higher Algebraic Constructions — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/ch_05/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Having completed the positive and negative theory of quadratic radical towers (Chapters I–IV), Klein concludes Part I by surveying algebraic means that transcend degree 2^h:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_conchoid_cissoid.svg",
       "image_alt": "Classical Higher Curves: Cissoid of Diocles for Cube Duplication and Conchoid of Nicomedes for Angle Trisection",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-part_1-ch_05-summary",
         "fp-part1-ch_05-summary",
@@ -1711,6 +2400,7 @@
       "type": "section",
       "title": "Part I: The Possibility of the Construction of Algebraic Expressions",
       "url": "https://geometor.github.io/klein/famous_problems/part_1/",
+      "kicker": "GEOMETOR • klein",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_constructibility_polygons.svg",
@@ -1726,10 +2416,17 @@
       "type": "de",
       "title": "II. Teil, Kap. I: Cantors Beweis von der Existenz transzendenter Zahlen (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_01/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Trägt man die Zahlen als Punkte auf der Abszissenachse auf und beschränkt sich auf die rationalen Zahlen, so wird die Achse durch diese Punktreihe „überall dicht“ erfüllt: in jedem noch so kleinen Zwischenraume liegen unendlich viele…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "II. Teil, Kap. I: Cantors Beweis von der Existenz transzendenter Zahlen (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_01-de",
         "fp-part_2-ch_01-de",
@@ -1743,10 +2440,17 @@
       "type": "section",
       "title": "Part II, Ch. I: Cantor’s Demonstration of Transcendental Numbers (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_01/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Represent real numbers as usual by points along the axis of abscissas. If we restrict ourselves to rational numbers, the corresponding points fill the axis densely throughout (überall dicht)—in every interval, however small, infinitely…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. I: Cantor’s Demonstration of Transcendental Numbers (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_01-en",
         "fp-part_2-ch_01-en",
@@ -1760,10 +2464,17 @@
       "type": "notes",
       "title": "Part II, Ch. I: Cantor’s Transcendental Numbers — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_01/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein’s Synthesis of Cantor 1874 and Halle 1891: In Cantor’s original 1874 paper (Crelle’s Journal, Vol. 77, pp. 258–262), the uncountability of every interval [\\alpha, \\beta] was proved by nested intervals [a_\\nu, b_\\nu] skipping…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. I: Cantor’s Transcendental Numbers — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_01-notes",
         "fp-part_2-ch_01-notes",
@@ -1777,10 +2488,17 @@
       "type": "summary",
       "title": "Part II, Ch. I: Cantor’s Transcendental Numbers — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_01/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Before proving that the specific constants e and \\pi are transcendental (Chapters III–IV), Klein opens Part II with Georg Cantor’s set-theoretic demonstration (1874, Halle 1891) that transcendental numbers not only exist, but overwhelm…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. I: Cantor’s Transcendental Numbers — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_01-summary",
         "fp-part_2-ch_01-summary",
@@ -1794,10 +2512,17 @@
       "type": "de",
       "title": "II. Teil, Kap. II: Geschichtlicher Überblick über Berechnung und Konstruktion von π (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_02/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Im IV. Kapitel werden wir beweisen, dass die Zahl \\pi zu den transzendenten Zahlen gehört. Diesen Beweis hat zuerst Lindemann im Jahre 1882 (Mathematische Annalen, Bd. 20) erbracht und damit ein Problem endgültig erledigt, das die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "II. Teil, Kap. II: Geschichtlicher Überblick über Berechnung und Konstruktion von π (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_02-de",
         "fp-part_2-ch_02-de",
@@ -1811,10 +2536,17 @@
       "type": "section",
       "title": "Part II, Ch. II: Historical Survey of Efforts to Compute and Construct π (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_02/",
+      "kicker": "GEOMETOR • klein",
       "description": "In Chapter IV we shall prove that \\pi belongs to the class of transcendental numbers whose existence Cantor established in Chapter I. That proof, first achieved by Ferdinand Lindemann in 1882 (Mathematische Annalen, Vol. XX), settled…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. II: Historical Survey of Efforts to Compute and Construct π (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_02-en",
         "fp-part_2-ch_02-en",
@@ -1828,10 +2560,17 @@
       "type": "notes",
       "title": "Part II, Ch. II: Historical Survey of π — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_02/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "The Leibniz Series Slip in 1895 DE (§ 3, S. 45): In the 1895 Teubner edition (S. 45), Tägert’s lecture transcription inadvertently printed the alternating harmonic series \\frac{\\pi}{4} = 1 - \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{4} + \\dots…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. II: Historical Survey of π — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_02-notes",
         "fp-part_2-ch_02-notes",
@@ -1845,10 +2584,17 @@
       "type": "summary",
       "title": "Part II, Ch. II: Historical Survey of π — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_02/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Drawing on Ferdinand Rudio’s historical anthology (1892), Klein organizes 4000 years of circle-squaring research into five methodological epochs:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. II: Historical Survey of π — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_02-summary",
         "fp-part_2-ch_02-summary",
@@ -1862,10 +2608,17 @@
       "type": "de",
       "title": "II. Teil, Kap. III: Die Transzendenz der Zahl e (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_03/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. An die Spitze unserer Untersuchung stellen wir die für alle endlichen Werte von x konvergente Reihe",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "II. Teil, Kap. III: Die Transzendenz der Zahl e (1895 Deutsch)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_03-de",
         "fp-part_2-ch_03-de",
@@ -1879,10 +2632,17 @@
       "type": "section",
       "title": "Part II, Ch. III: The Transcendence of the Number e (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_03/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Our starting-point is the exponential power series",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. III: The Transcendence of the Number e (1897 English)",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_03-en",
         "fp-part_2-ch_03-en",
@@ -1896,10 +2656,17 @@
       "type": "notes",
       "title": "Part II, Ch. III: Transcendence of e — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_03/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Why Gordan’s Symbol h^r = r! Replaces Hilbert’s Integral: In Hilbert’s 1893 note (Göttinger Nachrichten), the multiplier M was defined as the improper integral I = \\int_0^\\infty \\varphi(z) e^{-z}\\,dz, and multiplying by e^k split…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. III: Transcendence of e — Critical & Symbolic Notes",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_03-notes",
         "fp-part_2-ch_03-notes",
@@ -1913,10 +2680,17 @@
       "type": "summary",
       "title": "Part II, Ch. III: Transcendence of e — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_03/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Klein presents Paul Gordan’s 1893 integral-free proof (1893) of Hermite’s Theorem (1873): e satisfies no polynomial F(e) = \\sum_{k=0}^n C_k e^k = 0 with C_k \\in \\mathbb{Z}, C_0 \\neq 0.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Part II, Ch. III: Transcendence of e — Analytical Summary",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_03-summary",
         "fp-part_2-ch_03-summary",
@@ -1930,11 +2704,18 @@
       "type": "de",
       "title": "II. Teil, Kap. IV & Anhang: Die Transzendenz von π und der Integraph (1895 Deutsch)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_04/de.html",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Der Beweis, den Lindemann (1882) für die Transzendenz von \\pi gegeben hat, erweitert unmittelbar den Hermite’schen Gedankengang (1873), indem an Stelle einzelner Potenzen e^\\kappa symmetrische Summen über zusammengehörige algebraische…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_integraph_quadrature.svg",
       "image_alt": "Mechanische Quadratur des Kreises x^2 + y^2 = r^2 mittels des Integraphen von Abdank-Abakanowicz",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_04-de",
         "fp-part_2-ch_04-de",
@@ -1948,11 +2729,18 @@
       "type": "section",
       "title": "Part II, Chs. IV–V: The Transcendence of π and the Integraph (1897 English)",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_04/",
+      "kicker": "GEOMETOR • klein",
       "description": "1. Lindemann’s proof of the transcendence of \\pi (1882) is a direct generalization of Hermite’s method (1873). Whereas Hermite proved that \\sum_{k=0}^n C_k e^k = 0 is impossible for integer exponents k, Lindemann replaces each power e^k…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_integraph_quadrature.svg",
       "image_alt": "Abdank-Abakanowicz's Mechanical Integraph Quadrature of the Circle x^2 + y^2 = r^2",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_04-en",
         "fp-part_2-ch_04-en",
@@ -1966,11 +2754,18 @@
       "type": "notes",
       "title": "Part II, Chs. IV–V: Lindemann’s Theorem & the Integraph — Critical & Symbolic Notes",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_04/notes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Structural Variant (Anhang in 1895 DE vs. Chapter V in 1897 EN): In the 1895 Teubner edition (S. 64–66), the three concluding sections on Abdank-Abakanowicz’s integraph form an unnumbered appendix (Anhang: Der Integraph und die…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_integraph_quadrature.svg",
       "image_alt": "Abdank-Abakanowicz's Mechanical Integraph Quadrature of the Circle x^2 + y^2 = r^2",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_04-notes",
         "fp-part_2-ch_04-notes",
@@ -1984,11 +2779,18 @@
       "type": "summary",
       "title": "Part II, Chs. IV–V: Lindemann’s Theorem & the Integraph — Analytical Summary",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/ch_04/summary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Unit 10 crowns Famous Problems of Elementary Geometry by proving the Lindemann–Weierstrass Theorem (1882) via Gordan’s umbral method (1893) and contrasting algebraic impossibility with continuous kinematic integration (Abdank-Abakanowicz…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_integraph_quadrature.svg",
       "image_alt": "Abdank-Abakanowicz's Mechanical Integraph Quadrature of the Circle x^2 + y^2 = r^2",
+      "facets": {
+        "languages": [
+          "English",
+          "German"
+        ]
+      },
       "labels": [
         "fp-ch_04-summary",
         "fp-part_2-ch_04-summary",
@@ -2002,6 +2804,7 @@
       "type": "section",
       "title": "Part II: Transcendence of the Numbers e and π",
       "url": "https://geometor.github.io/klein/famous_problems/part_2/",
+      "kicker": "GEOMETOR • klein",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image": "https://geometor.github.io/klein/_static/figures/fig_integraph_quadrature.svg",
@@ -2018,12 +2821,17 @@
       "title": "Vorträge über ausgewählte Fragen der Elementargeometrie",
       "url": "https://geometor.github.io/klein/famous_problems/title-de.html",
       "subtitle": "Ausgearbeitet von F. Tägert — Felix Klein (Leipzig, 1895)",
+      "kicker": "GEOMETOR • klein",
       "description": "„Eine analytische Größe ist dann und nur dann mit Zirkel und Lineal konstruierbar, wenn sie aus den bekannten Größen durch eine endliche Anzahl rationaler Operationen und Quadratwurzelausziehungen abgeleitet werden kann.“ Felix Klein…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Vorträge über ausgewählte Fragen der Elementargeometrie",
       "facets": {
-        "author": "Felix Klein"
+        "author": "Felix Klein",
+        "languages": [
+          "English",
+          "German"
+        ]
       },
       "labels": [
         "fp-title-de"
@@ -2035,6 +2843,7 @@
       "type": "article",
       "title": "Glossary",
       "url": "https://geometor.github.io/klein/glossary.html",
+      "kicker": "GEOMETOR • klein",
       "description": "This lexicon defines 25 foundational bilingual concepts across Klein’s Famous Problems (1895/1897) and Erlangen Program (1872/1893). Every inline :term: role links directly to its entry below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2074,6 +2883,7 @@
       "type": "project",
       "title": "Felix Klein",
       "url": "https://geometor.github.io/klein/",
+      "kicker": "GEOMETOR • klein",
       "description": "Felix Klein (1849–1925) unified modern geometry around two transformative ideas: that every geometry is defined by the invariants of a continuous group of transformations, and that classical compass-and-straightedge constructibility…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2089,6 +2899,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/klein/log/",
+      "kicker": "GEOMETOR • klein",
       "description": "Chronological curation, transcription, and symbolic-verification log for geometor.klein.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2100,6 +2911,7 @@
       "type": "article",
       "title": "geometor.klein.__main__",
       "url": "https://geometor.github.io/klein/modules/api/geometor/klein/__main__/",
+      "kicker": "GEOMETOR • klein",
       "description": "CLI entry point for geometor-klein.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2111,6 +2923,7 @@
       "type": "article",
       "title": "geometor.klein.codex",
       "url": "https://geometor.github.io/klein/modules/api/geometor/klein/codex/",
+      "kicker": "GEOMETOR • klein",
       "description": "Codex apparatus, source manifest, and cross-corpus concordance utilities for geometor.klein.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2122,6 +2935,7 @@
       "type": "article",
       "title": "geometor.klein.constructibility",
       "url": "https://geometor.github.io/klein/modules/api/geometor/klein/constructibility/",
+      "kicker": "GEOMETOR • klein",
       "description": "Exact symbolic constructibility analyzer for Felix Klein’s Famous Problems (1895 / 1897).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2133,6 +2947,7 @@
       "type": "article",
       "title": "geometor.klein.erlangen",
       "url": "https://geometor.github.io/klein/modules/api/geometor/klein/erlangen/",
+      "kicker": "GEOMETOR • klein",
       "description": "Exact symbolic verification of Felix Klein’s Erlangen Program (1872 / 1893) group hierarchy.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2144,6 +2959,7 @@
       "type": "article",
       "title": "geometor.klein.heptadecagon",
       "url": "https://geometor.github.io/klein/modules/api/geometor/klein/heptadecagon/",
+      "kicker": "GEOMETOR • klein",
       "description": "Exact Gaussian period tower and von Staudt–Schröter–Klein construction of the regular 17-gon.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2155,6 +2971,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/klein/modules/",
+      "kicker": "GEOMETOR • klein",
       "description": "GEOMETOR • klein — Dual-treatise Book Codex & exact symbolic engine for Felix Klein.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2166,6 +2983,7 @@
       "type": "person",
       "title": "Bruno Abdank-Abakanowicz",
       "url": "https://geometor.github.io/klein/people/abakanowicz.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Polish-Lithuanian Mathematician & Electrical Engineer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2186,6 +3004,7 @@
       "type": "person",
       "title": "Niels Henrik Abel",
       "url": "https://geometor.github.io/klein/people/abel.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Norwegian Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2206,6 +3025,7 @@
       "type": "person",
       "title": "Archimedes of Syracuse",
       "url": "https://geometor.github.io/klein/people/archimedes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Greek Mathematician, Physicist & Engineer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2228,6 +3048,7 @@
       "type": "person",
       "title": "Paul Gustav Heinrich Bachmann",
       "url": "https://geometor.github.io/klein/people/bachmann.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Number Theorist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2248,6 +3069,7 @@
       "type": "person",
       "title": "Eugenio Beltrami",
       "url": "https://geometor.github.io/klein/people/beltrami.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Italian Differential Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2268,6 +3090,7 @@
       "type": "person",
       "title": "Wooster Woodruff Beman",
       "url": "https://geometor.github.io/klein/people/beman.html",
+      "kicker": "GEOMETOR • klein",
       "description": "American Mathematician (University of Michigan)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2288,6 +3111,7 @@
       "type": "person",
       "title": "János Bolyai",
       "url": "https://geometor.github.io/klein/people/bolyai.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Hungarian Mathematician, Co-Founder of Hyperbolic Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2308,6 +3132,7 @@
       "type": "person",
       "title": "Charles Julien Brianchon",
       "url": "https://geometor.github.io/klein/people/brianchon.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Projective Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2328,6 +3153,7 @@
       "type": "person",
       "title": "Georg Cantor",
       "url": "https://geometor.github.io/klein/people/cantor.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician, Creator of Transfinite Set Theory",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2348,6 +3174,7 @@
       "type": "person",
       "title": "Arthur Cayley",
       "url": "https://geometor.github.io/klein/people/cayley.html",
+      "kicker": "GEOMETOR • klein",
       "description": "British Algebraist & Projective Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2368,6 +3195,7 @@
       "type": "person",
       "title": "Michel Chasles",
       "url": "https://geometor.github.io/klein/people/chasles.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Projective Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2388,6 +3216,7 @@
       "type": "person",
       "title": "Rudolf Friedrich Alfred Clebsch",
       "url": "https://geometor.github.io/klein/people/clebsch.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Algebraic Geometer & Invariant Theorist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2408,6 +3237,7 @@
       "type": "person",
       "title": "Luigi Cremona",
       "url": "https://geometor.github.io/klein/people/cremona.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Italian Algebraic Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2428,6 +3258,7 @@
       "type": "person",
       "title": "Diocles",
       "url": "https://geometor.github.io/klein/people/diocles.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Hellenistic Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2448,6 +3279,7 @@
       "type": "person",
       "title": "Ferdinand Gotthold Max Eisenstein",
       "url": "https://geometor.github.io/klein/people/eisenstein.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Number Theorist & Analyst",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2468,6 +3300,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/klein/people/euclid.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Greek Geometer, Author of the Elements",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2490,6 +3323,7 @@
       "type": "person",
       "title": "Leonhard Euler",
       "url": "https://geometor.github.io/klein/people/euler.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Swiss Mathematician & Physicist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2512,6 +3346,7 @@
       "type": "person",
       "title": "Évariste Galois",
       "url": "https://geometor.github.io/klein/people/galois.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Mathematician, Founder of Galois Theory",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2532,6 +3367,7 @@
       "type": "person",
       "title": "Carl Friedrich Gauss",
       "url": "https://geometor.github.io/klein/people/gauss.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician (Princeps Mathematicorum)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2552,6 +3388,7 @@
       "type": "person",
       "title": "Paul Albert Gordan",
       "url": "https://geometor.github.io/klein/people/gordan.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Invariant Theorist (‘King of Invariants’)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2572,6 +3409,7 @@
       "type": "person",
       "title": "Hermann Günther Grassmann",
       "url": "https://geometor.github.io/klein/people/grassmann.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Polymath, Creator of Exterior Algebra",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2592,6 +3430,7 @@
       "type": "person",
       "title": "Mellen Woodman Haskell",
       "url": "https://geometor.github.io/klein/people/haskell.html",
+      "kicker": "GEOMETOR • klein",
       "description": "American Mathematician (UC Berkeley) & Doctoral Student of Klein",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2612,6 +3451,7 @@
       "type": "person",
       "title": "Hermann von Helmholtz",
       "url": "https://geometor.github.io/klein/people/helmholtz.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Physicist & Philosopher of Space",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2632,6 +3472,7 @@
       "type": "person",
       "title": "Johann Gustav Hermes",
       "url": "https://geometor.github.io/klein/people/hermes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician (Lingen / Königsberg)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2652,6 +3493,7 @@
       "type": "person",
       "title": "Charles Hermite",
       "url": "https://geometor.github.io/klein/people/hermite.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Analyst & Algebraist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2672,6 +3514,7 @@
       "type": "person",
       "title": "Ludwig Otto Hesse",
       "url": "https://geometor.github.io/klein/people/hesse.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Algebraic Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2692,6 +3535,7 @@
       "type": "person",
       "title": "David Hilbert",
       "url": "https://geometor.github.io/klein/people/hilbert.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2714,6 +3558,7 @@
       "type": "person",
       "title": "Hippias of Elis",
       "url": "https://geometor.github.io/klein/people/hippias.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Greek Sophist & Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2734,6 +3579,7 @@
       "type": "person",
       "title": "Petrus Hubertus Jacobus Hoenen, S.J.",
       "url": "https://geometor.github.io/klein/people/hoenen.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Dutch Jesuit Philosopher of Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2756,6 +3602,7 @@
       "type": "person",
       "title": "Adolf Hurwitz",
       "url": "https://geometor.github.io/klein/people/hurwitz.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician & Doctoral Student of Klein",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2776,6 +3623,7 @@
       "type": "person",
       "title": "Christiaan Huygens",
       "url": "https://geometor.github.io/klein/people/huygens.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Dutch Mathematician, Physicist & Astronomer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2796,6 +3644,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/klein/people/",
+      "kicker": "GEOMETOR • klein",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "People",
@@ -2809,6 +3658,7 @@
       "type": "person",
       "title": "Johannes Kepler",
       "url": "https://geometor.github.io/klein/people/kepler.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Astronomer, Geometer & Natural Philosopher",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2831,6 +3681,7 @@
       "type": "person",
       "title": "Felix Christian Klein",
       "url": "https://geometor.github.io/klein/people/klein.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Geometer, Group Theorist & Architect of the Göttingen School",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2853,6 +3704,7 @@
       "type": "person",
       "title": "Johann Heinrich Lambert",
       "url": "https://geometor.github.io/klein/people/lambert.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Swiss-Alsatian Polymath, Geometer & Analyst",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2873,6 +3725,7 @@
       "type": "person",
       "title": "Adrien-Marie Legendre",
       "url": "https://geometor.github.io/klein/people/legendre.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2893,6 +3746,7 @@
       "type": "person",
       "title": "Gottfried Wilhelm Leibniz",
       "url": "https://geometor.github.io/klein/people/leibniz.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Polymath, Co-Inventor of Calculus",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2913,6 +3767,7 @@
       "type": "person",
       "title": "Émile Michel Hyacinthe Lemoine",
       "url": "https://geometor.github.io/klein/people/lemoine.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Geometer, Founder of Geometrography",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2935,6 +3790,7 @@
       "type": "person",
       "title": "Marius Sophus Lie",
       "url": "https://geometor.github.io/klein/people/lie.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Norwegian Mathematician, Founder of Continuous Transformation Groups",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2955,6 +3811,7 @@
       "type": "person",
       "title": "Carl Louis Ferdinand von Lindemann",
       "url": "https://geometor.github.io/klein/people/lindemann.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician & Doctoral Student of Klein",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2975,6 +3832,7 @@
       "type": "person",
       "title": "Joseph Liouville",
       "url": "https://geometor.github.io/klein/people/liouville.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -2995,6 +3853,7 @@
       "type": "person",
       "title": "Nikolai Ivanovich Lobachevsky",
       "url": "https://geometor.github.io/klein/people/lobatchewsky.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Russian Geometer, Co-Founder of Hyperbolic Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3015,6 +3874,7 @@
       "type": "person",
       "title": "Lorenzo Mascheroni",
       "url": "https://geometor.github.io/klein/people/mascheroni.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Italian Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3037,6 +3897,7 @@
       "type": "person",
       "title": "August Ferdinand Möbius",
       "url": "https://geometor.github.io/klein/people/moebius.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Geometer & Astronomer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3057,6 +3918,7 @@
       "type": "person",
       "title": "Nicomedes",
       "url": "https://geometor.github.io/klein/people/nicomedes.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Hellenistic Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3077,6 +3939,7 @@
       "type": "person",
       "title": "Pappus of Alexandria",
       "url": "https://geometor.github.io/klein/people/pappus.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Late Antique Greek Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3099,6 +3962,7 @@
       "type": "person",
       "title": "Julius Peter Christian Petersen",
       "url": "https://geometor.github.io/klein/people/petersen.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Danish Geometer & Algebraist",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3121,6 +3985,7 @@
       "type": "person",
       "title": "Julius Plücker",
       "url": "https://geometor.github.io/klein/people/pluecker.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Geometer & Physicist,Klein’s Mentor at Bonn",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3141,6 +4006,7 @@
       "type": "person",
       "title": "Jean-Victor Poncelet",
       "url": "https://geometor.github.io/klein/people/poncelet.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Geometer & Engineer, Revivalist of Projective Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3161,6 +4027,7 @@
       "type": "person",
       "title": "Friedrich Julius Richelot",
       "url": "https://geometor.github.io/klein/people/richelot.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician (Königsberg)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3181,6 +4048,7 @@
       "type": "person",
       "title": "Georg Friedrich Bernhard Riemann",
       "url": "https://geometor.github.io/klein/people/riemann.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3201,6 +4069,7 @@
       "type": "person",
       "title": "Ferdinand Rudio",
       "url": "https://geometor.github.io/klein/people/rudio.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Swiss-German Mathematician & Historian of Mathematics",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3221,6 +4090,7 @@
       "type": "person",
       "title": "Bertrand Arthur William Russell",
       "url": "https://geometor.github.io/klein/people/russell.html",
+      "kicker": "GEOMETOR • klein",
       "description": "British Philosopher, Logician & Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3243,6 +4113,7 @@
       "type": "person",
       "title": "Heinrich Eduard Schröter",
       "url": "https://geometor.github.io/klein/people/schroeter.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Projective Geometer (Breslau)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3263,6 +4134,7 @@
       "type": "person",
       "title": "David Eugene Smith",
       "url": "https://geometor.github.io/klein/people/smith.html",
+      "kicker": "GEOMETOR • klein",
       "description": "American Historian of Mathematics & Educator",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3283,6 +4155,7 @@
       "type": "person",
       "title": "Karl Georg Christian von Staudt",
       "url": "https://geometor.github.io/klein/people/staudt.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Synthetic Projective Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3305,6 +4178,7 @@
       "type": "person",
       "title": "Jakob Steiner",
       "url": "https://geometor.github.io/klein/people/steiner.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Swiss-German Synthetic Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3327,6 +4201,7 @@
       "type": "person",
       "title": "T. Sundara Row",
       "url": "https://geometor.github.io/klein/people/sundara-row.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Indian Mathematician (Madras)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3344,6 +4219,7 @@
       "type": "person",
       "title": "Friedrich Tägert",
       "url": "https://geometor.github.io/klein/people/taegert.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Gymnasium Oberlehrer (Realprogymnasium zu Ems)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3364,6 +4240,7 @@
       "type": "person",
       "title": "Pierre Laurent Wantzel",
       "url": "https://geometor.github.io/klein/people/wantzel.html",
+      "kicker": "GEOMETOR • klein",
       "description": "French Mathematician & Engineer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3384,6 +4261,7 @@
       "type": "person",
       "title": "Karl Theodor Wilhelm Weierstrass",
       "url": "https://geometor.github.io/klein/people/weierstrass.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Analyst",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3404,6 +4282,7 @@
       "type": "person",
       "title": "Hermann Ludwig Gustav Wiener",
       "url": "https://geometor.github.io/klein/people/wiener.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German Geometer (Darmstadt)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3424,6 +4303,7 @@
       "type": "person",
       "title": "Norman John Wildberger",
       "url": "https://geometor.github.io/klein/people/wildberger.html",
+      "kicker": "GEOMETOR • klein",
       "description": "Canadian-Australian Mathematician, Creator of Rational Trigonometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3446,6 +4326,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/klein/sources/",
+      "kicker": "GEOMETOR • klein",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Sources",
@@ -3459,6 +4340,7 @@
       "type": "source_record",
       "title": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
       "url": "https://geometor.github.io/klein/sources/klein-1872-erlangen.html",
+      "kicker": "GEOMETOR • klein",
       "description": "German HTML transcription of Felix Klein’s 1872 Erlangen Program.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
@@ -3484,6 +4366,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/klein/usage/",
+      "kicker": "GEOMETOR • klein",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
