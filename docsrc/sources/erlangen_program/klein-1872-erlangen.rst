@@ -3,7 +3,6 @@
 :year: 1872
 :era: German Critical Text
 :languages: German
-:site_url: https://geometor.github.io/klein/
 :excerpt: German HTML transcription of Felix Klein's 1872 Erlangen Program.
 :description: German HTML transcription of Felix Klein's 1872 Erlangen Program.
 :citation_key: klein_1872_erlangen
