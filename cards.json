@@ -5083,6 +5083,78 @@
         "person-wildberger"
       ]
     },
+    "sources/erlangen_program/index": {
+      "id": "sources/erlangen_program/index",
+      "docname": "sources/erlangen_program/index",
+      "type": "source_record",
+      "title": "The Erlangen Program — Sources & Build",
+      "url": "https://geometor.github.io/klein/sources/erlangen_program/",
+      "kicker": "GEOMETOR • klein",
+      "description": "Klein’s program classifying Euclidean, affine, projective, conformal (Möbius), Cayley–Klein non-Euclidean.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
+      "image_alt": "The Erlangen Program — Sources & Build",
+      "facets": {
+        "author": "Felix Klein",
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872"
+      },
+      "labels": [
+        "sources-erlangen-program"
+      ]
+    },
+    "sources/erlangen_program/klein-1872-erlangen": {
+      "id": "sources/erlangen_program/klein-1872-erlangen",
+      "docname": "sources/erlangen_program/klein-1872-erlangen",
+      "type": "source_record",
+      "title": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
+      "url": "https://geometor.github.io/klein/sources/erlangen_program/klein-1872-erlangen.html",
+      "kicker": "GEOMETOR • klein",
+      "description": "German HTML transcription of Felix Klein’s 1872 Erlangen Program.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image_alt": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
+      "facets": {
+        "author": "Felix Klein",
+        "year": "1872",
+        "year_sort": 1872,
+        "year_display": "1872",
+        "era": "German Critical Text",
+        "languages": [
+          "German"
+        ]
+      },
+      "bib": {
+        "citation_key": "klein_1872_erlangen"
+      },
+      "labels": [
+        "source-klein-1872-erlangen"
+      ]
+    },
+    "sources/famous_problems/index": {
+      "id": "sources/famous_problems/index",
+      "docname": "sources/famous_problems/index",
+      "type": "source_record",
+      "title": "Famous Problems of Elementary Geometry — Sources & Build",
+      "url": "https://geometor.github.io/klein/sources/famous_problems/",
+      "kicker": "GEOMETOR • klein",
+      "description": "Klein’s Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss’s constructible 17-gon (including Poncelet.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_gauss_17gon_circle.svg",
+      "image_alt": "Famous Problems of Elementary Geometry — Sources & Build",
+      "facets": {
+        "author": "Felix Klein",
+        "year": "1895",
+        "year_sort": 1895,
+        "year_display": "1895"
+      },
+      "labels": [
+        "sources-famous-problems"
+      ]
+    },
     "sources/hoenen-1954": {
       "id": "sources/hoenen-1954",
       "docname": "sources/hoenen-1954",
@@ -5113,40 +5185,12 @@
       "title": "Sources",
       "url": "https://geometor.github.io/klein/sources/",
       "kicker": "GEOMETOR • klein",
-      "description_source": "empty",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
-      ]
-    },
-    "sources/klein-1872-erlangen": {
-      "id": "sources/klein-1872-erlangen",
-      "docname": "sources/klein-1872-erlangen",
-      "type": "source_record",
-      "title": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
-      "url": "https://geometor.github.io/klein/sources/klein-1872-erlangen.html",
-      "kicker": "GEOMETOR • klein",
-      "description": "German HTML transcription of Felix Klein’s 1872 Erlangen Program.",
-      "description_source": "meta",
-      "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image_alt": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
-      "facets": {
-        "author": "Felix Klein",
-        "year": "1872",
-        "year_sort": 1872,
-        "year_display": "1872",
-        "era": "German Critical Text",
-        "site_url": "https://geometor.github.io/klein/",
-        "languages": [
-          "German"
-        ]
-      },
-      "bib": {
-        "citation_key": "klein_1872_erlangen"
-      },
-      "labels": [
-        "source-klein-1872-erlangen"
       ]
     },
     "sources/wildberger-2005": {
@@ -5655,9 +5699,11 @@
     "person-weierstrass": "people/weierstrass",
     "person-wiener": "people/wiener",
     "person-wildberger": "people/wildberger",
+    "sources-erlangen-program": "sources/erlangen_program/index",
+    "source-klein-1872-erlangen": "sources/erlangen_program/klein-1872-erlangen",
+    "sources-famous-problems": "sources/famous_problems/index",
     "cite-hoenen-1954": "sources/hoenen-1954",
     "sources": "sources/index",
-    "source-klein-1872-erlangen": "sources/klein-1872-erlangen",
     "cite-wildberger-2005": "sources/wildberger-2005",
     "usage": "usage/index"
   }
