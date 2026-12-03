@@ -1,0 +1,63 @@
+:folio: 0046
+:page: 34
+:language: de
+:unit: famous_problems/part_1/ch_05
+
+Die Gleichung
+
+.. math::
+
+   x^2 = y
+
+stellt eine Parabel dar mit vertical stehender Axe. Die zweite
+Gleichung
+
+.. math::
+
+   xy + ay + bx + c = 0
+
+bezeichnet eine Hyperbel, deren Asymptoten den Coordinatenaxen
+parallel laufen. Die Figur (s. Fig. III der Tafel) zeigt, dass von
+den vier Schnittpunkten nur drei im Endlichen liegen, der vierte
+ist der unendlich ferne Punkt der :math:`y`-Axe.
+
+Für den Fall der biquadratischen Gleichung bleibt die Parabel
+dieselbe. Die Hyperbel hat dagegen nur die horizontale Asymptote
+beibehalten, während die im vorigen Falle vertical stehende
+Asymptote hier geneigt ist. Jetzt haben die Curven (s. Fig. IV)
+vier Schnittpunkte im Endlichen.
+
+Ausführlich werden die Verfahrensweisen der Alten behandelt u. a.
+in dem umfangreichen Werke von M. Cantor, *Geschichte der
+Mathematik* (Leipzig 1894, 2\ :sup:`te` Aufl.). Besonders
+interessant ist: Zeuthen, *die Kegelschnitte im Altertum*
+(Kopenhagen 1886, in deutscher Bearbeitung). Ich nenne noch als
+allgemeines Compendium: Baltzer, *Analytische Geometrie* (Leipzig
+1882).
+
+3. Ausser den Kegelschnitten benutzten die Alten zur Lösung der
+oben erwähnten Probleme auch höhere Curven, welche grade zu diesem
+Zwecke construiert wurden. Wir nennen hier nur die Cissoide und
+die Conchoide.
+
+Die *Cissoide des Diokles* (ca. 150 v. Chr.) lässt sich auf
+folgende Weise zeichnen (s. Fig. V der Tafel). Man zieht an einen
+Kreis eine Tangente (in der Figur die verticale Tangente rechter
+Hand) und den zu ihr senkrechten Durchmesser. Den so fixierten
+Scheitel :math:`O` der Curve verbindet man durch Strahlen mit der
+Tangente und trägt auf jedem Strahle von :math:`O` aus das zwischen
+seinem Durchschnittspunkte mit der Tangente und dem Kreise
+liegende Stück ab. Der geometrische Ort aller dieser so erhaltenen
+Punkte ist die Cissoide.
+
+Um ihre Gleichung aufzustellen, sei :math:`r` der Radiusvector und
+:math:`\vartheta` der von ihm mit der :math:`x`-Axe gebildete
+Winkel. Verlängern wir :math:`r` bis zur Tangente rechts, so ist,
+wenn der Durchmesser des Kreises gleich 1 gesetzt wird, die
+Gesamtstrecke gleich :math:`\frac{1}{\cos\vartheta}`. Das auf ihr
+vom Kreise abgeschnittene Stück ist dagegen :math:`\cos\vartheta`.
+Die Differenz beider Strecken ist :math:`r`, also ist:
+
+.. math::
+
+   r = \frac{1}{\cos\vartheta} - \cos\vartheta = \frac{\sin^2\vartheta}{\cos\vartheta}.

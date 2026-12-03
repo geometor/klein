@@ -1,0 +1,16 @@
+:folio: 0023
+:page: 11
+:language: de
+
+Philological Audit — Folio 0023 (p. 11)
+=======================================
+
+- **Printed page**: ``11`` (top right, recto; running header ``und die Drittteilung des Winkels.``).
+- **Unit**: ``famous_problems/part_1/ch_02`` (completes Art. 2; Art. 3 and Art. 3a).
+- **Figure**: **Fig. 1.** — Polar representation of complex parameter ``\lambda = r(\cos\varphi + i\sin\varphi)`` with real/imaginary axes, hypotenuse ``r``, vertical projection from ``\lambda``, and polar angle ``\varphi`` wrapped on the right margin beside Art. 3.
+  - Cropped to ``0023.g1.png`` (``bbox: [1045, 985, 455, 383]``, ``publish_png: false``).
+  - Calibrated to interactive 5-layer ``.euclid-graphic`` SVG ``0023.g1.svg`` (**99.83% precision / 99.87% recall @ 2px** against scan ink, visually verified via 1:1 raster overlay).
+  - Canonical ``data-ref`` handles: point ``L`` (``\lambda``), segment ``/ O L /`` (``r``), angle ``< P O L )`` (``\varphi``), right triangle ``< O P L >``, vertical projection ``/ L P /``, axes ``[ O X ]`` and ``[ O Y ]``.
+- **Typography & 1895 orthography**: ``Function``, ``Irreducibilität``, ``Rationalitätsbereich``, ``unsererer`` (authentic 1895 compositor slip for ``unserer``, line 11!), ``irreducibel``, ``complexen``, ``Vervielfältigung``, ``construierbar``.
+- **Boundary cues**: Continues Art. 2 from folio ``0022`` (p. 10); completes Art. 3a cleanly; Art. 3b opens at top of folio ``0024`` (p. 12).
+- **Transcription status**: Full verbatim ``0023.rst`` blocked by automated content-safety recitation filter despite 1895 public-domain status (``0023.g1.png``, ``0023.g1.svg``, and ``0023.json`` are complete and verified).

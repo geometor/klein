@@ -1,0 +1,60 @@
+:folio: 0039
+:page: 27
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Man wird hier die Frage aufwerfen und sie sehr rasch algebraisch
+beantworten: Wann lässt sich ein algebraisches Problem mit dem
+Lineal allein ohne Hülfe des Zirkels construieren? Die Antwort
+wird von jenen Autoren vielleicht nicht so explicite gegeben.
+Wir werden sagen:
+
+*Mit dem Lineal allein können wir alle algebraischen Ausdrücke
+construieren, deren algebraische Form rational ist.*
+
+In ähnlichem Sinne veröffentlichte Brianchon im Jahre 1818 ein
+Schriftchen: „Les applications de la théorie des transversales“,
+worin er zeigt, wie man sich in vielen Fällen mit dem Lineal
+allein behelfen kann. Auch er legt Nachdruck auf die praktische
+Verwertung seiner Methoden, die hauptsächlich für die
+Vermessungsarbeiten im Felde berechnet sind.
+
+Poncelet war es, der in seinem „traité des propriétés
+projectives“ zuerst den Gedanken ausgesprochen hat (Bd. I,
+Nr. 351–357), dass man nur *einen einzigen festen Kreis* zu den
+geraden Linien der Ebene hinzunehmen muss, um alle
+Quadratwurzelausdrücke zu construieren. Der Mittelpunkt des
+festen Kreises muss übrigens hierbei mit gegeben sein.
+
+Dieser Gedanke ist von Steiner 1833 in einem berühmten
+Schriftchen ausgeführt, das den Titel trägt: „Die geometrischen
+Constructionen, ausgeführt mittels der geraden Linie und eines
+festen Kreises, als Lehrgegenstand für höhere Unterrichtsanstalten
+und zum Selbstunterricht“.
+
+8. Was nun die geometrische Construction des 17-Ecks angeht, so
+nehmen wir Anschluss an eine Arbeit von v. Staudt in Crelle 24
+(1842), die später von Schröter in Crelle 75 (1872) noch etwas
+umgesetzt ist. Die Construction des 17-Ecks ist hierin nach den
+Vorschriften von Poncelet und Steiner ausgeführt, indem neben
+dem Lineal nur *ein fester Kreis* benutzt wird\ [#f0039-1]_.
+
+Zunächst soll gezeigt werden, *wie man mit Hülfe eines festen
+Kreises und des Lineals jede quadratische Gleichung lösen kann.*
+
+Wir ziehen (s. Fig. I der beigegebenen Tafel) an den Endpunkten
+des Durchmessers des festen Einheitskreises zwei Tangenten und
+wählen die untere zur :math:`x`-Axe und den senkrecht darauf
+stehenden Durchmesser zur :math:`y`-Axe. Dann ist die Gleichung
+des Kreises
+
+.. math::
+
+   x^2 + y(y - 2) = 0.
+
+Es sei nun irgend eine quadratische Gleichung mit reellen Wurzeln
+:math:`x_1` und :math:`x_2` gegeben. Sie laute:
+
+.. [#f0039-1] Eine Construction des 17-Ecks nach Mascheroni nur
+   mit dem Zirkel ist noch nicht versucht, obgleich sie
+   jedenfalls möglich ist.

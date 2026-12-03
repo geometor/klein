@@ -1,0 +1,23 @@
+:folio: 0050
+:page: 48
+:language: de
+:unit: erlangen_program/notes/note_07
+
+Verfolgt man diese Punctsysteme auf der Kugel, so ist es interessant, zu sehen, wie :math:`f` und :math:`Q` doppelt, :math:`\Delta` dreifach zählend aus denselben entsteht.
+
+Eine biquadratische Form :math:`f` hat eine ebensolche Covariante :math:`H`, eine Covariante sechsten Grades :math:`T`, zwei Invarianten :math:`i` und :math:`j`. Besonders zu bemerken ist die Schaar biquadratischer Formen :math:`iH + \lambda jf`, die alle zu dem nämlichen :math:`T` gehören, und unter denen die drei quadratischen Factoren, in welche man :math:`T` zerlegen kann, doppelt zählend enthalten sind. —
+
+Man lege jetzt durch den Mittelpunct der Kugel drei zu einander rechtwinklige Axen :math:`OX, OY, OZ`. Ihre 6 Durchstosspuncte mit der Kugel bilden die Form :math:`T`. Die 4 Puncte eines Quadrupels :math:`iH + \lambda jf` sind, unter :math:`x, y, z` Coordinaten eines beliebigen Kugelpunctes verstanden, durch das Schema
+
+.. math::
+
+   \begin{array}{rrr}
+    x, &  y, &  z, \\
+    x, & -y, & -z, \\
+   -x, &  y, & -z, \\
+   -x, & -y, &  z
+   \end{array}
+
+vorgestellt. Die vier Puncte bilden jedesmal die Ecken eines symmetrischen Tetraeder's, dessen gegenüberstehende Seiten von den Axen des Coordinatensystem's halbirt werden, wodurch die Rolle, welche :math:`T` in der Theorie der biquadratischen Gleichungen als Resolvente von :math:`iH + \lambda jf` spielt, gekennzeichnet ist.
+
+*Erlangen* im October 1872.

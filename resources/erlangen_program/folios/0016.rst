@@ -1,0 +1,15 @@
+:folio: 0016
+:page: 14
+:language: de
+:unit: erlangen_program/sec_04
+
+Theorie der binären Formen bezeichnet. Nun kann man die gerade Linie auf einen Kegelschnitt :math:`A'` der Ebene durch Projection von einem Puncte des letzteren aus beziehen. Aus den linearen Transformationen :math:`B` der Geraden in sich selbst werden dann die linearen Transformationen :math:`B'` des Kegelschnittes in sich selbst, wie man leicht zeigt, d. h. diejenigen Aenderungen des Kegelschnittes, welche mit den linearen Transformationen der Ebene, die den Kegelschnitt in sich überführen, verknüpft sind.
+
+Es ist nun aber nach dem Princip des zweiten Paragraphen\ [#f0016-1]_ dasselbe: nach der Geometrie auf einem Kegelschnitte zu fragen, wenn man sich den Kegelschnitt als fest denkt und nur auf diejenigen linearen Transformationen der Ebene achtet, welche ihn in sich überführen, oder die Geometrie auf dem Kegelschnitte zu studiren, indem man überhaupt die linearen Transformationen der Ebene betrachtet und sich den Kegelschnitt mit ändern lässt. Die Eigenschaften, welche wir an den Punctsystemen auf dem Kegelschnitte auffassten, sind mithin im gewöhnlichen Sinne projectivische. Die Verknüpfung der letzten Ueberlegung mit dem eben abgeleiteten Resultate gibt also:
+
+*Binäre Formentheorie und projectivische Geometrie der Punctsysteme auf einem Kegelschnitte ist dasselbe, d. h. jedem binären Satze entspricht ein Satz über derartige Punctsysteme und umgekehrt*\ [#f0016-2]_.
+
+Ein anderes Beispiel, welches geeignet ist, diese Art von Betrachtungen zu veranschaulichen, ist das folgende: Wenn man eine Fläche zweiten Grades mit einer Ebene durch stereographische Projection in Verbindung setzt, so tritt auf der Fläche ein Fundamentalpunct auf: der Projectionspunct, in der Ebene sind es zwei: die Bilder der durch den Projectionspunct gehenden Erzeugenden. Man
+
+.. [#f0016-1] Wenn man will, ist hier das Princip unter etwas erweiterter Form angewendet.
+.. [#f0016-2] Statt des Kegelschnittes in der Ebene kann man mit gleichem Erfolge eine Raumcurve dritter Ordnung einführen, überhaupt bei :math:`n` Dimensionen etwas Entsprechendes aufstellen.

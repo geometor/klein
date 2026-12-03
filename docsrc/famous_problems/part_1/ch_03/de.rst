@@ -1,8 +1,12 @@
-:type: de
-:title: I. Teil, Kap. III: Die Kreisteilung (1895 Deutsch)
 :layout: book
+:type: de
+:language: de
 :canonical_id: Ch. III
+:breadcrumb_title: Ch. III
 :order: 3
+:folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031
+:page: 13–19
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_03-de:
 .. _fp-part1-ch_03-de:

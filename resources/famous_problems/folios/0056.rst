@@ -1,0 +1,63 @@
+:folio: 0056
+:page: 44
+:language: de
+:unit: famous_problems/part_2/ch_02
+
+weniger richtig ist der Wert :math:`\pi = 3`, den man in der Bibel
+antrifft (1. Buch der Könige 7, 23 und 2. Buch der Chronika 4, 2).
+
+2. Ueber diesen empirischen Standpunkt erhoben sich *die Griechen*
+und namentlich Archimedes, der in seinem Buche *κύκλου μέτρησις*
+den Inhalt des Kreises mit Hülfe ein- und umbeschriebener Vielecke
+berechnete, wie es noch heute im Schulunterrichte geschieht. Seine
+Methode blieb bis zur Erfindung der Differentialrechnung im
+Gebrauch und wurde besonders von Huygens († 1654) in seinem Werke
+„de circuli magnitudine inventa“ ausgebaut und für die Praxis
+verwendbar gemacht.
+
+Aehnlich wie die Verdoppelung und die Drittteilung des Winkels
+suchten dann die griechischen Mathematiker auch die Quadratur des
+Kreises mit Hülfe höherer Curven auszuführen.
+
+Denken wir uns z. B. die Curve :math:`y = \arcsin x`, die sich als
+vertical gestellte Sinuslinie darstellt. Geometrisch erscheint
+:math:`\pi` als specielle Ordinate dieser Curve,
+functionentheoretisch als specieller Wert unserer transcendenten
+Function. Apparate, die uns transcendente Curven liefern, wollen
+wir in Zukunft transcendente Apparate nennen. Ein transcendenter
+Apparat, welcher die Sinuslinie zeichnet, giebt uns eine wirkliche
+Construction von :math:`\pi`.
+
+Die Curve :math:`y = \arcsin x` werden wir heute als eine
+*Integralcurve* bezeichnen, indem wir sie durch das Integral einer
+algebraischen Function definieren können:
+
+.. math::
+
+   y = \int \frac{dx}{\sqrt{1 - x^2}}.
+
+Die Alten nannten eine solche Curve *Quadratrix* oder
+*τετραγωνίζουσα*. Am bekanntesten ist die Quadratrix des
+Dinostratus (ca. 350 v. Chr.), die aber schon früher von Hippias
+aus Elis (ca. 420 v. Chr.) zur Drittteilung des Winkels
+construiert worden ist.
+
+.. picture:: 0056.g1.svg
+   :alt: Fig. 9. Geometrische Definition der Quadratrix des Dinostratus im Einheitskreis mit den Punkten O, A, B, X, Y, M, L, P und dem Winkel ϑ.
+   :caption: Fig. 9.
+
+Geometrisch wird dieselbe folgendermassen definiert: Auf der Linie
+(s. Fig.) :g:`OB <0056.g1:/ O B />` und dem Bogen
+:g:`AB <0056.g1:arc_AB>` bewegen sich zwei Punkte
+:g:`M <0056.g1:M>` und :g:`L <0056.g1:L>` mit gleichförmiger
+Geschwindigkeit. Sie beginnen ihre Bewegung zu gleicher Zeit in
+:g:`O <0056.g1:O>`, resp. :g:`A <0056.g1:A>` und kommen zu
+gleicher Zeit in :g:`B <0056.g1:B>` an. Zieht man dann
+:g:`OL <0056.g1:/ O L />` und durch :g:`M <0056.g1:M>` die
+Parallele zu :g:`OA <0056.g1:/ O A />`, welche
+:g:`OL <0056.g1:/ O L />` in :g:`P <0056.g1:P>` schneidet, so ist
+:g:`P <0056.g1:P>` ein Punkt der Quadratrix.
+
+Aus dieser Definition geht hervor, dass :math:`y` mit
+:math:`\vartheta` proportional ist. Da ferner für :math:`y = 1`
+:math:`\vartheta = \frac{\pi}{2}` wird, so haben wir

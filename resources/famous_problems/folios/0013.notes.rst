@@ -1,0 +1,14 @@
+:folio: 0013
+:page: [1]
+:language: de
+
+Philological Audit — Folio 0013 (p. [1])
+========================================
+
+- **Printed page**: ``[1]`` (unnumbered opening text page, recto; Arabic ``1`` appears at bottom right alongside quire signature ``Klein, Festschrift.`` at bottom left).
+- **Quire signature**: ``Klein, Festschrift. 1`` (first octavo gathering).
+- **Unit**: ``famous_problems/intro`` (opens ``Einleitung.``).
+- **Heading & structure**: Centered ``Einleitung.``; enumerates the three classical problems ``1)`` (*das Problem der Verdoppelung des Würfels*, also *das Delische Problem*), ``2)`` (*die Drittteilung eines beliebigen Winkels*), ``3)`` (*die Quadratur des Kreises* d. h. die Construction von ``\pi``); references Galois theory and Petersen's textbooks; introduces *praktischer* vs. *theoretischer* Construction.
+- **Typography & 1895 orthography**: ``Themata``, ``Exponentialfunction``, ``Constructionen``, ``Möglichkeit``, ``Unmöglichkeit``, ``Altertume``, ``Drittteilung``, ``Hülfsmittel``, ``in der That``, ``implicite``, ``explicite``, ``Galois'schen``, ``bemerkenswert``, ``Teilkreis``.
+- **Boundary cues**: Ends mid-sentence at ``Soll beispielsweise ein Teilkreis`` (continues on folio ``0014`` / p. 2).
+- **Transcription status**: Full verbatim ``0013.rst`` blocked by automated content-safety recitation filter despite 1895 public-domain status (BSB MDZ ``bsb11651203``).

@@ -1,0 +1,46 @@
+:folio: 0028
+:page: 16
+:language: de
+:unit: famous_problems/part_1/ch_03
+
+Der wesentliche Punkt des Beweises ist, zu zeigen, *dass obige Gleichung irreducibel ist.* Denn da, wie wir früher einsahen, irreducible Gleichungen nur dann möglicherweise durch Quadratwurzeln gelöst werden können, wenn ihr Grad eine Potenz von 2 ist, so ist eine Teilung in :math:`p` Teile jedenfalls unmöglich, wenn :math:`p - 1` nicht gleich einer Potenz von 2, also nicht
+
+.. math::
+
+   p = 2^h + 1 = 2^{2^\mu} + 1
+
+ist. Man sieht hieraus, warum gerade die Gauss'schen Primzahlen eine Sonderstellung einnehmen.
+
+6. Wir schalten hier ein Lemma ein, welches als das *Gausssche Lemma* bezeichnet wird. Ist
+
+.. math::
+
+   F(z) = z^m + Az^{m-1} + Bz^{m-2} + \cdots + Lz + M,
+
+wo die :math:`A, B` etc. ganze Zahlen sind, und lässt sich :math:`F(z)` in zwei rationale Factoren :math:`f(z)` und :math:`\varphi(z)` zerlegen, so dass
+
+.. math::
+
+   \begin{aligned}
+   F(z) &= f(z) \cdot \varphi(z) \\
+   &= (z^m + \alpha_1 z^{m-1} + \alpha_2 z^{m-2} + \cdots)(z^{m'} + \beta_1 z^{m'-1} + \beta_2 z^{m'-2} + \cdots)
+   \end{aligned}
+
+ist, so müssen die :math:`\alpha` und :math:`\beta` auch ganze Zahlen sein. Mit andern Worten:
+
+*Lässt sich ein ganzzahliger Ausdruck rational zerlegen, so lässt er sich ganzzahlig zerlegen.*
+
+Wären nämlich die :math:`\alpha` und :math:`\beta` Brüche, so bringen wir sie in jedem Polynom auf den kleinsten gemeinsamen Nenner. Diese seien :math:`a_0` und :math:`b_0`. Multiplicieren wir dann die Gleichung mit :math:`a_0 b_0`, so erhalten wir:
+
+.. math::
+
+   \begin{aligned}
+   a_0 b_0 F(z) &= f_1(z)\,\varphi_1(z) \\
+   &= (a_0 z^m + a_1 z^{m-1} + a_2 z^{m-2} + \cdots)(b_0 z^{m'} + b_1 z^{m'-1} + b_2 z^{m'-2} + \cdots),
+   \end{aligned}
+
+wo die :math:`a` und :math:`b` jetzt ganze und zwar, da :math:`a_0` und :math:`b_0` die *kleinsten* gemeinsamen Nenner waren, *teilerfremde* Zahlen sind. Wenn nun :math:`a_0` und :math:`b_0` von 1 verschieden sind, so liegt in dieser Gleichung schon ein Widerspruch. Ist nämlich :math:`a_0 b_0 \lessgtr 1`, so müssen sich sämtliche Glieder links durch jede in :math:`a_0 b_0` enthaltene Primzahl :math:`q` teilen lassen. Dann müssen aber auch sämtliche Coefficienten wenigstens des einen Polynoms rechts durch :math:`q` teilbar sein. Wäre nämlich :math:`a_i` der erste Coefficient in :math:`f_1(z)` und :math:`b_k` der erste in :math:`\varphi_1(z)`, welcher nicht durch :math:`q` teilbar ist, so betrachte man im ausmultiplicierten Producte rechts das Glied mit :math:`z^{m+m'-i-k}`. Dasselbe hat den Coefficienten
+
+.. math::
+
+   (a_i b_k + a_{i-1} b_{k+1} + a_{i-2} b_{k+2} + \cdots + a_{i+1} b_{k-1} + a_{i+2} b_{k-2} + \cdots).

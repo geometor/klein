@@ -1,0 +1,17 @@
+:folio: 0062
+:page: 50
+:language: de
+
+Philological Audit — Folio 0062 (p. 50)
+=======================================
+
+- **Printed page**: ``50`` (top left); running header ``Die Transcendenz von e.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. III, § 2, properties ``b)`` and ``c)`` (``famous_problems/part_2/ch_03``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Polynome``, ``Wert``, ``Grösse``, ``teilbare``, ``so dass``, ``Facultät``, ``gewiss``, ``grosse``, ``Einigermassen``, ``Massstab``, ``gemäss``, ``Factoren``.
+  - Opening line prints ``(-x)`` and ``(x)`` in parentheses.
+  - Multiplication dots in ``1 . 2 . 3 ... n`` rendered with ``\cdot``.
+  - Paragraph markers ``b)`` and ``c)`` escaped as ``b\)`` / ``c\)`` to prevent Docutils enumerated-list start-value warnings.
+- **Boundary cues**: Continues sentence from folio ``0061`` (p. 49); ends mid-sentence at ``wird gleich -h,`` (continues on folio ``0063`` / p. 51).

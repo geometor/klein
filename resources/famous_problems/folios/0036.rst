@@ -1,0 +1,72 @@
+:folio: 0036
+:page: 24
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+.. math::
+
+   \begin{aligned}
+   &(13 + 16 + 4 + 1 - 9 - 15 - 8 - 2)(3 + 5 + 14 + 12 - 10 - 11 - 7 - 6) \\
+   &\quad = \phantom{+} 16 + 1 + 10 + 8 - 6 - 7 - 3 - 2 \\
+   &\quad\quad + 2 + 4 + 13 + 11 - 9 - 10 - 6 - 5 \\
+   &\quad\quad + 7 + 9 + 1 + 16 - 14 - 15 - 11 - 10 \\
+   &\quad\quad + 4 + 6 + 15 + 13 - 11 - 12 - 8 - 7 \\
+   &\quad\quad - 12 - 14 - 6 - 4 + 2 + 3 + 16 + 15 \\
+   &\quad\quad - 1 - 3 - 12 - 10 + 8 + 9 + 5 + 4 \\
+   &\quad\quad - 11 - 13 - 5 - 3 + 1 + 2 + 15 + 14 \\
+   &\quad\quad - 5 - 7 - 16 - 14 + 12 + 13 + 9 + 8 \\
+   &\quad = 2(16 + 1 + 8 + 2 + 4 + 13 + 15 + 9 \\
+   &\quad\quad\quad - 10 - 6 - 7 - 3 - 11 - 5 - 14 - 12) \\
+   &\quad = 2(\eta_0 - \eta_1).
+   \end{aligned}
+
+Sind also zwei der obigen Periodendifferenzen positiv, so ist es auch
+die dritte, was mit unserer directen Angabe stimmt.
+
+6. Um nun die quadratischen Gleichungen, denen die Perioden genügen,
+aufzustellen, berechnen wir die symmetrische Functionen der Perioden.
+
+Da :math:`\eta_0 + \eta_1` gleich der Summe der 16 Wurzeln ist, ist
+offenbar
+
+.. math::
+
+   \eta_0 + \eta_1 = -1.
+
+Um :math:`\eta_0 \cdot \eta_1` zu berechnen, bilden wir uns ganz
+dasselbe Multiplicationsschema wie in 5., nur dass alle Wurzeln positiv
+zu nehmen sind. Dann sieht man, dass im ausmultiplicierten Producte
+jede Wurzel viermal vorkommt. Es ist demnach
+
+.. math::
+
+   \eta_0 \cdot \eta_1 = -4.
+
+Daraus erhalten wir die quadratische Gleichung
+
+.. math::
+
+   \eta^2 + \eta - 4 = 0
+
+mit den Wurzeln
+
+.. math::
+
+   \eta_0 = \frac{-1 + \sqrt{17}}{2}, \qquad \eta_1 = \frac{-1 - \sqrt{17}}{2}.
+
+Wir haben darin bereits über das Vorzeichen der Quadratwurzel
+entschieden, da nach unserer Zwischenbetrachtung :math:`\eta_0 > \eta_1`
+sein muss.
+
+Der zweite Schritt ist die Berechnung von :math:`\eta_0'` und
+:math:`\eta_1'`. Wir haben
+
+.. math::
+
+   \eta_0' + \eta_1' = \eta_0
+
+und finden, wenn wir, wie oben,
+
+.. math::
+
+   \eta_0' \cdot \eta_1' = (13 + 4 + 16 + 1)(8 + 9 + 15 + 2)

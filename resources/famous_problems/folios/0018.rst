@@ -1,0 +1,36 @@
+:folio: 0018
+:page: 6
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+.. math::
+
+   \alpha = (\alpha_{11} + \alpha_{12}\sqrt{Q_1}), \quad \beta = (\beta_{11} + \beta_{12}\sqrt{Q_1}),
+
+so wird
+
+.. math::
+
+   x = (\alpha_{11} + \alpha_{12}\sqrt{Q_1}) + (\beta_{11} + \beta_{12}\sqrt{Q_1})\sqrt{Q}.
+
+6. In analoger Weise machen wir für die verschiedenen Terme :math:`(\mu - 1)`\-ter Ordnung, welche explicite und in den Ausdrücken :math:`Q, Q_1, \dots` vorkommen, die analoge Umformung, so dass wir in jedem Gliede immer nur eine ganze lineare Function des einzelnen Ausdrucks :math:`(\mu - 1)`\-ter Ordnung vor uns haben. Dann schreiten wir zu den Bestandteilen niederer Ordnung fort, die wir entsprechend behandeln, und erhalten schliesslich :math:`x` bez. seine Bestandteile in Beziehung auf die explicite vorkommenden einzelnen Wurzelgrössen als eine ganze rationale Function des ersten Grades. Damit haben wir :math:`x` in *die Normalform* gesetzt, wie wir uns ausdrücken wollen.
+
+7. Die Gesamtzahl der in dieser Normalform vorkommenden, nach unsrer Annahme (siehe 4.) von einander unabhängigen Quadratwurzeln sei :math:`m`. Aendern wir nun in beliebiger Weise das Vorzeichen einer jeden dieser Wurzeln, so erhalten wir ein System von :math:`2^m` Ausdrücken :math:`x_1, x_2, \dots x_{2^m}`, die wir als *conjugierte* Grössen bezeichnen wollen.
+
+Es wird sich jetzt darum handeln, die Gleichungen zu untersuchen, denen diese conjugierten Grössen als Wurzeln genügen.
+
+8. Zunächst ist es nicht notwendig, dass alle conjugierten Grössen von einander verschieden sind. Wäre z. B.
+
+.. math::
+
+   x = \sqrt{a + \sqrt{b}} + \sqrt{a - \sqrt{b}},
+
+so ändert es sich nicht, wenn :math:`\sqrt{b}` in :math:`-\sqrt{b}` übergeht.
+
+9. Ist nun :math:`x` eine beliebige Grösse und bilden wir
+
+.. math::
+
+   F(x) = (x - x_1)(x - x_2)\dots(x - x_{2^m}),
+
+so ist :math:`F(x) = 0` zweifellos eine Gleichung, welche unsere conjugierten Grössen zu Wurzeln hat. Sie ist vom Grade :math:`2^m`, kann aber nach 8. mehrfache Wurzeln enthalten. Wir werden zeigen, dass beim Ausmultiplicieren alle Wurzelzeichen verschwinden und *dass* :math:`F(x)` *nur rationale Coefficienten hat.* Aendert sich nämlich das Vorzeichen einer der in :math:`F(x)` enthaltenen Quadratwurzeln, so ändert sich damit eine der Wurzeln :math:`x_\lambda`; damit ändert sich aber gleichzeitig entsprechend die Wurzel :math:`x'_\lambda`, so dass die eine in die andere übergeht, denn :math:`F(x)` muss auf jeden Fall alle durch Vertauschung der Vorzeichen hervorkommenden Ausdrücke :math:`x` enthalten. Da nun aber :math:`x_\lambda` und :math:`x'_\lambda` nur in der multiplicativen Verbindung :math:`(x - x_\lambda)(x - x'_\lambda)` vorkommen, so besteht die ganze Aenderung

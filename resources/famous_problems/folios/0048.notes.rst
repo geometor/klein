@@ -1,0 +1,14 @@
+:folio: 0048
+:page: 36
+:language: de
+
+Philological Audit — Folio 0048 (p. 36)
+=======================================
+
+- **Printed page**: ``36`` (verso; running head ``Allgemeines``).
+- **Unit**: ``famous_problems/part_1/ch_05`` (Chapter V, closing of § 4 and opening of § 5).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``ergiebt``, ``Curve``, ``Factor``, ``ausserdem``, ``Vermittelst``, ``folgendermassen``, ``x-Axe``, ``Verticale``, ``Conchoide``, ``construieren``, ``cubisches``, ``Winkeldrittteilung``, ``Construction``, ``Hülfe``, ``Curven``, ``andernfalls``, ``Winkeldrittteilungsgleichung``, ``reducibel``, ``unsrer``, ``von vorneherein``, ``in der That``, ``Discussion``, ``Constructionen``.
+  - Angle symbol printed as crossed-arc German angle glyph, rendered ``\sphericalangle AOY``.
+  - Cross-reference to folding plate: ``(s. Fig. IX)``.
+- **Boundary cues**: Ends mid-sentence ``praktischen Ausführung`` continuing on folio ``0049`` / p. 37.

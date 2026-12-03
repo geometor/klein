@@ -1,0 +1,16 @@
+:folio: 0070
+:page: 58
+:language: de
+
+Philological Audit — Folio 0070 (p. 58)
+=======================================
+
+- **Printed page**: ``58`` (top left); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. IV, § 2, property ``c)`` (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``\nu te`` (without hyphen), ``Factor``, ``Coefficienten``, ``Functionen``, ``Grössen``, ``dividiert``, ``teilbare``, ``Das gleiche``, ``ergiebt``.
+  - **Authentic 1895 printer error**: In line 3 of the top display for ``\varphi(\varkappa_\nu + h)``, the opening parenthesis before ``\lambda_1`` is dropped, printing ``[\lambda_1 - \varkappa_\nu - h)`` instead of ``[(\lambda_1 - \varkappa_\nu - h)``; preserved verbatim.
+  - Paragraph marker ``c)`` escaped as ``c\)``.
+- **Boundary cues**: Opens a new paragraph continuing § 2 from folio ``0069`` (p. 57); ends mid-sentence at ``welche ganz den`` (continues on folio ``0071`` / p. 59 with ``früher beim Hermite’schen Satz...``).

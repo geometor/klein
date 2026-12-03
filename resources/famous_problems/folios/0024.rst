@@ -1,0 +1,38 @@
+:folio: 0024
+:page: 12
+:language: de
+:unit: famous_problems/part_1/ch_02
+
+b) Die Wurzeln der Gleichung
+
+.. math::
+
+   x^3 = \cos\varphi + i\sin\varphi
+
+sind nach dem Moivre'schen Satze
+
+.. math::
+
+   \begin{aligned}
+   x_1 &= \cos\frac{\varphi}{3} + i\sin\frac{\varphi}{3}, \\
+   x_2 &= \cos\frac{\varphi + 2\pi}{3} + i\sin\frac{\varphi + 2\pi}{3}, \\
+   x_3 &= \cos\frac{\varphi + 4\pi}{3} + i\sin\frac{\varphi + 4\pi}{3}.
+   \end{aligned}
+
+.. picture:: 0024.g1.svg
+   :alt: Fig. 2 — Unit circle with radius r=1 to angle φ and inscribed equilateral triangle of cube roots φ/3, (φ+2π)/3, and (φ+4π)/3
+   :caption: Fig. 2.
+
+Geometrisch bedeuten die Wurzeln die Ecken eines :g:`gleichseitigen Dreiecks <0024.g1:< X1 X2 X3 >>` auf dem :g:`Einheitskreise <0024.g1:( O E )>` um den :g:`Anfangspunkt <0024.g1:O>`, und die Gleichung :math:`x^3 = \cos\varphi + i\sin\varphi` ist die analytische Formulierung des Problems *der Drittteilung des Winkels*. Denn, wie die Figur zeigt, entspricht :g:`x_1 <0024.g1:X1>` der Winkel :g:`φ/3 <0024.g1:< E O X1 )>`.
+
+Hier werden wir unserer Betrachtung eine andere Wendung geben:
+
+Wenn die Gleichung:
+
+.. math::
+
+   x^3 = \cos\varphi + i\sin\varphi
+
+reducibel wäre, so müsste sich eine ihrer Wurzeln als eine rationale Function von :math:`\cos\varphi` und :math:`\sin\varphi` darstellen lassen. Diese würde sich nicht ändern, wenn :g:`φ <0024.g1:P>` in :math:`\varphi + 2\pi` überginge. Nehmen wir aber diese Aenderung bei den drei Wurzeln der Gleichung vor, indem wir :math:`\varphi` durch *stetige* Abänderung in :math:`\varphi + 2\pi` übergehen lassen, so sehen wir, dass :g:`x_1 <0024.g1:X1>` in :g:`x_2 <0024.g1:X2>`, dieses in :g:`x_3 <0024.g1:X3>`, und dieses in :g:`x_1 <0024.g1:X1>` übergeht. Die Wurzeln vertauschen sich also cyklisch. *Also lässt sich keine Wurzel als rationale Function von* :math:`\cos\varphi` *und* :math:`\sin\varphi` *darstellen.* Dann ist aber :math:`x^3 = \cos\varphi + i\sin\varphi` irreducibel *und demnach nicht durch Quadratwurzeln in endlicher Zahl lösbar. Die Drittteilung des Winkels kann mit Zirkel und Lineal nicht ausgeführt werden.*
+
+Dieser Beweis und der ganze Satz gelten ersichtlich nur, insofern :math:`\varphi` als ein frei veränderlicher Winkel angesehen werden soll; für besondere Werte von :math:`\varphi` kann die Construction sehr wohl durchführbar sein.

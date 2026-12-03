@@ -1,0 +1,18 @@
+:folio: 0036
+:page: 34
+:language: de
+:unit: erlangen_program/sec_09
+
+fünffach unendlich vielen Flächenelemente bilden also einen Körper.
+
+Bei diesem Standpuncte muss man Punct, Curve, Fläche gleichmässig als Aggregate von Flächenelementen auffassen, und zwar von zweifach unendlich vielen. Denn die Fläche wird von :math:`\infty^2` Elementen bedeckt, die Curve von ebenso vielen berührt, durch den Punct gehen :math:`\infty^2` hindurch. Aber diese zweifach unendlichen Aggregate von Elementen haben noch eine characteristische Eigenschaft gemein. Man bezeichne als *vereinigte Lage* zweier consecutiven Flächenelemente :math:`x, y, z, p, q` und :math:`x+dx, y+dy, z+dz, p+dp, q+dq` die Beziehung, welche durch
+
+.. math::
+
+   dz - pdx - qdy = 0
+
+dargestellt wird. So sind Punct, Curve, Fläche übereinstimmend *zweifach unendliche Mannigfaltigkeiten von Elementen, deren jedes mit den einfach unendlich vielen ihm benachbarten vereinigt liegt.* Dadurch sind Punct, Curve, Fläche gemeinsam characterisirt, und so müssen sie auch, wenn man die Gruppe der Berührungstransformationen zu Grunde legen will, analytisch repräsentirt werden.
+
+Die vereinigte Lage consecutiver Elemente ist eine bei beliebiger Berührungstransformation invariante Beziehung. Aber auch umgekehrt können die Berührungstransformationen definirt werden als *diejenigen Substitutionen der fünf Veränderlichen* :math:`x, y, z, p, q`, *vermöge deren die Relation* :math:`dz - pdx - qdy = 0` *in sich selbst übergeführt wird.* Der Raum ist also bei diesen Untersuchungen als eine Mannigfaltigkeit von fünf Dimensionen anzusehen und diese Mannigfaltigkeit hat man zu behandeln, indem man als Gruppe die Gesammtheit aller Transformationen der Variabeln zu Grunde legt, welche eine bestimmte Relation zwischen den Differentialen ungeändert lassen.
+
+Gegenstand der Untersuchung werden in erster Linie diejenigen Mannigfaltigkeiten, welche durch eine oder mehrere Gleichungen zwischen den Variabeln dargestellt werden, d. h. die *partiellen Differentialgleichungen erster Ordnung und ihre Systeme.* Eine Hauptfrage

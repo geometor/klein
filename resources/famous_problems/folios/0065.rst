@@ -1,0 +1,66 @@
+:folio: 0065
+:page: 53
+:language: de
+:unit: famous_problems/part_2/ch_03
+
+:math:`\varphi(h)` nicht durch :math:`p` teilbar, und :math:`|C_0|` ist, wie früher festgesetzt wurde, kleiner als :math:`p`. Fassen wir die Reihe in eine ganze Zahl :math:`G` zusammen, so ist
+
+.. math::
+
+   G \equiv C_0 \varphi(h) \gtrless 0 \ (\text{mod.}\ p).
+
+Eine ganze Zahl aber, welche durch eine Primzahl dividiert einen Rest lässt, kann unmöglich verschwinden, wie wir schon oben bemerkten.
+
+Andrerseits kann :math:`G` aber auch nicht durch den echten Bruch :math:`\sum C_\varkappa \varepsilon_\varkappa` aufgehoben werden. Es ist also
+
+.. math::
+
+   \varphi(h)\,F(e) \gtrless 0.
+
+Demnach kann, da :math:`\varphi(h)` endlich ist,
+
+.. math::
+
+   F(e) = C_0 + C_1 e + C_2 e^2 + \dots + C_n e^n
+
+nicht gleich Null sein. Damit ist die Transcendenz von :math:`e` oder, wie wir sagen wollen, der *Hermite’sche Satz* bewiesen.
+
+.. unit-break:: famous_problems/part_2/ch_04
+
+IV. Kapitel. Die Transcendenz der Zahl π.
+=========================================
+
+1\. Der Beweis, welchen Lindemann für die Transcendenz der Zahl :math:`\pi` gegeben hat, stellt sich als eine Erweiterung des Hermite’schen Gedankenganges dar. Während Hermite zeigt, dass eine ganzzahlige Gleichung
+
+.. math::
+
+   C_0 + C_1 e + C_2 e^2 + \dots + C_n e^n = 0
+
+nicht bestehen kann, verallgemeinert Lindemann dieselbe dadurch, dass er für die Potenzen :math:`e^1, e^2, \dots` jedesmal eine Summe einführt:
+
+.. math::
+
+   \begin{aligned}
+   &e^{\varkappa_1} + e^{\varkappa_2} + \dots + e^{\varkappa_N}, \\
+   &e^{\lambda_1} + e^{\lambda_2} + \dots + e^{\lambda_{N'}}, \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+wo die
+
+.. math::
+
+   \varkappa_1, \varkappa_2, \dots \varkappa_N \quad (\text{für sich genommen})
+
+und die
+
+.. math::
+
+   \begin{gathered}
+   \lambda_1, \lambda_2, \dots \lambda_{N'} \quad (\text{für sich genommen}) \\
+   \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{gathered}
+
+*zusammengehörige* algebraische Zahlen sind, d. h. solche, welche einer ganzzahligen algebraischen Gleichung genügen. Unter diesen

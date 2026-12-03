@@ -1,0 +1,6 @@
+:folio: 0004
+:page: [2]
+:language: de
+:unit: title-de
+
+Druck der Universitäts-Buchdruckerei von E. Th. Jacob in Erlangen.

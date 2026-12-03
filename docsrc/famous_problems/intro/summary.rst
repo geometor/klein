@@ -1,8 +1,10 @@
-:type: summary
-:title: Prefaces & Introduction — Analytical Summary
 :layout: book
-:canonical_id: Intro
+:type: summary
+:canonical_id: Intro (Summary)
+:breadcrumb_title: Summary
 :order: 1
+:folios: 0009, 0013, 0014, 0015
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-intro-summary:
 

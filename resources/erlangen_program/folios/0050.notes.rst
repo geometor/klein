@@ -1,0 +1,12 @@
+Folio 0050 (p. 48) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``48`` (centered at top over a small wavy rule); final text page of the 1872 monograph; no quire signature.
+- **Section / unit**: Completes Note ``VII.`` (``erlangen_program/notes/note_07``) and concludes the pamphlet with the dateline ``*Erlangen* im October 1872.``.
+- **Footnotes**: None.
+- **Math notation**: Inline ``f``, ``Q``, ``\Delta``, ``H``, ``T``, ``i``, ``j``, ``iH + \lambda jf`` (three times), ``OX, OY, OZ``, ``x, y, z``; displayed 4-row tetrahedron coordinate schema (commas after ``z`` / ``-z`` on the first three rows, none on the fourth row).
+- **1872 orthography & typography**:
+  - ``Punctsysteme``, ``Covariante``, ``Schaar``, ``Factoren``, ``Mittelpunct``, ``zu einander`` (two words), ``Axen`` (twice), ``Durchstosspuncte``, ``Puncte``, ``Coordinaten``, ``Kugelpunctes``, ``Tetraeder's`` (with apostrophe), ``Coordinatensystem's`` (with apostrophe), ``halbirt``, ``October``.
+  - Trailing em-dash ``—`` at end of paragraph 2; Sperrsatz on ``*Erlangen*`` in the closing dateline.
+  - Below the dateline appears a centered horizontal printer's closing rule with a central dot, and at bottom center a modern institutional stamp (``Staatl. Bibliothek / Regensburg``; omitted from text transcription).
+- **Boundary cues**: Starts a new paragraph at top after fol. ``0049`` (p. 47); concludes the text of the 1872 *Erlangen Program*.

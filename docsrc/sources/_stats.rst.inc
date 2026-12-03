@@ -14,7 +14,7 @@
      - Bindings
    * - :doc:`The Erlangen Program </erlangen_program/index>`
      - 1872
-     - —
+     - 52
      - 18
      - EN · DE · Summary · Notes
      - —
@@ -22,19 +22,19 @@
      - —
    * - :doc:`Famous Problems of Elementary Geometry </famous_problems/index>`
      - 1895
-     - —
-     - 10
+     - 88
+     - 12
      - EN · DE · Summary · Notes
-     - —
-     - —
-     - —
+     - 34
+     - 3
+     - 39
    * - **Total**
      - —
-     - **—**
-     - **28**
+     - **140**
+     - **30**
      - —
-     - **—**
-     - **—**
-     - **—**
+     - **34**
+     - **3**
+     - **39**
 
 **Apparatus Registry:** :doc:`Sources </sources/index>` (3) · :doc:`Bibliography </bibliography/index>` (34) · :doc:`People </people/index>` (62)

@@ -1,0 +1,10 @@
+:folio: 0078
+:page: 66
+:language: de
+
+Philological Audit — Folio 0078 (p. 66)
+========================================
+
+- **Printed page**: ``66`` (1895 B. G. Teubner editio princeps, BSB MDZ ``bsb11651203``).
+- **Unit**: ``famous_problems/part_2/ch_04``.
+- **Status**: *Anhang* (*Der Integraph*) closing page — Constructive quadrature of the circle as a modification of the ancient quadratrix; closing typographic rule and ``BIBLIOTHECA REGIA MONACENSIS`` stamp. Verbatim German folio transcription pending manual vetting in ``publish folio``.

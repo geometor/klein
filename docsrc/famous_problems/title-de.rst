@@ -1,54 +1,37 @@
-:type: book_title
 :layout: book
-:title: Vorträge über ausgewählte Fragen der Elementargeometrie
-:book_title: Vorträge über ausgewählte Fragen der Elementargeometrie
-:book_subtitle: Ausgearbeitet von F. Tägert — Felix Klein (Leipzig, 1895)
-:author: Felix Klein
-:toc_label: Inhaltsverzeichnis
-:persons_label: Personenregister
-:bibliography_label: Bibliographie
-:glossary_label: Glossar
-:tracks: English: index | German: title-de
+:type: book_title
+:language: de
+:folios: 0007, 0008
+:page: [I]–[II]
+:tracks: English: index | German (1895): title-de | Summary: summary
+:excerpt: Original 1895 Leipzig B. G. Teubner title page and publisher monogram for Felix Klein's Vorträge über ausgewählte Fragen der Elementargeometrie.
 
 .. _fp-title-de:
 
-===========================================================
-Vorträge über ausgewählte Fragen der Elementargeometrie
-===========================================================
+Vorträge über ausgewählte Fragen der Elementargeometrie (1895)
+==============================================================
 
-.. rubric:: Ausgearbeitet von :person:`F. Tägert <taegert>` — Felix Klein (Leipzig, 1895)
+.. rubric:: Ausgearbeitet von :person:`F. Tägert <taegert>` — Leipzig: B. G. Teubner, 1895
 
 .. container:: title-page
 
-   | **Felix Klein**
-   | *Vorträge über ausgewählte Fragen der Elementargeometrie* (1895)
+   | **VORTRÄGE**
+   | ÜBER
+   | **AUSGEWÄHLTE FRAGEN DER ELEMENTARGEOMETRIE**
+   | VON
+   | **F. KLEIN.**
    |
-   | Die Verdoppelung des Würfels, die Dreiteilung des Winkels und die Quadratur des Kreises
+   | AUSGEARBEITET VON **F. TÄGERT.**
    |
-   | **Erstausgabe (1895):** Ausgearbeitet von :person:`F. Tägert <taegert>`, Leipzig: B. G. Teubner, 1895
-   | **Digitale Ausgabe:** Synchronisierte 4-Spur-Ausgabe (*German · English · Summary · Notes*) mit exakten symbolischen Verifikatoren
+   | *EINE FESTSCHRIFT ZU DER PFINGSTEN 1895 IN GÖTTINGEN STATTFINDENDEN*
+   | *DRITTEN VERSAMMLUNG DES VEREINS ZUR FÖRDERUNG DES MATHEMATISCHEN*
+   | *UND NATURWISSENSCHAFTLICHEN UNTERRICHTS.*
+   |
+   | *MIT 10 IN DEN TEXT GEDRUCKTEN FIGUREN UND 2 LITHOGRAPHIERTEN TAFELN.*
+   |
+   | **LEIPZIG, DRUCK UND VERLAG VON B. G. TEUBNER, 1895.**
 
-.. epigraph::
-
-   „Eine analytische Größe ist dann und nur dann mit Zirkel und Lineal konstruierbar, wenn sie aus den bekannten Größen durch eine endliche Anzahl rationaler Operationen und Quadratwurzelausziehungen abgeleitet werden kann.“
-
-   — :person:`Felix Klein <klein>`, *Einleitung* (1895, S. 3)
-
-----
-
-Inhaltsverzeichnis
-------------------
-
-* :doc:`Einleitung <intro/de>`
-* :doc:`Erster Teil <part_1/index>`
-* :doc:`Zweiter Teil <part_2/index>`
-
-----
-
-Wissenschaftlicher Apparat
---------------------------
-
-* :doc:`Personenregister </people/index>`
-* :doc:`Bibliographie </bibliography/index>`
-* :doc:`Konkordanz </concordance/index>`
-* :doc:`Glossar </glossary>`
+.. picture:: 0007.g1.png
+   :class: archival-plate
+   :alt: B. G. Teubner publisher monogram (BGT) from the 1895 Leipzig title page.
+   :caption: **B. G. Teubner Monogram (1895 Title Page, Folio 0007).** Archival publisher emblem inverted for the Nocturnal Codex.

@@ -1,0 +1,17 @@
+:folio: 0012
+:page: 10
+:language: de
+:unit: erlangen_program/sec_02
+
+*hinzufügt. Dieses ausgezeichnete Gebilde ist (soweit es überhaupt ein bestimmtes*\ [#f0012-1]_ *ist) dadurch definirt, dass es, fest gedacht, dem Raume unter den Transformationen der gegebenen Gruppe nur noch die Transformationen der Hauptgruppe gestattet.*
+
+In diesem Satze beruht die Eigenart der hier zu besprechenden neueren geometrischen Richtungen und ihr Verhältniss zur elementaren Methode. Sie sind dadurch eben zu characterisiren, dass sie an Stelle der Hauptgruppe eine erweiterte Gruppe räumlicher Umformungen der Betrachtung zu Grunde legen. Ihr gegenseitiges Verhältniss ist, sofern sich ihre Gruppen einschliessen, durch einen entsprechenden Satz bestimmt. Dasselbe gilt von den verschiedenen hier zu betrachtenden Behandlungsweisen mehrfach ausgedehnter Mannigfaltigkeiten. Es soll dies nun an den einzelnen Methoden gezeigt werden, wobei denn die Sätze, die in diesem und dem vorigen Paragraphen allgemein hingestellt wurden, ihre Erläuterung an concreten Gegenständen finden.
+
+.. unit-break:: erlangen_program/sec_03
+
+§. 3. Die projectivische Geometrie.
+-----------------------------------
+
+Jede räumliche Umformung, die nicht gerade der Hauptgruppe angehört, kann dazu benutzt werden, um Eigenschaften bekannter Gebilde auf neue Gebilde zu übertragen. So verwerthen wir die Geometrie der Ebene für die Geometrie der Flächen, die sich auf die Ebene abbilden lassen; so schloss man schon lange vor dem Entstehen einer eigentlichen projectivischen Geometrie von den Eigenschaften einer gegebenen Figur auf Eigenschaften anderer, die durch Projection aus ihr hervorgingen. Aber die projectivische Geometrie erwuchs erst, als man sich
+
+.. [#f0012-1] Man erzeugt ein solches Gebilde beispielsweise, indem man auf ein beliebiges Anfangselement, das durch keine Transformation der gegebenen Gruppe in sich selbst überzuführen ist, die Transformationen der Hauptgruppe anwendet.

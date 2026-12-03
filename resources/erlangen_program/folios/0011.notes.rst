@@ -1,0 +1,14 @@
+:folio: 0011
+:page: 9
+:language: de
+
+Philological Audit — Folio 0011 (p. 9)
+======================================
+
+- **Printed page**: ``9`` (centered over wavy rule; recto).
+- **Section**: Continuation of ``§. 2.`` (unit ``erlangen_program/sec_02``).
+- **Footnotes**: None.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: the general adjunction/restriction principle (``So kann man entweder ... eine Gruppe bilden).`` followed by em-dash ``—``) and the entire concluding paragraph (``Ersetzt man die Hauptgruppe ... ausgezeichnetes Gebilde``, closed at folio boundary for standalone RST validity and continued in italics on folio ``0012``).
+  - Authentic 1872 forms preserved: ``bez. Punct``, ``Princip``, ``desshalb``, ``formuliren``, ``System's`` (genitive apostrophe, twice), ``oder, man lasse`` (comma after ``oder``), ``nothwendig``, ``Vornherein`` (capitalized), ``Theil``, ``umfasst``, ``Ding's`` (genitive apostrophe).
+- **Boundary cues**: Continues ``die Hauptgruppe durch`` from folio ``0010``; ends mid-sentence and mid-emphasis at ``ausgezeichnetes Gebilde`` (continues on folio ``0012`` / p. 10).

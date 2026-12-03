@@ -1,0 +1,7 @@
+:folio: 0008
+:page: [II]
+:language: de
+:unit: title-de
+
+| ALLE RECHTE,
+| EINSCHLIESSLICH DES ÜBERSETZUNGSRECHTS, VORBEHALTEN.

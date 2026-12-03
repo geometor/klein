@@ -1,0 +1,48 @@
+:folio: 0055
+:page: 43
+:language: de
+:unit: famous_problems/part_2/ch_02
+
+II. Kapitel. Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von :math:`\pi`.
+----------------------------------------------------------------------------------------------------------
+
+Es soll im Folgenden der Beweis geführt werden, dass die Zahl
+:math:`\pi` zu den transcendenten Zahlen gehört, deren Existenz im
+vorigen Kapitel nachgewiesen wurde. Dieser Beweis ist zuerst
+Lindemann im Jahre 1882 geglückt, und damit ist ein Problem
+endgültig bewältigt worden, welches, soweit unsere Nachrichten
+reichen, fast vier Jahrtausende die Mathematiker beschäftigt hat,
+nämlich das der *Quadratur des Kreises*.
+
+In der That, wenn die Zahl :math:`\pi` nicht algebraisch ist, so
+ist sie sicher nicht durch Zirkel and Lineal zu construieren; *die
+Quadratur des Kreises also, in dem Sinne, wie die Alten sie
+verstanden, ist unmöglich.* Es ist höchst interessant, die
+Schicksale des Problems in den einzelnen Epochen der Wissenschaft
+zu verfolgen, wie immer neue Versuche, eine Lösung mit Zirkel und
+Lineal zu finden, gemacht werden und wie diese notwendig
+erfolglosen Anstrengungen doch befruchtend auf die mannigfachsten
+Gebiete der Mathematik wirken.
+
+Die nachfolgende kurze geschichtliche Uebersicht stützt sich auf
+ein sehr zu empfehlendes Werk von Rudio: „Archimedes, Huygens,
+Lambert, Legendre. Vier Abhandlungen über die Kreismessung.
+Leipzig 1892.“ In diesem Buche werden Arbeiten der genannten
+Forscher in deutscher Uebersetzung gegeben. Wenn die Darstellung
+auch den hier zu besprechenden neueren Ideen fern steht, so bietet
+sie doch viele interessante Einzelheiten, welche gerade im
+Schulunterricht in mancher Hinsicht praktisch verwertbar sind.
+
+1. Bei den Versuchen, das Verhältnis des Kreisdurchmessers zum
+Umfange zu bestimmen, können wir zuerst das *empirische Stadium*
+unterscheiden, in dem man durch Messung oder Abschätzung zum
+gewünschten Ziele zu kommen sucht. Schon die älteste bekannte
+mathematische Urkunde, der *Papyrus Rhind* (ca. 2000 v. Chr.)
+enthält das Problem in der wohlbekannten Form, einen Kreis in ein
+gleichgrosses Quadrat zu verwandeln. Der Schreiber des Papyrus,
+Ahmes, giebt hierzu folgende Vorschrift: Man trage von dem
+Endpunkte eines Durchmessers :math:`\frac{1}{9}` desselben ab und
+errichte über dem übrig bleibenden Stück ein Quadrat, so ist dieses
+dem Kreise inhaltsgleich. Der erhaltene Wert von :math:`\pi` ist,
+da :math:`\left(\frac{16}{9}\right)^2 = 3{,}16\dots`, nicht sehr
+ungenau. Weit

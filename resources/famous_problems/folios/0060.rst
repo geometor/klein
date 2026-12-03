@@ -1,0 +1,80 @@
+:folio: 0060
+:page: 48
+:language: de
+:unit: famous_problems/part_2/ch_03
+
+.. math::
+
+   \begin{aligned}
+   Me &= M_1 + \varepsilon_1, \\
+   Me^2 &= M_2 + \varepsilon_2, \\
+   \vdots &\qquad \vdots \qquad\quad \vdots \\
+   Me^n &= M_n + \varepsilon_n
+   \end{aligned}
+
+und unsere Gleichung
+
+.. math::
+
+   \left.
+   \begin{aligned}
+   MF(e) = MC_0 &+ M_1 C_1 + M_2 C_2 + \cdots + M_n C_n \\
+                &+ C_1 \varepsilon_1 + C_2 \varepsilon_2 + \cdots + C_n \varepsilon_n
+   \end{aligned}
+   \right\} = 0.
+
+b\) dass der ganzzahlige Bestandteil
+
+.. math::
+
+   MC_0 + M_1 C_1 + \cdots + M_n C_n
+
+nicht gleich Null wird. Wir werden dies beweisen, indem wir uns
+auf die Evidenz stützen: *Eine ganze Zahl verschwindet gewiss
+nicht, wenn sie, durch eine Primzahl dividiert, einen von Null
+verschiedenen Rest lässt.*
+
+c\) dass der Ausdruck
+
+.. math::
+
+   C_1 \varepsilon_1 + C_2 \varepsilon_2 + \cdots + C_n \varepsilon_n
+
+ein beliebig kleiner Bruch ist.
+
+Dann kann aber die vorgegebene Gleichung unmöglich bestehen, da
+eine Summe aus einer von Null verschiedenen ganzen Zahl und einem
+ächten Bruche gewiss :math:`\gtrless 0` ist.
+
+Der springende Punkt des Beweises lässt sich auch, obgleich nicht
+ganz genau, so formulieren:
+
+*Wir können die successiven Potenzen* :math:`e, e^2, \dots e^n`
+*mit ausserordentlicher Annäherung ganzen Zahlen proportional
+setzen, welche die angenommene Gleichung sicher nicht befriedigen.*
+
+2. Zur Durchführung dieses Beweises führen wir ein Symbol
+:math:`h^r` und ein gewisses Polynom :math:`\varphi(x)` ein. Unter
+ersterem verstehen wir einfach :math:`r!`. So schreibt sich z. B.
+die Reihe für :math:`e^x` unter Benutzung dieses Symbols:
+
+.. math::
+
+   e^x = 1 + \frac{x}{h} + \frac{x^2}{h^2} + \cdots.
+
+Eine tiefere Bedeutung hat das Symbol nicht, es dient nur dazu,
+Formeln, in welchen Potenzen und Facultäten neben einander
+vorkommen, in knapper Form zu schreiben.
+
+Wenn nun irgend ein *ausgerechnetes* Polynom
+
+.. math::
+
+   \varphi(x) = \sum_r c_r x^r
+
+gegeben ist, so verstehen wir unter :math:`\varphi(h)` einfach
+
+.. math::
+
+   \varphi(h) = \sum_r c_r h^r = \sum_r c_r r!
+              = c_1 \cdot 1! + c_2 \cdot 2! + \cdots + c_n \cdot n!.

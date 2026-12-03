@@ -1,0 +1,12 @@
+:folio: 0017
+:page: 15
+:language: de
+:unit: erlangen_program/sec_04
+
+zeigt nun ohne Weiteres: Die linearen Transformationen der Ebene, welche die beiden Fundamentalpuncte derselben ungeändert lassen, gehen durch die Abbildung in lineare Transformationen der Fläche zweiten Grades in sich selbst über, aber nur in diejenigen, welche den Projectionspunct ungeändert lassen. Unter linearen Transformationen der Fläche in sich selbst sind dabei diejenigen Aenderungen verstanden, welche die Fläche erfährt, wenn man lineare Raumtransformationen ausführt, welche die Fläche mit sich selbst zur Deckung bringen. Hiernach wird also die projectivische Untersuchung einer Ebene unter Zugrundelegung zweier Puncte und die projectivische Untersuchung einer Fläche zweiten Grades unter Zugrundelegung eines Punctes identisch. Die erstere ist nun — sofern man imaginäre Elemente mit in Betracht zieht — nichts Anderes, als die Untersuchung der Ebene im Sinne der elementaren Geometrie. Denn die Hauptgruppe der ebenen Transformationen besteht eben in den linearen Umformungen, welche ein Punctepaar (die unendlich fernen Kreispuncte) ungeändert lassen. Wir erhalten also schliesslich:
+
+*Die elementare Geometrie der Ebene und die projectivische Untersuchung einer Fläche zweiten Grades unter Hinzunahme eines ihrer Puncte sind dasselbe.*
+
+Diese Beispiele liessen sich beliebig vervielfachen\ [#f0017-1]_; die beiden hier entwickelten sind gewählt worden, da wir in der Folge noch Gelegenheit haben werden, auf dieselben zurückzukommen.
+
+.. [#f0017-1] Bez. anderer Beispiele, sowie namentlich der Erweiterungen auf mehr Dimensionen, deren die angeführten fähig sind, verweise ich auf bez. Auseinandersetzungen in einem Aufsatze von mir: Ueber Liniengeometrie und metrische Geometrie. Math. Annalen, t. V, 2, sowie auf die sogleich noch zu nennenden Lie'schen Arbeiten.

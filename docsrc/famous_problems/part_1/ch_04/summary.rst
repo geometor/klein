@@ -1,8 +1,10 @@
-:type: summary
-:title: Part I, Ch. IV: Regular 17-Gon Construction — Analytical Summary
 :layout: book
-:canonical_id: Ch. IV
+:type: summary
+:canonical_id: Ch. IV (Summary)
+:breadcrumb_title: Summary
 :order: 4
+:folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_04-summary:
 .. _fp-part1-ch_04-summary:

@@ -1,7 +1,13 @@
-:title: Part I, Ch. I: Algebraic Equations Solvable by Square Roots (1897 English)
 :layout: book
 :canonical_id: Ch. I
+:breadcrumb_title: Ch. I
 :order: 1
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:page: 4–10
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Any straightedge-and-compass constructible quantity lies in a tower of quadratic extensions and satisfies an irreducible rational equation whose degree is a power of two.
+:card_image: ../ch_04/0079.g2.svg
+:media_style: vector
 
 .. _fp-part_1-ch_01-en:
 .. _fp-part1-ch_01-en:
@@ -173,3 +179,10 @@ We have thus established our decisive algebraic necessity theorem:
    *If an irreducible algebraic equation* :math:`\varphi(x) = 0` *is NOT of degree* :math:`2^h`, *then it CANNOT be solved by a finite number of square roots, and its roots CANNOT be constructed with straightedge and compasses*.
 
 One must carefully guard against assuming the converse of § 14 without qualification: **not every irreducible equation of degree** :math:`2^h` **is solvable by square roots**! Already for :math:`h = 2` (:math:`M = 4`), the general irreducible quartic equation cannot be solved by square roots alone, because its classical resolution (Lagrange, Ferrari) depends upon a *cubic resolvent* of degree :math:`3`, which introduces cube roots unless that resolvent happens to be reducible over the rational domain (restricting the Galois group of the quartic to a subgroup of order :math:`2^\alpha`, rather than all :math:`24 = 4!` permutations). In cyclotomy (:ref:`Chapters III–IV <fp-part1-ch3-cyclotomy-en>`), however, :person:`Gauss <gauss>` proved that the abelian symmetry of the roots guarantees that degree :math:`2^h` *is* also sufficient!
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

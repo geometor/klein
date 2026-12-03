@@ -1,0 +1,15 @@
+:folio: 0037
+:page: 25
+:language: de
+
+Philological Audit — Folio 0037 (p. 25)
+=======================================
+
+- **Printed page**: ``25`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, continuation of § 6).
+- **Printed erratum preserved diplomatically**:
+  - Near the bottom of the page, the recalled period-difference relation prints ``(\eta_0' - \eta_1')((\eta_0') - (\eta_1')) = (\eta_0 - \eta_1),`` omitting the factor ``2`` on the right-hand side (which appeared correctly as ``2(\eta_0 - \eta_1)`` on pp. 23–24, and is correctly used in the very next line ``\sqrt{\eta_0^2 + 4} \cdot \sqrt{\eta_1^2 + 4} = 2\sqrt{17}``). Preserved verbatim as printed.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``ausmultipliciren`` (without ``e``, contrasting with ``ausmultiplicierten`` on p. 24), ``Product``, ``giebt``.
+  - Radical bars: vinculum extends over radicands ``\eta_0^2 + 4``, ``\eta_1^2 + 4``, ``{\eta_0'}^2 - 4(\eta_0')`` (while bare ``\sqrt{17}`` has no overbar).
+- **Boundary cues**: Continues sentence from folio ``0036`` / p. 24 (``\eta_0' \cdot \eta_1' = (13+4+16+1)(8+9+15+2) ausmultipliciren, ...``); ends cleanly at paragraph end ``rational ausdrücken.``; § 6 concludes on folio ``0038`` / p. 26.

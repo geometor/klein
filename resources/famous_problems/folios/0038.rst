@@ -1,0 +1,50 @@
+:folio: 0038
+:page: 26
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Setzen wir für die :math:`\eta` der Reihe nach die numerischen
+Werte ein, so erhalten wir daraufhin:
+
+.. math::
+
+   \begin{aligned}
+   \eta_0 &= \frac{-1 + \sqrt{17}}{2}, \\
+   \eta_0' &= \frac{-1 + \sqrt{17} + \sqrt{34 - 2\sqrt{17}}}{4}, \\
+   (\eta_0)' &= \frac{-1 - \sqrt{17} + \sqrt{34 + 2\sqrt{17}}}{4}, \\
+   \eta_0'' &= \frac{-1 + \sqrt{17} + \sqrt{34 - 2\sqrt{17}}}{8} \\
+   &\quad + \frac{\sqrt{68 + 12\sqrt{17} - 16\sqrt{34 + 2\sqrt{17}} - 2(1 - \sqrt{17})\sqrt{34 - 2\sqrt{17}}}}{8}.
+   \end{aligned}
+
+Damit sind wir mit der algebraischen Theorie vollkommen fertig,
+und da es, wie bereits früher bemerkt, wohl bis jetzt keine nur
+aus geometrischen Erwägungen hervorgegangene Construction des
+17-Ecks giebt, so wird es sich jetzt nur mehr um die geometrische
+Uebersetzung der einzelnen algebraischen Schritte handeln.
+
+7. Es sei gestattet, hier einen geschichtlichen Excurs über
+geometrische Constructionen mit Zirkel und Lineal einzuschalten.
+
+*In der Geometrie der Alten wird Zirkel und Lineal immer
+nebeneinander gebraucht*, und die Kunst besteht nur darin, die
+einzelnen Stücke der Figur so gegen einander zu legen, dass man
+nicht Unnötiges zu zeichnen braucht. Ob die einzelnen Schritte
+mit dem Zirkel oder mit dem Lineal gemacht werden, ist dabei
+nicht unterschieden.
+
+Dem gegenüber hat im Jahre 1797 der Italiener Mascheroni den
+erfolgreichen Versuch gemacht, in seiner „geometria del compasso“
+(Geometrie des Zirkels) alle Constructionen nur mit diesem
+Instrumente allein auszuführen, wobei er behauptet, die
+Constructionen mit dem Zirkel seien praktisch genauer, als die
+mit dem Lineal ausgeführten. Er schreibt, wie er ausdrücklich
+betont, für den Mechaniker, also mit einem durchaus praktischen
+Zweck vor Augen. Das Originalwerk Mascheroni’s ist schwer zu
+lesen, und es ist dankenswert, dass es einen kleinen deutschen
+Auszug giebt von Hutt, die Mascheroni’schen Constructionen.
+(1880, Halle.)
+
+Bald darauf haben die Franzosen, besonders die Schüler Carnot’s,
+des Verfassers der „géométrie de position“, umgekehrt ihr
+Augenmerk darauf gerichtet, möglichst viel durch gerade Linien
+zu construieren. (Vergl. auch Lambert, Freie Perspective, 1774.)

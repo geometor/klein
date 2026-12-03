@@ -1,0 +1,174 @@
+:folio: 0052
+:page: 40
+:language: de
+:unit: famous_problems/part_2/ch_01
+
+indem wir alle reellen Wurzeln sämtlicher algebraischer Gleichungen
+von der Form
+
+.. math::
+
+   a_0 \omega^n + a_1 \omega^{n-1} + \cdots + a_{n-1}\omega + a_n = 0
+
+aufsuchen, wobei wir die sehr natürliche Hypothese machen, dass
+alle :math:`a` teilerfremd, :math:`a_0` positiv und die Gleichung
+irreducibel ist. Um nun diese gewonnenen Zahlen in eine bestimmte
+Reihenfolge zu bringen, führen wir den Begriff ihrer *Höhe*
+:math:`N` ein, indem wir unter :math:`N` den Ausdruck verstehen:
+
+.. math::
+
+   N = n - 1 + |a_0| + |a_1| + \cdots + |a_n|,
+
+wo mit :math:`|a_0|` etc. in üblicher Weise die absoluten Werte
+gemeint sind. Zu einem bestimmten :math:`N` gehört dann eine
+endliche Anzahl von algebraischen Gleichungen.
+
+Denn erstens hat (bei gegebenem :math:`N`) der Grad :math:`n` eine
+obere Grenze, da rechts zu :math:`n - 1` nur Positives hinzukommt,
+und ferner wird die Differenz :math:`N - (n - 1)` gleichgesetzt
+einer Summe von lauter ganzzahligen, teilerfremden Grössen
+:math:`a_\nu`, deren Anzahl offenbar auch eine endliche ist. Unter
+diesen Gleichungen sind noch die reduciblen zu entfernen, was im
+Princip keine Schwierigkeiten hat. Da demnach die zu einem
+gegebenen :math:`N` gehörige Anzahl von Gleichungen beschränkt ist,
+*gehört zu einem bestimmten* :math:`N` *nur eine endliche Menge
+algebraischer Zahlen.* Dieselbe bezeichnen wir mit
+:math:`\varphi(N)`, und in folgender Tabelle sind
+:math:`\varphi(1)`, :math:`\varphi(2)`, :math:`\varphi(3)`,
+:math:`\varphi(4)` und die zugehörigen algebraischen Zahlen
+:math:`\omega` berechnet.
+
+.. list-table::
+   :header-rows: 1
+
+   * - :math:`N`
+     - :math:`n`
+     - :math:`|a_0|`
+     - :math:`|a_1|`
+     - :math:`|a_2|`
+     - :math:`|a_3|`
+     - :math:`|a_4|`
+     - Gleichung
+     - :math:`\varphi(N)`
+     - :math:`\omega`
+   * - 1
+     - 1
+     - 1
+     - 0
+     -
+     -
+     -
+     - :math:`x = 0`
+     - 1
+     - :math:`0`
+   * -
+     - 2
+     - 0
+     - 0
+     - 0
+     -
+     -
+     - —
+     -
+     -
+   * - 2
+     - 1
+     - 2
+     - 0
+     -
+     -
+     -
+     - —
+     - 2
+     - :math:`-1;`
+   * -
+     -
+     - 1
+     - 1
+     -
+     -
+     -
+     - :math:`x \pm 1 = 0`
+     -
+     - :math:`+1.`
+   * -
+     - 2
+     - 1
+     - 0
+     - 0
+     -
+     -
+     - —
+     -
+     -
+   * - 3
+     - 1
+     - 3
+     - 0
+     -
+     -
+     -
+     - —
+     - 4
+     - :math:`-2;`
+   * -
+     -
+     - 2
+     - 1
+     -
+     -
+     -
+     - :math:`2x \pm 1 = 0`
+     -
+     - :math:`-\frac{1}{2};`
+   * -
+     -
+     - 1
+     - 2
+     -
+     -
+     -
+     - :math:`x \pm 2 = 0`
+     -
+     - :math:`+\frac{1}{2};`
+   * -
+     - 2
+     - 2
+     - 0
+     - 0
+     -
+     -
+     - —
+     -
+     - :math:`+2.`
+   * -
+     -
+     - 1
+     - 1
+     - 0
+     -
+     -
+     - —
+     -
+     -
+   * -
+     -
+     - 1
+     - 0
+     - 1
+     -
+     -
+     - —
+     -
+     -
+   * -
+     - 3
+     - 1
+     - 0
+     - 0
+     - 0
+     -
+     - —
+     -
+     -

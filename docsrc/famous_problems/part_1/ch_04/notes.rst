@@ -1,8 +1,10 @@
-:type: notes
-:title: Part I, Ch. IV: Regular 17-Gon — Critical & Symbolic Notes
 :layout: book
-:canonical_id: Ch. IV
+:type: notes
+:canonical_id: Ch. IV (Notes)
+:breadcrumb_title: Notes
 :order: 4
+:folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_04-notes:
 .. _fp-part1-ch_04-notes:
@@ -30,3 +32,73 @@ The function :func:`geometor.klein.heptadecagon.construct_gauss_17gon_periods` e
 
 * **Strict Poncelet–Steiner Purity (`len(model.circles) == 1`):** Only the single fixed circle :math:`C_0: x^2 + y(y - 2) = 0` is ever constructed in `model`. Even the final vertical chords through :math:`K_m = (\cos\frac{2m\pi}{17}, 1)` (which Klein § 9 describes simply as "erecting a perpendicular") are constructed **by pure straightedge alone** using Steiner's parallel-tangent harmonic bundle on :math:`C_0`, inscribing all **17 exact vertices** ``V0``..``V16`` with **zero** ``float`` or ``sp.Float`` coordinates!
 * **Sister-Corpus Links (`geometor/pappus`, `geometor/petersen`, `geometor/lemoine`):** Klein's projective inversion :math:`x' = \frac{4}{x}` and harmonic center :math:`\left(0, \frac{2}{5}\right)` directly exemplify the cross-ratio and involution machinery of `geometor/pappus` (:cite:`Pappus, Book VII <pappus:collection>`), while the structural comparison of straightedge-only, compass-only (:cite:`Mascheroni, 1797 <mascheroni:1797>`), single-circle (:cite:`Steiner, 1833 <steiner:1833>`), and standard Euclidean constructions bridges directly to :person:`Julius Petersen's <petersen>` *Methods and Theories* (:cite:`1879 <petersen:1879>`) and :person:`Émile Lemoine's <lemoine>` *Géométrographie* (:cite:`1902 <lemoine:1902>`).
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0031 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.png>`__
+     - 19
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.notes.rst>`__)
+   * - `0032 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0032.png>`__
+     - 20
+     - Fig. 3. (``0032.g1.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0032.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0032.notes.rst>`__)
+   * - `0033 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0033.png>`__
+     - 21
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0033.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0033.notes.rst>`__)
+   * - `0034 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0034.png>`__
+     - 22
+     - Fig. 4. (``0034.g1.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0034.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0034.notes.rst>`__)
+   * - `0035 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0035.png>`__
+     - 23
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0035.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0035.notes.rst>`__)
+   * - `0036 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0036.png>`__
+     - 24
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0036.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0036.notes.rst>`__)
+   * - `0037 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0037.png>`__
+     - 25
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0037.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0037.notes.rst>`__)
+   * - `0038 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0038.png>`__
+     - 26
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0038.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0038.notes.rst>`__)
+   * - `0039 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0039.png>`__
+     - 27
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0039.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0039.notes.rst>`__)
+   * - `0040 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0040.png>`__
+     - 28
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0040.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0040.notes.rst>`__)
+   * - `0041 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0041.png>`__
+     - 29
+     - Fig. 5. (``0041.g1.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0041.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0041.notes.rst>`__)
+   * - `0042 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0042.png>`__
+     - 30
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0042.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0042.notes.rst>`__)
+   * - `0043 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0043.png>`__
+     - 31
+     - Fig. 6. (``0043.g1.svg``); Fig. 7. (``0043.g2.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0043.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0043.notes.rst>`__)
+   * - `0044 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0044.png>`__
+     - 32
+     - Fig. 8. (``0044.g1.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0044.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0044.notes.rst>`__)

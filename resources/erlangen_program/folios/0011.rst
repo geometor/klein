@@ -1,0 +1,14 @@
+:folio: 0011
+:page: 9
+:language: de
+:unit: erlangen_program/sec_02
+
+die in ihr enthaltene Gruppe ersetzen, deren Transformationen den bez. Punct ungeändert lassen.
+
+Es ist dies ein in der Folge häufig angewandtes Princip, das wir desshalb gleich hier allgemein formuliren wollen; etwa in der folgenden Weise:
+
+Es sei eine Mannigfaltigkeit und zu ihrer Behandlung eine auf sie bezügliche Transformationsgruppe gegeben. Es werde das Problem vorgelegt, die in der Mannigfaltigkeit enthaltenen Gebilde hinsichtlich eines gegebenen Gebildes zu untersuchen. *So kann man entweder dem Systeme der Gebilde das gegebene hinzufügen, und es fragt sich dann nach den Eigenschaften des erweiterten System's im Sinne der gegebenen Gruppe — oder, man lasse das System unerweitert, beschränke aber die Transformationen, die man bei der Behandlung zu Grunde legt, auf diejenigen in der gegebenen Gruppe enthaltenen, welche das gegebene Gebilde ungeändert lassen (und die nothwendig wieder eine Gruppe bilden).* —
+
+Im Gegensatze zu der zu Anfang des Paragraphen aufgeworfenen Frage beschäftige uns nun die umgekehrte, die von Vornherein verständlich ist. Wir fragen nach denjenigen Eigenschaften räumlicher Dinge, welche bei einer Transformationsgruppe erhalten bleiben, die die Hauptgruppe als einen Theil umfasst. Jede Eigenschaft, die wir bei einer solchen Untersuchung finden, ist eine geometrische Eigenschaft des Ding's an sich, aber das Umgekehrte gilt nicht. Bei der Umkehr tritt vielmehr das eben vorgetragene Princip in Kraft, wobei die Hauptgruppe nun die kleinere Gruppe ist. Wir erhalten so:
+
+*Ersetzt man die Hauptgruppe durch eine umfassendere Gruppe, so bleibt nur ein Theil der geometrischen Eigenschaften erhalten. Die übrigen erscheinen nicht mehr als Eigenschaften der räumlichen Dinge an sich, sondern als Eigenschaften des System's, welches hervorgeht, wenn man denselben ein ausgezeichnetes Gebilde*

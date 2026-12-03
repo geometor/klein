@@ -1,0 +1,16 @@
+:folio: 0019
+:page: 17
+:language: de
+
+Philological Audit — Folio 0019 (p. 17)
+=======================================
+
+- **Printed page**: ``17`` (centered over wavy rule; recto).
+- **Quire signature**: ``2`` (bottom right).
+- **Section**: Continuation of ``§. 5.`` (unit ``erlangen_program/sec_05``).
+- **Footnotes**: ``1)`` → ``[#f0019-1]`` (``Vergl. Note V.``).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: both equivalence theorems linking binary invariant theory with projective geometry of the plane with a distinguished conic and general projective metric geometry.
+  - Authentic 1872 forms preserved: ``Gesammtheit``, ``Punctepaare``, ``§. 2``, ``Ueberlegungen``, ``zusammen nehmen`` (two words), ``Massgeometrie``, ``coïncidirt`` (with diaeresis ``ï``), ``Curve``, ``Uebertragungsprincipe``, ``Borchardt's Journal Bd. 66``.
+  - Minor typesetting quirk: final ``t`` of ``Kegelschnitt`` (line 12) is slightly displaced upward in the lead type.
+- **Boundary cues**: Opens flush-left (continuing final paragraph of folio ``0018``); ends mid-word with cross-folio hyphen ``Theo-`` (continues on folio ``0020`` / p. 18 with ``rie der quaternären Formen.``).

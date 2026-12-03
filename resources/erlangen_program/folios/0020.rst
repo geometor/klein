@@ -1,0 +1,16 @@
+:folio: 0020
+:page: 18
+:language: de
+:unit: erlangen_program/sec_05
+
+rie der quaternären Formen. Fasst man die gerade Linie als Raumelement und ertheilt ihr, wie in der Liniengeometrie geschieht, sechs homogene Coordinaten, zwischen denen eine Bedingungsgleichung vom zweiten Grade Statt findet, so erscheinen die linearen und dualistischen Transformationen des Raumes als diejenigen linearen Transformationen der unabhängig gedachten sechs Veränderlichen, welche die Bedingungsgleichung in sich überführen. Durch eine Verknüpfung ähnlicher Ueberlegungen, wie sie soeben entwickelt wurden, erhält man hieraus den Satz:
+
+*Die Theorie der quaternären Formen deckt sich mit der projectivischen Massbestimmung in einer durch 6 homogene Veränderliche erzeugten Mannigfaltigkeit.*
+
+Wegen der näheren Ausführung dieser Auffassung verweise ich auf einen demnächst in den Math. Annalen (Bd. VI) erscheinenden Aufsatz: „Ueber die sogenannte Nicht-Euklidische Geometrie“, sowie auf eine Note am Schlusse dieser Mittheilung\ [#f0020-1]_.
+
+Ich knüpfe an die vorstehenden Auseinandersetzungen noch zwei Bemerkungen, von denen die erste zwar schon implicite in dem Bisherigen enthalten ist, aber ausgeführt werden soll, weil der Gegenstand, auf den sie sich bezieht, zu leicht Missverständnissen ausgesetzt ist.
+
+Wenn wir beliebige Gebilde als Raumelemente einführen, so erhält der Raum beliebig viele Dimensionen. Wenn wir dann aber an der uns geläufigen (elementaren oder projectivischen) Anschauungsweise festhalten, so ist die Gruppe, welche wir für die mehrfach ausgedehnte Mannigfaltigkeit zu Grunde zu legen haben, von Vorne herein gegeben; es ist eben die Hauptgruppe bez. die Gruppe der projectivischen Umformungen. Wollten wir eine andere Gruppe zu Grunde legen, so müssten wir von der gewöhnlichen bez. der projectivischen Anschauung abgehen. So richtig es also ist, dass bei geschickter Wahl der Raumelemente der Raum Mannigfaltigkeiten von beliebig vielen
+
+.. [#f0020-1] Vergl. Note VI.

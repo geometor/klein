@@ -1,0 +1,15 @@
+:folio: 0020
+:page: 8
+:language: de
+
+Philological Audit — Folio 0020 (p. 8)
+======================================
+
+- **Printed page**: ``8`` (top left, verso; running header ``Algebraische Gleichungen,``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Art. 10; Art. 11 and Art. 12a).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``andernfalls``, ``In Folge dessen`` (three words), ``Aenderung``, ``conjugierten``, ``Coefficienten``, ``irreducibel``, ``Irreducibilität``.
+  - Equation ``c)`` uses subscripted cursive Greek coefficients ``\varkappa_1, \lambda_1, \mu_1, \nu_1``, while equation ``d)`` prints ``\varkappa = 0, \lambda = 0, \mu = 0, \nu = 0`` without subscripts (referring generically to all four equations for ``p, q, r, s``); both preserved verbatim.
+  - Italics preserved for the ``(\mu - 1)``-order step, the minimality condition of ``\varphi(x) = 0``, ``*ist irreducibel*``, and ``*niedrigste*``.
+- **Physical notes**: Faint reader's pencil marginalia ``(x - a) / (x - b)`` in left margin beside Art. 12a.
+- **Boundary cues**: Continues Art. 10 from folio ``0019`` (p. 7); Art. 12a continues with proof on folio ``0021`` (p. 9: ``Denn liesse sich \varphi(x) rational spalten...``).

@@ -1,0 +1,14 @@
+:folio: 0026
+:page: 14
+:language: de
+
+Philological Audit — Folio 0026 (p. 14)
+=======================================
+
+- **Printed page**: ``14`` (top left, verso; running header ``Die Kreisteilung.``).
+- **Unit**: ``famous_problems/part_1/ch_03`` (completes Art. 2; Art. 3).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``ergiebt``, ``muss``, ``sog.``, ``Fermat'schen Satze``, ``Congruenz``, ``speciell``, ``giebt``, ``schliesst``, ``Andrerseits``, ``Congruenzen``.
+  - Italics preserved for *Fermat'schen Satze*, the statement of Fermat's theorem (including italicized *(mod. p)*), and *Primitivwurzel*.
+  - Remainder of page prints roman ``(mod. p)`` in congruence expressions.
+- **Boundary cues**: Continues Art. 2 mid-word from folio ``0025`` (p. 13: ``be-`` / ``schränken``); ends mid-sentence at ``folgt durch Division`` (continues on folio ``0027`` / p. 15 with ``2^{s-h} \equiv -1 \; (\mathrm{mod.}\; p).``).

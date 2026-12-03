@@ -1,0 +1,11 @@
+:folio: 0035
+:page: 33
+:language: de
+:unit: erlangen_program/sec_09
+:signature: 3
+
+Variabel-Werthe :math:`x, y, z` und ihre partiellen Differentialquotienten :math:`\frac{dz}{dx} = p, \frac{dz}{dy} = q` durch neue :math:`x', y', z', p', q'` ausdrückt. Dabei gehen, wie ersichtlich, sich berührende Flächen im Allgemeinen wieder in sich berührende Flächen über, was den Namen Berührungstransformation begründet. Die Berührungstransformationen zerfallen, wenn man vom Puncte als Raumelement ausgeht, in drei Classen: solche, die den dreifach unendlich vielen Puncten wieder Puncte zuordnen — das sind die eben betrachteten Puncttransformationen —, solche, die sie in Curven, endlich solche, die sie in Flächen überführen. Diese Eintheilung hat man insofern nicht als eine wesentliche zu betrachten, als bei Benutzung anderer dreifach unendlich vieler Raumelemente, etwa der Ebenen, allerdings wieder eine Theilung in drei Gruppen eintritt, die aber mit der Theilung, die unter Zugrundelegung der Puncte statt fand, nicht coïncidirt.
+
+Wenden wir auf einen Punct alle Berührungstransformationen an, so geht er in die Gesammtheit aller Puncte, Curven und Flächen über. In ihrer Gesammtheit erst bilden also Puncte, Curven und Flächen einen Körper unserer Gruppe. Man mag daraus die allgemeine Regel abnehmen, dass die formale Behandlung eines Problem's im Sinne aller Berührungstransformationen (also etwa die sogleich vorzutragende Theorie der partiellen Differentialgleichungen) eine unvollkommene werden muss, sowie man mit Punct- (oder Ebenen-) Coordinaten operirt, da die zu Grunde gelegten Raumelemente eben keinen Körper bilden.
+
+Alle in dem gen. Körper enthaltene Individuen als Raumelemente einzuführen, geht aber, will man in Verbindung mit den gewöhnlichen Methoden bleiben, nicht an, da deren Zahl unendlichfach unendlich ist. Hierin liegt die Nothwendigkeit, bei diesen Betrachtungen nicht den Punct, nicht die Curve oder die Fläche, sondern das *Flächenelement*, d. h. das Werthsystem :math:`x, y, z, p, q` als *Raumelement* einzuführen. Bei jeder Berührungstransformation wird aus jedem Flächenelemente ein neues; die

@@ -1,0 +1,16 @@
+:folio: 0012
+:page: 10
+:language: de
+
+Philological Audit — Folio 0012 (p. 10)
+=======================================
+
+- **Printed page**: ``10`` (centered over wavy rule; verso).
+- **Sections**:
+  - Closing of ``§. 2.`` (unit ``erlangen_program/sec_02``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_03`` immediately before ``§. 3.`` (*Die projectivische Geometrie.*).
+- **Footnotes**: ``1)`` → ``[#f0012-1]`` (constructing the distinguished figure by acting with the principal group on an initial element).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* continuation from folio ``0011`` rendered as italics (``hinzufügt. Dieses ausgezeichnete Gebilde ... Hauptgruppe gestattet.``).
+  - Authentic 1872 forms preserved: ``definirt``, ``Verhältniss``, ``characterisiren``, ``einschliessen``, ``concreten``, ``verwerthen``, ``schloss``, ``projectivischen``, ``Projection``.
+- **Boundary cues**: Continues ``ausgezeichnetes Gebilde`` from folio ``0011``; ends mid-sentence at ``als man sich`` (continues on folio ``0013`` / p. 11).

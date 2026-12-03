@@ -1,0 +1,13 @@
+:folio: 0014
+:page: 12
+:language: de
+:unit: erlangen_program/sec_03
+
+reelle Transformationen beschränken können, da schon die reellen Collineationen und dualistischen Transformationen eine Gruppe bilden; — so gut können wir imaginäre Raumelemente einführen, auch wenn wir nicht auf projektivischem Standpuncte stehen, und sollen es, sofern wir principiell algebraische Gebilde untersuchen.
+
+Wie man vom projectivischem Standpuncte aus die metrischen Eigenschaften aufzufassen hat, bestimmt sich nach dem allgemeinen Satze des vorangehenden Paragraphen. Die metrischen Eigenschaften sind als projectivische Beziehungen zu einem Fundamentalgebilde, dem unendlich fernen Kugelkreise\ [#f0014-1]_, zu betrachten, einem Gebilde, das die Eigenschaft hat, nur durch diejenigen Transformationen der projectivischen Gruppe, die eben auch Transformationen der Hauptgruppe sind, in sich überzugehen. Der so schlechthin ausgesprochene Satz bedarf noch einer wesentlichen Ergänzung, die der Beschränkung der gewöhnlichen Anschauungsweise auf reelle Raumelemente (und reelle Transformationen) entspricht. Man muss dem Kugelkreise, um diesem Standpuncte gerecht zu werden, noch das System der rellen Raumelemente (Puncte) ausdrücklich hinzufügen; Eigenschaften im Sinne der elementaren Geometrie sind projectivisch entweder Eigenschaften der Dinge an sich oder Beziehungen zu diesem Systeme der reellen Elemente, oder zum Kugelkreise oder endlich zu beiden.
+
+Es mag hier noch der Art gedacht werden, wie v. Staudt in seiner Geometrie der Lage die projectivische Geometrie aufbaut — d. h. diejenige projectivische Geometrie, welche sich auf Zugrundelegung der Gruppe aller reeller projectivisch-dualistischer Umformung beschränkt\ [#f0014-2]_. Es ist bekannt, wie er dabei aus dem gewöhnlichen
+
+.. [#f0014-1] Diese Anschauungsweise ist als eine der schönsten Leistungen von Chasles zu betrachten; durch sie erst gewinnt die Eintheilung in Eigenschaften der Lage und Eigenschaften des Masses, wie man sie gern an die Spitze der projectivischen Geometrie stellt, einen präcisen Inhalt.
+.. [#f0014-2] Den erweiterten Kreis, der auch imaginäre Umformungen umspannt, hat v. Staudt erst in den „Beiträgen zur Geometrie der Lage“ zu Grunde gelegt.

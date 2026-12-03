@@ -1,0 +1,10 @@
+Folio 0040 (p. 38) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``38`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 10.`` (``erlangen_program/sec_10``), completing subsection ``3.`` and introducing the centered Sperrsatz subheading ``Schlussbemerkungen.`` (which remains part of ``erlangen_program/sec_10``).
+- **Footnotes**: None.
+- **1872 orthography & printer quirks**:
+  - ``Schlussbemerkungen.``, paragraph 1, lines 3–4: prints ``durch welche`` (for *welchen*) and ``den Vorangehenden`` (for *des Vorangehenden*); both 1872 misprints preserved verbatim.
+  - ``projectivischen``, ``dass``, ``fest hält`` (two words), ``anschliessen``, ``vor Allem``, ``u. s. w.``, ``Entwickelungen``, ``repräsentiren``, ``Coordinatensystem's`` (with apostrophe), ``gleichmässig``, ``Werthe``, ``characterisirt``, ``Coordinatenmethode``, ``Coordinatensysteme``, ``Dass``.
+- **Boundary cues**: Continues mid-sentence from fol. ``0039`` (p. 37: ``... aus der Gruppe`` / ``der projectivischen ...``); breaks mid-sentence at bottom (``... für invariante``) onto fol. ``0041`` (p. 39).

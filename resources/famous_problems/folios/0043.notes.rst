@@ -1,0 +1,15 @@
+:folio: 0043
+:page: 31
+:language: de
+
+Philological Audit — Folio 0043 (p. 31)
+=======================================
+
+- **Printed page**: ``31`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, continuation of § 9).
+- **Graphics**:
+  - ``0043.g1`` (**Fig. 6.**) — fixed-circle construction of ``-\frac{1}{\eta_0}`` and ``\eta_0'`` using line ``1`` (from ``-4`` above to ``+1`` below) and line ``2`` (from ``\frac{4}{\eta_0}`` above through vertical-diameter intersection to ``-\frac{1}{\eta_0}`` below).
+  - ``0043.g2`` (**Fig. 7.**) — fixed-circle construction of ``\frac{4}{\eta_1}``, ``-\frac{1}{\eta_1}``, and ``(\eta_0')`` (note ``\eta_1 < 0``, so ``\frac{4}{\eta_1} < 0`` on the upper tangent and ``-\frac{1}{\eta_1} > 0`` on the lower tangent).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Abscisse``, ``Projection``, ``giebt``, ``x-Axe``, ``grössere``, ``projicieren``, ``verticalen``, ``Projicieren``, ``construiert``, ``schliesslich``.
+- **Boundary cues**: Continues ``die Gleichung der Geraden 2`` from folio ``0042`` / p. 30; ends mid-sentence ``mit der geraden`` continuing into ``Linie,`` at the top of folio ``0044`` / p. 32.

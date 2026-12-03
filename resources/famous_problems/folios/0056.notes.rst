@@ -1,0 +1,17 @@
+:folio: 0056
+:page: 44
+:language: de
+
+Philological Audit — Folio 0056 (p. 44)
+=======================================
+
+- **Printed page**: ``44`` (verso; running head ``Geschichtliches über \pi.``).
+- **Unit**: ``famous_problems/part_2/ch_02`` (Part II, Chapter II, closing of § 1 and § 2).
+- **Graphics**: ``0056.g1`` (**Fig. 9.**) — unit circle with perpendicular diameters ``XOY``/``XOA`` and ``BOY``, radial segment ``OL`` forming angle ``\vartheta`` with ``OA``, and horizontal segment ``MP`` parallel to ``OA`` locating point ``P`` on the Quadratrix of Dinostratus. Wired with ``:g:`` references for ``O``, ``A``, ``B``, ``M``, ``L``, ``P``, ``/ O B /``, ``/ O A /``, ``/ O L /``, and ``arc_AB``.
+- **Historical/printed curiosity preserved diplomatically**:
+  - Prints ``Huygens († 1654)`` — 1654 is the publication year of *De circuli magnitudine inventa* (Huygens lived 1629–1695); the obelisk ``†`` is a genuine historical error in the 1895 Teubner print, preserved verbatim.
+- **Typography & 1895 Teubner orthography**:
+  - Polytonic Greek preserved faithfully: ``*κύκλου μέτρησις*``, ``*τετραγωνίζουσα*``.
+  - Authentic 1895 forms preserved: ``Ueber``, ``Hülfe``, ``Aehnlich``, ``Drittteilung``, ``Curven``, ``Curve``, ``vertical``, ``specielle``, ``functionentheoretisch``, ``specieller``, ``transcendenten Function``, ``giebt``, ``Construction``, ``Integralcurve``, ``construiert``, ``folgendermassen``, ``resp.``.
+  - Printed ``\text{arc sin } x`` rendered canonically via ``\arcsin x``.
+- **Boundary cues**: Continues ``Weit`` from folio ``0055`` / p. 43; ends mid-sentence ``so haben wir`` introducing ``\vartheta = \frac{\pi}{2} y,`` at the top of folio ``0057`` / p. 45.

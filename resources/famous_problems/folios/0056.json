@@ -1,0 +1,29 @@
+{
+  "folio": "0056",
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0056.g1",
+      "file": "0056.g1.png",
+      "svg_file": "0056.g1.svg",
+      "svg": "0056.g1.svg",
+      "bbox": [
+        334,
+        1772,
+        453,
+        445
+      ],
+      "bbox_xyxy": [
+        334,
+        1772,
+        787,
+        2217
+      ],
+      "type": "diagram",
+      "label": "Fig. 9.",
+      "caption": "Fig. 9. Geometrische Definition der Quadratrix des Dinostratus.",
+      "white_point": 247,
+      "publish_png": false
+    }
+  ]
+}

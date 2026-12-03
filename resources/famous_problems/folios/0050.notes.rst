@@ -1,0 +1,15 @@
+:folio: 0050
+:page: 38
+:language: de
+
+Philological Audit — Folio 0050 (p. 38)
+=======================================
+
+- **Printed page**: ``38`` (verso; running head ``Die Existenz``).
+- **Unit**: ``famous_problems/part_2/ch_01`` (opening of Part II / *Zweiter Abschnitt* and Chapter I § 1).
+- **Typography & 1895 Teubner orthography**:
+  - Two-level opening titles: centered ``Zweiter Abschnitt.`` / bold ``Die transcendenten Zahlen und die Quadratur des Kreises.``, followed by centered ``I. Kapitel.`` / bold ``Der Cantor’sche Beweis von der Existenz transcendenter Zahlen.``.
+  - Authentic 1895 forms preserved: ``transcendenten``, ``Cantor’sche``, ``Abscissenaxe``, ``Continuum``, ``Coefficienten``, ``heissen``, ``Specialfall``, ``Gesamtheit``, ``Grössen``, ``discrete``, ``charakterisiert``.
+  - Italicized technical terms preserved: ``*algebraischen Zahlen*``, ``*transcendenten*``.
+  - Note subtle typesetting wear on p. 38: the minus sign in ``a_{n-1}`` appears slightly long/broken, clearly ``a_{n-1}``.
+- **Boundary cues**: Ends mid-citation ``(Comptes rendus`` continuing directly into ``1844, und Liouville’s Journ. 16. 1851)`` at the top of folio ``0051`` / p. 39.

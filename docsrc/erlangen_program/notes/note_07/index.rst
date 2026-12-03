@@ -1,39 +1,47 @@
-:title: Note VII: On the Interpretation of Binary Forms (1893 English)
 :layout: book
 :canonical_id: Note VII
+:breadcrumb_title: Note VII
 :order: 7
+:folios: 0049, 0050
+:page: 47–48
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein visualizes the invariant and covariant systems of binary cubics and quartics on the Riemann sphere, exhibiting the octahedral axes of the sextic covariant T as the bisectors of the opposite edges of symmetric quartic tetrahedra.
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-note_07-en:
 .. _ep-note-07-en:
 .. _ep-notes-note_07-en:
 
-VII. On the Interpretation of Binary Forms
-==========================================
+Note VII. On the Interpretation of Binary Forms
+===============================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — Note VII (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 242–249)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 47–48)
 
+Let us recall here the transparent geometric form that can be imparted to the systems of forms of the cubic and biquadratic binary form on the basis of the interpretation of :math:`x + iy` on the spherical surface.
 
-We shall now consider the graphic illustration which can be given to the theory of invariants of binary cubics and biquadratics by taking advantage of the representation of :math:`x + iy` on the sphere.
-
-A binary cubic :math:`f` has a cubic covariant :math:`Q`, a quadratic covariant :math:`\Delta`, and an invariant :math:`R` [#ep_u6_en46]_. From :math:`f` and :math:`Q` a whole system of covariant sextics
-
-.. math::
-
-   Q^2 + \lambda R f^2
-
-may be compounded, among them being :math:`\Delta^3`. It can be shown [#ep_u6_en47]_ that every covariant of the cubic must resolve itself into such groups of six points. Inasmuch as :math:`\lambda` can assume complex values, the number of these covariants is :math:`\infty^2` (:person:`Beltrami <beltrami>`, *Memorie dell' Accademia di Bologna*, 1870).
-
-The whole system of forms thus defined can now be represented upon the sphere as follows. By a suitable linear transformation of the sphere into itself let the three points representing :math:`f` be converted into three equidistant points of a great circle. Let this great circle be denoted as the equator, and let the three points :math:`f` have the longitudes :math:`0^\circ`, :math:`120^\circ`, :math:`240^\circ`. Then :math:`Q` will be represented by the points of the equator whose longitudes are :math:`60^\circ`, :math:`180^\circ`, :math:`300^\circ`; :math:`\Delta` by the two poles. Every form :math:`Q^2 + \lambda R f^2` is represented by six points, whose latitude and longitude are given in the following table, where :math:`\alpha` and :math:`\beta` are arbitrary numbers:
+A cubic binary form :math:`f` possesses a cubic covariant :math:`Q`, a quadratic covariant :math:`\Delta`, and an invariant :math:`R`\ [#ep_note_07_1]_. From :math:`f` and :math:`Q` is composed a whole series of covariants of the sixth degree
 
 .. math::
 
-   (\alpha, \beta), \quad (\alpha, 120^\circ + \beta), \quad (\alpha, 240^\circ + \beta), \quad (-\alpha, -\beta), \quad (-\alpha, 120^\circ - \beta), \quad (-\alpha, 240^\circ - \beta).
+   Q^2 + \lambda \cdot Rf^2,
 
-In studying the variation of these systems of points on the sphere, it is interesting to see how they give rise to :math:`f` and :math:`Q` (each reckoned twice) and :math:`\Delta` (reckoned three times).
+among which :math:`\Delta^3` is also contained. One can show\ [#ep_note_07_2]_ that every covariant of the cubic form must decompose into such groups of six points. Insofar as :math:`\lambda` can assume complex values, there are doubly infinitely many of them.
 
-A biquadratic :math:`f` has a biquadratic covariant :math:`H`, a sextic covariant :math:`T`, and two invariants :math:`i` and :math:`j`. Particularly noteworthy is the pencil of biquadratic forms :math:`i H + \lambda j f`, all belonging to the same :math:`T`, among them being the three quadratic factors into which :math:`T` can be resolved, each reckoned twice.
+The entire system of forms thus circumscribed can now be represented on the sphere as follows. By a suitable linear transformation of the sphere into itself, bring the three points representing :math:`f` into three equidistant points of a great circle. Let this circle be designated as the equator; on it the three points :math:`f` have geographic longitudes :math:`0^\circ, 120^\circ, 240^\circ`. Then :math:`Q` is represented by the points of the equator with longitudes :math:`60^\circ, 180^\circ, 300^\circ`, and :math:`\Delta` by the two poles. Every form :math:`Q^2 + \lambda Rf^2` is represented by six points whose geographic latitude and longitude—with :math:`\alpha` and :math:`\beta` denoting arbitrary numbers—are contained in the following schema:
 
-Let the centre of the sphere now be taken as the origin of a set of rectangular axes :math:`OX, OY, OZ`. Their six points of intersection with the sphere make up the form :math:`T`. The four points of a set :math:`i H + \lambda j f` are given by the following table, :math:`x, y, z` being the co-ordinates of any point of the sphere:
+.. math::
+
+   \begin{array}{c|c|c|c|c|c|}
+   \alpha & \alpha & \alpha & -\alpha & -\alpha & -\alpha \\
+   \beta & 120+\beta & 240+\beta & -\beta & 120-\beta & 240-\beta
+   \end{array}
+
+Tracing these point-systems on the sphere, it is interesting to see how :math:`f` and :math:`Q` arise from them counted twice, and :math:`\Delta` counted three times.
+
+A biquadratic form :math:`f` possesses a biquadratic covariant :math:`H`, a covariant of the sixth degree :math:`T`, and two invariants :math:`i` and :math:`j`. Especially noteworthy is the pencil of biquadratic forms :math:`iH + \lambda jf`, all of which belong to the same :math:`T`, and among which the three quadratic factors into which :math:`T` can be decomposed are contained counted twice.
+
+Now lay through the center of the sphere three mutually perpendicular axes :math:`OX, OY, OZ`. Their six points of intersection with the sphere form the covariant :math:`T`. The four points of a quadruple :math:`iH + \lambda jf`—where :math:`x, y, z` denote the coordinates of an arbitrary point of the sphere—are represented by the schema
 
 .. math::
 
@@ -41,17 +49,24 @@ Let the centre of the sphere now be taken as the origin of a set of rectangular 
     x, &  y, &  z, \\
     x, & -y, & -z, \\
    -x, &  y, & -z, \\
-   -x, & -y, &  z.
+   -x, & -y, &  z
    \end{array}
 
-The four points are in each case the vertices of a symmetrical tetrahedron, whose opposite edges are bisected by the co-ordinate axes; and this indicates the rôle played by :math:`T` in the theory of biquadratic equations as the resolvent of :math:`i H + \lambda j f`.
+The four points always form the vertices of a symmetric tetrahedron whose opposite edges are bisected by the axes of the coordinate system—whereby the role that :math:`T` plays in the theory of biquadratic equations as the resolvent of :math:`iH + \lambda jf` is characterized.
 
-*ERLANGEN, October, 1872.*
+*Erlangen*, October 1872.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u6_en46] See in this connection the corresponding sections of :person:`Clebsch <clebsch>`, *Theorie der binären Formen*, Leipzig, Teubner, 1872.
-.. [#ep_u6_en47] By considering the linear transformations of :math:`f` into itself. See Klein, *Über eine geometrische Repräsentation der Resolventen algebraischer Gleichungen*, *Math. Ann.* 4 (1871), 346–358.
+.. [#ep_note_07_1] Compare on this point the relevant sections of :person:`Clebsch <clebsch>`: *Theorie der binären Formen*.
+.. [#ep_note_07_2] By considering the linear transformations of :math:`f` into itself; compare *Math. Ann.*, vol. IV, p. 352.
 
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

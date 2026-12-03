@@ -1,0 +1,16 @@
+:folio: 0059
+:page: 47
+:language: de
+
+Philological Audit — Folio 0059 (p. 47)
+=======================================
+
+- **Printed page**: ``47`` (recto; running head ``Die Transcendenz von e.`` anticipates Chapter III).
+- **Units & boundaries**:
+  - Opening paragraph concludes Part II, Chapter II § 5 (``famous_problems/part_2/ch_02``).
+  - Mid-page ``.. unit-break:: famous_problems/part_2/ch_03`` immediately before centered heading ``III. Kapitel.`` / bold ``Die Transcendenz der Zahl e.``.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``transcendente``, ``bez.``, ``anschliessen``, ``Transcendenz``, ``convergiert``, ``Convergenz``, ``1000sten``, ``Facultät``, ``unsern``, ``Coefficienten``, ``indirecten``, ``stossen``, ``multiplicieren``, ``Producte``.
+  - Minor typesetting details preserved verbatim: missing ``+`` sign between ``\cdots`` and ``MC_n e^n`` in ``MF(e) = MC_0 + MC_1 e + MC_2 e^2 + \cdots MC_n e^n = 0.``; mixed subscript fonts ``M_\kappa`` (Greek cursive kappa) vs. ``\varepsilon_k`` (Latin italic ``k``) in clause ``a)``.
+  - Escaped ``a\)`` avoids premature Docutils enumerated-list nesting across the folio break to ``b)`` / ``c)`` on folio ``0060``.
+- **Boundary cues**: Ends mid-sentence ``Dadurch wird`` introducing the displayed system ``Me = M_1 + \varepsilon_1, \dots`` at the top of folio ``0060`` / p. 48.

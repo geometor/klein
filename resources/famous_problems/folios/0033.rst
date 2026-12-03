@@ -1,0 +1,57 @@
+:folio: 0033
+:page: 21
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Die Gauss’sche Methode besteht nun darin, den angegebenen Cyklus in 8-, 4-, 2- und eingliedrige „Perioden“ zu zerlegen, entsprechend den Factoren, in welche sich die Zahl 16 zerlegen lässt. Wir werden das sogleich noch genauer ausführen. Des Näheren versteht Gauss unter „Periode“ die *Summe* der in einer solchen Unterabteilung stehenden Wurzeln. Die so verstandenen Perioden lassen sich dann der Reihe nach durch quadratische Gleichungen berechnen.
+
+Das hiermit geschilderte Verfahren bei der Teilung in 17 Teile ist übrigens nur ein specieller Fall davon, wie man im Allgemeinen bei der :math:`p`-Teilung vorgeht. Auch hier werden die :math:`p - 1` Wurzeln vermittelst einer Primitivwurzel des Moduls :math:`p` cyklisch geordnet, und aus ihnen dann Perioden gebildet, welche sich durch Hülfsgleichungen bestimmen. Der Grad der letzteren hängt dabei von den Primfactoren der Zahl :math:`p - 1` ab, man braucht also nicht grade wie oben Gleichungen 2ten Grades zu erhalten.
+
+Der Fall eines allgemeinen :math:`p` ist ausführlich,
+ausser natürlich von Gauss selbst in den Disquisitiones,
+beispielsweise von Bachmann in seiner Schrift:
+„Die Lehre von der Kreisteilung“ (Leipzig, 1872),
+behandelt worden.
+
+3. Um aus unsern 16 Wurzeln die ersten 8-gliedrigen Perioden
+zu bilden, beginnen wir bei dem Exponenten 9, gehen immer um
+zwei Schritte vorwärts und addieren die so erhaltenen Glieder.
+Lassen wir der Einfachheit halber überall die Basis :math:`\varepsilon` weg,
+so wird die erste 8-gliedrige Periode:
+
+.. math::
+
+   9 + 13 + 15 + 16 + 8 + 4 + 2 + 1 = \eta_0.
+
+Die zweite ist dann:
+
+.. math::
+
+   3 + 10 + 5 + 11 + 14 + 7 + 12 + 6 = \eta_1.
+
+Diese Perioden zerlegen wir nach demselben Princip und gewinnen
+aus :math:`\eta_0` die viergliedrigen Perioden :math:`\eta_0'` und :math:`\eta_1'`
+und aus :math:`\eta_1` die entsprechenden :math:`(\eta_0')` und :math:`(\eta_1')`, also:
+
+.. math::
+
+   \begin{aligned}
+   13 + 16 + 4 + 1 &= \eta_0', \\
+   9 + 15 + 8 + 2 &= \eta_1', \\
+   3 + 5 + 14 + 12 &= (\eta_0'),
+   \end{aligned}
+
+und
+
+.. math::
+
+   10 + 11 + 7 + 6 = (\eta_1').
+
+Dasselbe Schema liefert uns die zwei- und eingliedrigen Perioden als:
+
+.. math::
+
+   \begin{aligned}
+   16 + 1 &= \eta_0'', \\
+   13 + 4 &= \eta_1'' \quad \text{u. s. f.}
+   \end{aligned}

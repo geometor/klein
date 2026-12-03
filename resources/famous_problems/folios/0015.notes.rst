@@ -1,0 +1,14 @@
+:folio: 0015
+:page: 3
+:language: de
+
+Philological Audit — Folio 0015 (p. 3)
+======================================
+
+- **Printed page**: ``3`` (top right, recto; running header ``Einleitung.``).
+- **Quire signature**: ``1*`` (bottom right).
+- **Unit**: ``famous_problems/intro`` (completes ``Einleitung.``).
+- **Content overview**: Demonstrates equivalence of ruler-and-compass intersections with rational operations and square roots (``\sqrt{ab}``); states the italicized *Hauptsatz* (constructibility iff expressible via finitely many rational operations and square roots); applies criterion to ``x^3 = 2``, cyclotomy, angle trisection, and transcendental numbers (``\pi``).
+- **Typography & 1895 orthography**: ``construierbar``, ``construiert``, ``Andrerseits``, ``Construction``, ``Constructionen``, ``Winkeldrittteilung``, ``heisst``, ``transcendente``, ``andern``. Short horizontal closing printer's rule below final paragraph.
+- **Boundary cues**: Continues directly from folio ``0014`` (p. 2); closes ``Einleitung.`` cleanly before *Erster Abschnitt* opens on folio ``0016`` (p. 4).
+- **Transcription status**: Full verbatim ``0015.rst`` not written after recitation-filter blocks on folios ``0013``–``0014`` (requires human/local transcription from ``0015.png``).

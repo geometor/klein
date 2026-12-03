@@ -1,0 +1,52 @@
+:folio: 0027
+:page: 15
+:language: de
+:unit: famous_problems/part_1/ch_03
+
+.. math::
+
+   2^{s-h} \equiv -1 \; (\mathrm{mod.}\; p).
+
+Wenn nun :math:`s < 2h` wäre, so wäre auch :math:`s - h < h`; da aber, wegen :math:`2^h = p - 1`, :math:`h` die kleinste Potenz von 2 ist, welche die Congruenz :math:`2^h \equiv -1 \; (\mathrm{mod.}\; p)` erfüllen kann, so ist :math:`s` unmöglich kleiner als :math:`2h`. Es muss also mindestens
+
+.. math::
+
+   s = 2h
+
+sein. Aus :math:`2^h \equiv -1 \; (\mathrm{mod.}\; p)` ergiebt sich aber wirklich
+
+.. math::
+
+   2^{2h} \equiv +1 \; (\mathrm{mod.}\; p),
+
+also ist in der That :math:`s = 2h`. Nach der oben gemachten Bemerkung muss aber :math:`(p - 1)` durch :math:`s` teilbar sein. Da nun
+
+.. math::
+
+   p - 1 = 2^h
+
+eine Potenz von 2 ist, muss auch :math:`h` eine solche repräsentieren. Die in der Form :math:`p = 2^h + 1` enthaltenen Primzahlen können also nur die Gestalt :math:`p = 2^{2^\mu} + 1` haben.
+
+4. Der Beweis, dass :math:`h` eine Potenz von 2 ist, lässt sich noch in anderer Weise führen. Wäre nämlich :math:`h` durch eine ungerade Zahl teilbar, etwa :math:`h = h'(2n + 1)`, so würde nach der Formel
+
+.. math::
+
+   x^{2n+1} + 1 = (x + 1)(x^{2n} - x^{2n-1} + x^{2n-2} - \cdots + x^2 - x + 1)
+
+:math:`p = 2^{h'(2n+1)} + 1` durch :math:`2^{h'} + 1` teilbar, also keine Primzahl sein.
+
+5. Wir wollen nun zunächst beweisen, dass für alle andern Fälle, als die genannten, die Kreisteilung unausführbar ist. Dazu müssen wir vor allem das geometrische Problem in ein algebraisches verwandeln.
+
+Zeichnen wir für :math:`z = x + iy` in der :math:`z`\-Ebene einen Kreis vom Radius 1 und wollen wir diesen, vom Punkte :math:`z = 1` beginnend, in :math:`n` gleiche Teile teilen, so verlangt diese Aufgabe die Lösung der Gleichung
+
+.. math::
+
+   z^n - 1 = 0.
+
+Dividieren wir hier durch :math:`z - 1`, so spalten wir dadurch die Wurzel :math:`z = 1` ab, was, geometrisch gedeutet, heisst: Wir sehen von dem Anfangspunkte der Teilung des Kreises ab. Sonach erhalten wir die Gleichung:
+
+.. math::
+
+   \frac{z^n - 1}{z - 1} = z^{n-1} + z^{n-2} + \cdots + z^2 + z + 1 = 0.
+
+Diese Gleichung bezeichnet man schlechtweg als *Kreisteilungsgleichung*. Wie oben bemerkt wurde, können wir uns auf die Fälle beschränken, dass :math:`n` eine Primzahl oder eine Primzahlpotenz ist, und führen deshalb zuerst die Untersuchung für den Fall :math:`n = p`.

@@ -1,0 +1,10 @@
+Folio 0047 (p. 45) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``45`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes Note ``V.`` (``erlangen_program/notes/note_05``), then emits ``.. unit-break:: erlangen_program/notes/note_06`` before Note ``VI. Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constantem Krümmungsmasse.`` (printed in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``construiren``, ``Erkenntniss``, ``interessirt``, ``dass``, ``constantem``, ``Krümmungsmasse``, ``projectivischen`` / ``projectivische``, ``Massbestimmung``, ``nöthig``, ``Werth``, ``Massgeometrie``, ``entgegen stellen`` (two words), ``Puncte``, ``in Bezug``, ``Doppelverhältniss``, ``Durchschnittspuncten``, ``ausser``, ``Particularisation``.
+  - Sperrsatz on ``*solchen*`` (Note V) and across the entire theorem paragraph ``*Die projectivische Massbestimmung ... noch keine Massbestimmung.*`` (Note VI).
+- **Boundary cues**: Continues mid-word from fol. ``0046`` (p. 44: ``exac-`` / ``tere ...``); breaks mid-word in Note VI at bottom (``... lineare Trans-``) onto fol. ``0048`` (p. 46).

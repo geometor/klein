@@ -1,0 +1,36 @@
+:folio: 0020
+:page: 8
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+(Wäre :math:`x` von mehr als zwei Ausdrücken :math:`\mu`\ ter Ordnung abhängig, so würde der Unterschied nur der sein, dass eine grössere Anzahl analog gebauter Glieder hinzugeschrieben werden müsste.)
+
+Die obige Gleichung a) kann aber nur gültig sein, wenn
+
+.. math::
+
+   \text{b)} \qquad p = 0,\; q = 0,\; r = 0,\; s = 0,
+
+da ja andernfalls wieder ein rationaler Zusammenhang zwischen den Wurzeln bestehen würde, was gegen unsere Annahme ist.
+
+Bezeichnen wir nun mit :math:`\sqrt{R}, \sqrt{R'}, \dots` die Ausdrücke :math:`(\mu - 1)`\-ter Ordnung, von denen :math:`x_1` abhängt, so lassen sich die Grössen :math:`p, q, r, s`, in denen sie vorkommen, rücksichtlich ihrer in die Normalform setzen; und wenn wir der Einfachheit halber wieder nur zwei Grössen :math:`\sqrt{R}` und :math:`\sqrt{R'}` annehmen, erhalten wir die Gleichung:
+
+.. math::
+
+   \text{c)} \qquad p = \varkappa_1 + \lambda_1\sqrt{R} + \mu_1\sqrt{R'} + \nu_1\sqrt{R}\sqrt{R'} = 0
+
+und drei ähnlich gebaute für :math:`q, r` und :math:`s`. Unsere schon mehrfach benutzte Annahme von der Unabhängigkeit der Wurzeln liefert uns dann die Gleichungen:
+
+.. math::
+
+   \text{d)} \qquad \varkappa = 0,\; \lambda = 0,\; \mu = 0,\; \nu = 0.
+
+In Folge dessen werden die Gleichungen c) und damit :math:`f(x) = 0` auch befriedigt, wenn statt :math:`\sqrt{R}` und :math:`\sqrt{R'}` die daraus durch Aenderung der Vorzeichen hervorgehenden Wurzeln eingeführt werden. *Also auch diejenigen conjugierten Grössen, welche aus* :math:`x_1` *durch Aenderung der Wurzeln* :math:`(\mu - 1)`\-*ter Ordnung entstehen, genügen der Gleichung* :math:`f(x) = 0`.
+
+In analoger Weise betrachten wir die Grössen :math:`(\mu - 2)`\-ter, :math:`(\mu - 3)`\-ter, :math:`\dots` Ordnung und erbringen so den vollen Beweis unseres Satzes.
+
+11. Wir haben bis jetzt zwei Gleichungen :math:`F(x) = 0` und :math:`f(x) = 0` in Betracht gezogen. Beide haben rationale Coefficienten und enthalten die :math:`x_i` als Wurzeln. :math:`F(x)` ist vom Grade :math:`2^m` und hat möglicherweise mehrfache Wurzeln, :math:`f(x)` kann noch durch von den :math:`x_i` verschiedene Werte befriedigt werden. Hierzu nehmen wir eine dritte Gleichung :math:`\varphi(x) = 0`, *mit der Bedingung, sie sei die niedrigste rationale Gleichung, der* :math:`x_1`, *und somit auch alle* :math:`x_i` *(siehe 10.), genügen.*
+
+Wir leiten über dieses :math:`\varphi(x)` einige Sätze ab; und zwar finden wir:
+
+12a. :math:`\varphi(x)` *ist irreducibel*, d. h. es kann nicht in zwei andere Polynome mit rationalen Coefficienten gespalten werden. Diese Irreducibilität von :math:`\varphi` liegt darin begründet, dass es die *niedrigste* rationale Gleichung sein soll, welcher die :math:`x_i` genügen.

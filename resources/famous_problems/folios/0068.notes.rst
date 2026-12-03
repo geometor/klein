@@ -1,0 +1,16 @@
+:folio: 0068
+:page: 56
+:language: de
+
+Philological Audit — Folio 0068 (p. 56)
+=======================================
+
+- **Printed page**: ``56`` (top left); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. IV, § 2 (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Entwicklung`` (vs. ``Entwickelungen`` on p. 54), ``Functionen``, ``Grössen``, ``Coefficienten``, ``dass``, ``Factor``.
+  - Printed inline baseline multiplication dots (``.``) in the top and bottom product displays rendered with ``\cdot`` for clarity in LaTeX math.
+  - Final display ends with ellipsis followed by sentence period (printed ``....``).
+- **Boundary cues**: Continues immediately from the colon at bottom of folio ``0067`` (p. 55); ends at sentence period after the bottom display (continues on folio ``0069`` / p. 57 with ``Führen wir hier den wahren Wert...``).

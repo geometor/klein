@@ -1,0 +1,29 @@
+{
+  "folio": "0041",
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0041.g1",
+      "file": "0041.g1.png",
+      "svg_file": "0041.g1.svg",
+      "svg": "0041.g1.svg",
+      "bbox": [
+        358,
+        1734,
+        981,
+        350
+      ],
+      "bbox_xyxy": [
+        358,
+        1734,
+        1339,
+        2084
+      ],
+      "type": "diagram",
+      "label": "Fig. 5.",
+      "caption": "Fig. 5. Construction von η₀, η₁ und 4/η₀ am festen Einheitskreis.",
+      "white_point": 247,
+      "publish_png": false
+    }
+  ]
+}

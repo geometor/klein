@@ -12,11 +12,13 @@
      - Plates
      - Bindings
    * - 1872
-     - —
+     - 52
      - 18
      - EN · DE · Summary · Notes
      - —
      - —
      - —
+
+**Folio Breakdown:** 46 body · 4 blank/archive · 2 title page (48 transcribed)
 
 **Canonical IDs:** ``Intro`` … ``Note VII`` (18 units)

@@ -1,0 +1,34 @@
+:folio: 0017
+:page: 5
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+wo die Zahl der Ausdrücke erster Ordnung auf zwei reduciert erscheint. Eine solche Reduction denken wir uns allgemein bei jedem vorgelegten Ausdruck :math:`x` hinsichtlich der Terme von der Maximalordnung gemacht. *Wir setzen also fortan voraus, dass von den* :math:`n` *Gliedern der* :math:`\mu`\ *ten Ordnung keines durch die übrigen Glieder* :math:`\mu`\ *ter und die sonst etwa in* :math:`x` *auftretenden Glieder niederer Ordnung rational ausdrückbar sei.*
+
+Entsprechend machen wir die gleiche Annahme bei den Gliedern :math:`(\mu - 1)`\-ter und niederer Ordnung, mögen dieselben explicite oder implicite vorkommen. Diese Hypothese ist, wie man sieht, sehr natürlich zu machen und für den späteren Beweis sehr wichtig.
+
+5. Wir wollen jetzt :math:`x` in eine *Normalform* setzen. :math:`x` kann aus einer Reihe von Summanden mit verschiedenen Nennern bestehen, diese bringen wir auf gleiche Nenner und erhalten so :math:`x` als Quotienten zweier ganzen Functionen.
+
+Ist nun :math:`\sqrt{Q}` einer der in :math:`x` auftretenden Bestandteile :math:`\mu`\ ter Ordnung, so kann :math:`\sqrt{Q}` in :math:`x` nur explicite enthalten sein, da :math:`\mu` ja die Maximalordnung ist. Da ferner höhere Potenzen von :math:`\sqrt{Q}` auf :math:`\sqrt{Q}` und :math:`Q`, was ein Glied niederer Ordnung ist, zurückkommen, können wir setzen
+
+.. math::
+
+   x = \frac{a + b\sqrt{Q}}{c + d\sqrt{Q}},
+
+wo :math:`a, b, c, d` nur noch :math:`(n - 1)` Glieder von :math:`\mu`\ ter und sonst nur Glieder niederer Ordnung enthalten. Multiplicieren wir Zähler und Nenner mit :math:`c - d\sqrt{Q}`, so wird
+
+.. math::
+
+   x = \frac{(ac - bdQ) + (bc - ad)\sqrt{Q}}{c^2 - d^2 Q}.
+
+:math:`\sqrt{Q}` verschwindet also im Nenner, und wir können schreiben
+
+.. math::
+
+   x = \alpha + \beta\sqrt{Q},
+
+wo in :math:`\alpha` und :math:`\beta` ausser Gliedern niederer Ordnung nur noch :math:`(n - 1)` Glieder :math:`\mu`\ ter Ordnung vorkommen. Für einen zweiten Bestandteil :math:`\mu`\ ter Ordnung erhalten wir in gleicher Weise :math:`x = \alpha_1 + \beta_1\sqrt{Q_1}` u. s. f.
+
+*Das* :math:`x` *lässt sich also so umrechnen, dass es jeden überhaupt vorkommenden Ausdruck* :math:`\mu`\ *ter Ordnung nur in seinem Zähler und dort nur linear enthält.*
+
+Hierbei ist aber zu bemerken, dass Producte verschiedener Glieder :math:`\mu`\ ter Ordnung vorkommen können; denn setzen wir z. B., da ja :math:`\alpha` und :math:`\beta` noch von :math:`(n - 1)` Ausdrücken :math:`\mu`\ ter Ordnung abhängen,

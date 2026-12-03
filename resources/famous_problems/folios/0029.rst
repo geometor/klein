@@ -1,0 +1,51 @@
+:folio: 0029
+:page: 17
+:language: de
+:unit: famous_problems/part_1/ch_03
+:signature: 2
+
+Da nun nach unserer Annahme die :math:`a_{i-1}, a_{i-2}, \dots` und die :math:`b_{k-1}, b_{k-2}, \dots` durch :math:`q` teilbar sind, so muss auch :math:`a_i b_k` den Factor :math:`q` enthalten. Also müssen entweder die sämtlichen Glieder von :math:`f_1(z)` oder von :math:`\varphi_1(z)` oder beide durch :math:`q` teilbar sein, was den thatsächlichen Verhältnissen widerspricht, da die :math:`a` und :math:`b` unter sich teilerfremd sind. Die Gleichung
+
+.. math::
+
+   a_0 b_0 F(z) = f_1(z)\,\varphi_1(z)
+
+kann demnach nur bestehen, wenn :math:`a_0 b_0 = 1` ist, d. h. die Zerlegung war von Anfang an ganzzahlig.
+
+7. Um zu beweisen, dass die Kreisteilungsgleichung irreducibel ist, genügt es nach dem Gauss'schen Lemma zu zeigen, dass sie nicht ganzzahlig zerlegt werden kann. Zu diesem Zwecke werden wir uns der einfachen Eisenstein'schen Methode (Crelle Journ. 39, p. 167) bedienen, welche auf der Substitution :math:`z = x + 1` beruht. Wir erhalten
+
+.. math::
+
+   \begin{aligned}
+   f(z) = \frac{z^p - 1}{z - 1} = \frac{(x + 1)^p - 1}{x} &= x^{p-1} + px^{p-2} + \frac{p(p-1)}{1\cdot 2} x^{p-3} \\
+   &\quad + \cdots + \frac{p(p-1)}{1\cdot 2} x + p = 0.
+   \end{aligned}
+
+Rechts besitzen alle Coefficienten den Factor :math:`p` bis auf das erste Glied, während das letzte :math:`p` selber ist, :math:`p` immer als Primzahl vorausgesetzt. Ein solcher Ausdruck ist aber ganz allgemein irreducibel.
+
+Wäre dies nämlich nicht der Fall, so hätte man
+
+.. math::
+
+   \begin{aligned}
+   f(x + 1) &= (x^m + a_1 x^{m-1} + \cdots + a_{m-1} x + a_m) \\
+   &\quad \times (x^{m'} + b_1 x^{m'-1} + \cdots + b_{m'-1} x + b_{m'}),
+   \end{aligned}
+
+wo die :math:`a` und :math:`b` ganze Zahlen bedeuten.
+
+Da nun das Glied nullter Ordnung links gleich :math:`p` ist, so ist :math:`a_m b_{m'} = p`; und weil :math:`p` eine Primzahl ist, muss einer der Factoren der Einheit gleich sein. Es sei :math:`a_m = \pm p` und :math:`b_{m'} = \pm 1`. Auch der Coefficient des linearen Gliedes muss, wie die Formel für :math:`f(z)` zeigt, durch :math:`p` teilbar sein. Dieser lautet
+
+.. math::
+
+   a_{m-1} b_{m'} + a_m b_{m'-1}.
+
+Hieraus folgt, dass :math:`a_{m-1}` durch :math:`p` teilbar sein muss.
+
+Das gleiche finden wir für :math:`a_{m-2}` aus dem Coefficienten des quadratischen Gliedes
+
+.. math::
+
+   a_{m-2} b_{m'} + a_{m-1} b_{m'-1} + a_m b_{m'-2},
+
+(denn die beiden letzten Ausdrücke lassen sich durch :math:`p` teilen und

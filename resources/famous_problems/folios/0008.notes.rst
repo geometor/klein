@@ -1,0 +1,11 @@
+:folio: 0008
+:page: [II]
+:language: de
+
+Philological Audit — Folio 0008 (p. [II])
+=========================================
+
+- **Printed page**: ``[II]`` (unnumbered title page verso).
+- **Unit**: ``title-de``.
+- **Layout**: Centered two-line copyright reservation set in small roman capitals between two thin short horizontal printer's rules.
+- **Physical notes**: Noticeable show-through of the interior title page (``0007.png``) and BGT vignette on the reverse of the thin paper; small dark fleck at lower right matching the speck on ``0007.png``.

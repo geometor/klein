@@ -1,0 +1,15 @@
+:folio: 0016
+:page: 14
+:language: de
+
+Philological Audit — Folio 0016 (p. 14)
+=======================================
+
+- **Printed page**: ``14`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 4.`` (unit ``erlangen_program/sec_04``).
+- **Footnotes**: ``1)`` → ``[#f0016-1]`` (extended form of § 2 principle), ``2)`` → ``[#f0016-2]`` (twisted cubic ``Raumcurve dritter Ordnung`` and generalization to ``n`` dimensions).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Binäre Formentheorie und projectivische Geometrie der Punctsysteme auf einem Kegelschnitte ist dasselbe, d. h. jedem binären Satze entspricht ein Satz über derartige Punctsysteme und umgekehrt``.
+  - Mathematical symbols ``A'``, ``B``, ``B'``, ``n`` set as inline ``:math:``.
+  - Authentic 1872 forms preserved: ``Projection``, ``Puncte``, ``Princip``, ``studiren``, ``mit ändern lässt``, ``Punctsystemen``, ``auffassten``, ``Ueberlegung``, ``Fundamentalpunct``, ``Projectionspunct``, ``Raumcurve``.
+- **Boundary cues**: Continues ``die neuere Algebra als`` from folio ``0015``; ends mid-sentence at ``Man`` (continues on folio ``0017`` / p. 15).

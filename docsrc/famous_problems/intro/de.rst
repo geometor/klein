@@ -1,8 +1,12 @@
-:type: de
-:title: Vorwort & Einleitung (1895 Deutsch)
 :layout: book
+:type: de
+:language: de
 :canonical_id: Intro
+:breadcrumb_title: Intro
 :order: 1
+:folios: 0009, 0013, 0014, 0015
+:page: [III]–3
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-intro-de:
 

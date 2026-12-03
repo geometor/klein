@@ -1,0 +1,39 @@
+:folio: 0007
+:page: [I]
+:language: de
+:unit: title-de
+
+Vorträge über ausgewählte Fragen der Elementargeometrie
+=======================================================
+
+| **F. KLEIN,**
+| VORTRÄGE ÜBER AUSGEWÄHLTE FRAGEN
+| DER
+| **ELEMENTARGEOMETRIE.**
+|
+| AUSGEARBEITET
+| VON
+| **F. TÄGERT.**
+
+----
+
+| EINE FESTSCHRIFT
+| ZU DER
+| PFINGSTEN 1895 IN GÖTTINGEN STATTFINDENDEN
+| DRITTEN VERSAMMLUNG
+| DES
+| VEREINS ZUR FÖRDERUNG DES MATHEMATISCHEN UND
+| NATURWISSENSCHAFTLICHEN UNTERRICHTS.
+
+----
+
+| MIT 10 IN DEN TEXT GEDRUCKTEN FIGUREN
+| UND 2 LITHOGRAPHIERTEN TAFELN.
+
+.. picture:: 0007.g1.png
+   :alt: B. G. Teubner publisher monogram (BGT)
+   :class: archival-plate
+
+| LEIPZIG,
+| DRUCK UND VERLAG VON B. G. TEUBNER.
+| 1895

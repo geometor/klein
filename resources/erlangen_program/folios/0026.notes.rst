@@ -1,0 +1,14 @@
+:folio: 0026
+:page: 24
+:language: de
+
+Philological Audit — Folio 0026 (p. 24)
+=======================================
+
+- **Printed page**: ``24`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 7.`` (unit ``erlangen_program/sec_07``).
+- **Footnotes**: None.
+- **1872 orthography & punctuation**:
+  - No final period printed after the parenthetical ``(vergl. §. 10 u. a.)`` at the close of paragraph 1; preserved verbatim.
+  - Authentic 1872 forms preserved: ``Ueberlegungen``, ``Lie's``, ``anzuschliessen``, ``bez.``, ``Göttinger Nachrichten 1871. N. 7, 22``, ``Variabeln``, ``grossen``, ``Projection``, ``§. 5``, ``Punctepaar``, ``Uebertragen``, ``reciproken``, ``resultirende``.
+- **Boundary cues**: Continues ``in ihrer Beziehung`` from folio ``0025``; ends mid-word with cross-folio trailing hyphen ``über-`` (continues onto folio ``0027`` / p. 25, owned by worker KE2).

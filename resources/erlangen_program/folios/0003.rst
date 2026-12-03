@@ -1,0 +1,29 @@
+:folio: 0003
+:page: [1]
+:language: de
+:unit: title-de
+
+Vergleichende Betrachtungen über neuere geometrische Forschungen
+================================================================
+
+| Vergleichende Betrachtungen
+| über
+| neuere geometrische Forschungen
+|
+| von
+|
+| **Dr. Felix Klein,**
+| o. ö. Professor der Mathematik an der Universität Erlangen.
+
+----
+
+| **Programm**
+| zum Eintritt in die philosophische Facultät und den Senat
+| der k. Friedrich-Alexanders-Universität
+| zu Erlangen.
+
+----
+
+| Erlangen.
+| Verlag von Andreas Deichert.
+| 1872.

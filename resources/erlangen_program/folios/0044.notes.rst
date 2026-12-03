@@ -1,0 +1,10 @@
+Folio 0044 (p. 42) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``42`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes Note ``III.`` (``erlangen_program/notes/note_03``), then emits ``.. unit-break:: erlangen_program/notes/note_04`` before Note ``IV. Ueber Mannigfaltigkeiten von beliebig vielen Dimensionen.`` (printed in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``Werth`` / ``Werthe``, ``Standpuncte``, ``abstracterer``, ``gewiss``, ``wünschenswerth``, ``Gesichtspunct``, ``dass`` / ``Dass``, ``Ueber``, ``Puncte`` / ``Puncten``, ``discutirt``, ``ebenso wenig`` (two words), ``Jemanden``, ``unbegränzt`` (with ``ä``), ``im Stande``.
+  - Mixed capitalization ``etwas selbständiges`` (Note III, para. 2) vs. ``etwas Selbständiges`` (Note III, para. 3); preserved verbatim.
+- **Boundary cues**: Continues mid-sentence from fol. ``0043`` (p. 41: ``... Betrachtungen`` / ``gemeint.``); breaks mid-sentence in Note IV at bottom (``... von den Puncten eines``) onto fol. ``0045`` (p. 43).

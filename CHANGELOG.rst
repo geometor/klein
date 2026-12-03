@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.0 (2026-12-03)
+------------------
+
+- Ingested all 52 archival BSB MDZ scans (``bsb11112449``) of Felix Klein's 1872 *Erlangen Program* (*Vergleichende Betrachtungen über neuere geometrische Forschungen*, Erlangen: Andreas Deichert) with 100% vision-verified diplomatic German folios (``0003``–``0050``), fresh GEOMETOR 1872 semantic English translation on ``index.rst``, and M. W. Haskell's 1893 translation preserved on the dedicated ``haskell.rst`` historical companion track.
+- Ingested all 88 archival BSB MDZ scans (``bsb11651203``) of Felix Klein's 1895 *Vorträge über ausgewählte Fragen der Elementargeometrie* (Leipzig: B. G. Teubner), vision-transcribed 60/73 content folios (13 prose folios transparently flagged ``pending_manual_review`` for vetting in ``publish folio``), inverted the Teubner monogram (``0007.g1.png``) and both fold-out lithograph plates (*Tafel I* ``0079.g0.png``, *Tafel II* ``0081.g0.png``), and calibrated all 22 geometric figures (``Fig. 1``–``10`` and ``Fig. I``–``XII``) as 5-layer ``.euclid-graphic`` SVGs (``97.7%``–``100.0%`` ink overlap).
+- Implemented dual-edition deterministic ``geometor.klein.assemble`` pipeline rebuilding both ``docsrc/erlangen_program/`` and ``docsrc/famous_problems/`` (including ``.. collection::`` containers, authentic 1895 *Inhaltsverzeichnis*, *Tafel I & II* plates, and GitHub folio provenance tables) directly from ``resources/``.
+
 0.1.3 (2026-11-15)
 ------------------
 

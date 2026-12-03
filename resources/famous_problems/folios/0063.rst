@@ -1,0 +1,58 @@
+:folio: 0063
+:page: 51
+:language: de
+:unit: famous_problems/part_2/ch_03
+:signature: 4*
+
+also hat in unserer Reihenentwicklung :math:`h` als niedrigsten Exponenten :math:`p`, und es ist demnach
+
+.. math::
+
+   \varphi(h + \varkappa) = \sum_{r=p}^{r=np+p-1} c_r' h^r.
+
+Die Coefficienten :math:`c_r'` sind wieder rationale Brüche mit dem Nenner :math:`(p - 1)!`. Dieser hebt sich indess, wie früher, überall fort, sowie wir :math:`r!` für :math:`h^r` einsetzen.
+
+Diesmal sind aber *sämtliche* Reihenglieder durch :math:`p` teilbar, denn schon das erste lautet:
+
+.. math::
+
+   \frac{(-1)^{\varkappa p} \varkappa^{p-1} [(\varkappa - 1)!\,(n - \varkappa)!]^p\,p!}{(p - 1)!} = (-1)^{\varkappa p} \varkappa^{p-1} [(\varkappa - 1)!\,(n - \varkappa)!]^p\,p.
+
+:math:`\varphi(h + \varkappa)` *ist also eine ganze durch* :math:`p` *teilbare Zahl.*
+
+3\. Nach diesen Vorbereitungen wenden wir uns zu dem Beweise, dass die Gleichung
+
+.. math::
+
+   F(e) = C_0 + C_1 e + C_2 e^2 + \dots + C_n e^n = 0
+
+unmöglich ist.
+
+Als diejenige ganze Zahl :math:`M`, mit der wir (s. oben) diese Gleichung multiplicieren wollen, wählen wir eben :math:`\varphi(h)`, so dass
+
+.. math::
+
+   \varphi(h) F(e) = C_0 \varphi(h) + C_1 \varphi(h) e + C_2 \varphi(h) e^2 + \dots + C_n \varphi(h) e^n.
+
+Es kommt dann darauf an, die Producte :math:`\varphi(h) e, \varphi(h) e^2, \dots` jedes für sich in eine ganze Zahl und einen Bruch zu spalten. Dies gelingt mit Hülfe der Reihe für :math:`e^x` sehr schön. Betrachten wir ein beliebiges Product :math:`e^\varkappa \varphi(h)` und entwickeln wir :math:`\varphi(h)`, so wird
+
+.. math::
+
+   e^\varkappa \varphi(h) = e^\varkappa \sum_r c_r h^r.
+
+Ein beliebiges Glied dieser Summe hat dann, abgesehen von einer Constanten, die Form:
+
+.. math::
+
+   e^\varkappa h^r = h^r + \frac{h^r \varkappa}{1!} + \frac{h^r \varkappa^2}{2!} + \dots + \frac{h^r \varkappa^r}{r!} + \frac{h^r \varkappa^{r+1}}{(r + 1)!} + \dots.
+
+Wenn wir an die Bedeutung :math:`h^r = r!` denken, so können wir diese Reihe so umformen:
+
+.. math::
+
+   \begin{aligned}
+   e^\varkappa h^r = h^r &+ \frac{r h^{r-1} \varkappa}{1!} + \frac{r(r - 1) h^{r-2} \varkappa^2}{2!} + \dots + \frac{r h \varkappa^{r-1}}{1!} + \varkappa^r \\
+   &+ \varkappa^r \left[ \frac{\varkappa}{(r + 1)} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots \right].
+   \end{aligned}
+
+Hier steht in der ersten Zeile einfach das Binom :math:`(h + \varkappa)^r`. Was

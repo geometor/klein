@@ -1,0 +1,18 @@
+:folio: 0044
+:page: 32
+:language: de
+
+Philological Audit — Folio 0044 (p. 32)
+=======================================
+
+- **Printed page**: ``32`` (verso; running head ``Allgemeines`` anticipates Chapter V).
+- **Units & boundaries**:
+  - Opening through ``beigefügten Tafel.`` concludes Chapter IV § 9 (``famous_problems/part_1/ch_04``).
+  - Mid-page ``.. unit-break:: famous_problems/part_1/ch_05`` immediately before centered heading ``V. Kapitel.`` / bold ``Allgemeines über algebraische Constructionen.``.
+- **Graphics**: ``0044.g1`` (**Fig. 8.**) — final fixed-circle step constructing ``\frac{(\eta_0')}{\eta_0'}`` and ``\eta_0''`` via line ``1`` (connecting ``+4`` on upper tangent through ``(\eta_0')`` on lower tangent to the extended vertical diameter) and line ``2`` (connecting that vertical-diameter point to ``\frac{4}{\eta_0'}`` on the upper tangent).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``projicieren``, ``verticalen``, ``x-Axe``, ``Abscisse``, ``Projicieren``, ``Cosinus``, ``zweckmässig``, ``Projectionsstrahl``, ``direct``, ``giebt``, ``Construction``, ``Constructionen``, ``construieren``.
+  - Italicized phrase ``*das Falten von Papier*`` preserved verbatim.
+  - Cross-reference to folding plate: ``Fig. II der beigefügten Tafel.``
+  - Minor ink smudge over the closing parenthesis of ``\frac{(\eta_0')}{\eta_0'}`` in the numerator; confirmed from the immediately following equations as ``(\eta_0')``.
+- **Boundary cues**: Continues ``mit der geraden`` from folio ``0043`` / p. 31; Chapter V § 1 continues on folio ``0045`` / p. 33.

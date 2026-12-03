@@ -1,0 +1,14 @@
+:folio: 0023
+:page: 21
+:language: de
+
+Philological Audit — Folio 0023 (p. 21)
+=======================================
+
+- **Printed page**: ``21`` (centered over wavy rule; recto).
+- **Section**: Continuation of ``§. 6.`` (unit ``erlangen_program/sec_06``).
+- **Footnotes**: ``1)`` → ``[#f0023-1]`` (cross-ratio ``Doppelverhältnisse`` of four points on a line or circle under reciprocal radii).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Doppelverhältnisse`` (in footnote 1).
+  - Authentic 1872 forms preserved: ``reciproken``, ``Puncte`` / ``Punct`` / ``Puncten``, ``Elementar-Begriffe`` (hyphenated in paragraph 3) vs. ``Elementarbegriffe`` (solid in paragraph 4), ``specielle``, ``Fundamentalgebilde``, ``charakterisirt`` (with ``k`` here, contrasting with ``characterisirt`` earlier), ``so wie`` (two words), ``bez.``.
+- **Boundary cues**: Continues ``dargestellt worden`` from folio ``0022``; ends mid-sentence at ``mit einem ausgezeichneten`` (continues on folio ``0024`` / p. 22).

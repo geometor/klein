@@ -1,0 +1,13 @@
+:folio: 0008
+:page: 6
+:language: de
+:unit: erlangen_program/sec_01
+
+Ein Beispiel für eine Transformationsgruppe bildet die Gesammtheit der Bewegungen (jede Bewegung als eine auf den ganzen Raum ausgeführte Operation betrachtet). Eine in ihr enthaltene Gruppe bilden etwa die Rotationen um einen Punct\ [#f0008-1]_. Eine Gruppe, welche umgekehrt die Gruppe der Bewegungen umfasst, wird durch die Gesammtheit der Collineationen vorgestellt. Die Gesammtheit der dualistischen Umformungen bildet dagegen keine Gruppe — denn zwei dualistische Umformungen ergeben zusammen wieder eine Collineation —, wohl aber wird wieder eine Gruppe erzeugt, wenn man die Gesammtheit der dualistischen mit der Gesammtheit der collinearen zusammenfügt\ [#f0008-2]_.
+
+Es gibt nun räumliche Transformationen, welche die geometrischen Eigenschaften räumlicher Gebilde überhaupt ungeändert lassen. Geometrische Eigenschaften sind nämlich ihrem Begriffe nach unabhängig von der Lage, die das zu untersuchende Gebilde im Raume einnimmt, von seiner absoluten Grösse, endlich auch von dem Sinne\ [#f0008-3]_, in welchem seine Theile geordnet sind. Die Eigenschaften eines räumlichen Gebildes bleiben also ungeändert durch alle Bewegungen des Raumes, durch seine Aehnlichkeitstransformationen, durch den Process der Spiegelung, sowie durch alle Transformationen, die sich aus diesen zusammensetzen. Den Inbegriff aller dieser Transformationen bezeichnen wir als die *Hauptgruppe*\ [#f0008-4]_ räumlicher Aenderungen; *geometrische Eigenschaften werden durch die*
+
+.. [#f0008-1] Camille Jordan hat alle Gruppen aufgestellt, die überhaupt in der Gruppe der Bewegungen enthalten sind: Sur les groupes de mouvements. Annali di Matematica. t. II.
+.. [#f0008-2] Die Transformationen einer Gruppe brauchen übrigens durchaus nicht, wie das bei den im Texte zu nennenden Gruppen allerdings immer der Fall sein wird, in stetiger Aufeinanderfolge vorhanden zu sein. Eine Gruppe bildet z. B. auch die endliche Reihe von Bewegungen, die einen regelmässigen Körper mit sich selbst zur Deckung bringen, oder die unendliche, aber discrete Reihe, welche eine Sinuslinie sich selber superponiren.
+.. [#f0008-3] Unter dem Sinne verstehe ich hier die Eigenschaft der Anordnung, welche den Unterschied von der symmetrischen Figur (dem Spiegelbilde) begründet. Ihrem Sinne nach unterschieden sind also z. B. eine rechts- und eine linksgewundene Schraubenlinie.
+.. [#f0008-4] Dass diese Transformationen eine Gruppe bilden, ist begrifflich nothwendig.

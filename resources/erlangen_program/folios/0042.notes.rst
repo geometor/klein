@@ -1,0 +1,12 @@
+Folio 0042 (p. 40) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``40`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes ``§. 10.`` / ``Schlussbemerkungen.`` (``erlangen_program/sec_10``).
+- **Footnotes**: ``1)`` -> ``[#f0042-1]_`` on infinitesimal transformations in ordinary and partial differential equations (citing *Math. Ann.* V and *Mittheilungen der Academie zu Christiania*, May 1872).
+- **1872 orthography & printer quirks**:
+  - Paragraph 2, lines 1–2: prints ``symmetrischen Functionen der Coefficienten`` (an original 1872 authorial slip for *der Wurzeln*, later corrected in *Math. Ann.* 43); preserved verbatim.
+  - ``Aehnlichkeit``, ``u. s. w.``, ``fliessende``, ``grössere``, ``§. 5``, ``Standpunct``, ``projectivischen``, ``dass``, ``citirten``, ``§. 6.``, ``§§. 1, 3``, ``Theil``, ``muss``, ``§. 7.``, ``verwerthen``, ``bes.``, ``vergl.``, ``Mittheilungen``, ``Academie``.
+  - Footnote 1: prints ``auseinandergesetzt, (vergl. ... Mai 1872.)`` with comma before parenthesis and period inside closing parenthesis; preserved verbatim.
+  - Sperrsatz on ``*Lie*`` (once in body, twice in footnote 1).
+- **Boundary cues**: Continues mid-sentence from fol. ``0041`` (p. 39: ``... der`` / ``Aehnlichkeit ...``); concludes the main text (``§. 10.`` / ``Schlussbemerkungen.``) cleanly at bottom before fol. ``0043`` (p. 41).

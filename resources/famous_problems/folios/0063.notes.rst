@@ -1,0 +1,15 @@
+:folio: 0063
+:page: 51
+:language: de
+
+Philological Audit — Folio 0063 (p. 51)
+=======================================
+
+- **Printed page**: ``51`` (top right); running header ``Die Transcendenz von e.``.
+- **Quire signature**: ``4*`` (bottom right).
+- **Section / unit**: Completes Part II, Ch. III, § 2c and begins § 3 (``famous_problems/part_2/ch_03``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Coefficienten``, ``indess``, ``sämtliche``, ``teilbare``, ``dass``, ``multiplicieren``, ``so dass``, ``Producte``, ``Hülfe``, ``Product``, ``Constanten``.
+  - Section number ``3.`` escaped as ``3\.`` to prevent Docutils enumerated-list start-value warning.
+- **Boundary cues**: Continues sentence from folio ``0062`` (p. 50); ends mid-sentence at ``Was`` (continues on folio ``0064`` / p. 52 with ``die zweite Zeile angeht,``).

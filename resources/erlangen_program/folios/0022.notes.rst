@@ -1,0 +1,16 @@
+:folio: 0022
+:page: 20
+:language: de
+
+Philological Audit — Folio 0022 (p. 20)
+=======================================
+
+- **Printed page**: ``20`` (centered over wavy rule; verso).
+- **Sections**:
+  - Closing paragraph of ``§. 5.`` (unit ``erlangen_program/sec_05``; opens flush-left continuing final paragraph of folio ``0021``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_06`` immediately before ``§. 6.`` (*Die Geometrie der reciproken Radien. Die Interpretation von x+iy.*).
+- **Footnotes**: No new footnotes initiated on this page. The bottom margin carries the spillover conclusion of folio ``0021`` footnote ``1)``: ``es aus gegebenen Elementen durch gegebene Operationen entstanden ist. (Zweite Auflage von Dirichlet's Vorlesungen.)`` (transcribed in full on ``0021.rst`` to preserve Docutils reference integrity).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``so müssen wir die Raumelemente ... zerlegt werden kann.`` and ``Gesammtheit derjenigen Umformungen ... durch reciproke Radien entstehen``.
+  - Authentic 1872 forms preserved: ``(§. 9)``, ``Körper-Begriff``, ``Schlussparagraphen``, ``reciproken``, ``§§. 2. 3``, ``Classe``, ``Ueberlegungen``, ``sog. Cycliden``, ``anallagmatische``, ``Orthogonalsysteme``, ``zusammengefasst``, ``Gesammtheit``.
+- **Boundary cues**: Ends mid-sentence at ``dargestellt worden`` (continues on folio ``0023`` / p. 21).

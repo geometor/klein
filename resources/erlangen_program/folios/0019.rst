@@ -1,0 +1,19 @@
+:folio: 0019
+:page: 17
+:language: de
+:unit: erlangen_program/sec_05
+:signature: 2
+
+Die Gesammtheit der Punctepaare des Kegelschnitts lässt sich aber auf die Gesammtheit der Geraden der Ebene beziehen, indem man jede Gerade dem Punctepaare zuordnet, in welchem sie den Kegelschnitt trifft. Bei dieser Abbildung gehen die linearen Transformationen des Kegelschnitts in sich selbst in die linearen Transformationen der (aus Geraden bestehend gedachten) Ebene über, welche den Kegelschnitt ungeändert lassen. Ob wir aber die aus den letzteren bestehende Gruppe betrachten, oder die Gesammtheit der linearen Transformationen der Ebene zu Grunde legen und den zu untersuchenden Gebilden der Ebene den Kegelschnitt allemal hinzufügen, ist nach §. 2 gleichbedeutend. Indem wir alle diese Ueberlegungen zusammen nehmen, haben wir:
+
+*Die Theorie der binären Formen und die projectivische Geometrie der Ebene unter Zugrundelegung eines Kegelschnittes sind gleichbedeutend.*
+
+Da endlich projectivische Geometrie der Ebene unter Zugrundelegung eines Kegelschnittes eben wegen der Gleichheit der Gruppe mit der projectivischen Massgeometrie coïncidirt, die man in der Ebene auf einen Kegelschnitt gründen kann\ [#f0019-1]_, so mögen wir auch so sagen:
+
+*Die Theorie der binären Formen und die allgemeine projectivische Massgeometrie in der Ebene sind dasselbe.*
+
+Statt des Kegelschnitts in der Ebene können wir in der vorstehenden Betrachtung die Curve dritter Ordnung im Raume setzen etc., doch mag dies unausgeführt bleiben. Der hier dargelegte Zusammenhang zwischen der Geometrie der Ebene, weiterhin des Raumes oder einer beliebig ausgedehnten Mannigfaltigkeit deckt sich im Wesentlichen mit dem von Hesse vorgeschlagenen Uebertragungsprincipe (Borchardt's Journal Bd. 66).
+
+Ein Beispiel ganz ähnlicher Art ergibt die projectivische Geometrie des Raumes, oder, anders ausgedrückt, die Theo-
+
+.. [#f0019-1] Vergl. Note V.

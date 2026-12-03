@@ -1,0 +1,22 @@
+:folio: 0025
+:page: 23
+:language: de
+:unit: erlangen_program/sec_06
+
+*Die Theorie der binären Formen findet ihre Darstellung durch die Geometrie der reciproken Radien in der reellen Ebene, so zwar, dass auch die complexen Werthe der Variabeln repräsentirt werden.*
+
+Von der Ebene mögen wir, um in den gewohnteren Vorstellungskreis der projectivischen Umformungen zu gelangen, zur Fläche zweiten Grades aufsteigen. Da wir nur reelle Elemente der Ebene betrachteten, ist es nicht mehr gleichgültig, wie man die Fläche wählt; sie ist ersichtlich nicht geradlinig zu nehmen. Insbesondere können wir uns dieselbe — wie man das zur Interpretation einer complexen Veränderlichen auch sonst thut — als Kugelfläche denken und erhalten so den Satz:
+
+*Die Theorie der binären Formen complexer Variablen findet ihre Repräsentation in der projectivischen Geometrie der reellen Kugelfläche.*
+
+Ich habe mir nicht versagen mögen, in einer Note\ [#f0025-1]_ noch auseinanderzusetzen, wie schön dieses Bild die Theorie der binären cubischen und biquadratischen Formen erläutert.
+
+.. unit-break:: erlangen_program/sec_07
+
+§. 7. Erweiterungen des Vorangehenden. Lie's Kugelgeometrie.
+------------------------------------------------------------
+
+An die Theorie der binären Formen, die Geometrie der reciproken Radien und die Liniengeometrie, welche im Vorstehenden coordinirt und nur durch die Zahl der Veränderlichen unterschieden scheinen, lassen sich gewisse Erweiterungen knüpfen, die nun auseinandergesetzt werden mögen. Dieselben sollen einmal dazu beitragen, den Gedanken, dass die Gruppe, welche die Behandlungsweise gegebener Gebiete bestimmt, beliebig erweitert werden kann, an neuen Beispielen zu erläutern; dann aber ist namentlieh die Absicht gewesen, Betrachtungen, welche Lie in einer neueren Abhandlung niedergelegt hat\ [#f0025-2]_, in ihrer Beziehung
+
+.. [#f0025-1] Vergl. Note VII.
+.. [#f0025-2] Partielle Differentialgleichungen und Complexe. Math. Annalen V.

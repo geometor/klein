@@ -1,0 +1,56 @@
+:folio: 0026
+:page: 14
+:language: de
+:unit: famous_problems/part_1/ch_03
+
+schränken, dass :math:`n = p` oder :math:`n = p^\alpha`, gleich einer Primzahl oder einer Primzahlpotenz ist. Denn ist :math:`n` eine zusammengesetzte Zahl, so kann man die Aufgabe immer auf eine Teilung in die Primzahlteile, welche :math:`n` zusammensetzen, zurückführen. Wird z. B. eine Teilung in 15 gleiche Teile verlangt, so genügt es, die Teilung in 3 und 5 Teile durchführen zu können, da sich aus der Gleichung :math:`\frac{2}{3} - \frac{3}{5} = \frac{1}{15}` die Teilung in 15 Teile hinterher von selbst ergiebt.
+
+3. Wie sich herausstellen wird, ist die Teilung in :math:`p` gleiche Teile nur ausführbar, wenn :math:`p` eine Primzahl von der Form :math:`p = 2^h + 1` ist. Wir werden zunächst zeigen, dass, wenn eine Primzahl durch diese Form dargestellt werden soll, :math:`h = 2^\mu`, d. h. selbst gleich einer Potenz von 2 sein muss. Hierzu sind einige ganz einfache zahlentheoretische Betrachtungen erforderlich, wobei wir von dem sog. *Fermat'schen Satze* ausgehen. Dieser lautet:
+
+*Ist* :math:`p` *eine Primzahl und die ganze Zahl* :math:`a` *nicht durch* :math:`p` *teilbar, so gilt die Congruenz:*
+
+.. math::
+
+   a^{p-1} \equiv +1 \; (\mathit{mod.}\; p).
+
+Diese :math:`(p - 1)`\-te Potenz braucht indessen nicht die niedrigste zu sein, welche bei gegebenem :math:`a` die Congruenz befriedigt. Ist :math:`s` diese niedrigste Potenz von :math:`a`, so, lässt sich beweisen, muss :math:`s` ein Teiler von :math:`p - 1` sein. Ist speciell :math:`s = p - 1`, so sagt man: :math:`a` ist eine *Primitivwurzel* von :math:`p`, wobei wir bemerken, dass es für jede Primzahl solche Primitivwurzeln giebt. Von dem Begriff der Primitivwurzeln werden wir aber erst später Gebrauch machen.
+
+Es sei nun :math:`s` der niedrigste Exponent, welcher die Congruenz :math:`2^s \equiv +1 \; (\mathrm{mod.}\; p)`, wo :math:`p = 2^h + 1` ist, befriedigt. Man schliesst aus
+
+.. math::
+
+   p = 2^h + 1,
+
+dass
+
+.. math::
+
+   2^h = p - 1 < p
+
+ist.
+
+Andrerseits bedingt die Congruenz :math:`2^s \equiv +1 \; (\mathrm{mod.}\; p)` die Ungleichung :math:`2^s > p`, so dass :math:`p` liegt zwischen
+
+.. math::
+
+   2^h < p < 2^s,
+
+demnach ist
+
+.. math::
+
+   s > h.
+
+Aus den beiden Congruenzen
+
+.. math::
+
+   2^s \equiv +1 \; (\mathrm{mod.}\; p)
+
+und
+
+.. math::
+
+   2^h \equiv -1 \; (\mathrm{mod.}\; p)
+
+folgt durch Division

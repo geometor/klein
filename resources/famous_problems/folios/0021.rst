@@ -1,0 +1,46 @@
+:folio: 0021
+:page: 9
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+Denn liesse sich :math:`\varphi(x)` rational spalten, so dass
+
+.. math::
+
+   \varphi(x) = \psi(x)\,\chi(x)
+
+ist, so gäbe :math:`\varphi(x_1) = 0` entweder :math:`\psi(x_1) = 0` oder :math:`\chi(x_1) = 0` oder beides. Nach 10. müssen dann diese Gleichungen aber alle conjugierten Grössen zu Wurzeln haben. :math:`\varphi(x)` würde somit nicht die niedrigste Gleichung für die :math:`x_i` sein.
+
+12b. :math:`\varphi(x)` *hat keine mehrfachen Wurzeln*; denn hätte es solche, so liessen sich diese nach bekannten Methoden der Algebra rational abspalten, und :math:`\varphi(x)` wäre nicht mehr irreducibel.
+
+12c. :math:`\varphi(x)` *hat keine andern Wurzeln als die* :math:`x_i`; denn hätte es deren, so liessen sich diese aus :math:`F(x) = 0` und :math:`\varphi(x) = 0` rational abspalten, und :math:`\varphi(x)` wäre nicht irreducibel.
+
+12d. Wir wählen aus den conjugierten Grössen :math:`x_i` *sämtliche von einander verschiedenen* aus, ihre Zahl sei :math:`M`; dann ist, behaupte ich:
+
+.. math::
+
+   \varphi(x) = C(x - x_1)(x - x_2)\dots(x - x_M).
+
+Denn :math:`\varphi(x) = 0` enthält dann als Wurzeln sämtliche :math:`x_i` und hat keine mehrfachen Wurzeln. Es ist :math:`\varphi(x)` durch diese Angabe bis auf eine multiplicative Constante bestimmt, was aber für die *Gleichung* :math:`\varphi(x) = 0` keinen Unterschied macht.
+
+12e. :math:`\varphi(x) = 0` ist die *einzige* irreducible Gleichung mit rationalen Coefficienten für die :math:`x_i`. Denn, gäbe es eine andere irreducible rationale Gleichung :math:`f(x) = 0`, welche für :math:`x = x_1`, und also für alle :math:`x_i`, verschwindet, so müsste :math:`f(x)` durch :math:`\varphi(x)` teilbar sein, also
+
+.. math::
+
+   f(x) = \varphi(x)\,\psi(x).
+
+:math:`f(x)` wäre demnach reducibel, was unsrer Annahme widerspricht.
+
+Auf Grund der so bewiesenen fünf Eigenschaften von :math:`\varphi(x) = 0` können wir diese Gleichung schlechtweg als *die* irreducible Gleichung bezeichnen, welcher unsere :math:`x_i` genügen.
+
+13. Wir vergleichen nun :math:`F(x)` und :math:`\varphi(x)` mit einander. Beide haben nur die :math:`x_i` zu Wurzeln und :math:`\varphi(x)` ausserdem unter diesen keine mehrfachen. Da hiernach :math:`F(x)` durch :math:`\varphi(x)` teilbar sein muss, sei
+
+.. math::
+
+   F(x) = F_1(x)\,\varphi(x),
+
+wo :math:`F_1(x)` ebenso wie die beiden andern Gleichungen rationale Coefficienten hat, da es das Resultat einer aufgehenden Division ist. Wenn :math:`F_1(x)` keine Constante darstellt, so enthält es Wurzeln, die auch in :math:`F(x) = 0` stecken, also einige und darum nach 10. alle :math:`x_i`. Mithin ist auch :math:`F_1(x)` durch :math:`\varphi(x)` teilbar, und wir erhalten
+
+.. math::
+
+   F_1(x) = F_2(x)\,\varphi(x).

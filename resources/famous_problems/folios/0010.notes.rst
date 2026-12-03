@@ -1,0 +1,15 @@
+:folio: 0010
+:page: [IV]
+:language: de
+
+Philological Audit — Folio 0010 (p. [IV])
+=========================================
+
+- **Printed page**: ``[IV]`` (unnumbered verso).
+- **Unit**: ``famous_problems/contents``.
+- **Layout**: Centered ``Inhaltsverzeichnis.`` with right-aligned ``Seite.`` column header and dotted leaders linking each entry to its opening Arabic page number (pp. 1–27).
+- **Typography & 1895 orthography**:
+  - Chapter titles set in bold roman (except ``I. Kapitel:`` subtitle in regular roman); chapter numbers ``I.``–``IV.`` letter-spaced.
+  - Preserved authentic forms: ``Constructionen``, ``Ueber``, ``construierenden``, ``conjugierten``, ``irreducible``, ``Drittteilung``, ``Excurs``, ``Gauss'schen``, ``Irreducibilität``, ``Formulierung``, ``17-Ecks``.
+  - En-dashes printed as long dashes in ``1—4.``, ``2—4.``.
+- **Continuity**: Table of contents continues on folio ``0011`` (printed p. ``V``) with ``V. Kapitel``.

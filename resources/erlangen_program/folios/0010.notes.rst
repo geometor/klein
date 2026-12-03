@@ -1,0 +1,14 @@
+:folio: 0010
+:page: 8
+:language: de
+
+Philological Audit — Folio 0010 (p. 8)
+======================================
+
+- **Printed page**: ``8`` (centered over wavy rule; verso).
+- **Sections**:
+  - Closing paragraph of ``§. 1.`` (unit ``erlangen_program/sec_01``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_02`` immediately before ``§. 2.`` (*Transformationsgruppen, von denen die eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihr gegenseitiges Verhältniss.*).
+- **Footnotes**: None.
+- **1872 orthography**: ``adjungirenden``, ``fliessende``, ``subsumirenden``, ``umfasst``, ``nach einander`` (two words), ``Verhältniss``, ``Theile``, ``indess``, ``Punctes`` / ``Puncte`` / ``Punct``, ``Adjunction``, ``an sich sondern`` (no comma before ``sondern``), ``System's`` (genitive apostrophe), ``ertheilen``, ``fest halten`` (two words).
+- **Boundary cues**: Ends mid-sentence at ``die Hauptgruppe durch`` (continues immediately on folio ``0011`` / p. 9 with ``die in ihr enthaltene Gruppe ersetzen``).

@@ -1,0 +1,13 @@
+Folio 0041 (p. 39) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``39`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 10.`` / ``Schlussbemerkungen.`` (``erlangen_program/sec_10``).
+- **Footnotes**:
+  - ``1)`` -> ``[#f0041-1]_`` on *Grassmann*'s 1844 *Ausdehnungslehre* parallelizing combinatorics and extension theory.
+  - ``2)`` -> ``[#f0041-2]_`` citing Klein & Lie's joint *Math. Annalen* Bd. IV paper on W-curves.
+- **1872 orthography & typography**:
+  - ``operirt``, ``principiell``, ``projectivische``, ``zu Grunde``, ``präcisen``, ``verwerthen``, ``sog.``, ``concentrirt``, ``Aenderungen``, ``Objecte``, ``discreter``, ``thun``, ``lässt``, ``characterisirt``, ``fliesst``, ``dass``, ``Combinatorik``, ``parallelisirt``, ``Ueber``, ``Curven``.
+  - Trailing em-dash ``—`` at end of paragraph 1; preserved verbatim.
+  - Sperrsatz on ``*Galois*`` (three times in ``*Galois*'schen``), ``*Lie*``, ``*Serret*`` (``*Serret*'s``), ``*Jordan*`` (``C. *Jordan*'s``), and ``*Grassmann*`` (footnote 1).
+- **Boundary cues**: Continues mid-sentence from fol. ``0040`` (p. 38: ``... für invariante`` / ``Ausdrücke ...``); breaks mid-sentence at bottom (``... der Vertauschbarkeit, der``) onto fol. ``0042`` (p. 40).

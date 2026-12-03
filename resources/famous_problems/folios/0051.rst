@@ -1,0 +1,56 @@
+:folio: 0051
+:page: 39
+:language: de
+:unit: famous_problems/part_2/ch_01
+
+1844, und Liouville’s Journ. 16. 1851) beantwortet, und durch ihn
+in der That die Existenz transcendenter Zahlen nachgewiesen worden.
+Aber seine Betrachtungen, welche sich auf die Theorie der
+Kettenbrüche stützen, sind ziemlich compliciert. Wesentlich
+einfacher gestaltet sich die Untersuchung auf Grund der
+Entwicklungen, die Georg Cantor in einer Arbeit von fundamentaler
+Bedeutung: „Ueber eine Eigenschaft des Inbegriffes reeller
+algebraischer Zahlen“ (Crelle Journ. 77. 1873), gegeben hat. Sein
+Beweis soll in Folgendem dargelegt werden, indem wir einen
+vereinfachenden Gedanken benutzen, welchen Cantor in einer
+allerdings etwas anderen Fassung auf der Naturforscherversammlung
+in Halle 1891 vorgetragen hat.
+
+2. Der Beweis beruht darauf, dass die algebraischen Zahlen eine
+*abzählbare Menge* bilden, die transcendenten nicht. Cantor
+versteht darunter, dass erstere sich in einer gewissen Reihenfolge
+anordnen lassen, in welcher jede von ihnen einen bestimmten,
+gewissermassen numerierten Platz hat. Dieser Satz lässt sich auch
+so formulieren:
+
+*Die Mannigfaltigkeit der reellen algebraischen Zahlen und die
+Mannigfaltigkeit der positiven ganzen Zahlen können ein-eindeutig
+auf einander bezogen werden.*
+
+Wir kommen hier auf einen scheinbaren Widerspruch. Die positiven
+ganzen Zahlen bilden nur einen Teil der algebraischen; dadurch
+aber, dass jeder von den ersteren eine und nur eine von den
+letzteren zugeordnet wird, müsste der Teil gleich dem Ganzen sein.
+Dieser Einwand beruht auf einem falschen Analogieschluss. Der Satz,
+dass der Teil immer kleiner als das Ganze ist, verliert seine
+Gültigkeit für unendliche Mengen. So können wir z. B. den Inbegriff
+der ganzen positiven und den der geraden positiven Zahlen
+ein-eindeutig auf einander beziehen:
+
+.. math::
+
+   \begin{array}{ccccccc}
+   0 & 1 & 2 & 3 & \dots & n & \dots \\
+   0 & 2 & 4 & 6 & \dots & 2n & \dots
+   \end{array}
+
+Bei unendlich grossen Mengen sind daher die Worte „gross“ und
+„klein“ nicht recht am Platze. Zum Ersatz hat Cantor den Namen
+„*Mächtigkeit*“ eingeführt und sagt: *Zwei unendliche Mengen haben
+dieselbe Mächtigkeit, wenn sie sich ein-eindeutig auf einander
+beziehen lassen.* Der von uns zu beweisende Satz nimmt danach die
+Form an: *Der Inbegriff der reellen algebraischen Zahlen hat
+dieselbe Mächtigkeit wie der Inbegriff der ganzen positiven
+Zahlen.*
+
+Wir erhalten die Gesamtheit der reellen algebraischen Zahlen,

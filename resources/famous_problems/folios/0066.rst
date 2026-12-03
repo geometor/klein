@@ -1,0 +1,58 @@
+:folio: 0066
+:page: 54
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+:math:`\varkappa, \lambda, \dots` können sich nach Belieben auch imaginäre Grössen befinden. *Der allgemeine Lindemann’sche Satz* lautet also folgendermassen:
+
+*Es ist unmöglich, dass die Zahl* :math:`e` *einer Gleichung von der Form*
+
+.. math::
+
+   C_0 + C_1 \left( e^{\varkappa_1} + e^{\varkappa_2} + \dots + e^{\varkappa_N} \right) + C_2 \left( e^{\lambda_1} + e^{\lambda_2} + \dots + e^{\lambda_{N'}} \right) + \dots = 0
+
+*genüge, wo die Coefficienten* :math:`C` *reelle ganze Zahlen und die Exponenten* :math:`\varkappa` *für sich, die Exponenten* :math:`\lambda` *für sich etc. zusammengehörige algebraische Zahlen bedeuten.*
+
+In Worten könnte man diesen Satz auch so aussprechen:
+
+*Die Zahl* :math:`e` *ist nicht nur keine algebraische Zahl und also eine transcendente Zahl schlechtweg, sondern sie ist auch keine interscendente Zahl (nach Leibniz’ Ausdruck)*\ [#f0066-1]_ *und also eine transcendente Zahl höherer Ordnung.*
+
+Die Grössen :math:`\varkappa_1, \varkappa_2, \dots \varkappa_N` seien die Wurzeln der Gleichung
+
+.. math::
+
+   a k^N + a_1 k^{N-1} + \dots + a_N = 0,
+
+die Grössen :math:`\lambda_1, \lambda_2, \dots \lambda_{N'}` die Wurzeln der Gleichung
+
+.. math::
+
+   b l^{N'} + b_1 l^{N'-1} + \dots + b_{N'} = 0
+
+u. s. w.
+
+Diese Gleichungen müssen nicht notwendig irreducibel sein, auch braucht der Coefficient des höchsten Gliedes nicht gleich :math:`1`, die symmetrischen Functionen der Wurzeln (diese allein werden in unsern späteren Entwickelungen auftreten) brauchen also nicht ganze Zahlen zu sein.
+
+Da wir aber zuletzt doch ganze rationale Ausdrücke bedürfen werden, betrachten wir speciell symmetrische Functionen der Grössen
+
+.. math::
+
+   \begin{aligned}
+   &a \varkappa_1,\; a \varkappa_2, \dots a \varkappa_N, \\
+   &b \lambda_1,\; b \lambda_2, \dots b \lambda_{N'}, \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+welche wir als Wurzeln der Gleichungen
+
+.. math::
+
+   \begin{aligned}
+   (a k)^N &+ a_1 (a k)^{N-1} + a_2 a (a k)^{N-2} + \dots + a_N a^{N-1} = 0, \\
+   (b l)^{N'} &+ b_1 (b l)^{N'-1} + b_2 b (b l)^{N'-2} + \dots + b_{N'} b^{N'-1} = 0, \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+.. [#f0066-1] Leibniz bezeichnet eine Function :math:`x^\lambda`, wo :math:`\lambda` eine algebraische Irrationalität, als *interscendent*.

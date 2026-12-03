@@ -1,0 +1,15 @@
+:folio: 0052
+:page: 40
+:language: de
+
+Philological Audit — Folio 0052 (p. 40)
+=======================================
+
+- **Printed page**: ``40`` (verso; running head ``Die Existenz``).
+- **Unit**: ``famous_problems/part_2/ch_01`` (Part II, Chapter I, continuation of § 2 — Cantor's height ``N`` and enumeration table).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``irreducibel``, ``Grössen``, ``reduciblen``, ``Princip``.
+  - Italicized technical term ``*Höhe*`` and theorem clause preserved verbatim.
+  - Table notation: Prose uses ``\omega`` for the algebraic unknown, while the ``Gleichung`` column of the table writes ``x = 0``, ``x \pm 1 = 0``, ``2x \pm 1 = 0``, ``x \pm 2 = 0`` (and headers the root column ``\omega``); preserved verbatim.
+  - Table includes ``N = 1, 2, 3`` here and continues with ``N = 4`` at the top of folio ``0053`` / p. 41.
+- **Boundary cues**: Continues sentence from folio ``0051`` / p. 39; table continues seamlessly on folio ``0053`` / p. 41.

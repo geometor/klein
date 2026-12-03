@@ -1,0 +1,16 @@
+:folio: 0007
+:page: 5
+:language: de
+
+Philological Audit — Folio 0007 (p. 5)
+======================================
+
+- **Printed page**: ``5`` (centered over wavy rule; recto).
+- **Sections**:
+  - Closing paragraph of opening prefatory introduction (unit ``erlangen_program/prefatory-intro``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_01`` immediately before ``§. 1.`` (*Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems.*).
+- **Footnotes**: ``1)`` → ``[#f0007-1]`` (prefatory note on conciseness), ``2)`` → ``[#f0007-2]`` (``Gesammtheit der räumlichen Gebilde``), ``3)`` → ``[#f0007-3]`` (``Substitutionstheorie``).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Gruppe``, ``Transformationsgruppe``, and ``Substitutionstheorie`` (in footnote 3).
+  - Authentic 1872 forms preserved: ``Ueberschriften``, ``Gedanken's`` (genitive apostrophe), ``Punkte`` / ``Standpunkt`` (with ``k`` in prose, contrasting with ``Puncte`` in footnote 2), ``massgebend``, ``abzugränzen``, ``nothwendig``, ``Verständniss``, ``Einzel-Theorien``, ``Gesammtheit``, ``desshalb``, ``continuirlichen``, ``discreter Grössen``.
+- **Boundary cues**: Ends cleanly at paragraph end ``genannt werden.``; ``§. 1.`` continues on folio ``0008`` / p. 6.

@@ -1,0 +1,10 @@
+Folio 0037 (p. 35) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``35`` (centered at top over a small wavy rule); quire signature ``3*`` at bottom right.
+- **Section / unit**: Continues ``§. 9.`` (``erlangen_program/sec_09``).
+- **Footnotes**: ``1)`` -> ``[#f0037-1]_`` crediting *Lie* for the unified characterization of contact, point, and projective/dualistic transformations.
+- **1872 orthography & typography**:
+  - ``formuliren``, ``bewussten``, ``präcise``, ``in Bezug``, ``citirten``, ``dass``, ``Standpunct`` / ``Standpuncte``, ``Puncttransformationen``, ``projectivischen``, ``characterisiren``, ``definirt``, ``consecutiver`` / ``consecutive``, ``characteristische``, ``eben solche`` (two words).
+  - Sperrsatz on ``*Lie*`` in ``*Lie*'schen`` (paragraph 2) and in footnote 1.
+- **Boundary cues**: Continues mid-sentence from fol. ``0036`` (p. 34: ``... Eine Hauptfrage`` / ``wird, wie sich ...``); breaks mid-word at bottom (``... consecu-``) onto fol. ``0038`` (p. 36).

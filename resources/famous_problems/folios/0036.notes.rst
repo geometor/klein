@@ -1,0 +1,14 @@
+:folio: 0036
+:page: 24
+:language: de
+
+Philological Audit — Folio 0036 (p. 24)
+=======================================
+
+- **Printed page**: ``24`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, end of § 5 and opening of § 6).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``directen``, ``Functionen``, ``Multiplicationsschema``, ``in 5.,`` (period + comma), ``ausmultiplicierten Producte``.
+  - Printer's inflectional slip preserved verbatim: ``die symmetrische Functionen`` (missing final ``-n`` on ``symmetrische`` in § 6 opening sentence).
+  - Radical bar in ``\sqrt{17}`` printed without horizontal vinculum over ``17`` (typical 1895 Teubner font); encoded canonically as ``\sqrt{17}``.
+- **Boundary cues**: Opens with the 8×8 expanded period product announced at the bottom of folio ``0035`` / p. 23; ends mid-sentence with ``\eta_0' \cdot \eta_1' = (13 + 4 + 16 + 1)(8 + 9 + 15 + 2)`` continuing onto folio ``0037`` / p. 25.

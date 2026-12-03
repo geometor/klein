@@ -1,0 +1,15 @@
+:folio: 0006
+:page: 4
+:language: de
+
+Philological Audit — Folio 0006 (p. 4)
+======================================
+
+- **Printed page**: ``4`` (centered over wavy rule; verso).
+- **Section**: Continuation of opening untitled prefatory introduction (unit ``erlangen_program/prefatory-intro``).
+- **Footnotes**: Three footnotes set horizontally on a single line beneath a short rule: ``1)`` → ``[#f0006-1]`` (``Vergl. Note II.``), ``2)`` → ``[#f0006-2]`` (``Vergl. Note III.``), ``3)`` → ``[#f0006-3]`` (``Vergl. Note IV.``).
+- **1872 orthography & witness readings**:
+  - ``wär`` (line 27: ``Abstract genommen wär es im Folgenden nur nöthig``) — authentic 1872 subjunctive form, distinct from later modernizations printing ``war``.
+  - ``Vortheilhafteste`` (line 36, with ``th``) followed by a printed em-dash ``—`` at paragraph close.
+  - ``publiciren``, ``Disciplinen``, ``weiter bilden`` (two words), ``Gesichtspuncte`` (with ``c``), ``so dass``, ``Nothwendigkeit``, ``betr.``, ``characterisiren``, ``Es gibt``, ``nöthig``.
+- **Boundary cues**: Continues ``von Manchem`` from folio ``0005``; ends with complete paragraph + em-dash before final prefatory paragraph on folio ``0007`` / p. 5.

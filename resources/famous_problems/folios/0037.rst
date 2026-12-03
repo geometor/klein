@@ -1,0 +1,97 @@
+:folio: 0037
+:page: 25
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+ausmultipliciren, dieses Product gleich der Summe aller Wurzeln,
+folglich
+
+.. math::
+
+   \eta_0' \cdot \eta_1' = -1.
+
+Das giebt die zweite quadratische Gleichung:
+
+.. math::
+
+   {\eta'}^2 - \eta_0 \eta' - 1 = 0
+
+mit den Lösungen
+
+.. math::
+
+   \eta_0' = \frac{\eta_0 + \sqrt{\eta_0^2 + 4}}{2}, \qquad
+   \eta_1' = \frac{\eta_0 - \sqrt{\eta_0^2 + 4}}{2}.
+
+Ganz analog ist
+
+.. math::
+
+   (\eta_0') + (\eta_1') = \eta_1
+
+und
+
+.. math::
+
+   (\eta_0') \cdot (\eta_1') = -1.
+
+Also haben wir als dritte Gleichung:
+
+.. math::
+
+   (\eta')^2 - \eta_1 (\eta') - 1 = 0,
+
+woraus folgt:
+
+.. math::
+
+   (\eta_0') = \frac{\eta_1 + \sqrt{\eta_1^2 + 4}}{2}, \qquad
+   (\eta_1') = \frac{\eta_1 - \sqrt{\eta_1^2 + 4}}{2}.
+
+Zur Aufstellung der vierten Gleichung berechnen wir endlich
+
+.. math::
+
+   \eta_0'' + \eta_1'' = \eta_0'
+
+und
+
+.. math::
+
+   \eta_0'' \cdot \eta_1'' = (16 + 1)(13 + 4) = 12 + 3 + 14 + 5 = (\eta_0').
+
+Die Gleichung lautet somit:
+
+.. math::
+
+   {\eta''}^2 - \eta_0' \cdot \eta'' + (\eta_0') = 0
+
+und hat die Wurzeln:
+
+.. math::
+
+   \eta_0'' = \frac{\eta_0' + \sqrt{{\eta_0'}^2 - 4(\eta_0')}}{2}, \qquad
+   \eta_1'' = \frac{\eta_0' - \sqrt{{\eta_0'}^2 - 4(\eta_0')}}{2}.
+
+Auf diese Weise haben wir :math:`\eta_0'' = C_1` wirklich durch eine
+Reihenfolge von Quadratwurzeln berechnet.
+
+Wollen wir darauf :math:`\eta_0''` in eine Normalform bringen, so ist
+zu berücksichtigen, dass von den vier aufgestellten
+Quadratwurzelausdrücken der eine durch die übrigen rational darstellbar
+ist.
+
+Benutzen wir nämlich die früher aufgestellte Gleichung
+
+.. math::
+
+   (\eta_0' - \eta_1')\bigl((\eta_0') - (\eta_1')\bigr) = (\eta_0 - \eta_1),
+
+so finden wir, dass
+
+.. math::
+
+   \sqrt{\eta_0^2 + 4} \cdot \sqrt{\eta_1^2 + 4} = 2\sqrt{17}
+
+sein muss. :math:`\sqrt{\eta_1^2 + 4}` lässt sich also durch die beiden
+vorangegangenen Quadratwurzeln rational ausdrücken.

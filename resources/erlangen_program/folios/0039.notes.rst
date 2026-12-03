@@ -1,0 +1,12 @@
+Folio 0039 (p. 37) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``37`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 10.`` (``erlangen_program/sec_10``), introducing numbered subsections ``1.``, ``2.``, and ``3.`` (each printed in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``projectivische`` / ``projectivischen``, ``Gesammtheit``, ``Discussion``, ``unendlich Kleinen``, ``schliesst``, ``zu Grunde``, ``umfasst``, ``constantem`` / ``constanter``, ``Krümmungsmasse``, ``Variabeln``, ``andern``, ``Massbestimmung``, ``dass``, ``complex``, ``grosse``, ``§§. 5, 6, 7``.
+  - Subsection 1, line 5: prints ``hervorgehoben wie`` without comma; preserved verbatim.
+  - Subsection 3, line 2: prints ``von constantem verschwindenden Krümmungsmasse`` (mixed strong/weak dative ending); preserved verbatim.
+  - Sperrsatz on ``*Riemann*`` (twice) and ``*Riemann*'schen``.
+- **Boundary cues**: Starts a new paragraph at top after fol. ``0038`` (p. 36); breaks mid-sentence at bottom (``... aus der Gruppe``) onto fol. ``0040`` (p. 38).

@@ -1,0 +1,19 @@
+:folio: 0047
+:page: 45
+:language: de
+:unit: erlangen_program/notes/note_05
+
+tere Geometrie zu construiren habe. Aber die Fragestellung ist offenbar eine philosophische, welche die allgemeinsten Grundlagen unserer Erkenntniss betrifft. Den Mathematiker als *solchen* interessirt die Fragestellung nicht, und er wünscht, dass seine Untersuchungen nicht als abhängig betrachtet werden von der Antwort, die man von der einen oder der anderen Seite auf die Frage geben mag.
+
+.. unit-break:: erlangen_program/notes/note_06
+
+VI. Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constantem Krümmungsmasse.
+------------------------------------------------------------------------------------------
+
+Wenn wir Liniengeometrie mit der projectivischen Massbestimmung in einer fünffach ausgedehnten Mannigfaltigkeit in Verbindung setzen, müssen wir beachten, dass wir in den geraden Linien nur die (im Sinne der Massbestimmung) unendlich fernen Elemente der Mannigfaltigkeit vor uns haben. Es wird daher nöthig, zu überlegen, welchen Werth eine projectivische Massbestimmung für ihre unendlich fernen Elemente hat, und das mag hier etwas auseinandergesetzt werden, um Schwierigkeiten, die sich sonst der Auffassung der Liniengeometrie als einer Massgeometrie entgegen stellen, zu entfernen. Wir knüpfen diese Auseinandersetzungen an das anschauliche Beispiel, welches die auf eine Fläche zweiten Grades gegründete projectivische Massbestimmung ergibt.
+
+Zwei beliebig angenommene Puncte des Raumes haben in Bezug auf die Fläche eine absolute Invariante: ihr Doppelverhältniss zu den beiden Durchschnittspuncten ihrer Verbindungsgeraden mit der Fläche. Rücken aber die beiden Puncte auf die Fläche, so wird dies Doppelverhältniss unabhängig von der Lage der Puncte gleich Null, ausser in dem Falle, dass die beiden Puncte auf eine Erzeugende zu liegen kommen, wo es unbestimmt wird. Dies ist die einzige Particularisation, die in ihrer Beziehung eintreten kann, wenn sie nicht zusammenfallen, und wir haben also den Satz:
+
+*Die projectivische Massbestimmung, welche man im Raume auf eine Fläche zweiten Grades gründen kann, ergibt für die Geometrie auf der Fläche noch keine Massbestimmung.*
+
+Hiermit hängt zusammen, dass man durch lineare Trans-

@@ -1,0 +1,41 @@
+:folio: 0061
+:page: 49
+:language: de
+:unit: famous_problems/part_2/ch_03
+:signature: 4
+
+Wenn dagegen ein *nicht ausgerechnetes* Polynom :math:`\varphi(x)` vorliegt und wir wollen :math:`h` für :math:`x` eintragen, so bedeutet :math:`\varphi(h)`, dass das Polynom zuerst nach Potenzen von :math:`h` zu ordnen und *dann* statt :math:`h^r` :math:`r!` einzutragen ist. So ist z. B.
+
+.. math::
+
+   \varphi(\varkappa + h) = \sum_r c_r (\varkappa + h)^r = \sum_r c_r' h^r = \sum_r c_r' r!,
+
+wo die :math:`c` von :math:`\varkappa` abhängen.
+
+Diese Regeln wenden wir auf folgendes merkwürdige Polynom an:
+
+.. math::
+
+   \varphi(x) = x^{p-1} \frac{[(1 - x)(2 - x) \dots (n - x)]^p}{(p - 1)!},
+
+worin :math:`n` den Grad der für :math:`e` angenommenen algebraischen Gleichung und :math:`p` eine Primzahl bedeutet. :math:`p` nehmen wir grösser als :math:`n` und werden es später über alle Grenzen wachsen lassen. Insbesondere sei auch :math:`p > |C_0|`, eine beiläufige Festsetzung, von welcher wir später Gebrauch machen werden.
+
+Um eine geometrische Anschauung von :math:`\varphi(x)` zu gewinnen, construieren wir die Curve
+
+.. math::
+
+   y = \varphi(x).
+
+Sie schmiegt sich in den Punkten :math:`1, 2, \dots n` eng an die :math:`x`-Axe an und durchsetzt dieselbe hierbei, während im Punkte :math:`O` ein Anschmiegen ohne Durchsetzung stattfindet. Für Werthe von :math:`x` zwischen :math:`0` und :math:`n` liegt die Curve überall in nächster Nähe der :math:`x`-Axe. Für grössere Werthe von :math:`x` entfernt sie sich von der :math:`x`-Axe beliebig.
+
+Von der Function :math:`\varphi(x)` wollen wir jetzt drei für unsern Beweis wichtige Eigenschaften feststellen.
+
+a\) Ordnen wir :math:`\varphi(x)` nach Potenzen von :math:`x`, so dass
+
+.. math::
+
+   \varphi(x) = \sum_{r=p-1}^{r=np+p-1} c_r x^r = \frac{c' x^{p-1}}{(p - 1)!} + \frac{c'' x^p}{(p - 1)!} + \dots \pm \frac{x^{np+p-1}}{(p - 1)!},
+
+so verschwindet bei gegebenem endlichen :math:`x` und wachsendem :math:`p` schliesslich nicht nur :math:`\varphi(x)`, sondern auch die Summe der absoluten Werte :math:`\sum_r |c_r x^r|`.
+
+Für :math:`\varphi(x)` ist dies sofort klar, wenn wir auf die unentwickelte Form zurückgehen und berücksichtigen, dass mit wachsendem :math:`p` schliesslich die Potenz des Zählers gegen die Facultät des Nenners verschwindet. Für die Summe der absoluten Werte aber folgt das gleiche, wenn wir bemerken, dass wir dieselbe bekommen,

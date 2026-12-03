@@ -1,0 +1,17 @@
+:folio: 0065
+:page: 53
+:language: de
+
+Philological Audit — Folio 0065 (p. 53)
+=======================================
+
+- **Printed page**: ``53`` (top right); running header ``Die Transcendenz von π.`` (already naming Chapter IV, which begins mid-page).
+- **Quire signature**: None.
+- **Section / unit**: Completes Part II, Ch. III, § 3 (``famous_problems/part_2/ch_03``), then emits ``.. unit-break:: famous_problems/part_2/ch_04`` before ``IV. Kapitel.`` / ``Die Transcendenz der Zahl π.`` (§ 1).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``teilbar``, ``dividiert``, ``lässt``, ``Andrerseits``, ``Transcendenz``, ``Hermite’sche`` / ``Hermite’schen``, ``dass``.
+  - 19th-century German inequality sign ``\gtrless`` (denoting ``\neq``) preserved in ``G \equiv C_0 \varphi(h) \gtrless 0 (\text{mod. } p)`` and ``\varphi(h)\,F(e) \gtrless 0``.
+  - Two-line centered chapter heading (``IV. Kapitel.`` over bold ``Die Transcendenz der Zahl π.``) combined cleanly into the single RST title heading.
+  - Section number ``1.`` escaped as ``1\.``.
+- **Boundary cues**: Continues sentence from folio ``0064`` (p. 52); ends mid-sentence at ``Unter diesen`` (continues on folio ``0066`` / p. 54 with ``\varkappa, \lambda, \dots können sich...``).

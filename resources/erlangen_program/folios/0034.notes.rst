@@ -1,0 +1,11 @@
+Folio 0034 (p. 32) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``32`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes ``§. 8.`` (``erlangen_program/sec_08``), then emits ``.. unit-break:: erlangen_program/sec_09`` before the centered bold heading ``§. 9.`` / ``Von der Gruppe aller Berührungstransformationen.``.
+- **Footnotes**: ``1)`` -> ``[#f0034-1]_`` citing Lie's *Math. Ann.* V paper and *Göttinger Nachrichten* (Oct. 1872) note.
+- **1872 orthography & printer quirks**:
+  - Paragraph 1, line 5: prints singular ``aller Puncttransformation`` (omitting plural ``-en``); preserved verbatim.
+  - ``Puncttransformationen``, ``hinaus kommt`` (two words), ``projectivische``, ``Adjunction``, ``Standpuncte``, ``Construction``, ``Punctraum``, ``Vergl. bes.``, ``citirte``, ``Ueber``, ``Complexe``, ``betr.``, ``Mittheilungen``, ``vergl.``, ``Oct. 1872.``.
+  - Sperrsatz rendered as italics on ``*Die projectivische Geometrie ... Kugelkreises.*``, ``*Grassmann*``, ``*Jacobi*``, and ``*Lie*`` (in body and footnote 1).
+- **Boundary cues**: Continues mid-sentence from fol. ``0033`` (p. 31: ``... dass sie jeder`` / ``Ebene eine Ebene ...``); breaks mid-sentence at bottom (``... welche die``) onto fol. ``0035`` (p. 33).

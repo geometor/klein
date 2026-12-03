@@ -1,0 +1,61 @@
+:folio: 0044
+:page: 32
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Linie, welche den oberen Scheitel mit :math:`+\eta_0'` unten
+verbindet, vom unteren Scheitel aus auf die obere Tangente
+projicieren, wodurch wir dort :math:`\frac{4}{\eta_0'}` erhalten.
+Um das andere Stück abzutragen, verbinden wir den Punkt
+:g:`+4 <0044.g1:Pp4>` oben mit :g:`(η_0') <0044.g1:PE0p>` unten
+und danach den so auf dem verlängerten verticalen Durchmesser
+bestimmten Punkt mit :math:`\frac{4}{\eta_0'}`.
+
+.. picture:: 0044.g1.svg
+   :alt: Fig. 8. Construction von (η₀')/η₀' und η₀'' am festen Einheitskreis mittels der Linien 1 und 2.
+   :caption: Fig. 8.
+
+Diese Linie schneidet auf der :math:`x`-Axe gerade das gewünschte
+Stück :math:`\frac{(\eta_0')}{\eta_0'}` ab. Denn die Linie
+:g:`1 <0044.g1:/ Pp4 V />` (s. Fig.) hat die Gleichung
+
+.. math::
+
+   \bigl((\eta_0') - 4\bigr) y + 2x = 2(\eta_0').
+
+Sie schneidet auf dem verticalen Durchmesser
+:math:`\frac{2(\eta_0')}{(\eta_0') - 4}` ab. Die Gleichung der
+Linie :g:`2 <0044.g1:/ F0p V />` ist demnach
+
+.. math::
+
+   2\eta_0' x + \bigl((\eta_0') - 4\bigr) y = 2(\eta_0'),
+
+und ihr Durchschnittspunkt mit der :math:`x`-Axe hat die Abscisse
+:math:`\frac{(\eta_0')}{\eta_0'}`.
+
+Projicieren wir noch den oberen Durchschnittspunkt der Geraden
+:g:`2 <0044.g1:/ F0p V />` mit dem Kreise auf die :math:`x`-Axe
+vom oberen Scheitel aus, so erhalten wir
+:math:`\eta_0'' = 2\cos\frac{2\pi}{17}`. Will man den einfachen
+Cosinus selber haben, so zeichnet man zweckmässig einen
+horizontalen Durchmesser, auf dem dann unser letzter
+Projectionsstrahl direct :math:`\cos\frac{2\pi}{17}` abschneidet.
+Eine in diesem Punkte errichtete Senkrechte giebt sofort die erste
+und sechzehnte Ecke des regulären 17-Ecks.
+
+Die Periode :math:`\eta_0''` war willkürlich gewählt, man könnte
+statt ihrer jede andere zweigliedrige Periode bestimmen und würde
+dann der Reihe nach die übrigen 7 in Frage kommenden Cosinus
+finden. Eine ausgeführte Construction des 17-Ecks bietet Fig. II
+der beigefügten Tafel.
+
+.. unit-break:: famous_problems/part_1/ch_05
+
+V. Kapitel. Allgemeines über algebraische Constructionen.
+---------------------------------------------------------
+
+1. Indem wir die Constructionen mit Zirkel und Lineal nunmehr
+verlassen, wollen wir noch der Merkwürdigkeit halber erwähnen,
+dass neuerdings eine andere einfache Art zu construieren in
+Vorschlag gebracht worden ist, nämlich *das Falten von Papier*.

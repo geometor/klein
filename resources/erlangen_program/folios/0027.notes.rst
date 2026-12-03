@@ -1,0 +1,12 @@
+Folio 0027 (p. 25) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``25`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 7.`` (``erlangen_program/sec_07``) across the entire page.
+- **Footnotes**: ``1)`` -> ``[#f0027-1]_`` referencing *Grassmann's* *Ausdehnungslehre* (1862, p. 278).
+- **1872 orthography & typography**:
+  - ``Gesammtheit`` (twice), ``Character`` / ``characteristischen``, ``Schaar``, ``geg.`` (abbreviation for *gegebenen*), ``projectivischen``.
+  - Mixed spelling ``Schnittpunkten`` (``k``) vs. ``Punctes``, ``Punct``, ``Puncte`` (``c``), preserved verbatim.
+  - Missing comma in 1872 print after ``Die ebene Geometrie`` before ``welche``; preserved verbatim.
+  - Sperrsatz rendered as italics on ``*Die ebene Geometrie ... Raumgeometrie.*`` and on author name ``*Grassmann's*`` in footnote 1.
+- **Boundary cues**: Opens mid-word from fol. ``0026`` (``über-`` / ``trägt sich dann ...``); breaks mid-sentence at bottom (``... für die gewählte``) onto fol. ``0028`` (p. 26).

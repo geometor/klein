@@ -12,11 +12,13 @@
      - Plates
      - Bindings
    * - 1895
-     - —
-     - 10
+     - 88
+     - 12
      - EN · DE · Summary · Notes
-     - —
-     - —
-     - —
+     - 34
+     - 3
+     - 39
 
-**Canonical IDs:** ``Intro`` … ``Ch. IV`` (10 units)
+**Folio Breakdown:** 69 body · 15 blank/archive · 2 plate · 2 title page (60 transcribed)
+
+**Canonical IDs:** ``Inhaltsverzeichnis (1895)`` … ``Tafel I–II`` (12 units)

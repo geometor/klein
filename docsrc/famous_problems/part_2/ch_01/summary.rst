@@ -1,12 +1,13 @@
-:type: summary
-:title: Part II, Ch. I: Cantor's Transcendental Numbers — Analytical Summary
 :layout: book
-:canonical_id: Ch. I
+:type: summary
+:canonical_id: Ch. I (Summary)
+:breadcrumb_title: Summary
 :order: 1
+:folios: 0050, 0051, 0052, 0053, 0054
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_2-ch_01-summary:
 .. _fp-part2-ch_01-summary:
-.. _fp-ch_01-summary:
 .. _fp-part2-ch1-cantor-summary:
 
 Part II, Chapter I — Analytical Summary

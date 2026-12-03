@@ -1,0 +1,14 @@
+:folio: 0011
+:page: V
+:language: de
+
+Philological Audit — Folio 0011 (p. V)
+======================================
+
+- **Printed page**: ``V`` (printed Roman numeral top right; recto; running header ``Inhaltsverzeichnis.`` and column header ``Seite.``).
+- **Unit**: ``famous_problems/contents``.
+- **Typography & 1895 orthography**:
+  - Completes Erster Abschnitt (``V. Kapitel``) and lists Zweiter Abschnitt (``I.``–``IV. Kapitel``) and ``Anhang.``.
+  - Italics preserved for ``*Höhe*`` (Zweiter Abschnitt, I.2) and ``*Der Integraph von Abdank-Abakanowicz*`` (Anhang).
+  - Authentic 1895 forms preserved: ``Constructionen``, ``Cissoide``, ``Conchoide``, ``transcendenten``, ``Cantor'sche``, ``Ueberblick``, ``Uebersicht``, ``Function``, ``Hermite'sche``, ``modificierte``, ``Lindemann'sche``, ``Corollar``.
+- **Following leaf**: Verso (folio ``0012``, unnumbered ``[VI]``) is blank with light bleed-through only.

@@ -1,0 +1,17 @@
+:folio: 0054
+:page: 42
+:language: de
+
+Philological Audit — Folio 0054 (p. 42)
+=======================================
+
+- **Printed page**: ``42`` (verso; running head ``Transcendente Zahlen.``).
+- **Unit**: ``famous_problems/part_2/ch_01`` (final page of Part II, Chapter I § 3).
+- **Printed erratum preserved diplomatically**:
+  - In the final sentence, the 1895 *editio princeps* prints ``\infty^8`` (``so kann man sozusagen \infty^8 transcendente Zahlen bilden``) where choosing among 8 digits across infinitely many decimal places yields ``8^\infty`` (corrected in later editions and in Beman & Smith 1897). Preserved verbatim as printed.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Decimalbrüche``, ``Decimalbruch``, ``construieren``, ``Neuner-Reihen``, ``Neuner-Periode``, ``in der That``, ``Decimalstellen``, ``Cantor’sche``, ``siebenten``, ``u. s. f.``, ``w. z. b. w.``, ``giebt``.
+  - Authentic inflectional alternation preserved verbatim: ``der sechsten Decimalen ... der sechsten Decimale ... der siebenten Decimale ... der siebenten Decimalen``.
+  - Italicized emphasis preserved: ``*ersten algebraischen*``, ``*zweiten algebraischen*``.
+  - Marginalia: Faint pencil check/mark in right margin beside ``Zahl``; omitted from diplomatic transcription.
+- **Boundary cues**: Continues ``tabellarisch als`` from folio ``0053`` / p. 41; ends cleanly at paragraph end ``ein beliebig kleiner ist.``; Part II Chapter II opens at the top of folio ``0055`` / p. 43.

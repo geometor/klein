@@ -1,0 +1,18 @@
+:folio: 0079
+:page: Tafel I
+:language: de
+
+Structural & Calibration Audit — Folio 0079 (Tafel I)
+=====================================================
+
+- **Plate sheet**: Fold-out lithograph ``Tafel I`` bound at the back of the 1895 Editio Princeps (upper-left running label ``Klein, Festschrift.``, upper-right ``Tafel I.``, lower-right lithographer imprint ``Lith. u. Druck v. E. A. Funke / Ed. ... Leipzig.``).
+- **Unit**: ``famous_problems/plates``.
+- **Archival plate crop (`0079.g0.png`)**: Full printed lithograph region (`[445, 55, 1280, 645]`), excluding outer scanner frame, blank left binding flap, and holding clips; flagged ``publish_png: true, invert_png: true`` (`:class: archival-plate`).
+- **Calibrated `.euclid-graphic` vector figures (`0079.g1.svg`–`0079.g6.svg`, `publish_png: false`)**:
+  - ``0079.g1`` (**Fig. I.**) — Staudt–Schröter quadratic root construction (cited on folios ``0039``–``0040``, pp. 27–28).
+  - ``0079.g2`` (**Fig. II.**) — Poncelet–Steiner single-circle regular 17-gon construction with inscribed 17-gon and vertical ``cos(2π/17)`` chord (cited on folio ``0044``, p. 32). Four stray lithographic dust spots in the open upper-right region are omitted from the vector construction; an auxiliary projection ray present in the original plate from the top vertex through the ``(−4, 2)–(+1, 0)`` circle intersection is preserved faithfully.
+  - ``0079.g3`` (**Fig. III.**) — Cubic equation via parabola ``x² = y`` and rectangular hyperbola with axis-parallel asymptotes ``X₁, Y₁`` yielding three finite intersections (cited on folio ``0046``, p. 34).
+  - ``0079.g4`` (**Fig. IV.**) — Biquadratic equation via parabola ``x² = y`` and hyperbola with horizontal asymptote ``X₁`` and inclined asymptote ``Y₁`` yielding four finite intersections (cited on folio ``0046``, p. 34).
+  - ``0079.g5`` (**Fig. V.**) — Geometric construction of the Cissoid of Diocles with generating circle, vertical asymptote, six radial chords from ``O``, equal-segment construction points, and angle ``ϑ`` (cited on folio ``0046``, p. 34).
+  - ``0079.g6`` (**Fig. VI.**) — Cissoid cube duplication (Delian problem) mapping ``λ`` on the vertical tangent to ``λ³`` on the ``Y``-axis (cited on folio ``0047``, p. 35).
+- **Verification**: All six calibrated SVGs pass strict 5-layer `.euclid-graphic` structural validation (zero `<script>`, `--geom-*` tokens, `#geom-tick-1..3`, 3-vertex midpoint paths) and achieve ``> 97%`` ink recall and precision at 2.0 px tolerance against their cropped scan plates.

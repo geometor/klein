@@ -1,7 +1,13 @@
-:title: Part I, Ch. III: The Division of the Circle into Equal Parts (1897 English)
 :layout: book
 :canonical_id: Ch. III
+:breadcrumb_title: Ch. III
 :order: 3
+:folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031
+:page: 13–19
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Regular n-gon division of the circle reduces via Gauss's cyclotomic irreducibility and Eisenstein's criterion to distinct Fermat primes of the form 2^(2^mu) + 1.
+:card_image: ../ch_04/0079.g2.svg
+:media_style: vector
 
 .. _fp-part_1-ch_03-en:
 .. _fp-part1-ch_03-en:
@@ -151,3 +157,10 @@ Substituting :math:`z = x + 1` across these :math:`p` summands produces
    (x + 1)^{p(p-1)} + (x + 1)^{p(p-2)} + \dots + (x + 1)^p + 1 = x^{p(p-1)} + p\cdot \chi(x) = 0,
 
 where :math:`\chi(x)` is an integer polynomial with constant term :math:`\chi(0) = 1` (since :math:`(x + 1)^{kp} \equiv x^{kp} + 1 \pmod p` for every :math:`k`). By § 7, this polynomial is **irreducible** over :math:`\mathbb{Q}`, and its degree is :math:`p(p - 1)`. Since :math:`p > 2` is an odd prime, :math:`p(p - 1)` contains the odd factor :math:`p` and can *never* be a power of :math:`2`! Thus even for Gauss's primes (:math:`p = 3 \implies p^2 = 9` of degree :math:`6`; :math:`p = 5 \implies p^2 = 25` of degree :math:`20`), division into :math:`p^2` or :math:`p^\alpha` (:math:`\alpha \ge 2`) parts is impossible; only :math:`p = 2` admits repeated powers :math:`2^\alpha`.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

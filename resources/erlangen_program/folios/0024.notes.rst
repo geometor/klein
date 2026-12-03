@@ -1,0 +1,15 @@
+:folio: 0024
+:page: 22
+:language: de
+
+Philological Audit — Folio 0024 (p. 22)
+=======================================
+
+- **Printed page**: ``22`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 6.`` (unit ``erlangen_program/sec_06``).
+- **Footnotes**: ``1)`` → ``[#f0024-1]`` (Klein, *Ueber Liniengeometrie und metrische Geometrie*, *Math. Annalen Bd. V.*).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: the two equivalence theorems linking inversion geometry in the plane/space with projective geometry on a quadric surface / five-variable quadratic manifold.
+  - Inline math ``:math:`x+iy``` rendered cleanly (printed upright without spaces around ``+``).
+  - Authentic 1872 forms preserved: ``Puncte``, ``(§. 4)``, ``reciproken``, ``Gesammtheit``, ``resp.``, ``complexe``, ``Functionen``, ``nichts Anderes, als``, ``Vergleiche`` (spelled out in footnote 1).
+- **Boundary cues**: Continues ``mit einem ausgezeichneten`` from folio ``0023``; ends with colon ``Also:`` introducing the emphasized theorem at top of folio ``0025`` / p. 23.

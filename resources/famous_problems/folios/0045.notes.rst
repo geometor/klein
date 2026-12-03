@@ -1,0 +1,14 @@
+:folio: 0045
+:page: 33
+:language: de
+
+Philological Audit — Folio 0045 (p. 33)
+=======================================
+
+- **Printed page**: ``33`` (recto; running head ``über algebraische Constructionen.``).
+- **Quire signature**: ``Klein, Festschrift.`` (bottom left) and ``3`` (bottom right).
+- **Unit**: ``famous_problems/part_1/ch_05`` (Chapter V, closing of § 1 and opening of § 2).
+- **Footnote**: ``*)`` → ``[#f0045-1]`` (Dyck's 1893 Munich Mathematical Exhibition catalog, ``Nachtrag pag. 52.``), placed before the comma in ``angegeben*),``.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Eigentümlicher Weise``, ``construieren``, ``Hülfsmitteln``, ``Maasse``, ``Drittteilung``, ``in der That``, ``Zuhülfenahme``, ``im Allgemeinen``, ``Uebersicht``, ``neben einander``, ``Abscissen``, ``mit einander``, ``Vergl.``, ``pag. 52.``.
+- **Boundary cues**: Continues Chapter V § 1 from folio ``0044`` / p. 32; ends cleanly at paragraph end ``gemeinsam haben.``; § 2 continues on folio ``0046`` / p. 34.

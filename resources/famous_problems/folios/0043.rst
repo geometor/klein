@@ -1,0 +1,51 @@
+:folio: 0043
+:page: 31
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+.. math::
+
+   5y - 2\eta_0 x = 2,
+
+und ihr Schnittpunkt mit der unteren Tangente hat die Abscisse
+:math:`-\frac{1}{\eta_0}`.
+
+Die Projection der Schnittpunkte der Geraden :g:`2 <0043.g1:/ F0 M0 />`
+mit dem Kreise vom oberen Scheitel aus giebt auf der :math:`x`-Axe
+die beiden Wurzeln der zweiten quadratischen Gleichung, von denen wir
+aber,
+
+.. picture:: 0043.g1.svg
+   :alt: Fig. 6. Construction von −1/η₀ und η₀' am festen Einheitskreis mittels der Geraden 1 (von −4 nach +1) und 2 (von 4/η₀ nach −1/η₀).
+   :caption: Fig. 6.
+
+wie wir sahen, nur die grössere :g:`η_0' <0043.g1:E0p>` gebrauchen.
+Diese entspricht, wie die Figur 6 zeigt, der Projection des oberen
+Schnittpunktes unserer Transversalen mit dem Kreise.
+
+Ganz analog erhalten wir die Wurzeln der dritten Gleichung zweiten
+Grades. Wir projicieren vom unteren Scheitel aus den
+Durchschnittspunkt des Kreises mit der Geraden, welche auf der
+:math:`x`-Axe die Wurzel :math:`+\eta_1` gab, auf die obere Tangente.
+Das giebt sogleich das Stück :math:`+\frac{4}{\eta_1}`, vermöge der
+soeben dargelegten Zuordnung. Verbinden wir alsdann diesen Punkt mit
+dem Durchschnittspunkt der durch :g:`-4 <0043.g2:Pm4>` oben und
+:g:`+1 <0043.g2:Pp1>` unten gelegten Geraden mit dem verticalen
+Durchmesser, so schneiden wir damit auf der :math:`x`-Axe, wie
+verlangt, das Stück :math:`-\frac{1}{\eta_1}` ab.
+
+.. picture:: 0043.g2.svg
+   :alt: Fig. 7. Construction von 4/η₁, −1/η₁ und (η₀') am festen Einheitskreis.
+   :caption: Fig. 7.
+
+Projicieren wir noch denjenigen Durchschnittspunkt dieser
+Transversalen mit dem Kreise, welcher im positiven Quadranten liegt,
+vom oberen Scheitel aus auf die :math:`x`-Axe, so haben wir bereits
+die für uns wichtige Wurzel :g:`(η_0') <0043.g2:PE0p>` der dritten
+quadratischen Gleichung construiert.
+
+Wir haben schliesslich noch die Wurzel :math:`\eta_0''` der vierten
+quadratischen Gleichung zu suchen und hierzu oben
+:math:`\frac{4}{\eta_0'}` und unten :math:`\frac{(\eta_0')}{\eta_0'}`
+abzutragen. Die erste Aufgabe erledigen wir in der bekannten Weise,
+indem wir den Schnittpunkt des Kreises mit der geraden

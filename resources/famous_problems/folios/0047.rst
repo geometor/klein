@@ -1,0 +1,64 @@
+:folio: 0047
+:page: 35
+:language: de
+:unit: famous_problems/part_1/ch_05
+
+Durch Einführung rechtwinkliger Coordinaten erhält die
+Curvengleichung die Form:
+
+.. math::
+
+   (x^2 + y^2)x - y^2 = 0.
+
+Wie sich hieraus ergiebt, ist die Curve von der dritten Ordnung,
+sie hat im Anfangspunkt eine Spitze und liegt symmetrisch zur
+:math:`x`-Axe. Die verticale Kreistangente, mit der wir die
+Construction begonnen, ist eine Asymptote der Cissoide. Uebrigens
+wird die unendlich ferne Gerade von der Cissoide in den
+Kreispunkten geschnitten.
+
+Um zu zeigen, wie man mit dieser Linie das *Delische Problem*
+lösen kann, schreiben wir ihre Gleichung in folgender Form:
+
+.. math::
+
+   \left(\frac{y}{x}\right)^3 = \frac{y}{1 - x}.
+
+Construieren wir nun die Gerade
+
+.. math::
+
+   \frac{y}{x} = \lambda,
+
+so schneidet diese auf der Tangente :math:`x = 1` das Stück
+:math:`\lambda` ab und die Cissoide in einem Punkte, für welchen
+gelten muss:
+
+.. math::
+
+   \frac{y}{1 - x} = \lambda^3.
+
+Das ist die Gleichung einer geraden Linie, welche durch den Punkt
+:math:`y = 0`, :math:`x = 1` geht, also die Verbindungslinie
+dieses Punktes mit dem Cissoidenpunkte.
+
+Diese Gerade schneidet aber auf der :math:`y`-Axe das Stück
+:math:`\lambda^3` ab (s. Fig. VI der Tafel).
+
+Nun sehen wir, wie sich :math:`\sqrt[3]{2}` construieren lässt.
+Wir tragen auf der :math:`y`-Axe das Stück 2 ab, verbinden diesen
+Punkt mit dem Punkte :math:`x = 1`, :math:`y = 0` und ziehen durch
+den Schnittpunkt mit der Cissoide vom Anfangspunkt eine Gerade bis
+zur Tangente :math:`x = 1`. Die Ordinate des Schnittpunktes auf
+dieser Tangente ist gleich :math:`\sqrt[3]{2}`.
+
+4. Die *Conchoide des Nikomedes* (ca. 150 v. Chr.) wird auf
+folgende Weise erhalten. Der feste Punkt :math:`O` habe von einer
+Geraden den Abstand :math:`a`. Legen wir dann durch :math:`O` ein
+Strahlenbüschel und schneiden wir auf jedem Strahle von seinem
+Durchschnittspunkte mit der Geraden aus nach rechts und links die
+Strecke :math:`b` ab, so ist der geometrische Ort der so
+bestimmten Punkte die Conchoide. Dieselbe ist (s. Fig. VII und
+VIII) eine „gestreckte“ oder eine „verschlungene“, je nachdem
+:math:`b \lessgtr a` ist. Für :math:`b = a` erhält man in
+:math:`O` eine Spitze.

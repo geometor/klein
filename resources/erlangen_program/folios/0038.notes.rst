@@ -1,0 +1,13 @@
+Folio 0038 (p. 36) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``36`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes ``§. 9.`` (``erlangen_program/sec_09``), then emits ``.. unit-break:: erlangen_program/sec_10`` before the centered bold heading ``§. 10.`` / ``Ueber beliebig ausgedehnte Mannigfaltigkeiten.``.
+- **Footnotes**: ``1)`` -> ``[#f0038-1]_`` (anchored in ``§. 9.``) citing Clebsch's 1872 papers in *Gött. Abhandlungen* (Bd. 17) and *Gött. Nachrichten* (Nr. 22).
+- **1872 orthography & printer quirks**:
+  - ``§. 10.``, paragraph 1, line 2: the scan prints ``an d`` at the right margin where the letters ``ie`` of ``die`` dropped out / failed to ink; restored as ``an die`` for continuous sense.
+  - ``§. 9.``, line 10: prints ``eine Reihe Punct- eine Reihe Ebenen-`` without a comma after ``Punct-``; preserved verbatim.
+  - Prints hyphenated ``Connex-Elemente`` (twice) alongside unhyphenated ``Connexelemente`` / ``Connexelement``; preserved verbatim.
+  - ``consecutive``, ``heissen``, ``Punct``, ``Liniencoordinaten``, ``Connexe``, ``Ueber``, ``massgebend``, ``abstracten``, ``blossen``, ``dass``, ``Vortheil``, ``zu Grunde``, ``von Vornherein``.
+  - Sperrsatz on ``*Clebsch*`` (twice), ``*Grassmann*``, and ``*Ausdehnungslehre*``.
+- **Boundary cues**: Continues mid-word from fol. ``0037`` (p. 35: ``consecu-`` / ``tiver Connex-Elemente.``); ends cleanly at a paragraph break before fol. ``0039`` (p. 37).

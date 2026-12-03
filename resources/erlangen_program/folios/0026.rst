@@ -1,0 +1,14 @@
+:folio: 0026
+:page: 24
+:language: de
+:unit: erlangen_program/sec_07
+
+zu den hier vorgetragenen Ueberlegungen darzulegen. Der Weg, auf welchem wir zu Lie's Kugelgeometrie gelangen, weicht insofern von dem von Lie eingeschlagenen ab, als Lie an liniengeometrische Vorstellungen anknüpft, während wir, um uns mehr der gewöhnlichen geometrischen Anschauung anzuschliessen und im Zusammenhange mit dem Vorhergehenden zu bleiben, bei den bez. Auseinandersetzungen eine geringere Zahl von Veränderlichen voraussetzen. Die Betrachtungen sind, wie bereits Lie selbst hervorgehoben hat (Göttinger Nachrichten 1871. N. 7, 22) von der Zahl der Variabeln unabhängig. Sie gehören dem grossen Kreise von Untersuchungen an, welche sich mit der projectivischen Untersuchung quadratischer Gleichungen zwischen beliebig vielen Veränderlichen beschäftigen, Untersuchungen, die wir bereits öfter berührt haben und die uns noch wiederholt begegnen werden (vergl. §. 10 u. a.)
+
+Ich knüpfe an den Zusammenhang an, der zwischen der reellen Ebene und der Kugelfläche durch stereographische Projection hergestellt wird. Wir setzten bereits in §. 5 die Geometrie der Ebene mit der Geometrie auf einem Kegelschnitte in Verbindung, indem wir der Geraden der Ebene das Punctepaar zuordneten, in welchem sie den Kegelschnitt trifft. Entsprechend können wir einen Zusammenhang zwischen der Raumgeometrie und der Geometrie auf der Kugel aufstellen, indem wir jeder Ebene des Raumes den Kreis zuordnen, in welchem sie die Kugel schneidet. Uebertragen wir dann durch stereographische Projection die Geometrie auf der Kugel von derselben auf die Ebene, wobei jeder Kreis in einen Kreis übergeht, so entsprechen einander also:
+
+die Raumgeometrie, welche als Element die Ebene, als Gruppe diejenigen linearen Transformationen benutzt, welche eine Kugel in sich überführen;
+
+die ebene Geometrie, deren Element der Kreis, deren Gruppe die Gruppe der reciproken Radien ist.
+
+Die erstere Geometrie wollen wir nun nach zwei Seiten verallgemeinern, indem wir statt ihrer Gruppe eine umfassendere setzen. Die resultirende Erweiterung über-

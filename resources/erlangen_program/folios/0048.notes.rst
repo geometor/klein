@@ -1,0 +1,16 @@
+Folio 0048 (p. 46) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``46`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues Note ``VI.`` (``erlangen_program/notes/note_06``).
+- **Footnotes**:
+  - ``1)`` -> ``[#f0048-1]_`` on the absolute invariant of two points at infinity in ordinary metric geometry.
+  - ``2)`` -> ``[#f0048-2]_``: ``Vergl. §. 7 des Textes.``
+  - ``3)`` -> ``[#f0048-3]_``: ``Vergl. §. 4 des Textes.``
+- **1872 orthography & printer quirks**:
+  - Paragraph 2, line 1: ``**auf**`` is set in boldface (halbfett) for emphasis.
+  - Paragraph 6, line 2: period missing at the right margin after ``verschwindender Länge`` before ``Der Ausdruck``; preserved verbatim.
+  - ``Puncte`` / ``Punct`` / ``Raumpunct``, ``Massbestimmung`` / ``Massgeometrie``, ``muss``, ``festhält`` (one word) vs. ``fest halten`` (two words, bottom), ``projicire``, ``Uebergangscurve``, ``projectivische``, ``constanter`` / ``constante``, ``ausserhalb``, ``Factor``, ``mit einander`` (two words), ``ohne Weiteres``, ``existirt``, ``Complex``, ``gew.``, ``dass``, ``Aehnlichkeitstransformationen``, ``Unendlich-Ferne``.
+  - Sperrsatz across the two theorem paragraphs ``*Auf der Fläche ... festhält.*`` and ``*Eine Massbestimmung ... wählt.*``.
+  - Trailing em-dash ``—`` at end of paragraph 6; preserved verbatim.
+- **Boundary cues**: Continues mid-word from fol. ``0047`` (p. 45: ``Trans-`` / ``formationen ...``); breaks mid-sentence at bottom (``... constante oder verschwindende``) onto fol. ``0049`` (p. 47).

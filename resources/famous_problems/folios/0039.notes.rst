@@ -1,0 +1,15 @@
+:folio: 0039
+:page: 27
+:language: de
+
+Philological Audit — Folio 0039 (p. 27)
+=======================================
+
+- **Printed page**: ``27`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, closing of § 7 and opening of § 8).
+- **Footnote**: ``*)`` → ``[#f0039-1]`` (``Eine Construction des 17-Ecks nach Mascheroni...``), placed in text immediately before the period (``benutzt wird*).``).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Hülfe``, ``construieren``, ``explicite``, ``traité des propriétés projectives`` (lowercase initial as printed), ``Constructionen``, ``mittels``, ``Construction``, ``x-Axe``, ``y-Axe``, ``irgend eine`` (two words).
+  - Italicized statements preserved: ``*Mit dem Lineal allein...*``, ``*einen einzigen festen Kreis*``, ``*ein fester Kreis*``, ``*wie man mit Hülfe eines festen Kreises und des Lineals jede quadratische Gleichung lösen kann.*``.
+  - Cross-reference to folding plate: ``(s. Fig. I der beigegebenen Tafel)``.
+- **Boundary cues**: Ends with colon ``Sie laute:`` introducing the quadratic equation ``x^2 - px + q = 0.`` at the top of folio ``0040`` / p. 28.

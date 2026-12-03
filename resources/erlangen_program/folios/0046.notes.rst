@@ -1,0 +1,10 @@
+Folio 0046 (p. 44) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``44`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues Note ``V.`` (``erlangen_program/notes/note_05``).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``eben so`` (two words), ``perhorrescirt``, ``gar Nichts``, ``motiviren``, ``Werth`` / ``werthvollen``, ``dass``, ``Aehnliche``, ``constanter``, ``§. 10``, ``projectivischen``, ``Massbestimmung``, ``auf das Innigste``, ``speciellen``, ``Gränzfall`` (with ``ä``), ``umfasst``, ``die Einen`` / ``die Anderen``, ``fragl.``.
+  - Mixed spellings preserved verbatim: ``Parallelenaxiom`` (para. 3) vs. ``Parallelen-Axiom`` (para. 5); ``Standpuncte`` (``c``, para. 4) vs. ``Gesichtspunkten`` (``k``, para. 5).
+- **Boundary cues**: Continues mid-word from fol. ``0045`` (p. 43: ``Aus-`` / ``einandersetzungen ...``); breaks mid-word at bottom (``... eine exac-``) onto fol. ``0047`` (p. 45).

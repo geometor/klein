@@ -24,9 +24,10 @@ __all__ = [
 
 REPO_ROOT: Path = Path(__file__).resolve().parents[3]
 
-TRACK_SUFFIXES: tuple[str, ...] = ("en", "de", "summary", "notes")
+TRACK_SUFFIXES: tuple[str, ...] = ("index", "de", "summary", "notes")
 
 FAMOUS_PROBLEMS_UNITS: tuple[str, ...] = (
+    "contents",
     "intro",
     "part_1/ch_01",
     "part_1/ch_02",
@@ -37,6 +38,7 @@ FAMOUS_PROBLEMS_UNITS: tuple[str, ...] = (
     "part_2/ch_02",
     "part_2/ch_03",
     "part_2/ch_04",
+    "plates",
 )
 
 ERLANGEN_UNITS: tuple[str, ...] = (
@@ -138,16 +140,14 @@ def audit_codex(repo_root: Path = REPO_ROOT) -> CodexAuditReport:
     missing: list[str] = []
 
     for slug in FAMOUS_PROBLEMS_UNITS:
-        leaf = Path(slug).name
         for suf in TRACK_SUFFIXES:
-            f_path = docsrc / "famous_problems" / slug / f"{leaf}-{suf}.rst"
+            f_path = docsrc / "famous_problems" / slug / f"{suf}.rst"
             if not f_path.is_file():
                 missing.append(str(f_path.relative_to(repo_root)))
 
     for slug in ERLANGEN_UNITS:
-        leaf = Path(slug).name
-        for suf in TRACK_SUFFIXES:
-            f_path = docsrc / "erlangen_program" / slug / f"{leaf}-{suf}.rst"
+        for suf in (*TRACK_SUFFIXES, "haskell"):
+            f_path = docsrc / "erlangen_program" / slug / f"{suf}.rst"
             if not f_path.is_file():
                 missing.append(str(f_path.relative_to(repo_root)))
 
@@ -168,7 +168,10 @@ def audit_codex(repo_root: Path = REPO_ROOT) -> CodexAuditReport:
         sorted(str(p.relative_to(repo_root)) for p in res_dir.rglob("*.py"))
     )
 
-    total_expected = (len(FAMOUS_PROBLEMS_UNITS) + len(ERLANGEN_UNITS)) * len(TRACK_SUFFIXES)
+    total_expected = (
+        len(FAMOUS_PROBLEMS_UNITS) * len(TRACK_SUFFIXES)
+        + len(ERLANGEN_UNITS) * (len(TRACK_SUFFIXES) + 1)
+    )
     return CodexAuditReport(
         famous_problems_units=len(FAMOUS_PROBLEMS_UNITS),
         erlangen_units=len(ERLANGEN_UNITS),

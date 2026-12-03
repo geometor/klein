@@ -1,0 +1,15 @@
+:folio: 0066
+:page: 54
+:language: de
+
+Philological Audit — Folio 0066 (p. 54)
+=======================================
+
+- **Printed page**: ``54`` (top left); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. IV, § 1 (``famous_problems/part_2/ch_04``).
+- **Footnotes**: ``*)`` → ``[#f0066-1]`` (``Leibniz bezeichnet eine Function x^\lambda, wo \lambda eine algebraische Irrationalität, als interscendent.``).
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Grössen``, ``Lindemann’sche``, ``folgendermassen``, ``dass``, ``Coefficienten``, ``transcendente``, ``interscendente``, ``Leibniz’``, ``u. s. w.``, ``notwendig``, ``irreducibel``, ``Coefficient``, ``Functionen``, ``unsern``, ``Entwickelungen``, ``speciell``.
+  - In the first bottom equation, the exponent ``N-2`` in ``a_2 a (a k)^{N-2}`` has an ink blot/overstrike on the digit ``2``; clearly ``N-2`` matching ``(b l)^{N'-2}`` on the line below.
+- **Boundary cues**: Continues sentence from folio ``0065`` (p. 53); ends mid-sentence after the displayed equations (continues on folio ``0067`` / p. 55 with ``erhalten.``).

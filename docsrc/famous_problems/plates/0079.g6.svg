@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 172 262" width="172" height="262" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0079.g6" data-folio="0079" data-graphic="g6">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-coincide: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+        --geom-coincide: #60a5fa;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'DejaVu Sans', sans-serif;
+      font-style: normal;
+      font-weight: 700;
+      background-color: var(--geom-bg);
+    }
+    .geom-line {
+      stroke: var(--geom-fg);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-bold {
+      stroke: var(--geom-fg);
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-circle, .geom-curve, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-dashed, .geom-aux, .geom-construction {
+      stroke: var(--geom-fg);
+      stroke-width: 1.19;
+      stroke-dasharray: 6, 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-brace {
+      stroke: var(--geom-fg);
+      stroke-width: 1.01;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+    }
+    .geom-frac-bar {
+      stroke: var(--geom-fg);
+      stroke-width: 1.09;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-ang-arc {
+      fill: none;
+      stroke: var(--geom-assert);
+      stroke-width: 2.4;
+      stroke-linecap: round;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .wedge, .angle {
+      fill: var(--geom-accent);
+      fill-opacity: 0.18;
+      stroke: var(--geom-accent);
+      stroke-width: 1.8;
+      stroke-linejoin: round;
+      transition: opacity 0.12s ease, fill-opacity 0.12s ease;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 1.0;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'DejaVu Serif', 'STIX Two Text', Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: 'DejaVu Serif', 'STIX Two Text', Georgia, serif;
+      font-size: 12px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: 'DejaVu Serif', 'STIX Two Text', Georgia, serif;
+      font-size: 10px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sub {
+      font-size: 8px;
+      font-style: normal;
+      font-weight: 700;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-secondary,
+    g[data-ref]:hover text, g.geom-highlight-active text {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    g[data-ref]:hover .geom-frac-bar, g.geom-highlight-active .geom-frac-bar {
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active,
+    .wedge:hover, .wedge.highlight, path.wedge.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.24 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    text.geom-assert-active, text.geom-assert-secondary {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" stroke="#16a34a" stroke-width="2.2" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <path id="el-cissoid" data-ref="C" data-type="curve" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-curve" d="M 101.68 15.03 L 100.76 18.35 L 99.83 21.59 L 98.89 24.75 L 97.96 27.84 L 97.02 30.85 L 96.07 33.78 L 95.13 36.65 L 94.18 39.45 L 93.23 42.18 L 92.28 44.84 L 91.33 47.44 L 90.37 49.98 L 89.42 52.46 L 88.46 54.87 L 87.50 57.23 L 86.55 59.53 L 85.59 61.78 L 84.63 63.97 L 83.68 66.11 L 82.72 68.20 L 81.77 70.23 L 80.82 72.22 L 79.86 74.15 L 78.91 76.04 L 77.97 77.88 L 77.02 79.67 L 76.08 81.42 L 75.14 83.12 L 74.20 84.78 L 73.27 86.40 L 72.34 87.97 L 71.41 89.50 L 70.49 91.00 L 69.57 92.45 L 68.66 93.86 L 67.75 95.24 L 66.85 96.57 L 65.95 97.87 L 65.06 99.14 L 64.17 100.36 L 63.29 101.55 L 62.42 102.71 L 61.55 103.84 L 60.69 104.93 L 59.83 105.98 L 58.99 107.01 L 58.15 108.00 L 57.31 108.97 L 56.49 109.90 L 55.67 110.80 L 54.87 111.68 L 54.07 112.52 L 53.27 113.34 L 52.49 114.12 L 51.72 114.89 L 50.96 115.62 L 50.20 116.33 L 49.46 117.01 L 48.72 117.67 L 48.00 118.30 L 47.29 118.91 L 46.58 119.50 L 45.89 120.06 L 45.21 120.60 L 44.54 121.12 L 43.88 121.61 L 43.23 122.08 L 42.59 122.54 L 41.97 122.97 L 41.36 123.39 L 40.76 123.78 L 40.17 124.15 L 39.59 124.51 L 39.03 124.85 L 38.48 125.17 L 37.94 125.48 L 37.41 125.76 L 36.90 126.04 L 36.40 126.29 L 35.92 126.53 L 35.45 126.76 L 34.99 126.97 L 34.55 127.17 L 34.12 127.36 L 33.70 127.53 L 33.30 127.69 L 32.91 127.84 L 32.54 127.98 L 32.18 128.10 L 31.84 128.22 L 31.51 128.33 L 31.19 128.42 L 30.89 128.51 L 30.61 128.59 L 30.34 128.66 L 30.08 128.72 L 29.84 128.77 L 29.62 128.82 L 29.41 128.86 L 29.21 128.90 L 29.03 128.93 L 28.87 128.95 L 28.72 128.97 L 28.59 128.99 L 28.47 129.00 L 28.37 129.01 L 28.29 129.02 L 28.22 129.03 L 28.16 129.03 L 28.12 129.03 L 28.10 129.03 L 28.09 129.03 L 28.10 129.03 L 28.12 129.03 L 28.16 129.03 L 28.21 129.03 L 28.27 129.04 L 28.35 129.05 L 28.44 129.05 L 28.55 129.07 L 28.68 129.08 L 28.81 129.10 L 28.96 129.13 L 29.13 129.16 L 29.31 129.19 L 29.50 129.23 L 29.71 129.28 L 29.93 129.33 L 30.17 129.39 L 30.42 129.45 L 30.68 129.53 L 30.96 129.61 L 31.25 129.70 L 31.56 129.81 L 31.87 129.92 L 32.21 130.04 L 32.55 130.17 L 32.91 130.31 L 33.28 130.46 L 33.67 130.63 L 34.06 130.81 L 34.47 131.00 L 34.90 131.20 L 35.33 131.42 L 35.78 131.65 L 36.24 131.89 L 36.72 132.15 L 37.20 132.43 L 37.70 132.72 L 38.21 133.03 L 38.73 133.35 L 39.26 133.69 L 39.81 134.05 L 40.36 134.43 L 40.93 134.82 L 41.51 135.24 L 42.10 135.67 L 42.70 136.13 L 43.31 136.60 L 43.93 137.09 L 44.56 137.61 L 45.20 138.15 L 45.85 138.71 L 46.51 139.29 L 47.18 139.89 L 47.86 140.52 L 48.55 141.18 L 49.25 141.85 L 49.95 142.56 L 50.67 143.28 L 51.39 144.04 L 52.12 144.82 L 52.86 145.63 L 53.61 146.46 L 54.37 147.33 L 55.13 148.22 L 55.90 149.14 L 56.68 150.09 L 57.46 151.07 L 58.25 152.08 L 59.05 153.12 L 59.85 154.20 L 60.66 155.31 L 61.47 156.45 L 62.29 157.62 L 63.12 158.83 L 63.95 160.07 L 64.79 161.35 L 65.63 162.66 L 66.47 164.01 L 67.32 165.40 L 68.17 166.83 L 69.03 168.30 L 69.89 169.80 L 70.76 171.35 L 71.62 172.93 L 72.49 174.56 L 73.36 176.23 L 74.24 177.95 L 75.11 179.71 L 75.99 181.51 L 76.87 183.36 L 77.76 185.26 L 78.64 187.21 L 79.52 189.20 L 80.41 191.25 L 81.29 193.34 L 82.18 195.49 L 83.06 197.69 L 83.95 199.95 L 84.83 202.26 L 85.72 204.63 L 86.60 207.06 L 87.48 209.54 L 88.36 212.09 L 89.24 214.70 L 90.12 217.38 L 90.99 220.12 L 91.86 222.93 L 92.73 225.81 L 93.60 228.75 L 94.46 231.78 L 95.33 234.87 L 96.18 238.05 L 97.04 241.30 L 97.89 244.64" />
+    <path id="el-ray-lam" data-ref="/ O L /" data-type="segment" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-line" d="M 28.09 129.03 L 82.90 77.13 L 137.71 25.23" />
+    <path id="el-sec-lam3" data-ref="/ X L3 /" data-type="segment" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-line" d="M 137.46 129.62 L 83.10 90.12 L 28.73 50.63" />
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <circle id="hl-circle" data-ref="( M O )" cx="82.78" cy="129.82" r="54.19" fill="none" stroke="#c88a1e" stroke-width="2.0" opacity="0" class="geom-circle geom-overlay" />
+    <path id="hl-cissoid" data-ref="C" fill="none" stroke="#c88a1e" stroke-width="2.2" opacity="0" class="geom-curve geom-overlay" d="M 101.68 15.03 L 100.76 18.35 L 99.83 21.59 L 98.89 24.75 L 97.96 27.84 L 97.02 30.85 L 96.07 33.78 L 95.13 36.65 L 94.18 39.45 L 93.23 42.18 L 92.28 44.84 L 91.33 47.44 L 90.37 49.98 L 89.42 52.46 L 88.46 54.87 L 87.50 57.23 L 86.55 59.53 L 85.59 61.78 L 84.63 63.97 L 83.68 66.11 L 82.72 68.20 L 81.77 70.23 L 80.82 72.22 L 79.86 74.15 L 78.91 76.04 L 77.97 77.88 L 77.02 79.67 L 76.08 81.42 L 75.14 83.12 L 74.20 84.78 L 73.27 86.40 L 72.34 87.97 L 71.41 89.50 L 70.49 91.00 L 69.57 92.45 L 68.66 93.86 L 67.75 95.24 L 66.85 96.57 L 65.95 97.87 L 65.06 99.14 L 64.17 100.36 L 63.29 101.55 L 62.42 102.71 L 61.55 103.84 L 60.69 104.93 L 59.83 105.98 L 58.99 107.01 L 58.15 108.00 L 57.31 108.97 L 56.49 109.90 L 55.67 110.80 L 54.87 111.68 L 54.07 112.52 L 53.27 113.34 L 52.49 114.12 L 51.72 114.89 L 50.96 115.62 L 50.20 116.33 L 49.46 117.01 L 48.72 117.67 L 48.00 118.30 L 47.29 118.91 L 46.58 119.50 L 45.89 120.06 L 45.21 120.60 L 44.54 121.12 L 43.88 121.61 L 43.23 122.08 L 42.59 122.54 L 41.97 122.97 L 41.36 123.39 L 40.76 123.78 L 40.17 124.15 L 39.59 124.51 L 39.03 124.85 L 38.48 125.17 L 37.94 125.48 L 37.41 125.76 L 36.90 126.04 L 36.40 126.29 L 35.92 126.53 L 35.45 126.76 L 34.99 126.97 L 34.55 127.17 L 34.12 127.36 L 33.70 127.53 L 33.30 127.69 L 32.91 127.84 L 32.54 127.98 L 32.18 128.10 L 31.84 128.22 L 31.51 128.33 L 31.19 128.42 L 30.89 128.51 L 30.61 128.59 L 30.34 128.66 L 30.08 128.72 L 29.84 128.77 L 29.62 128.82 L 29.41 128.86 L 29.21 128.90 L 29.03 128.93 L 28.87 128.95 L 28.72 128.97 L 28.59 128.99 L 28.47 129.00 L 28.37 129.01 L 28.29 129.02 L 28.22 129.03 L 28.16 129.03 L 28.12 129.03 L 28.10 129.03 L 28.09 129.03 L 28.10 129.03 L 28.12 129.03 L 28.16 129.03 L 28.21 129.03 L 28.27 129.04 L 28.35 129.05 L 28.44 129.05 L 28.55 129.07 L 28.68 129.08 L 28.81 129.10 L 28.96 129.13 L 29.13 129.16 L 29.31 129.19 L 29.50 129.23 L 29.71 129.28 L 29.93 129.33 L 30.17 129.39 L 30.42 129.45 L 30.68 129.53 L 30.96 129.61 L 31.25 129.70 L 31.56 129.81 L 31.87 129.92 L 32.21 130.04 L 32.55 130.17 L 32.91 130.31 L 33.28 130.46 L 33.67 130.63 L 34.06 130.81 L 34.47 131.00 L 34.90 131.20 L 35.33 131.42 L 35.78 131.65 L 36.24 131.89 L 36.72 132.15 L 37.20 132.43 L 37.70 132.72 L 38.21 133.03 L 38.73 133.35 L 39.26 133.69 L 39.81 134.05 L 40.36 134.43 L 40.93 134.82 L 41.51 135.24 L 42.10 135.67 L 42.70 136.13 L 43.31 136.60 L 43.93 137.09 L 44.56 137.61 L 45.20 138.15 L 45.85 138.71 L 46.51 139.29 L 47.18 139.89 L 47.86 140.52 L 48.55 141.18 L 49.25 141.85 L 49.95 142.56 L 50.67 143.28 L 51.39 144.04 L 52.12 144.82 L 52.86 145.63 L 53.61 146.46 L 54.37 147.33 L 55.13 148.22 L 55.90 149.14 L 56.68 150.09 L 57.46 151.07 L 58.25 152.08 L 59.05 153.12 L 59.85 154.20 L 60.66 155.31 L 61.47 156.45 L 62.29 157.62 L 63.12 158.83 L 63.95 160.07 L 64.79 161.35 L 65.63 162.66 L 66.47 164.01 L 67.32 165.40 L 68.17 166.83 L 69.03 168.30 L 69.89 169.80 L 70.76 171.35 L 71.62 172.93 L 72.49 174.56 L 73.36 176.23 L 74.24 177.95 L 75.11 179.71 L 75.99 181.51 L 76.87 183.36 L 77.76 185.26 L 78.64 187.21 L 79.52 189.20 L 80.41 191.25 L 81.29 193.34 L 82.18 195.49 L 83.06 197.69 L 83.95 199.95 L 84.83 202.26 L 85.72 204.63 L 86.60 207.06 L 87.48 209.54 L 88.36 212.09 L 89.24 214.70 L 90.12 217.38 L 90.99 220.12 L 91.86 222.93 L 92.73 225.81 L 93.60 228.75 L 94.46 231.78 L 95.33 234.87 L 96.18 238.05 L 97.04 241.30 L 97.89 244.64" />
+    <path id="hl-axis-X" data-ref="/ O X /" fill="none" stroke="#c88a1e" stroke-width="2.0" opacity="0" class="geom-line geom-overlay" d="M 28.09 129.03 L 82.78 129.32 L 137.46 129.62" />
+    <path id="hl-axis-Y" data-ref="[ O Y ]" fill="none" stroke="#c88a1e" stroke-width="2.0" opacity="0" class="geom-line geom-overlay" d="M 29.07 8.00 L 28.16 123.50 L 27.24 239.00" />
+    <path id="hl-tangent" data-ref="[ X T ]" fill="none" stroke="#c88a1e" stroke-width="2.0" opacity="0" class="geom-line geom-overlay" d="M 137.76 6.00 L 137.48 123.50 L 137.20 241.00" />
+    <path id="hl-ray-lam" data-ref="/ O L /" fill="none" stroke="#c88a1e" stroke-width="2.2" opacity="0" class="geom-line geom-overlay" d="M 28.09 129.03 L 82.90 77.13 L 137.71 25.23" />
+    <path id="hl-sec-lam3" data-ref="/ X L3 /" fill="none" stroke="#c88a1e" stroke-width="2.2" opacity="0" class="geom-line geom-overlay" d="M 137.46 129.62 L 83.10 90.12 L 28.73 50.63" />
+    <path id="hl-seg-XL" data-ref="/ X L /" fill="none" stroke="#16a34a" stroke-width="2.4" opacity="0" class="geom-line geom-overlay" d="M 137.46 129.62 L 137.59 77.42 L 137.71 25.23" />
+    <path id="hl-seg-OL3" data-ref="/ O L3 /" fill="none" stroke="#16a34a" stroke-width="2.4" opacity="0" class="geom-line geom-overlay" d="M 28.09 129.03 L 28.41 89.83 L 28.73 50.63" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <circle id="el-circle" data-ref="( M O )" data-type="circle" cx="82.78" cy="129.82" r="54.19" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-circle" />
+    <path id="el-axis-X" data-ref="/ O X /" data-type="segment" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-line" d="M 28.09 129.03 L 82.78 129.32 L 137.46 129.62" />
+    <path id="el-axis-Y" data-ref="[ O Y ]" data-type="line" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-line" d="M 29.07 8.00 L 28.16 123.50 L 27.24 239.00" />
+    <path id="el-tangent" data-ref="[ X T ]" data-type="line" fill="none" stroke="#18181b" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" class="geom-line" d="M 137.76 6.00 L 137.48 123.50 L 137.20 241.00" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle id="el-pt-O" data-ref="O" data-type="point" cx="28.09" cy="129.03" r="2.0" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+    <circle id="el-pt-X" data-ref="X" data-type="point" cx="137.46" cy="129.62" r="2.0" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+    <circle id="el-pt-P" data-ref="P" data-type="point" cx="75.22" cy="84.40" r="2.1" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+    <circle id="el-pt-L" data-ref="L" data-type="point" cx="137.71" cy="25.23" r="2.0" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+    <circle id="el-pt-L3" data-ref="L3" data-type="point" cx="28.73" cy="50.63" r="2.0" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text id="lbl-Y" data-ref="[ O Y ]" x="19.5" y="29.0" text-anchor="middle" fill="#18181b" font-family="DejaVu Serif, Georgia, serif" font-size="12" font-weight="700" font-style="italic" class="geom-label">Y</text>
+    <text id="lbl-lam3" data-ref="/ O L3 /" x="15.0" y="92.0" text-anchor="middle" fill="#18181b" font-family="DejaVu Serif, Georgia, serif" font-size="12" font-weight="700" font-style="italic" class="geom-label">λ<tspan dy="-4" font-size="8" font-style="normal">3</tspan></text>
+    <text id="lbl-lam" data-ref="/ X L /" x="147.0" y="77.0" text-anchor="middle" fill="#18181b" font-family="DejaVu Serif, Georgia, serif" font-size="12" font-weight="700" font-style="italic" class="geom-label">λ</text>
+    <text id="lbl-X" data-ref="X" x="147.0" y="134.0" text-anchor="middle" fill="#18181b" font-family="DejaVu Serif, Georgia, serif" font-size="12" font-weight="700" font-style="italic" class="geom-label">X</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+:folio: 0040
+:page: 28
+:language: de
+
+Philological Audit — Folio 0040 (p. 28)
+=======================================
+
+- **Printed page**: ``28`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, continuation of § 8 — Staudt–Schröter fixed-circle construction for quadratics).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``x-Axe``, ``construieren``, ``folgendermassen``, ``projiciert``, ``Multiplicieren`` (with ``ie``), ``mit einander`` (two words), ``ergiebt``, ``Construction``.
+  - Italic emphasis preserved verbatim at closing theorem sentence (with upright numeral ``3`` between italic spans).
+  - Mathematical symbols ``A``, ``O``, and lines ``1``, ``2``, ``3`` refer to ``Fig. I der beigegebenen Tafel`` (folding plate at back of volume).
+- **Boundary cues**: Continues ``Sie laute:`` from folio ``0039`` / p. 27; ends cleanly at paragraph end ``Construction erwiesen.``; § 8 continues on folio ``0041`` / p. 29.

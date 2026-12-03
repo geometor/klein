@@ -1,0 +1,11 @@
+Folio 0030 (p. 28) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``28`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes ``§. 7.`` (``erlangen_program/sec_07``), then emits ``.. unit-break:: erlangen_program/sec_08`` before the centered bold heading ``§. 8.`` / ``Aufzählung weiterer Methoden, denen eine Gruppe von Puncttransformationen zu Grunde liegt.``.
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``schliesst``, ``reciproken``, ``Kreis- (Kugel-)Transformationen``, ``eben solche`` (two words), ``Curven``, ``in Folge dessen``, ``immer in wieder solche`` (verbatim word order), ``Classe``, ``Punctgebilden``, ``projectivische``, ``Raumelement's`` (with apostrophe), ``subsumiren``, ``grosse``, ``Puncttransformationen``, ``zu Grunde``.
+  - Trailing em-dashes ``—`` printed at the end of paragraphs 1 and 2; preserved verbatim.
+  - Sperrsatz on ``*Berührungstransformationen*``.
+- **Boundary cues**: Continues mid-word from fol. ``0029`` (p. 27: ``Unter-`` / ``suchungen ...``); breaks mid-sentence at bottom (``... übereinstimmen,``) onto fol. ``0031`` (p. 29).

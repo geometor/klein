@@ -1,0 +1,10 @@
+:folio: 0033
+:page: 31
+:language: de
+:unit: erlangen_program/sec_08
+
+fassung der Geometrie, wie sie hier zu Grunde gelegt ist, kann es gleichgültig sein, wenn diese Gebilde seither nicht sowohl als geometrische sondern nur als analytische betrachtet wurden, die gelegentlich geometrische Anwendung fanden, und wenn man bei ihrer Untersuchung Processe anwandte (wie eben beliebige Puncttransformationen), die man erst in neuerer Zeit bewusst als geometrische Umformungen aufzufassen begonnen hat. Unter diese analytischen Gebilde gehören vor allen die homogenen Differentialausdrücke, sodann auch die partiellen Differentialgleichungen. Bei der allgemeinen Discussion der letzteren scheint aber, wie in dem folgenden Paragraphen ausgeführt wird, die umfassendere Gruppe aller Berührungstransformationen noch vortheilhafter.
+
+Der Hauptsatz, der in der Geometrie, welche die Gruppe aller Puncttransformationen zu Grunde legt, in Geltung ist, ist der, *dass eine Puncttransformation für eine unendlich kleine Partie des Raumes immer den Werth einer linearen Transformation hat.* Die Entwickelungen der projectivischen Geometrie haben also nun ihren Werth für das Unendlichkleine, und hierin liegt, mag sonst die Wahl der Gruppe bei Behandlung von Mannigfaltigkeiten willkürlich sein — hierin liegt *ein auszeichnender Character für die projectivische Anschauungsweise.*
+
+Nachdem nun schon lange von dem Verhältnisse der Betrachtungsweisen, die einander einschliessende Gruppen zu Grunde legen, nicht mehr die Rede war, mag hier noch einmal ein Beispiel für die allgemeine Theorie des §. 2 gegeben werden. Wir mögen uns die Frage vorlegen, wie denn vom Standpuncte „aller Puncttransformationen“ projectivische Eigenschaften aufzufassen sind, wobei von den dualistischen Umformungen, die eigentlich mit zur Gruppe der projectivischen Geometrie gehören, abgesehen werden mag. Die Frage deckt sich dann mit der andern: durch welche Bedingung aus der Gesammtheit der Puncttransformationen die Gruppe der linearen ausgeschieden wird. Das Characteristische der letzteren ist, dass sie jeder

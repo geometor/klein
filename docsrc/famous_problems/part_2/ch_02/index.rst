@@ -1,11 +1,16 @@
-:title: Part II, Ch. II: Historical Survey of Efforts to Compute and Construct π (1897 English)
 :layout: book
 :canonical_id: Ch. II
+:breadcrumb_title: Ch. II
 :order: 2
+:folios: 0055, 0056, 0057, 0058, 0059
+:page: 43–47
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: A historical survey of circle quadrature from the Rhind Papyrus, Archimedes, and the quadratrix of Dinostratus through Euler, Lambert, Hermite, Lindemann, Hilbert, Hurwitz, and Gordan.
+:card_image: 0056.g1.svg
+:media_style: vector
 
 .. _fp-part_2-ch_02-en:
 .. _fp-part2-ch_02-en:
-.. _fp-ch_02-en:
 .. _fp-part2-ch2-history-pi-en:
 
 Part II, Chapter II — Historical Survey of the Attempts at the Computation and Construction of π
@@ -85,7 +90,7 @@ This formula—one of the most remarkable in all mathematics—is the indispensa
 **5.** Another century elapsed before the problem was conquered at its algebraic root:
 
 * In **1873**, :person:`Charles Hermite <hermite>` published :cite:`*Sur la fonction exponentielle* (*Comptes rendus*, 1873; separate memoir 1874) <hermite:1873>`, proving the **transcendence of** :math:`e`.
-* In **1882**, closely extending Hermite's analytic approximations, :person:`Ferdinand Lindemann <lindemann>` published :cite:`*Über die Zahl* :math:`\pi` (*Mathematische Annalen*, Vol. XX, 1882) <lindemann:1882>`, proving the **transcendence of** :math:`\pi` and settling the ancient quadrature problem forever.
+* In **1882**, closely extending Hermite's analytic approximations, :person:`Ferdinand Lindemann <lindemann>` published :cite:`*Über die Zahl π* (*Mathematische Annalen*, Vol. XX, 1882) <lindemann:1882>`, proving the **transcendence of** :math:`\pi` and settling the ancient quadrature problem forever.
 * Because Hermite's and Lindemann's original memoirs were analytically intricate, :person:`Karl Weierstrass <weierstrass>` gave a first simplification (*Berliner Berichte*, 1885), incorporated into :person:`Paul Bachmann's <bachmann>` textbook *Vorlesungen über die Natur der Irrationalzahlen* (1892).
 * Finally, the **spring of 1893** brought decisive elementary simplifications: first :person:`David Hilbert <hilbert>` (*Göttinger Nachrichten*, 1893), whose proof still retained a last analytic vestige of Hermite's integrals in the gamma identity
 
@@ -94,3 +99,18 @@ This formula—one of the most remarkable in all mathematics—is the indispensa
      \int_0^\infty z^\rho e^{-z}\,dz = \rho!,
 
   and immediately thereafter :person:`Adolf Hurwitz <hurwitz>` and :person:`Paul Gordan <gordan>` (*Göttinger Nachrichten*; *Comptes rendus*; all three collected in :cite:`*Mathematische Annalen*, Vol. XLIII, 1893 <gordan:1893>`), who eliminated integration altogether! In Chapters III and IV we follow **Gordan's purely elementary presentation**.
+
+.. picture:: 0056.g1.svg
+   :alt: Quadratrix of Dinostratus in the unit circle (1895 Fig. 9)
+   :caption: **Fig. 9 (1895, p. 44).** The Quadratrix of Dinostratus inside the unit quadrant, calibrated from the 1895 editio princeps.
+
+.. picture:: 0081.g4.svg
+   :alt: Full multi-branch Quadratrix of Dinostratus (1895 Tafel II Fig. X)
+   :caption: **Fig. X (1895, Tafel II).** Complete multi-branch graph of :math:`y/x = \tan(\frac{\pi}{2}y)` with horizontal asymptotes :math:`y = 0, \pm 2, \pm 4`.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

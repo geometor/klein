@@ -20,9 +20,9 @@ docs.bak/
 docsrc/modules/api/
 .doctrees/
 
-# Archival scans & folio rasters
+# Archival PDFs & temporary scan staging
 *.pdf
-resources/**/*.png
+resources/**/scans/
 
 # Media master renders
 *.mp4

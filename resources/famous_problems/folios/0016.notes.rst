@@ -1,0 +1,16 @@
+:folio: 0016
+:page: 4
+:language: de
+
+Philological Audit — Folio 0016 (p. 4)
+======================================
+
+- **Printed page**: ``4`` (top left, verso; running header ``Algebraische Gleichungen,``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (opens *Erster Abschnitt* and *I. Kapitel*).
+- **Headings**: Centered ``Erster Abschnitt.`` / bold ``Die Möglichkeit der Construction algebraischer Ausdrücke.`` / ``I. Kapitel.`` / bold ``Ueber diejenigen algebraischen Gleichungen, welche sich durch Quadratwurzeln lösen lassen.``.
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``Construction``, ``grösseren``, ``Uebersichtlichkeit``, ``irgend eine`` (two words), ``irreduciblen``, ``muss``, ``Einteilungsgrund``, ``wie viel`` (two words), ``über einander`` (two words), ``unserm``, ``0ten, 1ten und 2ten Ordnung``.
+  - Italics preserved for *Ordnung dieses Bestandteils* and *Maximalordnung*.
+  - Displayed radical expression in Art. 1 has vinculum extending over ``a + \sqrt{c + ef}`` and ``d + \sqrt{b}`` in numerator and separate radicals ``\sqrt{a} + \sqrt{b}`` in denominator; period-like ink speck at far right of equation line is paper fleck, trailing punctuation is comma.
+  - Art. 4 displayed equation prints low dot ``\sqrt{2}.\sqrt{3}`` (normalized to ``\cdot`` in LaTeX).
+- **Boundary cues**: Ends mid-sentence at the displayed equation ``x = \sqrt{2} + \sqrt{3} + \sqrt{2} \cdot \sqrt{3},`` (continues on folio ``0017`` / p. 5 with ``wo die Zahl der Ausdrücke...``).

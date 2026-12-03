@@ -1,0 +1,62 @@
+:folio: 0041
+:page: 29
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+9. Nach der in 8. gegebenen Vorschrift wollen wir jetzt das
+Siebzehneck zu construieren suchen. Wir haben zu diesem Zweck
+folgende vier quadratische Gleichungen zu lösen:
+
+.. math::
+
+   \begin{array}{rccccccc}
+   \eta^2 - \eta + 4 = 0, & \text{mit} & \text{den} & \text{Wurzeln} & \eta_0 & \text{und} & \eta_1, & \text{wo } \eta_0 > \eta_1, \\
+   {\eta'}^2 - \eta_0 \eta' - 1 = 0, & \text{„} & \text{„} & \text{„} & \eta_0' & \text{„} & \eta_1', & \text{„}\;\; \eta_0' > \eta_1', \\
+   (\eta')^2 - \eta_1 (\eta') - 1 = 0, & \text{„} & \text{„} & \text{„} & (\eta_0') & \text{„} & (\eta_1'), & \text{„}\;\; (\eta_0') > (\eta_1'), \\
+   {\eta''}^2 - \eta_0' \eta'' + (\eta_0') = 0, & \text{„} & \text{„} & \text{„} & \eta_0'' & \text{„} & \eta_1'', & \text{„}\;\; \eta_0'' > \eta_1''.
+   \end{array}
+
+Diese werden uns :math:`\eta_0'' = 2\cos\frac{2\pi}{17}` liefern,
+woraus die Seite des 17-Ecks leicht zu finden ist. Uebrigens sehen
+wir aus den Gleichungen, dass wir, um :math:`\eta_0''` zu bekommen,
+nur folgende Wurzeln brauchen:
+
+.. math::
+
+   \eta_0, \eta_1, \eta_0', (\eta_0').
+
+Zur Construction sind ersichtlich auf der oberen Tangente
+:math:`y = 2` und auf der :math:`x`-Axe der Reihe nach als
+Abschnitte abzutragen:
+
+.. math::
+
+   \begin{aligned}
+   \text{oben: } & -4, & +\frac{4}{\eta_0}, & +\frac{4}{\eta_1}, & +\frac{4}{\eta_0'}, \\
+   \text{unten: } & +4, & -\frac{1}{\eta_0}, & -\frac{1}{\eta_1}, & +\frac{(\eta_0')}{\eta_0'}.
+   \end{aligned}
+
+Diese ganze Angelegenheit lässt sich folgendermassen erledigen:
+
+Die Gerade, welche den Punkt :g:`+4 <0041.g1:Pp4>` auf der
+:math:`x`-Axe mit dem Punkte :g:`-4 <0041.g1:Pm4>` auf der Tangente
+:math:`y = 2` verbindet, schneidet den Kreis in zwei Punkten, deren
+Projection vom Punkte :math:`x = 0, y = 2` aus, dem *oberen Scheitel*
+des Kreises, die beiden Wurzeln :g:`η_0 <0041.g1:E0>` und
+:g:`η_1 <0041.g1:E1>`
+
+.. picture:: 0041.g1.svg
+   :alt: Fig. 5. Construction von η₀, η₁ und 4/η₀ am festen Einheitskreis mittels Transversale von −4 nach +4 sowie den Geraden 1 und 2.
+   :caption: Fig. 5.
+
+der ersten quadratischen Gleichung als Abschnitte auf der
+:math:`x`-Axe giebt.
+
+Um die zweite Gleichung zu lösen, müssen wir oben
+:math:`+\frac{4}{\eta_0}` und unten :math:`-\frac{1}{\eta_0}`
+abtragen.
+
+Um den ersteren Punkt zu finden, verbinden wir :g:`η_0 <0041.g1:E0>`
+auf der :math:`x`-Axe mit dem oberen Scheitel und ziehen vom unteren
+Scheitel durch den Schnittpunkt dieser Geraden mit dem Kreise eine
+weitere

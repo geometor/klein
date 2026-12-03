@@ -1,0 +1,626 @@
+{
+  "edition": "famous_problems",
+  "source": "Bayerische Staatsbibliothek München (MDZ): bsb11651203 (Leipzig: B. G. Teubner, 1895)",
+  "title": "Vorträge über ausgewählte Fragen der Elementargeometrie (1895)",
+  "iiif_manifest": "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11651203/manifest",
+  "total_scans": 88,
+  "total_mb": 59.16,
+  "scans": [
+    {
+      "folio": "0001",
+      "canvas_index": 1,
+      "label": "(0001)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00001/full/1800,/0/default.jpg",
+      "bytes": 1015884
+    },
+    {
+      "folio": "0002",
+      "canvas_index": 2,
+      "label": "(0002)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00002/full/1800,/0/default.jpg",
+      "bytes": 1556128
+    },
+    {
+      "folio": "0003",
+      "canvas_index": 3,
+      "label": "(0003)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00003/full/1800,/0/default.jpg",
+      "bytes": 1123252
+    },
+    {
+      "folio": "0004",
+      "canvas_index": 4,
+      "label": "(0004)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00004/full/1800,/0/default.jpg",
+      "bytes": 1192280
+    },
+    {
+      "folio": "0005",
+      "canvas_index": 5,
+      "label": "(0005)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00005/full/1800,/0/default.jpg",
+      "bytes": 1434141
+    },
+    {
+      "folio": "0006",
+      "canvas_index": 6,
+      "label": "(0006)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00006/full/1800,/0/default.jpg",
+      "bytes": 2430591
+    },
+    {
+      "folio": "0007",
+      "canvas_index": 7,
+      "label": "(0007)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00007/full/1800,/0/default.jpg",
+      "bytes": 369284
+    },
+    {
+      "folio": "0008",
+      "canvas_index": 8,
+      "label": "(0008)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00008/full/1800,/0/default.jpg",
+      "bytes": 892439
+    },
+    {
+      "folio": "0009",
+      "canvas_index": 9,
+      "label": "(0009)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00009/full/1800,/0/default.jpg",
+      "bytes": 512170
+    },
+    {
+      "folio": "0010",
+      "canvas_index": 10,
+      "label": "(0010)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00010/full/1800,/0/default.jpg",
+      "bytes": 568451
+    },
+    {
+      "folio": "0011",
+      "canvas_index": 11,
+      "label": "(0011)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00011/full/1800,/0/default.jpg",
+      "bytes": 440541
+    },
+    {
+      "folio": "0012",
+      "canvas_index": 12,
+      "label": "(0012)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00012/full/1800,/0/default.jpg",
+      "bytes": 1029641
+    },
+    {
+      "folio": "0013",
+      "canvas_index": 13,
+      "label": "1 (0013)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00013/full/1800,/0/default.jpg",
+      "bytes": 580867
+    },
+    {
+      "folio": "0014",
+      "canvas_index": 14,
+      "label": "2 (0014)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00014/full/1800,/0/default.jpg",
+      "bytes": 702733
+    },
+    {
+      "folio": "0015",
+      "canvas_index": 15,
+      "label": "3 (0015)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00015/full/1800,/0/default.jpg",
+      "bytes": 466123
+    },
+    {
+      "folio": "0016",
+      "canvas_index": 16,
+      "label": "4 (0016)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00016/full/1800,/0/default.jpg",
+      "bytes": 538159
+    },
+    {
+      "folio": "0017",
+      "canvas_index": 17,
+      "label": "5 (0017)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00017/full/1800,/0/default.jpg",
+      "bytes": 575789
+    },
+    {
+      "folio": "0018",
+      "canvas_index": 18,
+      "label": "6 (0018)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00018/full/1800,/0/default.jpg",
+      "bytes": 706406
+    },
+    {
+      "folio": "0019",
+      "canvas_index": 19,
+      "label": "7 (0019)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00019/full/1800,/0/default.jpg",
+      "bytes": 608836
+    },
+    {
+      "folio": "0020",
+      "canvas_index": 20,
+      "label": "8 (0020)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00020/full/1800,/0/default.jpg",
+      "bytes": 668797
+    },
+    {
+      "folio": "0021",
+      "canvas_index": 21,
+      "label": "9 (0021)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00021/full/1800,/0/default.jpg",
+      "bytes": 632635
+    },
+    {
+      "folio": "0022",
+      "canvas_index": 22,
+      "label": "10 (0022)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00022/full/1800,/0/default.jpg",
+      "bytes": 691784
+    },
+    {
+      "folio": "0023",
+      "canvas_index": 23,
+      "label": "11 (0023)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00023/full/1800,/0/default.jpg",
+      "bytes": 571191
+    },
+    {
+      "folio": "0024",
+      "canvas_index": 24,
+      "label": "12 (0024)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00024/full/1800,/0/default.jpg",
+      "bytes": 623074
+    },
+    {
+      "folio": "0025",
+      "canvas_index": 25,
+      "label": "13 (0025)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00025/full/1800,/0/default.jpg",
+      "bytes": 630163
+    },
+    {
+      "folio": "0026",
+      "canvas_index": 26,
+      "label": "14 (0026)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00026/full/1800,/0/default.jpg",
+      "bytes": 625146
+    },
+    {
+      "folio": "0027",
+      "canvas_index": 27,
+      "label": "15 (0027)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00027/full/1800,/0/default.jpg",
+      "bytes": 551722
+    },
+    {
+      "folio": "0028",
+      "canvas_index": 28,
+      "label": "16 (0028)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00028/full/1800,/0/default.jpg",
+      "bytes": 668286
+    },
+    {
+      "folio": "0029",
+      "canvas_index": 29,
+      "label": "17 (0029)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00029/full/1800,/0/default.jpg",
+      "bytes": 556811
+    },
+    {
+      "folio": "0030",
+      "canvas_index": 30,
+      "label": "18 (0030)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00030/full/1800,/0/default.jpg",
+      "bytes": 566981
+    },
+    {
+      "folio": "0031",
+      "canvas_index": 31,
+      "label": "19 (0031)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00031/full/1800,/0/default.jpg",
+      "bytes": 606284
+    },
+    {
+      "folio": "0032",
+      "canvas_index": 32,
+      "label": "20 (0032)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00032/full/1800,/0/default.jpg",
+      "bytes": 642197
+    },
+    {
+      "folio": "0033",
+      "canvas_index": 33,
+      "label": "21 (0033)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00033/full/1800,/0/default.jpg",
+      "bytes": 559074
+    },
+    {
+      "folio": "0034",
+      "canvas_index": 34,
+      "label": "22 (0034)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00034/full/1800,/0/default.jpg",
+      "bytes": 640226
+    },
+    {
+      "folio": "0035",
+      "canvas_index": 35,
+      "label": "23 (0035)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00035/full/1800,/0/default.jpg",
+      "bytes": 499159
+    },
+    {
+      "folio": "0036",
+      "canvas_index": 36,
+      "label": "24 (0036)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00036/full/1800,/0/default.jpg",
+      "bytes": 544110
+    },
+    {
+      "folio": "0037",
+      "canvas_index": 37,
+      "label": "25 (0037)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00037/full/1800,/0/default.jpg",
+      "bytes": 492341
+    },
+    {
+      "folio": "0038",
+      "canvas_index": 38,
+      "label": "26 (0038)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00038/full/1800,/0/default.jpg",
+      "bytes": 665871
+    },
+    {
+      "folio": "0039",
+      "canvas_index": 39,
+      "label": "27 (0039)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00039/full/1800,/0/default.jpg",
+      "bytes": 679670
+    },
+    {
+      "folio": "0040",
+      "canvas_index": 40,
+      "label": "28 (0040)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00040/full/1800,/0/default.jpg",
+      "bytes": 633344
+    },
+    {
+      "folio": "0041",
+      "canvas_index": 41,
+      "label": "29 (0041)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00041/full/1800,/0/default.jpg",
+      "bytes": 531652
+    },
+    {
+      "folio": "0042",
+      "canvas_index": 42,
+      "label": "30 (0042)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00042/full/1800,/0/default.jpg",
+      "bytes": 550837
+    },
+    {
+      "folio": "0043",
+      "canvas_index": 43,
+      "label": "31 (0043)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00043/full/1800,/0/default.jpg",
+      "bytes": 567924
+    },
+    {
+      "folio": "0044",
+      "canvas_index": 44,
+      "label": "32 (0044)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00044/full/1800,/0/default.jpg",
+      "bytes": 572961
+    },
+    {
+      "folio": "0045",
+      "canvas_index": 45,
+      "label": "33 (0045)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00045/full/1800,/0/default.jpg",
+      "bytes": 572061
+    },
+    {
+      "folio": "0046",
+      "canvas_index": 46,
+      "label": "34 (0046)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00046/full/1800,/0/default.jpg",
+      "bytes": 694725
+    },
+    {
+      "folio": "0047",
+      "canvas_index": 47,
+      "label": "35 (0047)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00047/full/1800,/0/default.jpg",
+      "bytes": 533555
+    },
+    {
+      "folio": "0048",
+      "canvas_index": 48,
+      "label": "36 (0048)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00048/full/1800,/0/default.jpg",
+      "bytes": 685154
+    },
+    {
+      "folio": "0049",
+      "canvas_index": 49,
+      "label": "37 (0049)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00049/full/1800,/0/default.jpg",
+      "bytes": 429408
+    },
+    {
+      "folio": "0050",
+      "canvas_index": 50,
+      "label": "38 (0050)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00050/full/1800,/0/default.jpg",
+      "bytes": 543482
+    },
+    {
+      "folio": "0051",
+      "canvas_index": 51,
+      "label": "39 (0051)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00051/full/1800,/0/default.jpg",
+      "bytes": 656466
+    },
+    {
+      "folio": "0052",
+      "canvas_index": 52,
+      "label": "40 (0052)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00052/full/1800,/0/default.jpg",
+      "bytes": 592373
+    },
+    {
+      "folio": "0053",
+      "canvas_index": 53,
+      "label": "41 (0053)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00053/full/1800,/0/default.jpg",
+      "bytes": 530486
+    },
+    {
+      "folio": "0054",
+      "canvas_index": 54,
+      "label": "42 (0054)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00054/full/1800,/0/default.jpg",
+      "bytes": 644173
+    },
+    {
+      "folio": "0055",
+      "canvas_index": 55,
+      "label": "43 (0055)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00055/full/1800,/0/default.jpg",
+      "bytes": 658706
+    },
+    {
+      "folio": "0056",
+      "canvas_index": 56,
+      "label": "44 (0056)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00056/full/1800,/0/default.jpg",
+      "bytes": 711301
+    },
+    {
+      "folio": "0057",
+      "canvas_index": 57,
+      "label": "45 (0057)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00057/full/1800,/0/default.jpg",
+      "bytes": 558607
+    },
+    {
+      "folio": "0058",
+      "canvas_index": 58,
+      "label": "46 (0058)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00058/full/1800,/0/default.jpg",
+      "bytes": 617588
+    },
+    {
+      "folio": "0059",
+      "canvas_index": 59,
+      "label": "47 (0059)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00059/full/1800,/0/default.jpg",
+      "bytes": 584486
+    },
+    {
+      "folio": "0060",
+      "canvas_index": 60,
+      "label": "48 (0060)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00060/full/1800,/0/default.jpg",
+      "bytes": 610189
+    },
+    {
+      "folio": "0061",
+      "canvas_index": 61,
+      "label": "49 (0061)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00061/full/1800,/0/default.jpg",
+      "bytes": 589823
+    },
+    {
+      "folio": "0062",
+      "canvas_index": 62,
+      "label": "50 (0062)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00062/full/1800,/0/default.jpg",
+      "bytes": 591784
+    },
+    {
+      "folio": "0063",
+      "canvas_index": 63,
+      "label": "51 (0063)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00063/full/1800,/0/default.jpg",
+      "bytes": 492982
+    },
+    {
+      "folio": "0064",
+      "canvas_index": 64,
+      "label": "52 (0064)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00064/full/1800,/0/default.jpg",
+      "bytes": 615786
+    },
+    {
+      "folio": "0065",
+      "canvas_index": 65,
+      "label": "53 (0065)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00065/full/1800,/0/default.jpg",
+      "bytes": 478489
+    },
+    {
+      "folio": "0066",
+      "canvas_index": 66,
+      "label": "54 (0066)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00066/full/1800,/0/default.jpg",
+      "bytes": 585886
+    },
+    {
+      "folio": "0067",
+      "canvas_index": 67,
+      "label": "55 (0067)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00067/full/1800,/0/default.jpg",
+      "bytes": 454771
+    },
+    {
+      "folio": "0068",
+      "canvas_index": 68,
+      "label": "56 (0068)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00068/full/1800,/0/default.jpg",
+      "bytes": 558892
+    },
+    {
+      "folio": "0069",
+      "canvas_index": 69,
+      "label": "57 (0069)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00069/full/1800,/0/default.jpg",
+      "bytes": 526595
+    },
+    {
+      "folio": "0070",
+      "canvas_index": 70,
+      "label": "58 (0070)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00070/full/1800,/0/default.jpg",
+      "bytes": 500142
+    },
+    {
+      "folio": "0071",
+      "canvas_index": 71,
+      "label": "59 (0071)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00071/full/1800,/0/default.jpg",
+      "bytes": 465907
+    },
+    {
+      "folio": "0072",
+      "canvas_index": 72,
+      "label": "60 (0072)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00072/full/1800,/0/default.jpg",
+      "bytes": 557770
+    },
+    {
+      "folio": "0073",
+      "canvas_index": 73,
+      "label": "61 (0073)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00073/full/1800,/0/default.jpg",
+      "bytes": 466055
+    },
+    {
+      "folio": "0074",
+      "canvas_index": 74,
+      "label": "62 (0074)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00074/full/1800,/0/default.jpg",
+      "bytes": 487721
+    },
+    {
+      "folio": "0075",
+      "canvas_index": 75,
+      "label": "63 (0075)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00075/full/1800,/0/default.jpg",
+      "bytes": 565486
+    },
+    {
+      "folio": "0076",
+      "canvas_index": 76,
+      "label": "64 (0076)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00076/full/1800,/0/default.jpg",
+      "bytes": 627726
+    },
+    {
+      "folio": "0077",
+      "canvas_index": 77,
+      "label": "65 (0077)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00077/full/1800,/0/default.jpg",
+      "bytes": 539453
+    },
+    {
+      "folio": "0078",
+      "canvas_index": 78,
+      "label": "66 (0078)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00078/full/1800,/0/default.jpg",
+      "bytes": 588000
+    },
+    {
+      "folio": "0079",
+      "canvas_index": 79,
+      "label": "(0079)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00079/full/1800,/0/default.jpg",
+      "bytes": 101990
+    },
+    {
+      "folio": "0080",
+      "canvas_index": 80,
+      "label": "(0080)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00080/full/1800,/0/default.jpg",
+      "bytes": 625978
+    },
+    {
+      "folio": "0081",
+      "canvas_index": 81,
+      "label": "(0081)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00081/full/1800,/0/default.jpg",
+      "bytes": 98802
+    },
+    {
+      "folio": "0082",
+      "canvas_index": 82,
+      "label": "(0082)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00082/full/1800,/0/default.jpg",
+      "bytes": 446183
+    },
+    {
+      "folio": "0083",
+      "canvas_index": 83,
+      "label": "(0083)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00083/full/1800,/0/default.jpg",
+      "bytes": 837694
+    },
+    {
+      "folio": "0084",
+      "canvas_index": 84,
+      "label": "(0084)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00084/full/1800,/0/default.jpg",
+      "bytes": 921485
+    },
+    {
+      "folio": "0085",
+      "canvas_index": 85,
+      "label": "(0085)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00085/full/1800,/0/default.jpg",
+      "bytes": 1037953
+    },
+    {
+      "folio": "0086",
+      "canvas_index": 86,
+      "label": "(0086)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00086/full/1800,/0/default.jpg",
+      "bytes": 1402108
+    },
+    {
+      "folio": "0087",
+      "canvas_index": 87,
+      "label": "(0087)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00087/full/1800,/0/default.jpg",
+      "bytes": 1281125
+    },
+    {
+      "folio": "0088",
+      "canvas_index": 88,
+      "label": "(0088)",
+      "url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11651203_00088/full/1800,/0/default.jpg",
+      "bytes": 1374735
+    }
+  ]
+}

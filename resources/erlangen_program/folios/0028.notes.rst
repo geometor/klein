@@ -1,0 +1,11 @@
+Folio 0028 (p. 26) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``26`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 7.`` (``erlangen_program/sec_07``).
+- **Footnotes**: ``1)`` -> ``[#f0028-1]_`` on Liouville's theorem / conformal point transformations in higher dimensions, citing *Lie*.
+- **1872 orthography & printer quirks**:
+  - Paragraph 2, lines 1–3: prints ``gilt es zunächst die Frage nach der Art der bez. Transformationsgruppe erledigen.`` (omitting ``zu`` before ``erledigen``); preserved verbatim.
+  - ``§. 5``, ``bez.``, ``Ebenen-Transformationen``, ``hinab gehen`` (two words), ``Puncttransformationen``, ``Raumpuncte``, ``projicirt``, ``dass``, ``Uebergangscurve``, ``Kegelschnitt's`` (with apostrophe), ``Gesammtheit``, ``Geraden-Systeme``, ``transformiren``, ``thun``, ``repräsentirt``, ``ausser``, ``reciproken``, ``conformen``, ``Vergl.``, ``citirten``.
+  - Sperrsatz on ``*Lie*`` at the end of footnote 1.
+- **Boundary cues**: Continues mid-sentence from fol. ``0027`` (p. 25: ``... für die gewählte`` / ``Transformationsgruppe ...``); ends cleanly at a paragraph break (``... in Wegfall 1).``) before fol. ``0029`` (p. 27).

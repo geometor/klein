@@ -1,7 +1,13 @@
-:title: Part I, Ch. V: General Considerations on Algebraic Constructions (1897 English)
 :layout: book
 :canonical_id: Ch. V
+:breadcrumb_title: Ch. V
 :order: 5
+:folios: 0044, 0045, 0046, 0047, 0048, 0049
+:page: 32–37
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Algebraic constructions beyond straightedge and compasses are realized via paper folding, intersecting conics, the cissoid of Diocles, the conchoid of Nicomedes, and mechanical linkages.
+:card_image: 0079.g3.svg
+:media_style: vector
 
 .. _fp-part_1-ch_05-en:
 .. _fp-part1-ch_05-en:
@@ -112,3 +118,10 @@ To **trisect any given angle** :math:`\varphi = \angle MOY`:
 ------------------------------------------------------------------
 
 **5.** Whenever higher algebraic curves are invoked for geometric construction, practical execution demands an **instrument that traces the curve by a continuous movement**; plotting isolated points and joining them freehand is merely an approximation method, not an exact construction. :person:`Nicomedes <nicomedes>` himself invented a simple mechanical trammel for tracing the conchoid—the oldest curve-drawing mechanism known after straightedge and compasses (M. Cantor, Vol. I, p. 302; compare :person:`Pappus <pappus>`, :cite:`*Collection*, Book IV <pappus:collection>`). Modern linkages and curve-tracers are catalogued in W. Dyck's *Katalog* (pp. 227–230, 340; Nachtrag, pp. 42–43).
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

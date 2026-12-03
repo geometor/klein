@@ -1,0 +1,16 @@
+:folio: 0049
+:page: 37
+:language: de
+:unit: famous_problems/part_1/ch_05
+
+offen. Um eine solche zu bewerkstelligen, braucht man Apparate,
+welche die Linie in einem Zuge liefern; denn eine punktweise
+Construction ist nur eine Näherungsmethode. Solche Apparate sind
+vielfach verfertigt worden und waren zum Teil schon den Alten
+bekannt. Nikomedes erfand eine einfache Vorrichtung — es ist die
+älteste derartige neben Lineal und Zirkel —, mit welcher sich eine
+Conchoide zeichnen lässt (s. M. Cantor, Bd. I, S. 302).
+
+Ein Verzeichnis neuerdings construierter hierher gehöriger
+Instrumente findet sich im Dyck’schen Katalog pag. 227–230 und 340
+des Hauptteils und pag. 42–43 des Nachtrages.

@@ -1,8 +1,10 @@
-:type: notes
-:title: Note V: Cayley–Klein Metrics & Axiom Independence — Symbolic Notes
 :layout: book
-:canonical_id: Note V
+:type: notes
+:canonical_id: Note V (Notes)
+:breadcrumb_title: Notes
 :order: 5
+:folios: 0045, 0046, 0047
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 
 .. _ep-note_05-notes:
 .. _ep-note-05-notes:
@@ -11,7 +13,7 @@
 Note V: Non-Euclidean Metrics & Hilbert's Axioms — Critical & Symbolic Notes
 ============================================================================
 
-.. rubric:: Exact Symbolic Cayley–Klein Additivity (``geometor.klein.erlangen``) and Sister-Corpus Concordance
+.. rubric:: Exact Symbolic Cayley–Klein Additivity (``geometor.klein.erlangen``), Sister-Corpus Concordance, and 1872 vs. 1893 Collation
 
 Cayley–Klein Projective Metric Additivity (Note V & Note VI)
 ------------------------------------------------------------
@@ -41,8 +43,40 @@ In :func:`geometor.klein.erlangen.verify_cayley_klein_additivity`, we verify exa
 Note V's Direct Prophecy of Hilbert's *Grundlagen* (1899)
 ---------------------------------------------------------
 
-Look closely at paragraph 3 of **Note V**:
+Look closely at paragraph 3 of **Note V** (1872 p. 44, folio ``0046``):
 
-   *“Similar investigations could and should be performed with regard to every axiom (and not alone in geometry); an insight would thus be obtained into the mutual relation of the axioms.”*
+   *“Similar investigations could and should be carried out with respect to every axiom, and not only in geometry; one would thereby gain insight into the mutual standing of the axioms.”*
 
-Twenty-seven years later, Klein's Göttingen colleague :person:`David Hilbert <hilbert>` carried out this exact program in :cite:`*Grundlagen der Geometrie* (1899) <hilbert:1899>` (`geometor/hilbert`), constructing algebraic coordinate fields to prove the mutual independence of Incidence, Order, Congruence, Continuity/Archimedes, and Parallels! Meanwhile, Klein's 1893 Footnote 41 directly sets the stage for :person:`Bertrand Russell's <russell>` :cite:`1897 *Essay on the Foundations of Geometry* <russell:1897>` (`geometor/bertrand-russell`) and :person:`P. H. J. Hoenen's <hoenen>` :cite:`1954 *De Noetica Geometriae* <hoenen:1954>` (`geometor/hoenen`).
+Twenty-seven years later, Klein's Göttingen colleague :person:`David Hilbert <hilbert>` carried out this exact program in :cite:`*Grundlagen der Geometrie* (1899) <hilbert:1899>` (``geometor/hilbert``), constructing algebraic coordinate fields to prove the mutual independence of Incidence, Order, Congruence, Continuity/Archimedes, and :ref:`Parallels <euclid:i.post.5>`.
+
+Philological Collation (1872 Deichert vs. 1893 Haskell)
+-------------------------------------------------------
+
+* **1893 Philosophical Qualification Footnote (1893 fn. 41, absent in 1872):**
+  The 1872 Deichert text of Note V (pp. 43–45, folios ``0045``–``0047``) contains **zero footnotes**, ending with Klein's declaration that the mathematician *as such* is unconcerned with the philosophical origin of the parallel axiom. In 1893, Klein added bracketed fn. 41 qualifying that (1) philosophers *cannot* responsibly debate space without mastering the mathematical models, and (2) his own personal interest extends beyond the purely formal aspect (citing *Zur Nicht-Euklidischen Geometrie*, *Math. Ann.* 37, 1890, pp. 544–572)—directly setting the stage for :person:`Bertrand Russell's <russell>` :cite:`1897 *Essay on the Foundations of Geometry* <russell:1897>` (``geometor/bertrand-russell``) and :person:`P. H. J. Hoenen's <hoenen>` :cite:`1954 *De Noetica Geometriae* <hoenen:1954>` (``geometor/hoenen``).
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0045 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0045.png>`__
+     - 43
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0045.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0045.notes.rst>`__)
+   * - `0046 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0046.png>`__
+     - 44
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0046.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0046.notes.rst>`__)
+   * - `0047 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.png>`__
+     - 45
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.notes.rst>`__)

@@ -1,12 +1,13 @@
-:type: summary
-:title: Part II, Chs. IV–V: Lindemann's Theorem & the Integraph — Analytical Summary
 :layout: book
-:canonical_id: Ch. IV
+:type: summary
+:canonical_id: Ch. IV (Summary)
+:breadcrumb_title: Summary
 :order: 4
+:folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_2-ch_04-summary:
 .. _fp-part2-ch_04-summary:
-.. _fp-ch_04-summary:
 .. _fp-part2-ch4-lindemann-pi-summary:
 
 Part II, Chapters IV–V — Analytical Summary

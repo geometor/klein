@@ -1,0 +1,51 @@
+:folio: 0072
+:page: 60
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+wo :math:`q_{r,\varkappa}` eine complexe Grösse bedeutet, *deren absoluter Betrag kleiner als* :math:`1` *ist*. Somit ist
+
+.. math::
+
+   e^\varkappa h^r = (h + \varkappa)^r + q_{r,\varkappa} \varkappa^r e^{|\varkappa|},
+
+und
+
+.. math::
+
+   \begin{aligned}
+   e^\varkappa \varphi(h) &= \sum_r c_r h^r e^\varkappa = \sum_r c_r (h + \varkappa)^r + \sum_r c_r q_{r,\varkappa} \varkappa^r e^{|\varkappa|} \\
+   &= \varphi(h + \varkappa) + \sum_r c_r q_{r,\varkappa} \varkappa^r e^{|\varkappa|}.
+   \end{aligned}
+
+Machen wir dieselbe Spaltung mit jedem Gliede der Summe
+
+.. math::
+
+   e^{\varkappa_1} \varphi(h) + e^{\varkappa_2} \varphi(h) + \dots + e^{\varkappa_\nu} \varphi(h),
+
+so wird
+
+.. math::
+
+   \begin{aligned}
+   &e^{\varkappa_1} \varphi(h) + e^{\varkappa_2} \varphi(h) + \dots + e^{\varkappa_\nu} \varphi(h) \\
+   &= \sum_{\nu=1}^{\nu=N} \varphi(h + \varkappa_\nu) + \sum_{\nu=1}^{\nu=N} \left\{ e^{|\varkappa_\nu|} \sum_r c_r \varkappa_\nu^r q_{r,\varkappa} \right\}.
+   \end{aligned}
+
+Ebenso verfahren wir mit allen andern in der vorgelegten Gleichung auftretenden Summen, und diese nimmt dadurch folgende Gestalt an:
+
+.. math::
+
+   \left.
+   \begin{aligned}
+   C_0 \varphi(h) &+ C_1 \sum_{\nu=1}^{\nu=N} \varphi(h + \varkappa_\nu) + C_2 \sum_{\nu=1}^{\nu=N'} \varphi(h + \lambda_\nu) + \dots \\
+                  &+ C_1 \sum_\nu \sum_r e^{|\varkappa_\nu|} c_r \varkappa_\nu^r q_{r,\varkappa_\nu} + C_2 \sum_\nu \sum_r e^{|\lambda_\nu|} c_r \lambda_\nu^r q_{r,\lambda_\nu} + \dots
+   \end{aligned}
+   \right\} = 0.
+
+Nach 2 b. kann man nun durch ein hinreichend grosses :math:`p` :math:`\sum_r |c_r \varkappa^r|` beliebig klein machen, um so mehr gilt dies, da :math:`|q_{r,\varkappa}| < 1` ist, für :math:`\sum_r c_r \varkappa^r q_{r,\varkappa}` und auch für :math:`e^{|\varkappa|} \sum_r c_r \varkappa^r q_{r,\varkappa}` und für :math:`\sum_\nu \sum_r e^{|\varkappa_\nu|} c_r \varkappa_\nu^r q_{r,\varkappa_\nu}` etc. Da ferner die Coefficienten :math:`C` endlich und in endlicher Zahl vorhanden sind, *wird die ganze zweite Reihe der Gleichung mit unbegrenzt wachsendem* :math:`p` *beliebig klein*.
+
+Die erste Reihe ist eine Summe von lauter ganzen Zahlen. Unter diesen ist nach 2 a. und nach unserer Voraussetzung, dass :math:`p > |C_0|`, die erste durch :math:`p` nicht teilbar, während alle übrigen nach 2 c. durch :math:`p` teilbar sind. *Die ganze erste Reihe ist also eine durch* :math:`p` *nicht teilbare und deshalb von Null verschiedene Zahl.* Damit haben wir den in Aussicht genommenen Widerspruch. —
+
+4\. Wir schreiten weiter zu einem ebenfalls von Lindemann aufgestellten Satze, welcher der Form nach viel allgemeiner ist

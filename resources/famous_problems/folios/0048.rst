@@ -1,0 +1,58 @@
+:folio: 0048
+:page: 36
+:language: de
+:unit: famous_problems/part_1/ch_05
+
+Die Gleichung der Linie ergiebt sich daraus, dass
+
+.. math::
+
+   r : x = b : (x - a),
+
+woraus durch Einführung von :math:`y` folgt:
+
+.. math::
+
+   (x^2 + y^2)(x - a)^2 = b^2 x^2.
+
+Die Curve ist von 4. Ordnung, hat in :math:`O` einen Doppelpunkt
+und besteht aus zwei getrennten Zweigen, deren gemeinsame Asymptote
+die Linie :math:`x = a` ist. Der Factor :math:`(x^2 + y^2)` zeigt,
+dass die Curve das unendlich Weite ausserdem in den Kreispunkten
+schneidet, was sofort wichtig wird.
+
+Vermittelst dieser Linie kann man die Dreiteilung eines Winkels
+folgendermassen ausführen. Um den Winkel :math:`\varphi = MOY`
+(s. Fig. IX) in drei gleiche Teile zu teilen, ist auf seinem
+schrägen Schenkel die beliebige Strecke :math:`b` bis zum Punkte
+:math:`M` abgetragen. Um diesen wird darauf mit :math:`b` ein
+Kreis beschrieben, und durch :math:`M` senkrecht zur :math:`x`-Axe,
+deren Anfangspunkt in :math:`O` ist, eine Verticale gelegt, welche
+die Asymptote der von :math:`O` aus zu zeichnenden Conchoide
+darstellt. Wir construieren jetzt die Conchoide. Wird der
+Schnittpunkt :math:`A` der Conchoide mit dem Kreise mit :math:`O`
+verbunden, so ist :math:`\sphericalangle AOY` der dritte Teil des
+Winkels :math:`\varphi`, wie sich leicht aus der Figur ergiebt.
+
+Unsere früheren Untersuchungen haben nun gezeigt, dass die
+Winkeldrittteilung ein cubisches Problem vorstellt, zu dem somit
+drei Wurzeln gehören: :math:`\frac{\varphi}{3}`,
+:math:`\frac{\varphi + 2\pi}{3}`, :math:`\frac{\varphi + 4\pi}{3}`.
+Eine jede algebraische Construction, welche mit Hülfe höherer
+Curven dieses Problem löst, muss offenbar immer zugleich sämtliche
+Lösungen liefern. Denn andernfalls wäre die
+Winkeldrittteilungsgleichung reducibel, was wir widerlegt haben.
+Die verschiedenen Lösungen ergeben sich auch aus unsrer Figur. An
+und für sich haben Kreis und Conchoide acht Schnittpunkte
+gemeinsam. Allein es fallen von diesen zwei in den Anfangspunkt,
+wodurch für unser Problem nichts gewonnen ist, und zwei andere in
+die imaginären Kreispunkte. Demnach bleiben noch vier Schnittpunkte
+im Reellen. Wir hätten sonach anscheinend eine Lösung zu viel.
+Allein es scheidet auch noch der auf der Verlängerung des Schenkels
+:math:`OM` liegende Schnittpunkt :math:`B` aus, den wir von
+vorneherein rational construieren können. So bleiben in der That
+drei Schnittpunkte übrig, welche uns die sämtlichen drei Wurzeln
+liefern müssen, was die nähere Discussion bestätigt.
+
+5. Bei all diesen Constructionen mittels höherer algebraischer
+Curven bleibt noch die Frage nach der praktischen Ausführung

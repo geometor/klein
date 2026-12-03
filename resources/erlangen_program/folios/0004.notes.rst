@@ -1,0 +1,11 @@
+:folio: 0004
+:page: [2]
+:language: de
+
+Philological Audit — Folio 0004 (p. [2])
+========================================
+
+- **Printed page**: ``[2]`` (unnumbered verso of interior title page).
+- **Unit**: ``title-de``.
+- **Content**: Single printed printer's colophon line near bottom margin: ``Druck der Universitäts-Buchdruckerei von E. Th. Jacob in Erlangen.``
+- **Non-printed library markings (excluded from diplomatic text)**: Handwritten shelfmarks ``G 88/325`` and ``IV)`` (lower left) plus boxed rubber stamp ``Staatl. Bibliothek / Regensburg`` at the bottom. Heavy mirror bleed-through of title page ``0003`` appears across the blank upper region.

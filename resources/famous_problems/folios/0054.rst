@@ -1,0 +1,64 @@
+:folio: 0054
+:page: 42
+:language: de
+:unit: famous_problems/part_2/ch_01
+
+Decimalbrüche aufgeschrieben, also, wenn wir an dem Beispiel der
+algebraischen Zahlen festhalten wollen:
+
+.. math::
+
+   \begin{array}{c|r}
+   N & \omega \phantom{000} \\
+   1 & 0{,}0000 \\
+   2 & -1{,}0000 \\
+     & +1{,}0000
+   \end{array}
+   \qquad\qquad
+   \begin{array}{c|r}
+   N & \omega \phantom{000} \\
+   3 & -2{,}0000 \\
+     & -0{,}5000 \\
+     & +0{,}5000 \\
+     & +2{,}0000
+   \end{array}
+
+etc.
+
+Hierbei müssen wir einen eigentümlichen Mangel der Decimalbrüche
+bemerken, dass nämlich jeder abbrechende unter ihnen sich auch so
+schreiben lässt, dass er in eine unendliche Reihe von 9 ausläuft.
+Z. B. ist
+
+.. math::
+
+   1 = 0{,}99\dots 9\dots
+
+Um der dadurch bewirkten Unbestimmtheit zu entgehen, setzen wir
+ein für alle Mal fest, dass wir unendliche Neuner-Reihen vermeiden
+wollen.
+
+Können wir jetzt einen Decimalbruch construieren, welcher in
+unserer Tabelle nicht vorkommt und nicht in eine Neuner-Periode
+ausläuft, so haben wir in ihm eine transcendente Zahl gewonnen.
+Mittels einer überaus einfachen Vorschrift, die Georg Cantor
+gegeben hat, gelingt es nun in der That, nicht nur eine, sondern
+unendlich viele transcendente Zahlen zu finden, selbst wenn der
+Bereich, in dem die Zahl liegen soll, sehr klein ist. Der Bereich
+sei etwa dadurch fixiert, dass die ersten fünf Decimalstellen der
+Zahl vorgegeben werden. Die Cantor’sche Vorschrift sagt dann: Man
+nehme an Stelle der sechsten Decimalen eine von 9 und der sechsten
+Decimale der *ersten algebraischen* Zahl verschiedene Zahl, an
+Stelle der siebenten Decimale eine von 9 und der siebenten
+Decimalen der *zweiten algebraischen* Zahl verschiedene Zahl,
+u. s. f. Auf diese Weise erhalten wir einen Decimalbruch, der in
+keine Neuner-Periode ausläuft und unmöglich in unserer Tabelle der
+algebraischen Zahlen enthalten sein kann, w. z. b. w.
+
+Zugleich sieht man, dass es (wenn dieser Ausdruck gestattet ist)
+sehr viel mehr transcendente als algebraische Zahlen giebt. Denn
+da man bei Vermeidung der 9 zur Bestimmung der nicht vorgegebenen
+Decimalen jedesmal die Auswahl zwischen acht verschiedenen Zahlen
+hat, so kann man sozusagen :math:`\infty^8` transcendente Zahlen
+bilden, auch wenn der Bereich, in dem sie liegen sollen, ein
+beliebig kleiner ist.

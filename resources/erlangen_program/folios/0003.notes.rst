@@ -1,0 +1,12 @@
+:folio: 0003
+:page: [1]
+:language: de
+
+Philological Audit — Folio 0003 (p. [1])
+========================================
+
+- **Printed page**: ``[1]`` (unnumbered interior title page; recto).
+- **Unit**: ``title-de``.
+- **Typography & ornaments**: Centered display title page; ``Programm`` set in shaded/outline display capitals; two small horizontal typographic printer's rules with minimal diamond/lozenge center ornaments separate author, institutional occasion, and imprint (no standalone engraving, vignette, or geometric diagram). ``Erlangen.`` and ``Verlag von Andreas Deichert.`` are letter-spaced.
+- **1872 orthography**: ``Facultät`` (with ``c``), ``k. Friedrich-Alexanders-Universität`` (lowercase ``k.``, genitive ``Alexanders``), ``o. ö. Professor``.
+- **Physical notes**: Light bleed-through of p. [3] (folio ``0005``) visible behind the paper; no library stamps on this recto (compare outer wrapper ``0001.png`` and title verso ``0004.png``).

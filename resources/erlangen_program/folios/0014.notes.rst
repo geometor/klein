@@ -1,0 +1,16 @@
+:folio: 0014
+:page: 12
+:language: de
+
+Philological Audit — Folio 0014 (p. 12)
+=======================================
+
+- **Printed page**: ``12`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 3.`` (unit ``erlangen_program/sec_03``).
+- **Footnotes**: ``1)`` → ``[#f0014-1]`` (Chasles on properties of position vs. measure), ``2)`` → ``[#f0014-2]`` (v. Staudt's *Beiträge zur Geometrie der Lage*).
+- **1872 printer's slips & orthography**:
+  - ``projektivischem`` (line 4, spelled with ``k``, unlike ``projectivisch`` elsewhere on the page).
+  - ``vom projectivischem Standpuncte`` (line 7, dative ``-em`` slip for ``projectivischen``; preserved verbatim).
+  - ``der rellen Raumelemente`` (line 21, printer's typo for ``reellen``; preserved verbatim, contrasting with ``reellen`` three lines below).
+  - Authentic 1872 forms preserved: ``Standpuncte``, ``principiell``, ``Fundamentalgebilde`` (unhyphenated here), ``muss``, ``Puncte``, ``Umformung`` (singular), ``Eintheilung``, ``Masses``, ``präcisen``, German low-high quotes ``„Beiträgen zur Geometrie der Lage“``.
+- **Boundary cues**: Continues ``bei den letzteren auf`` from folio ``0013``; ends mid-sentence at ``aus dem gewöhnlichen`` (continues on folio ``0015`` / p. 13).
