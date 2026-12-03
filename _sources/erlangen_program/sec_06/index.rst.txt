@@ -1,56 +1,67 @@
-:title: § 6: Geometry of Reciprocal Radii & Complex Variables (1893 English)
 :layout: book
 :canonical_id: § 6
+:breadcrumb_title: § 6
 :order: 7
+:folios: 0022, 0023, 0024, 0025
+:page: 20–23
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein systematizes the geometry of reciprocal radii as an invariant theory parallel to projective geometry, identifying planar and spatial inversion with projective geometry on quadrics and complex binary forms on the sphere.
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-sec_06-en:
 .. _ep-sec-06-en:
 .. _ep-sec-06-07-inversion-lie-spheres-en:
 
-§ 6. The Geometry of Reciprocal Radii. Interpretation of :math:`x + iy`
------------------------------------------------------------------------
+§ 6. The Geometry of Reciprocal Radii. The Interpretation of :math:`x + iy`
+===========================================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 6 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 226–228)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 20–23)
 
+With this section we return to the survey of the various directions of geometrical research begun in §§ 2 and 3.
 
-With this section we return to the discussion of the various lines of geometric research, which was begun in §§ 2 and 3.
+As a counterpart in many respects to the modes of thought of projective geometry, one may regard a class of geometric investigations in which transformation by :term:`reciprocal radii <reciprocal-radii>` is continually employed. To this class belong investigations on the so-called cyclides and anallagmatic surfaces, on the general theory of orthogonal systems, and further investigations on potential theory, and the like. If the reflections contained in these works have not yet been united, like projective ones, into a special geometry—which would then have to take as its group *the totality of those transformations arising from combining the principal group with transformation by reciprocal radii*—this may well be ascribed to the accidental circumstance that the theories named have not hitherto been presented in a connected way; to individual authors working in this direction, such a methodological conception can hardly have been foreign.
 
-As a parallel in many respects to the processes of projective geometry, we may consider a class of geometric investigations in which the transformation by :term:`reciprocal radii vectores <reciprocal-radii>` (geometric inversion) is continually employed. To these belong investigations on the so-called cyclides and other anallagmatic surfaces, on the general theory of orthogonal systems, likewise on potential, etc. It is true that the processes here involved have not yet, like projective geometry, been united into a special geometry, *whose fundamental group would be the totality of the transformations resulting from a combination of the principal group with geometric inversion*; but this may be ascribed to the fact that the theories named have never happened to receive a connected treatment. To the individual investigators in this line of work some such systematic conception can hardly have been foreign.
+The parallel between this geometry of reciprocal radii and projective geometry presents itself of its own accord as soon as the question of a comparison is raised; it will therefore suffice to call attention quite generally to the following points:
 
-The parallel between this geometry of reciprocal radii and projective geometry is apparent as soon as the question is raised; it will therefore be sufficient to call attention in a general way to the following points:
+In projective geometry, point, straight line, and plane are the elementary concepts. Circle and sphere are merely special cases of the conic section and the quadric surface. The infinitely distant region of elementary geometry appears as a plane; the fundamental configuration to which elementary geometry refers is :term:`an imaginary conic at infinity <the-absolute>`.
 
-In projective geometry the elementary ideas are the point, line, and plane. The circle and the sphere are but special cases of the conic section and the quadric surface. The region at infinity of elementary geometry appears as a plane; the fundamental configuration to which elementary geometry is referred is :term:`an imaginary conic at infinity <the-absolute>`.
+In the geometry of reciprocal radii, point, circle, and sphere are the elementary concepts. Straight line and plane are special cases of the latter, characterized by the fact that they contain a point that is otherwise in no way distinguished in the sense of the method—the point at infinity. Elementary geometry arises as soon as one conceives this point as fixed.
 
-In the geometry of reciprocal radii the elementary ideas are the point, circle, and sphere. The line and the plane are special cases of the latter, characterized by the property that they contain a point which, however, has no further special significance in the theory, namely, the point at infinity. If we regard this point as fixed, elementary geometry is the result.
+The geometry of reciprocal radii admits of a formulation placing it side by side with the theory of binary forms and line geometry, provided the latter are treated in the manner indicated in the preceding section. For this purpose we may restrict our consideration at first to plane geometry, and hence to the geometry of reciprocal radii in the plane\ [#ep_sec_06_1]_.
 
-The geometry of reciprocal radii admits of being stated in a form which places it alongside of the theory of binary forms and of line geometry, provided the latter be treated in the way indicated in the last section. To this end we will for the present restrict our observations to plane geometry and therefore to the geometry of reciprocal radii in the plane [#ep_u4_en24]_.
+We have already noted the connection subsisting between elementary plane geometry and the projective geometry of a quadric surface provided with a distinguished point (§ 4). If we disregard the distinguished point—and thus consider the projective geometry on the surface in itself—we obtain an image of the geometry of reciprocal radii in the plane. For one convinces oneself easily\ [#ep_sec_06_2]_ that under the representation of the quadric surface, the transformation group of reciprocal radii in the plane corresponds to the totality of linear transformations of the surface into itself. We therefore have:
 
-We have already referred to the connection between elementary plane geometry and the projective geometry of the quadric surface with one distinctive point (§ 4). If we disregard the distinctive point, that is to say, if we consider the projective geometry on the surface by itself, we have a representation of the geometry of reciprocal radii in the plane. For it is easy to see [#ep_u4_en25]_ that to the group of geometric inversion in the plane corresponds by virtue of the representation (*Abbildung*) of the quadric surface the totality of the linear transformations of the latter into itself. We have, therefore:
+   *The geometry of reciprocal radii in the plane and projective geometry on a quadric surface are one and the same,*
 
-   *The geometry of reciprocal radii in the plane and the projective geometry on a quadric surface are one and the same;*
+and quite correspondingly:
 
-and, similarly:
+   *The geometry of reciprocal radii in space is equivalent to the projective treatment of a manifold represented by a quadratic equation between five homogeneous variables.*
 
-   *The geometry of reciprocal radii in space is equivalent to the projective treatment of a manifoldness represented by a quadratic equation between five homogeneous variables.*
+Through the geometry of reciprocal radii, spatial geometry is thus placed in precisely the same connection with a four-dimensional manifold as it is placed with a five-dimensional manifold through line geometry.
 
-By means of the geometry of reciprocal radii space geometry is thus brought into exactly the same connection with a manifoldness of four dimensions as by means of ``[``\ line\ ``]`` geometry with a manifoldness of five dimensions.
+The geometry of reciprocal radii in the plane—provided we attend solely to real transformations—permits an interesting representation, or application, in yet another direction. Namely, if we spread out a complex variable :math:`x + iy` in the plane in the customary way, its linear transformations correspond to the group of reciprocal radii under the stated restriction to the real. Yet the investigation of functions of a complex variable conceived as subject to arbitrary linear transformations is nothing other than what, in a slightly modified mode of presentation, is called the theory of binary forms. Hence:
 
-The geometry of reciprocal radii in the plane, if we limit ourselves to *real* transformations, admits of an interesting interpretation, or application, in still another direction. For, representing the complex variable :math:`x + iy` in the plane in the usual way, to its linear transformations corresponds the group of geometric inversion, with the above-mentioned restriction to real operations [#ep_u4_en26]_. But the investigation of functions of a complex variable, regarded as subject to any linear transformations whatever, is merely what, under a somewhat different mode of representation, is called the theory of binary forms. In other words:
+   *The theory of binary forms finds its representation through the geometry of reciprocal radii in the real plane, in such a way that the complex values of the variables are also represented.*
 
-   *The theory of binary forms finds interpretation in the geometry of reciprocal radii in the real plane, and precisely in the way in which complex values of the variables are represented.*
+From the plane we may ascend to the quadric surface so as to enter the more familiar conceptual circle of projective transformations. Since we considered only real elements of the plane, it is no longer immaterial how the surface is chosen; evidently it must not be taken as a ruled surface. In particular, we may conceive it—as is also commonly done for interpreting a complex variable—as a spherical surface, thereby obtaining the theorem:
 
-From the plane we will ascend to the quadric surface, to return to the more familiar circle of ideas of the projective transformations. As we have taken into consideration only real elements of the plane, it is not a matter of indifference how the surface is chosen; it can evidently not be a ruled surface. In particular, we may regard it as a spherical surface, — as is customary for the interpretation of a complex variable (:person:`Riemann <riemann>`), — and obtain in this way the theorem:
+   *The theory of binary forms of complex variables finds its representation in the projective geometry of the real spherical surface.*
 
-   *The theory of the binary forms of a complex variable finds representation in the projective geometry of the real spherical surface.*
-
-I could not refrain from setting forth in a note [#ep_u4_en27]_ how admirably this interpretation illustrates the theory of binary cubics and quartics.
-
+I could not refrain from setting forth in a note\ [#ep_sec_06_3]_ how handsomely this representation illuminates the theory of binary cubic and biquadratic forms.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u4_en24] The geometry of reciprocal radii on the straight line is equivalent to the projective investigation of the line, as the transformations in question are the same. Thus in the geometry of reciprocal radii, also, we can speak of the *anharmonic ratio* of four points on a line and of four points on a circle.
-.. [#ep_u4_en25] See :cite:`Klein, *Über Liniengeometrie und metrische Geometrie*, Math. Ann. 5 (1872), 257–277 <klein:1872:linien>`.
-.. [#ep_u4_en26] ``[``\ The language of the text is inexact. To the linear transformations :math:`z' = \frac{\alpha z + \beta}{\gamma z + \delta}` (where :math:`z' = x' + iy'`, :math:`z = x + iy`) correspond only those operations of the group of geometric inversion by which no reversion of the angles takes place (in which the two circular points of the plane are not interchanged). If we wish to include the whole group of geometric inversion, we must, in addition to the transformations mentioned, take account of the other (not less important) ones given by the formula :math:`z' = \frac{\alpha \bar{z} + \beta}{\gamma \bar{z} + \delta}` (where again :math:`z' = x' + iy'`, but :math:`\bar{z} = x - iy`).\ ``]``
-.. [#ep_u4_en27] See :ref:`Note VII <ep-notes-i-vii-en>`.
+.. [#ep_sec_06_1] The geometry of reciprocal radii on the straight line is equivalent to the projective investigation of the straight line, since the corresponding transformations are the very same. Consequently one can also speak in the geometry of reciprocal radii of a *cross-ratio* of four points on a line and furthermore on a circle.
+.. [#ep_sec_06_2] Compare the paper already cited: :cite:`*Über Liniengeometrie und metrische Geometrie*, *Math. Annalen*, vol. V <klein:1872:linien>`.
+.. [#ep_sec_06_3] See :ref:`Note VII <ep-note_07-en>`.
+
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

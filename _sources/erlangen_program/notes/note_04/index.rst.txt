@@ -1,22 +1,35 @@
-:title: Note IV: On Manifoldnesses of Any Number of Dimensions (1893 English)
 :layout: book
 :canonical_id: Note IV
+:breadcrumb_title: Note IV
 :order: 4
+:folios: 0044, 0045
+:page: 42–43
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein decouples the mathematical theory of n-dimensional manifolds founded by Grassmann and Plücker from speculative claims about higher physical dimensions of space.
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-note_04-en:
 .. _ep-note-04-en:
 .. _ep-notes-note_04-en:
 
-IV. On Manifoldnesses of Any Number of Dimensions
+Note IV. On Manifolds of Any Number of Dimensions
 =================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — Note IV (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 242–249)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 42–43)
 
+That space, conceived as the locus of points, has only three dimensions does not need to be discussed from the mathematical standpoint; just as little, however, can one prevent anyone from the mathematical standpoint from asserting that space actually has four, or unlimitedly many, dimensions, while we are capable of perceiving only three. The theory of multiply extended :term:`manifolds <manifold>`, which steps ever more prominently into the foreground of recent mathematical research, is in its very essence completely independent of any such assertion. A mode of speech has, however, become established within it that indeed flowed from this notion: instead of the individuals of a manifold, one speaks of the points of a higher space, and so forth. In and of itself this terminology has much to commend it, inasmuch as it facilitates understanding by recalling geometric intuitions. Yet it has had the unfortunate consequence that in wide circles investigations of manifolds with arbitrarily many dimensions are held to be bound up with the aforementioned notion of the constitution of space. Nothing is more groundless than this view. The mathematical investigations in question would indeed find immediate geometric application if that notion were true—yet their value and purpose rest, wholly independent of that notion, in their own mathematical content.
 
-That space, regarded as the locus of points, has only three dimensions, does not need to be discussed from the mathematical point of view; but just as little can anybody be prevented from that point of view from claiming that space really has four, or any unlimited number of dimensions, and that we are only able to perceive three. The theory of :term:`manifoldnesses <manifold>`, advancing as it does with the course of time more and more into the foreground of modern mathematical research, is by its nature fully independent of any such claim. But a nomenclature has become established in this theory which has indeed been derived from this idea. Instead of the elements of a manifoldness we speak of the points of a higher space, etc. The nomenclature itself has certain advantages, in that it facilitates the interpretation by calling to mind the perceptions of geometry. But it has had the unfortunate result of causing the wide-spread opinion that investigations on manifoldnesses of any number of dimensions are inseparably connected with the above-mentioned idea of the nature of space. Nothing is more unsound than this opinion. The mathematical investigations in question would, it is true, find an immediate application to geometry, if the idea were correct; but their value and purport is absolutely independent of this idea, and depends only on their own mathematical contents.
+It is quite a different matter when :person:`Plücker <pluecker>` taught us to regard actual space as a manifold of arbitrarily many dimensions by introducing as :term:`space-element <space-element>` a configuration depending on arbitrarily many parameters—a curve, surface, and so forth (compare § 5 of the text).
 
-It is quite another matter when :person:`Plücker <pluecker>` shows how to regard actual space as a manifoldness of any number of dimensions by introducing as :term:`space-element <space-element>` a configuration depending on any number of parameters, a curve, surface, etc. (see § 5 of the text).
+The mode of conception that views the element of an arbitrarily extended manifold as an analogue to the point of space was first developed, I believe, by :person:`Grassmann <grassmann>` in his *Ausdehnungslehre* (1844). With him the idea is entirely free of the aforementioned notion of the nature of space; the latter traces back to occasional remarks by :person:`Gauss <gauss>` and became known in wider circles through :person:`Riemann's <riemann>` investigations of multiply extended manifolds (:cite:`1854/1867 <riemann:1854>`), into which it is interwoven.
 
-The conception in which the element of a manifoldness (of any number of dimensions) is regarded as analogous to the point in space was first developed, I suppose, by :person:`Grassmann <grassmann>` in his *“Ausdehnungslehre”* (1844). With him the thought is absolutely free of the above-mentioned idea of the nature of space; this idea goes back to occasional remarks by :person:`Gauss <gauss>`, and became more widely known through :person:`Riemann's <riemann>` investigations on manifoldnesses (:cite:`1854/1867 <riemann:1854>`), with which it was interwoven.
+Both modes of conception—:person:`Grassmann's <grassmann>` as well as :person:`Plücker's <pluecker>`—have their own distinctive advantages; one employs both, alternating between them, to great profit.
 
-Both conceptions — :person:`Grassmann's <grassmann>` as well as :person:`Plücker's <pluecker>` — have their own peculiar advantages; they can be alternately employed with good results.
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

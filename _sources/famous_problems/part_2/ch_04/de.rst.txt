@@ -1,12 +1,15 @@
-:type: de
-:title: II. Teil, Kap. IV & Anhang: Die Transzendenz von π und der Integraph (1895 Deutsch)
 :layout: book
+:type: de
+:language: de
 :canonical_id: Ch. IV
+:breadcrumb_title: Ch. IV
 :order: 4
+:folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
+:page: 53–66
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_2-ch_04-de:
 .. _fp-part2-ch_04-de:
-.. _fp-ch_04-de:
 .. _fp-part2-ch4-lindemann-pi-de:
 
 II. Teil, IV. Kapitel & Anhang — Die Transzendenz der Zahl π und der Integraph
@@ -87,7 +90,7 @@ Anhang (§§ 1–3). Der Integraph und die geometrische Konstruktion von :math:`
 
 **2.** Ein solcher Apparat ist der von dem Ingenieur :person:`Bruno Abdank-Abakanowicz <abakanowicz>` erfundene (:cite:`*Die Integraphen*, Teubner, 1889; *Les intégraphes*, Gauthier-Villars, 1889 <abakanowicz:1889>`) und von G. Coradi in Zürich ausgeführte :term:`Integraph <integraph>`. Ist eine Differentialkurve :math:`y = f(x)` vorgelegt, so bildet das Gestänge zum Fahrstiftpunkte :math:`(x, y)` das rechtwinklige Hilfsdreieck :math:`(x, y), (x, 0), (x - 1, 0)`, dessen Hypotenuse gegen die :math:`x`-Achse die Steigung :math:`\tan\vartheta = y` besitzt; ein scharfkantiges, durch ein Gewicht angedrücktes vertikales Rädchen wird stets parallel zu dieser Hypotenuse geführt und zwingt den Zeichenstift :math:`(X, Y)` in die Richtung :math:`\frac{dY}{dX} = y`, sodass er in stetigem Zuge die **Integralkurve** :math:`Y = F(x) = \int f(x)\,dx` aufzeichnet.
 
-.. picture:: /_static/figures/fig_integraph_quadrature.svg
+.. picture:: 0077.g1.svg
    :alt: Mechanische Quadratur des Kreises x^2 + y^2 = r^2 mittels des Integraphen von Abdank-Abakanowicz
    :caption: Konstruktive Quadratur des Kreises durch den Integraphen von Abdank-Abakanowicz (Klein Anhang, §§ 2–3): Der Fahrstift auf x^2 + y^2 = r^2 steuert die Rädchenneigung tan(vartheta) = y und zeichnet Y = (r^2/2) arcsin(x/r) + (x/2) sqrt(r^2 - x^2) mit den Achsenabschnitten +-pi*r^2/4 und +-pi*r^2/2.
 

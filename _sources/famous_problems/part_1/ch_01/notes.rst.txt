@@ -1,8 +1,10 @@
-:type: notes
-:title: Part I, Ch. I: Square-Root Equations — Critical & Symbolic Notes
 :layout: book
-:canonical_id: Ch. I
+:type: notes
+:canonical_id: Ch. I (Notes)
+:breadcrumb_title: Notes
 :order: 1
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_01-notes:
 .. _fp-part1-ch_01-notes:
@@ -47,3 +49,45 @@ For degree :math:`M = 4 = 2^2`, let :math:`\varphi(x) = x^4 + p x^2 + q x + r \i
 
 * **Constructible** :math:`D_4 / V_4 / C_4` **Quartic**: For :math:`\varphi(x) = x^4 - 2` (:math:`p = q = 0, r = -2`), :math:`R(t) = t^3 + 8t = t(t^2 + 8)` has the rational root :math:`t = 0`, so :math:`|\mathrm{Gal}| = 8 = 2^3` and :math:`x = \sqrt{\sqrt{2}}` is constructible (tower depth :math:`2`).
 * **Non-Constructible** :math:`S_4` **Quartic**: For :math:`\varphi(x) = x^4 - x - 1` (:math:`p = 0, q = -1, r = -1`), :math:`\deg \varphi = 4 = 2^2`, yet :math:`R(t) = t^3 + 4t + 1` is irreducible over :math:`\mathbb{Q}` (:math:`R(\pm 1) \neq 0`), so :math:`\mathrm{Gal}(\varphi) \cong S_4` of order :math:`24 = 2^3 \cdot 3`—verified symbolically as **non-constructible** by ``analyze_constructibility(x**4 - x - 1)``!
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0016 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0016.png>`__
+     - 4
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0016.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0016.notes.rst>`__)
+   * - `0017 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0017.png>`__
+     - 5
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0017.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0017.notes.rst>`__)
+   * - `0018 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0018.png>`__
+     - 6
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0018.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0018.notes.rst>`__)
+   * - `0019 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0019.png>`__
+     - 7
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0019.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0019.notes.rst>`__)
+   * - `0020 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0020.png>`__
+     - 8
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0020.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0020.notes.rst>`__)
+   * - `0021 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0021.png>`__
+     - 9
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0021.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0021.notes.rst>`__)
+   * - `0022 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0022.png>`__
+     - 10
+     - —
+     - Part I Ch. I Arts. 13–15 conclusion and Ch. II opening (Delian problem & trisection). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0022.notes.rst>`__)

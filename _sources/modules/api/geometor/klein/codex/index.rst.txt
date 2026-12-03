@@ -50,12 +50,12 @@ Module Contents
 
 .. py:data:: TRACK_SUFFIXES
    :type:  tuple[str, ...]
-   :value: ('en', 'de', 'summary', 'notes')
+   :value: ('index', 'de', 'summary', 'notes')
 
 
 .. py:data:: FAMOUS_PROBLEMS_UNITS
    :type:  tuple[str, ...]
-   :value: ('intro', 'part_1/ch_01', 'part_1/ch_02', 'part_1/ch_03', 'part_1/ch_04', 'part_1/ch_05',...
+   :value: ('contents', 'intro', 'part_1/ch_01', 'part_1/ch_02', 'part_1/ch_03', 'part_1/ch_04',...
 
 
 .. py:data:: ERLANGEN_UNITS

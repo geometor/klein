@@ -1,27 +1,29 @@
+:layout: book
 :type: book
 :navigation: header
 :order: 1
 :nav_title: Famous Problems
 :breadcrumb_title: Famous Problems
-:layout: book
 :title: Famous Problems of Elementary Geometry
 :book_title: Famous Problems of Elementary Geometry
 :book_subtitle: Vorträge über ausgewählte Fragen der Elementargeometrie — Felix Klein (1895 / tr. Beman & Smith, 1897)
 :author: Felix Klein
 :year: 1895
 :edition_year: 1897
-:tracks: English: index | German: title-de
-:excerpt: Klein's celebrated lectures establishing the algebraic criteria for geometric constructibility and proving the transcendence of e and π.
-:kicker: First Editions · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II · 4 Tracks
-:description: Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon (including Poncelet.
-:card_image: _static/figures/fig_gauss_17gon_circle.svg
+:tracks: English: index | German (1895): title-de | Summary: summary
+:folios: 0007, 0008
+:kicker: Editio Princeps · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II + Tafel I–II · 4 Tracks
+:description: Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon, and the transcendence of e and pi.
+:excerpt: Klein's celebrated lectures establishing the algebraic criteria for geometric constructibility and proving the transcendence of e and pi.
+:card_image: part_1/ch_04/0079.g2.svg
+:media_style: vector
 
 .. _fp-index:
 
 Famous Problems of Elementary Geometry
 ======================================
 
-.. rubric:: *Vorträge über ausgewählte Fragen der Elementargeometrie* — Felix Klein (1895 / tr. Beman & Smith, 1897)
+.. rubric:: *Vorträge über ausgewählte Fragen der Elementargeometrie* — Felix Klein (Leipzig, 1895 / tr. W. W. Beman & D. E. Smith, 1897)
 
 .. container:: title-page
 
@@ -31,9 +33,9 @@ Famous Problems of Elementary Geometry
    |
    | The Duplication of the Cube, Trisection of an Angle, and Quadrature of the Circle
    |
-   | **First German Edition (1895):** Ausgearbeitet von :person:`F. Tägert <taegert>`, Leipzig: B. G. Teubner, 1895
+   | **Editio Princeps (1895):** Ausgearbeitet von :person:`F. Tägert <taegert>`, Leipzig: B. G. Teubner, 1895 (BSB MDZ ``bsb11651203``, 88 folios, 22 calibrated diagrams + Tafel I–II)
    | **Authorized English Edition (1897):** Translated by :person:`W. W. Beman <beman>` and :person:`D. E. Smith <smith>`, Boston & London: Ginn & Company, 1897
-   | **Digital Edition:** Synchronized 4-Track Edition (*English · German · Summary · Notes*) with exact symbolic verifiers
+   | **Digital Edition:** Synchronized 4-Track Codex (*English · German 1895 · Summary · Notes*) with exact symbolic verifiers
 
 .. epigraph::
 
@@ -41,10 +43,8 @@ Famous Problems of Elementary Geometry
 
    — :person:`Felix Klein <klein>`, *Introduction* (1895, S. 3 · 1897, p. 4)
 
-----
-
-Table of Contents
------------------
+Parts & Plates
+--------------
 
 .. collection::
    :sort: order
@@ -58,8 +58,7 @@ Scholarly Apparatus
 * :doc:`Glossary </glossary>` — Bilingual technical glossary defining foundational concepts.
 
 .. toctree::
-   :maxdepth: 1
    :hidden:
-   :caption: Title Pages
 
    title-de
+   summary

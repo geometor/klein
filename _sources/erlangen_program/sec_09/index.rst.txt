@@ -1,52 +1,58 @@
-:title: § 9: The Group of All Contact-Transformations (1893 English)
 :layout: book
 :canonical_id: § 9
+:breadcrumb_title: § 9
 :order: 10
+:folios: 0034, 0035, 0036, 0037, 0038
+:page: 32–36
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein presents Sophus Lie's group of all contact-transformations on the five-dimensional manifold of surface-elements preserving the Pfaffian incidence relation dz - p dx - q dy = 0, and unifies contact, point, and projective groups via united consecutive elements.
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-sec_09-en:
 .. _ep-sec-09-en:
 
 § 9. On the Group of All Contact-Transformations
-------------------------------------------------
+================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 9 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 234–239)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 32–36)
 
+Although :term:`contact-transformations <contact-transformation>` have long been considered in individual cases, and Jacobi already made use of the most general contact-transformations in analytic investigations, they were first brought into living geometric intuition through recent works of :person:`Lie <lie>`\ [#ep_sec_09_1]_. It is therefore hardly superfluous to set forth explicitly here what a contact-transformation is, restricting ourselves, as always, to point-space with its three dimensions.
 
-Particular cases of :term:`contact-transformations <contact-transformation>` have been long known; Jacobi has even made use of the most general contact-transformations in analytical investigations, but an effective geometrical interpretation has only been given them by recent researches of :person:`Lie's <lie>` [#ep_u5_en34]_. It will therefore not be superfluous to explain here in detail what a contact-transformation is. In this we restrict ourselves, as hitherto, to point-space with its three dimensions.
+By a contact-transformation one is to understand, analytically speaking, any substitution that expresses the variable values :math:`x, y, z` and their partial differential quotients :math:`\frac{dz}{dx} = p, \frac{dz}{dy} = q` in terms of new values :math:`x', y', z', p', q'`. Clearly, surfaces in contact pass thereby in general again into surfaces in contact, which justifies the name contact-transformation. Starting from the point as :term:`space-element <space-element>`, contact-transformations fall into three classes: those that assign points again to the triply infinitely many points—these are the point-transformations just considered—those that carry them into curves, and finally those that carry them into surfaces. One should not regard this division as an essential one, insofar as upon employing other triply infinitely many space-elements, say planes, a division into three groups again occurs, yet one that does not coincide with the division arising when points are taken as the basis.
 
-By a contact-transformation is to be understood, analytically speaking, any substitution which expresses the values of the variables :math:`x, y, z` and their partial derivatives :math:`\frac{dz}{dx} = p`, :math:`\frac{dz}{dy} = q` in terms of new variables :math:`x', y', z', p', q'`. It is evident that such substitutions, in general, convert surfaces that are in contact into surfaces in contact, and this accounts for the name. Contact-transformations are divided into three classes (the point being taken as space-element), viz., those in which points correspond to the :math:`\infty^3` points (the point-transformations just considered); those converting the points into curves; lastly, those converting them into surfaces. This classification is not to be regarded as essential, inasmuch as for other :math:`\infty^3` space-elements, say for planes, while a division into three classes again occurs, it does not coincide with the division occurring under the assumption of points as elements.
+If we apply all contact-transformations to a point, it passes into the totality of all points, curves, and surfaces. Only in their totality, then, do points, curves, and surfaces form a :term:`body <body-group>` of our group. From this one may draw the general rule that the formal treatment of a problem in the sense of all contact-transformations (for instance, the theory of partial differential equations to be presented next) must become incomplete as soon as one operates with point- (or plane-) coordinates, precisely because the underlying space-elements do not form a body.
 
-If a point be subjected to all contact-transformations it is converted into the totality of points, curves, and surfaces. Only in their entirety, then, do points, curves, and surfaces form a :term:`body <body-group>` of our group. From this may be deduced the general rule that the formal treatment of a problem from the point of view of all contact-transformations (e.g., the theory of partial differential equations considered below) must be incomplete if we operate only with point- (or plane-) co-ordinates, for the very reason that the chosen space-elements do not form a body.
+Introducing all individuals contained in that body as space-elements is not feasible, however, if one wishes to remain in connection with ordinary methods, since their number is infinitely-fold infinite. Herein lies the necessity, in these considerations, of introducing as *space-element* neither the point, nor the curve, nor the surface, but the *surface-element*—that is, the system of values :math:`x, y, z, p, q`. Under every contact-transformation each surface-element yields a new one; the quintuply infinitely many surface-elements therefore form a body.
 
-If, however, we wish to preserve the connection with the ordinary methods, it will not do to introduce as space-elements all the individual configurations contained in the body, as their number is :math:`\infty^\infty`. This makes it necessary to introduce in these considerations as :term:`space-element <space-element>` not the point, curve, or surface, but the *“surface-element,”* i.e., the system of values :math:`x, y, z, p, q`. Each contact-transformation converts every surface-element into another; the :math:`\infty^5` surface-elements accordingly form a body.
-
-From this point of view, point, curve, and surface must be uniformly regarded as aggregates of surface-elements, and indeed of :math:`\infty^2` elements. For the surface is covered by :math:`\infty^2` elements, the curve is tangent to the same number, through the point pass the same number. But these aggregates of :math:`\infty^2` elements have another characteristic property in common. Let us designate as the *united position* of two consecutive surface-elements :math:`x, y, z, p, q` and :math:`x + dx, y + dy, z + dz, p + dp, q + dq` the relation defined by the equation
-
-.. math::
-
-   dz - p\,dx - q\,dy \;=\; 0.
-
-Thus point, curve, and surface agree in being *manifoldnesses of* :math:`\infty^2` *elements, each of which is united in position with the* :math:`\infty^1` *adjoining elements*. This is the common characteristic of point, curve, and surface; and this must serve as the basis of the analytical investigation, if the group of contact-transformations is to be used.
-
-The united position of consecutive elements is an invariant relation under any contact-transformation whatever. And, conversely, contact-transformations may be defined *as those substitutions of the five variables* :math:`x, y, z, p, q`, *by which the relation*
+From this standpoint one must regard point, curve, and surface uniformly as aggregates of surface-elements—specifically, of doubly infinitely many. For the surface is covered by :math:`\infty^2` elements, the curve is touched by just as many, and :math:`\infty^2` pass through the point. Yet these doubly infinite aggregates of elements share a further characteristic property. Let us designate as the *united position* (*vereinigte Lage*) of two consecutive surface-elements :math:`x, y, z, p, q` and :math:`x + dx, y + dy, z + dz, p + dp, q + dq` the relation represented by
 
 .. math::
 
-   dz - p\,dx - q\,dy \;=\; 0
+   dz - p\,dx - q\,dy = 0.
 
-*is converted into itself.* In these investigations space is therefore to be regarded as a manifoldness of five dimensions; and this manifoldness is to be treated by taking as fundamental group the totality of the transformations of the variables which leave a certain relation between the differentials unaltered.
+Thus point, curve, and surface are alike *doubly infinite manifolds of elements, each of which lies in united position with the singly infinitely many elements neighboring it.* By this, point, curve, and surface are jointly characterized, and so must they also be represented analytically whenever one wishes to take the group of contact-transformations as the basis.
 
-First of all present themselves as subjects of investigation the manifoldnesses defined by one or more equations between the variables, i.e., *by partial differential equations of the first order, and systems of such equations*. It will be one of the principal problems to select out of the manifoldnesses of elements satisfying given equations systems of :math:`\infty^1`, or of :math:`\infty^2`, elements which are all united in position with a neighboring element. A question of this kind forms the sum and substance of the problem of the solution of a partial differential equation of the first order. It can be formulated in the following way: to select from among the :math:`\infty^4` elements satisfying the equation all the twofold manifoldnesses of the given kind. The problem of the complete solution thus assumes the definite form: to classify in some way the :math:`\infty^4` elements satisfying the equation into :math:`\infty^2` manifoldnesses of the given kind.
+The united position of consecutive elements is an invariant relation under any contact-transformation. Conversely, however, contact-transformations may also be defined as *those substitutions of the five variables* :math:`x, y, z, p, q` *by virtue of which the relation* :math:`dz - p\,dx - q\,dy = 0` *is carried into itself.* In these investigations, therefore, space is to be regarded as a :term:`manifold <manifold>` of five dimensions, and this manifold is to be treated by taking as its group the totality of all transformations of the variables that leave a specific relation between the differentials unaltered.
 
-It cannot be my intention to pursue this consideration of partial differential equations further; on this point I refer to :person:`Lie's <lie>` articles already cited. I will only point out one thing further, that from the point of view of the contact-transformations a partial differential equation of the first order has no invariant, that every such equation can be converted into any other, and that therefore linear equations in particular have no distinctive properties. Distinctions appear only when we return to the point of view of the point-transformations.
+The primary objects of investigation become those manifolds represented by one or more equations between the variables—that is, *partial differential equations of the first order and their systems.* A principal question becomes how to single out from the manifolds of elements satisfying given equations singly or doubly infinite series of elements, each of which lies in united position with a neighboring one. To such a question reduces, for example, the task of solving a partial differential equation of the first order. One is to single out—so the problem may be formulated—from the quadruply infinitely many elements satisfying the equation all doubly infinite manifolds of the stated kind. In particular, the problem of the complete solution now assumes the precise form: to decompose the quadruply infinitely many elements satisfying the equation in one way into doubly infinitely many manifolds of this kind.
 
-The groups of contact-transformations, of point-transformations, finally of projective transformations, may be defined in a uniform manner which should here not be passed over [#ep_u5_en35]_. Contact-transformations have already been defined as those transformations under which the united position of consecutive surface-elements is preserved. But, on the other hand, point-transformations have the characteristic property of converting consecutive line-elements which are united in position into line-elements similarly situated; and, finally, linear and dualistic transformations maintain the united position of consecutive connex-elements. By a connex-element is meant the combination of a surface-element with a line-element contained in it; consecutive connex-elements are said to be united in position when not only the point but also the line-element of one is contained in the surface-element of the other. The term connex-element (though only preliminary) has reference to the configurations recently introduced into geometry by :person:`Clebsch <clebsch>` [#ep_u5_en36]_ and represented by an equation containing simultaneously a series of point-coordinates as well as a series of plane- and a series of line-coordinates whose analogues in the plane Clebsch denotes as *connexes*.
+It cannot be my intention here to pursue this consideration of partial differential equations further; on this point I refer to the cited works of :person:`Lie <lie>`. Let it only be emphasized further that from the standpoint of contact-transformations a partial differential equation of the first order has no invariant, that every such equation can be carried into any other, and that consequently linear equations in particular are not distinguished in any way. Distinctions enter only when one returns to the standpoint of point-transformations.
 
+The groups of contact-transformations, of point-transformations, and finally of projective transformations can be characterized in a unified manner that I do not wish to pass over here\ [#ep_sec_09_2]_. Contact-transformations have already been defined as those transformations under which the united position of consecutive surface-elements is preserved. Point-transformations, by contrast, have the characteristic property of converting consecutive line-elements lying in united position again into like ones; finally, linear and dualistic transformations preserve the united position of consecutive connex-elements. By a connex-element I understand the union of a surface-element with a line-element contained in it; consecutive connex-elements are called united in position when not only the point but also the line-element of the one is contained in the surface-element of the other. The designation *connex-element* (which, moreover, is provisional) refers to the configurations recently introduced into geometry by :person:`Clebsch <clebsch>`\ [#ep_sec_09_3]_, represented by an equation containing simultaneously a series of point-coordinates, a series of plane-coordinates, and a series of line-coordinates, whose analogues in the plane Clebsch designates as *connexes*.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u5_en34] See, in particular, the article already cited (:cite:`*Math. Ann.* 5, 1872 <lie:1872>`). For the details given in the text in regard to partial differential equations I am indebted mainly to oral communications of :person:`Lie's <lie>`; see his note, *Zur Theorie partieller Differentialgleichungen*, *Göttinger Nachrichten*, Oct. 1872.
-.. [#ep_u5_en35] I am indebted to a remark of :person:`Lie's <lie>` for these definitions.
-.. [#ep_u5_en36] :person:`Clebsch <clebsch>`, *Über eine Fundamentalaufgabe der Invariantentheorie*, *Math. Ann.* 5 (1872), 427–434, and especially *Über ein neues Grundgebilde der analytischen Geometrie der Ebene*, *Göttinger Nachrichten* 22 (1872), 429–449; *Math. Ann.* 6 (1873), 203–215.
+.. [#ep_sec_09_1] Compare especially the already cited work: :cite:`*Ueber partielle Differentialgleichungen und Complexe*, *Math. Ann.* V <lie:1872>`. The expositions given in the text concerning partial differential equations I have drawn essentially from oral communications of :person:`Lie <lie>`; compare his note: *Zur Theorie partieller Differentialgleichungen*, *Göttinger Nachrichten*, Oct. 1872.
+.. [#ep_sec_09_2] I owe these definitions to a remark of :person:`Lie <lie>`.
+.. [#ep_sec_09_3] *Göttinger Abhandlungen*, 1872 (vol. 17): *Ueber eine Fundamentalaufgabe der Invariantentheorie*, and especially *Göttinger Nachrichten*, 1872, No. 22: *Ueber ein neues Grundgebilde der analytischen Geometrie der Ebene*.
+
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

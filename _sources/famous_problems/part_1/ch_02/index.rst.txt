@@ -1,7 +1,13 @@
-:title: Part I, Ch. II: The Delian Problem & Angle Trisection (1897 English)
 :layout: book
 :canonical_id: Ch. II
+:breadcrumb_title: Ch. II
 :order: 2
+:folios: 0022, 0023, 0024
+:page: 10–12
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: The Delian cube duplication and general angle trisection lead to irreducible cubic equations of degree three and are therefore impossible with straightedge and compasses.
+:card_image: 0023.g1.svg
+:media_style: vector
 
 .. _fp-part_1-ch_02-en:
 .. _fp-part1-ch_02-en:
@@ -107,3 +113,18 @@ Consequently, **no root remains unaltered**, and no root can be represented as a
    **The trisection of an arbitrary angle** :math:`\varphi` **cannot be effected with straightedge and compasses**.
 
 Evidently this demonstration and the general theorem apply when :math:`\varphi` is an *arbitrary* angle; for certain **special** values of :math:`\varphi` the cubic equation becomes reducible and the construction is perfectly possible—for example, when :math:`\varphi = \frac{\pi}{2}` (since :math:`\frac{\pi}{6} = 30^\circ` is constructible), whereas for :math:`\varphi = \frac{\pi}{3}` (:math:`60^\circ`) the resulting numerical cubic remains irreducible over :math:`\mathbb{Q}`.
+
+.. picture:: 0023.g1.svg
+   :alt: Polar representation of complex cube roots (1895 Fig. 1)
+   :caption: **Fig. 1 (1895, p. 11).** Polar representation of :math:`\lambda = r(\cos\varphi + i\sin\varphi)` calibrated from the Teubner editio princeps.
+
+.. picture:: 0024.g1.svg
+   :alt: Cube roots of unity forming an inscribed equilateral triangle (1895 Fig. 2)
+   :caption: **Fig. 2 (1895, p. 12).** Inscribed equilateral triangle of the three cube roots at angles :math:`\varphi/3`, :math:`(\varphi+2\pi)/3`, and :math:`(\varphi+4\pi)/3`.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

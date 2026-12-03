@@ -1,34 +1,44 @@
-:title: § 2: Adjunction of Transformation Groups & Invariant Hierarchy (1893 English)
 :layout: book
 :canonical_id: § 2
+:breadcrumb_title: § 2
 :order: 3
+:folios: 0010, 0011, 0012
+:page: 8–10
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein establishes the general duality between restricting a transformation group to a stabilizer subgroup and adjoining a distinguished fixed configuration, revealing how supergroups subsume elementary geometry.
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-sec_02-en:
 .. _ep-sec-02-en:
 
-§ 2. Groups of Transformations, One of Which Includes the Other, Are Successively Adjoined. The Different Types of Geometrical Investigation and Their Relation to Each Other
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+§ 2. Transformation Groups, One Containing Another, Adjoined in Succession. The Different Types of Geometrical Research and Their Mutual Relation
+=================================================================================================================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 2 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 219–221)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 8–10)
 
+Since the geometric properties of spatial objects remain unaltered under all transformations of the :term:`principal group <principal-group>`, it is in and of itself absurd to ask for properties of those objects that remain unaltered only with respect to a part of these transformations. Such a question becomes justified, however—even if only formally—when we investigate spatial configurations in their relation to elements conceived as fixed. Suppose, for instance, as in spherical trigonometry, we consider spatial objects while distinguishing a single point. Then the requirement at first is to develop the properties invariant under adjunction of the principal group not of the spatial objects by themselves, but of the system formed by them together with the given point. Yet we may cast this requirement into another form: investigate spatial configurations in themselves with respect to such properties as remain unaltered under those transformations of the principal group that can still take place when we hold the point fixed. In other words, it is one and the same thing whether we investigate spatial configurations in the sense of the principal group while adjoining the given point to them, or whether, without adjoining anything given to them, we replace the principal group by the subgroup contained within it whose transformations leave the point in question unchanged.
 
-As the geometrical properties of configurations in space remain unaltered under *all* the transformations of the :term:`principal group <principal-group>`, it is by the nature of the question absurd to inquire for such properties as would remain unaltered under only a part of those transformations. This inquiry becomes justified, however, as soon as we investigate the configurations of space in their relation to elements regarded as fixed. Let us, for instance, consider the configurations of space with reference to one particular point, as in spherical trigonometry. The problem then is to develop the properties remaining invariant under the transformations of the principal group, not for the configurations taken independently, but for the system consisting of these configurations together with the given point. But we can state this problem in this other form: to examine configurations in space with regard to such properties as remain unchanged by those transformations of the principal group which can still take place when the point is kept fixed. In other words, it is exactly the same thing whether we investigate the configurations of space taken in connection with the given point from the point of view of the principal group or whether, without any such connection, we replace the principal group by that partial group whose transformations leave the point in question unchanged.
+This is a principle we shall apply frequently in what follows; we will therefore formulate it generally right here, somewhat as follows:
 
-This is a principle which we shall frequently apply; we will therefore at once formulate it generally, as follows:
+   Let a :term:`manifold <manifold>` be given, together with a :term:`transformation group <transformation-group>` acting upon it for its treatment. Let the problem be posed of investigating the configurations contained in the manifold with reference to a given configuration. *Then one may either adjoin the given configuration to the system of configurations and ask for the properties of the extended system in the sense of the given group—or leave the system unextended, while restricting the transformations laid at the foundation of the treatment to those contained in the given group that leave the given configuration unaltered (which necessarily form a group again).*
 
-   Given a manifoldness and a group of transformations applying to it. Let it be proposed to examine the configurations contained in the manifoldness with reference to a given configuration. *We may, then, either add the given configuration to the system, and then we have to investigate the properties of the extended system from the point of view of the given group, or we may leave the system unextended, limiting the transformations to be employed to such transformations of the given group as leave the given configuration unchanged. (These transformations necessarily form a group by themselves.)*
+In contrast to the question raised at the outset of this section, let us now occupy ourselves with the converse question, which is intelligible from the very beginning. We inquire after those properties of spatial objects that are preserved under a transformation group containing the principal group as a part. Every property we discover in such an investigation is a geometric property of the object in itself, yet the converse does not hold. Rather, in passing to the converse, the principle just set forth comes into force, with the principal group now serving as the smaller group. We thus obtain:
 
-Let us now consider the converse of the problem proposed at the beginning of this section. This is intelligible from the outset. We inquire what properties of the configurations of space remain unaltered by a group of transformations which contains the principal group as a part of itself. Every property found by an investigation of this kind is a geometric property of the configuration itself; but the converse is not true. In the converse problem we must apply the principle just enunciated, the principal group being now the smaller. We have then:
+   *If the principal group is replaced by a more comprehensive group, only a part of the geometric properties is preserved. The remaining ones appear no longer as properties of spatial objects in themselves, but as properties of the system that arises when one adjoins to them a distinguished configuration. This distinguished configuration is defined (insofar as it is a definite one*\ [#ep_sec_02_1]_ *at all) by the condition that, conceived as fixed, it permits space, among the transformations of the given group, only the transformations of the principal group.*
 
-   *If the principal group be replaced by a more comprehensive group, a part only of the geometric properties remain unchanged. The remainder no longer appear as properties of the configurations of space by themselves, but as properties of the system formed by adding to them some particular configuration. This latter is defined, in so far as it is a definite* [#ep_u2_en13]_ *configuration at all, by the following condition: The assumption that it is fixed must restrict us to those transformations of the given group which belong to the principal group.*
-
-In this theorem is to be found the peculiarity of the recent geometrical methods to be discussed here, and their relation to the elementary method. What characterizes them is just this, that they base their investigations upon an extended group of space-transformations instead of upon the principal group. Their relation to each other is defined, when one of the groups includes the other, by a corresponding theorem. The same is true of the various methods of treating manifoldnesses of :math:`n` dimensions which we shall take up. We shall now consider the separate methods from this point of view, and this will afford an opportunity to explain on concrete examples the theorems enunciated in a general form in this and the preceding sections.
-
-.. picture:: /_static/figures/fig_erlangen_hierarchy.svg
-   :alt: Nested Transformation Group Hierarchy of the Erlangen Program (Similarity, Affine, Projective)
+In this theorem resides the distinctive character of the newer geometrical directions to be discussed here, as well as their relation to the elementary method. They are to be characterized precisely by the fact that, in place of the principal group, they base their considerations upon an extended group of spatial transformations. Their mutual relation, whenever one of their groups includes another, is governed by a corresponding theorem. The same holds for the various modes of treating multiply extended manifolds that we shall consider. We will now demonstrate this in the individual methods, whereby the theorems stated generally in this and the preceding section will find their illustration in concrete subjects.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u2_en13] Such a configuration can be generated, for instance, by applying the transformations of the principal group to any arbitrary element which cannot be converted into itself by any transformation of the given group.
+.. [#ep_sec_02_1] One generates such a configuration, for example, by applying the transformations of the principal group to any arbitrary initial element that cannot be carried into itself by any transformation of the given group.
+
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

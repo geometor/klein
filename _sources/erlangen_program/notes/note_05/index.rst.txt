@@ -1,31 +1,37 @@
-:title: Note V: On the So-Called Non-Euclidean Geometry (1893 English)
 :layout: book
 :canonical_id: Note V
+:breadcrumb_title: Note V
 :order: 5
+:folios: 0045, 0046, 0047
+:page: 43–45
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein clarifies the two permanent mathematical contributions of non-Euclidean geometry—proving the independence of the parallel axiom and revealing constant-curvature projective metrics—while separating them from philosophical debates over physical space.
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-note_05-en:
 .. _ep-note-05-en:
 .. _ep-notes-note_05-en:
 
-V. On the So-Called Non-Euclidean Geometry
-==========================================
+Note V. On the So-Called Non-Euclidean Geometry
+===============================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — Note V (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 242–249)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 43–45)
 
+The projective metric geometry intended in the text (:cite:`Cayley 1859 <cayley:1859>`, :cite:`Klein 1871 <klein:1871:noneuclid>`) coincides in essence, as recent investigations have shown, with the metric geometry that can be constructed without assuming the :ref:`axiom of parallels <euclid:i.post.5>`, and which is widely discussed and disputed today under the name of *non-Euclidean geometry*. If we did not touch upon this name at all in the text, this happened for a reason akin to the explanations given in the preceding note. People associate with the name non-Euclidean geometry a host of unmathematical notions—cherished with just as much zeal on one side as they are abhorred on the other—with which our purely mathematical considerations have nothing whatsoever to do. The wish to contribute something toward clarifying concepts in this direction may motivate the following explanations.
 
-The projective metrical geometry alluded to in the text (:cite:`Cayley 1859 <cayley:1859>`, :cite:`Klein 1871 <klein:1871:noneuclid>`) is essentially coincident, as recent investigations have shown, with the metrical geometry which can be developed under non-acceptance of the axiom of parallels (:person:`Lobachevsky <lobatchewsky>`, :person:`Bolyai <bolyai>`), and is to-day under the name of *non-Euclidean geometry* widely treated and discussed. The reason why this name has not been mentioned at all in the text, is closely related to the expositions given in the preceding note. With the name non-Euclidean geometry have been associated a multitude of non-mathematical ideas, which have been as zealously cherished by some as resolutely rejected by others, but with which our purely mathematical considerations have nothing to do whatever. A wish to contribute towards clearer ideas in this matter has occasioned the following explanations.
+The investigations in question on the theory of parallels, together with their further developments, possess a definite mathematical value in two directions.
 
-The investigations referred to on the theory of parallels, with the results growing out of them, have a definite value for mathematics from two points of view.
+First, they show—and this task of theirs may be regarded as a single, completed achievement—that the axiom of parallels is not a mathematical consequence of the axioms customarily placed before it, but rather that an essentially new element of intuition, untouched in the preceding investigations, finds expression in it. Similar investigations could and should be carried out with respect to every axiom, and not only in geometry; one would thereby gain insight into the mutual standing of the axioms.
 
-They show, in the first place, — and this function of theirs may be regarded as concluded once for all, — that the axiom of parallels is not a mathematical consequence of the other axioms usually assumed, but the expression of an essentially new principle of space-perception, which has not been touched upon in the foregoing investigations. Similar investigations could and should be performed with regard to every axiom (and not alone in geometry); an insight would thus be obtained into the mutual relation of the axioms.
+Second, however, these investigations have gifted us with a valuable mathematical concept: the concept of a :term:`manifold <manifold>` of constant curvature. It hangs together most intimately, as already remarked and elaborated further in § 10 of the text, with the projective metric that grew up independently of any theory of parallels. Not only does the study of this metric offer high mathematical interest in its own right and admit numerous applications, but in addition it encompasses the metric given in ordinary geometry as a special case (a limiting case) and teaches us to view the latter from an elevated standpoint.
 
-But, in the second place, these investigations have given us an important mathematical idea, — the idea of a manifoldness of constant curvature. This idea is very intimately connected, as has already been remarked and in § 10 of the text discussed more in detail, with the projective measurement which has arisen independently of any theory of parallels. Not only is the study of this measurement in itself of great mathematical interest, admitting of numerous applications, but it has the additional feature of including the measurement given in geometry as a special (limiting) case and of teaching us how to regard the latter from a broader point of view.
+Wholly independent of the viewpoints developed here stands the question of what grounds support the axiom of parallels—whether we ought to regard it as absolutely given, as some maintain, or as only approximately established by experience, as others say. Should there be reasons to adopt the latter view, the mathematical investigations in question place in our hands the means for constructing a more exact geometry. Yet the question itself is manifestly a philosophical one, concerning the most general foundations of our knowledge. The mathematician *as such* has no concern with this question, and wishes that his investigations not be regarded as dependent upon the answer that may be given to it from one side or the other.
 
-Quite independent of the views set forth is the question, what reasons support the axiom on parallels, i.e., whether we should regard it as absolutely given, as some claim, or only as approximately proved by experience, as others say. Should there be reasons for assuming the latter position, the mathematical investigations referred to afford us then immediately the means for constructing a more exact geometry. But the inquiry is evidently a philosophical one and concerns the most general foundations of our understanding. The mathematician *as such* is not concerned with this inquiry, and does not wish his investigations to be regarded as dependent on the answer given to the question from the one or the other point of view [#ep_u6_en41]_.
+.. toctree::
+   :hidden:
 
-----
-
-.. rubric:: Footnotes (1893 Edition)
-
-.. [#ep_u6_en41] ``[``\ To the explanations in the text I should like to add here two supplementary remarks. In the first place, when I say that the mathematician as such has no stand to take on the philosophical question, I do not mean to say that the philosopher can dispense with the mathematical developments in treating the aspect of the question which interests him; on the contrary, it is my decided conviction that a study of these developments is the indispensable prerequisite to every philosophical discussion of the subject. Secondly, I have not meant to say that my personal interest is exhausted by the mathematical aspect of the question. For my conception of the subject, in general, let me refer to a recent paper, *Zur Nicht-Euklidischen Geometrie*, *Math. Ann.* 37 (1890), 544–572.\ ``]``
-
+   de
+   haskell
+   summary
+   notes

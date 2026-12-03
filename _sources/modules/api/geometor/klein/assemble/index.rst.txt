@@ -1,0 +1,61 @@
+geometor.klein.assemble
+=======================
+
+.. py:module:: geometor.klein.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic dual-edition Book Codex assembler for Felix Klein.
+
+   Assembles 100% of ``docsrc/erlangen_program/`` and ``docsrc/famous_problems/``
+   directly from ``resources/<edition>/`` on every ``publish assemble`` run:
+
+   - **Edition 1 — ``erlangen_program``** (*Vergleichende Betrachtungen über neuere
+     geometrische Forschungen*, Erlangen: Andreas Deichert, 1872; BSB MDZ ``bsb11112449``,
+     52 archival scans, 48 content folios):
+     Synchronized 5-track Codex (``index.rst`` GEOMETOR semantic English translated directly
+     from the 1872 *editio princeps*, ``de.rst`` compiled directly from ``folios/0005.rst``–``0050.rst``,
+     ``haskell.rst`` M. W. Haskell 1893 historical companion, ``summary.rst``, and ``notes.rst``
+     with deterministic GitHub folio provenance tables), plus declarative ``.. collection::``
+     containers, ``title-de.rst``, and container summaries.
+
+   - **Edition 2 — ``famous_problems``** (*Vorträge über ausgewählte Fragen der
+     Elementargeometrie*, Leipzig: B. G. Teubner, 1895; BSB MDZ ``bsb11651203``,
+     88 archival scans, 25 graphics including Teubner monogram, 10 in-text calibrated
+     ``.euclid-graphic`` SVGs, inverted fold-out lithograph plates *Tafel I*–*II*, and
+     12 calibrated plate SVGs):
+     Synchronized 4-track Codex across Introduction, Part I (Chapters I–V), Part II
+     (Chapters I–IV & Integraph Appendix), authentic 1895 *Inhaltsverzeichnis*, and
+     *Tafel I & II* plates, compiling ``de.rst`` directly from ``folios/`` on every
+     completely transcribed unit and falling back cleanly to ``de_fallback/`` for units
+     containing folios flagged ``pending_manual_review``.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   geometor.klein.assemble.EDITIONS
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   geometor.klein.assemble.assemble_edition
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITIONS
+   :type:  dict[str, dict[str, str]]
+
+.. py:function:: assemble_edition(edition_slug: str, repo_root: pathlib.Path | str | None = None, *, write: bool = True) -> dict[str, Any]
+
+   Assemble ``docsrc/<edition_slug>/`` deterministically from ``resources/<edition_slug>/``.
+
+

@@ -1,8 +1,10 @@
-:type: summary
-:title: Part I, Ch. II: Delian Problem & Angle Trisection — Analytical Summary
 :layout: book
-:canonical_id: Ch. II
+:type: summary
+:canonical_id: Ch. II (Summary)
+:breadcrumb_title: Summary
 :order: 2
+:folios: 0022, 0023, 0024
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_02-summary:
 .. _fp-part1-ch_02-summary:

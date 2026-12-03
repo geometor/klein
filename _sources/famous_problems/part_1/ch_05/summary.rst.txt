@@ -1,8 +1,10 @@
-:type: summary
-:title: Part I, Ch. V: Higher Algebraic Constructions — Analytical Summary
 :layout: book
-:canonical_id: Ch. V
+:type: summary
+:canonical_id: Ch. V (Summary)
+:breadcrumb_title: Summary
 :order: 5
+:folios: 0044, 0045, 0046, 0047, 0048, 0049
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_05-summary:
 .. _fp-part1-ch_05-summary:

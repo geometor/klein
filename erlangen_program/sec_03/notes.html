@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR</title>
+  <title>§ 3 (Notes): § 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/klein/erlangen_program/sec_03/notes.html" />
   <meta name="description" content="Group Inclusions &amp; Projective Extension: The projective group \operatorname{PGL}_4(\mathbb{R}) (15 parameters) encompasses the 7-parameter principal group \operatorname{Sim}(\mathbb{R}^3) by…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR" />
+  <meta property="og:title" content="§ 3 (Notes): § 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR" />
   <meta property="og:description" content="Group Inclusions &amp; Projective Extension: The projective group \operatorname{PGL}_4(\mathbb{R}) (15 parameters) encompasses the 7-parameter principal group \operatorname{Sim}(\mathbb{R}^3) by…" />
   <meta property="og:url" content="https://geometor.github.io/klein/erlangen_program/sec_03/notes.html" />
   <meta property="og:image" content="https://geometor.github.io/klein/_static/social/erlangen_program.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="Felix Klein — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR" />
+  <meta name="twitter:title" content="§ 3 (Notes): § 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes — The Erlangen Program • GEOMETOR" />
   <meta name="twitter:description" content="Group Inclusions &amp; Projective Extension: The projective group \operatorname{PGL}_4(\mathbb{R}) (15 parameters) encompasses the 7-parameter principal group \operatorname{Sim}(\mathbb{R}^3) by…" />
   <meta name="twitter:image" content="https://geometor.github.io/klein/_static/social/erlangen_program.png" />
   <meta name="twitter:image:alt" content="Felix Klein — GEOMETOR" />
@@ -38,7 +38,7 @@
   <link rel="icon" href="../../_static/favicon.ico" />
 </head>
 
-<body class="is-book-page book-theme-classical-serif">
+<body class="is-book-page book-theme-classical-serif" data-folio="0012">
   <header>
     <div class="logo">
       <a href="../../index.html" title="Home">
@@ -86,25 +86,27 @@
     <div class="motto"></div>
   </header>
   <main class="book-main">
-    <article class="book-layout book-reading-pane" data-pagename="erlangen_program/sec_03/notes" data-canonical-id="§ 3" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
+    <article class="book-layout book-reading-pane" data-pagename="erlangen_program/sec_03/notes" data-folio="0012" data-canonical-id="§ 3 (Notes)" data-outline-src="../outline-data.js" data-outline-url="../outline.html">
       <header class="book-header">
         <div class="book-header-bar">
           <nav class="book-breadcrumbs" aria-label="Breadcrumb">
             <a class="book-section-home-link" href="../index.html">Erlangen Program</a>
             <span class="book-crumb-sep" aria-hidden="true">/</span>
-            <a class="book-crumb-link" href="index.html">§ 3</a>
+            <a class="book-crumb-link" href="index.html">Notes</a>
           </nav>
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_02/notes.html" title="§ 2. Groups of Transformations, One of Which Includes the Other, Are Successively Adjoined. The Different Types of Geometrical Investigation and Their Relation to Each Other">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_02/notes.html" title="§ 2. Transformation Groups, One Containing Another, Adjoined in Succession. The Different Types of Geometrical Research and Their Mutual Relation">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
               <nav class="book-tracks-nav" aria-label="Document Tracks">
                 <a class="book-track-item" href="index.html">English</a>
                 <span class="book-track-sep">&middot;</span>
-                <a class="book-track-item" href="de.html">German</a>
+                <a class="book-track-item" href="de.html">German (1872)</a>
+                <span class="book-track-sep">&middot;</span>
+                <a class="book-track-item" href="haskell.html">Haskell (1893)</a>
                 <span class="book-track-sep">&middot;</span>
                 <a class="book-track-item" href="summary.html">Summary</a>
                 <span class="book-track-sep">&middot;</span>
@@ -115,23 +117,79 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_04/notes.html" title="§ 4. Transfer of Properties by Representation (Abbildung)"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_04/notes.html" title="§ 4. Transference Through Representation (Abbildung)"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
         <section class="level-1" id="projective-geometry-the-absolute-conic-critical-symbolic-notes">
         <span id="ep-sec-03-05-projective-transference-notes"></span><span id="id1"></span><span id="ep-sec-03-notes"></span><h1>§ 3: Projective Geometry &amp; The Absolute Conic — Critical &amp; Symbolic Notes<a class="headerlink" href="#projective-geometry-the-absolute-conic-critical-symbolic-notes" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Group Extensions, The Conic at Infinity, and French Synthetic Precursors</p>
+        <p class="rubric">Group Extensions, The Conic at Infinity, and 1872 vs. 1893 Collation</p>
+        <section class="level-2" id="projective-group-inclusions-cayley-s-absolute">
+        <h2>Projective Group Inclusions &amp; Cayley’s Absolute<a class="headerlink" href="#projective-group-inclusions-cayley-s-absolute" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Group Inclusions &amp; Projective Extension:</strong>
-        The projective group <span class="math notranslate nohighlight">\(\operatorname{PGL}_4(\mathbb{R})\)</span> (<span class="math notranslate nohighlight">\(15\)</span> parameters) encompasses the <span class="math notranslate nohighlight">\(7\)</span>-parameter principal group <span class="math notranslate nohighlight">\(\operatorname{Sim}(\mathbb{R}^3)\)</span> by adjoining transformations that move the plane at infinity <span class="math notranslate nohighlight">\(\Pi_\infty\)</span> to finite positions.</p></li>
+        The projective group <span class="math notranslate nohighlight">\(\operatorname{PGL}_4(\mathbb{R})\)</span> (<span class="math notranslate nohighlight">\(15\)</span> parameters) encompasses the <span class="math notranslate nohighlight">\(7\)</span>-parameter <a class="term-ref glossary-term" id="occ-term-principal-group-1" href="../../glossary.html#term-principal-group" data-term="principal-group" title="Glossary: This lexicon defines 25 foundational bilingual concepts across Klein’s Famous Problems (1895/1897) and Erlangen Program (1872/1893). Every…">principal group</a> <span class="math notranslate nohighlight">\(\operatorname{Sim}(\mathbb{R}^3)\)</span> by adjoining transformations that carry the plane at infinity <span class="math notranslate nohighlight">\(\Pi_\infty\)</span> to finite positions.</p></li>
         <li><p><strong>Cayley’s Absolute:</strong>
-        Metric Euclidean geometry is recovered by adjoining to <span class="math notranslate nohighlight">\(\operatorname{PGL}_4\)</span> the invariant specification of the plane at infinity and <a class="term-ref glossary-term" id="occ-term-the-absolute-1" href="../../glossary.html#term-the-absolute" data-term="the-absolute" title="Glossary: This lexicon defines 25 foundational bilingual concepts across Klein’s Famous Problems (1895/1897) and Erlangen Program (1872/1893). Every…">the Absolute</a> (the degenerate imaginary circle at infinity <span class="math notranslate nohighlight">\(\Omega_\infty\)</span>).</p></li>
-        <li><p><strong>Footnote 14 (1872</strong> <em>Chasles</em> <span class="math notranslate nohighlight">\(\to\)</span> <strong>1893</strong> <em>[the French school]</em><strong>):</strong>
-        In the 1872 Erlangen pamphlet (fn. 13), Klein attributed the interpretation of metric properties via the imaginary spherical circle at infinity solely to <a class="person-ref" id="occ-person-chasles-1" href="../../people/chasles.html" data-person="chasles" title="Michel Chasles (1793 – 1880): French Projective Geometer">Michel Chasles</a>. Recognizing the earlier foundational priority of <a class="person-ref" id="occ-person-poncelet-1" href="../../people/poncelet.html" data-person="poncelet" title="Jean-Victor Poncelet (1788 – 1867): French Geometer &amp; Engineer, Revivalist of Projective Geometry">Jean-Victor Poncelet</a> (<a class="citation-ref" id="occ-cite-poncelet-1822-1" href="../../bibliography/poncelet-1822.html" data-cite="poncelet:1822" title="Jean-Victor Poncelet — Traité des propriétés projectives des figures (1822) (1822): Citation Key: poncelet:1822 Publication / Locus: Paris: Bachelier Context: Foundational treatise on central projection, ideal elements…">1822</a>) and Edmond Laguerre (1853, angle via logarithm of cross-ratio with <span class="math notranslate nohighlight">\(I, J\)</span>), Klein broadened the 1893 wording to <code class="docutils literal notranslate"><span class="pre">[the</span> <span class="pre">French</span> <span class="pre">school]</span></code>.</p></li>
-        <li><p><strong>Pappus &amp; Projective Cross-Ratio (`geometor/pappus`):</strong> See <a class="citation-ref" id="occ-cite-pappus-collection-1" href="../../bibliography/pappus-collection.html" data-cite="pappus:collection" title="Pappus of Alexandria — Synagoge (Collection), Books III, IV &amp; VII (c. 340 AD) (ca. 340 CE): Citation Key: pappus:collection Publication / Locus: Hultsch ed. (1876–1878) Context: Ancient classification of plane, solid, and linear…">Pappus, <em>Collection</em> Book VII</a> for the ancient root of projective invariance and <a class="person-ref" id="occ-person-staudt-1" href="../../people/staudt.html" data-person="staudt" title="Karl Georg Christian von Staudt (1798 – 1867): German Synthetic Projective Geometer">von Staudt's</a> <em>Geometrie der Lage</em> discussed in § 3.</p></li>
+        Metric Euclidean geometry is recovered by adjoining to <span class="math notranslate nohighlight">\(\operatorname{PGL}_4\)</span> the invariant specification of the plane at infinity and <a class="term-ref glossary-term" id="occ-term-the-absolute-1" href="../../glossary.html#term-the-absolute" data-term="the-absolute" title="Glossary: This lexicon defines 25 foundational bilingual concepts across Klein’s Famous Problems (1895/1897) and Erlangen Program (1872/1893). Every…">the Absolute</a> (the degenerate imaginary circle at infinity <span class="math notranslate nohighlight">\(\Omega_\infty\)</span>), together with the real point locus <span class="math notranslate nohighlight">\(\mathbb{RP}^3\)</span> when working over real elements.</p></li>
         </ul>
+        </section>
+        <section class="level-2" id="philological-collation-1872-deichert-vs-1893-haskell">
+        <h2>Philological Collation (1872 Deichert vs. 1893 Haskell)<a class="headerlink" href="#philological-collation-1872-deichert-vs-1893-haskell" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Footnote on the Spherical Circle at Infinity (1872</strong> <em>Chasles</em> <span class="math notranslate nohighlight">\(\to\)</span> <strong>1893</strong> <em>[the French school]</em><strong>):</strong>
+        In the 1872 Erlangen pamphlet (p. 12 fn. 1, folio <code class="docutils literal notranslate"><span class="pre">0014</span></code>), Klein attributed the interpretation of metric properties via the imaginary spherical circle at infinity solely to <a class="person-ref" id="occ-person-chasles-1" href="../../people/chasles.html" data-person="chasles" title="Michel Chasles (1793 – 1880): French Projective Geometer">Michel Chasles</a>. Recognizing the earlier foundational priority of <a class="person-ref" id="occ-person-poncelet-1" href="../../people/poncelet.html" data-person="poncelet" title="Jean-Victor Poncelet (1788 – 1867): French Geometer &amp; Engineer, Revivalist of Projective Geometry">Jean-Victor Poncelet</a> (<a class="citation-ref" id="occ-cite-poncelet-1822-1" href="../../bibliography/poncelet-1822.html" data-cite="poncelet:1822" title="Jean-Victor Poncelet — Traité des propriétés projectives des figures (1822) (1822): Citation Key: poncelet:1822 Publication / Locus: Paris: Bachelier Context: Foundational treatise on central projection, ideal elements…">1822</a>) and Edmond Laguerre (1853, expressing angles via the logarithm of the cross-ratio with <span class="math notranslate nohighlight">\(I, J\)</span>), Klein broadened the 1893 wording to <code class="docutils literal notranslate"><span class="pre">[the</span> <span class="pre">French</span> <span class="pre">school]</span></code> (with <a class="person-ref" id="occ-person-haskell-1" href="../../people/haskell.html" data-person="haskell" title="Mellen Woodman Haskell (1863 – 1948): American Mathematician (UC Berkeley) &amp; Doctoral Student of Klein">Haskell</a> adding <em>Poncelet, Chasles</em> in parentheses).</p></li>
+        <li><p><strong>1872 Orthographic &amp; Printer’s Slips (p. 12, folio ``0014``):</strong>
+        Folio <code class="docutils literal notranslate"><span class="pre">0014</span></code> preserves three authentic 1872 Deichert compositor slips on the German witness track: <code class="docutils literal notranslate"><span class="pre">projektivischem</span></code> (spelled with <code class="docutils literal notranslate"><span class="pre">k</span></code> rather than <code class="docutils literal notranslate"><span class="pre">c</span></code>), <code class="docutils literal notranslate"><span class="pre">vom</span> <span class="pre">projectivischem</span> <span class="pre">Standpuncte</span></code> (dative <code class="docutils literal notranslate"><span class="pre">-em</span></code> for <code class="docutils literal notranslate"><span class="pre">-en</span></code>), and <code class="docutils literal notranslate"><span class="pre">der</span> <span class="pre">rellen</span> <span class="pre">Raumelemente</span></code> (for <code class="docutils literal notranslate"><span class="pre">reellen</span></code>).</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="cross-corpus-links-in-geometor">
+        <h2>Cross-Corpus Links in GEOMETOR<a class="headerlink" href="#cross-corpus-links-in-geometor" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Pappus &amp; Projective Cross-Ratio (``geometor/pappus``):</strong> See <a class="citation-ref" id="occ-cite-pappus-collection-1" href="../../bibliography/pappus-collection.html" data-cite="pappus:collection" title="Pappus of Alexandria — Synagoge (Collection), Books III, IV &amp; VII (c. 340 AD) (ca. 340 CE): Citation Key: pappus:collection Publication / Locus: Hultsch ed. (1876–1878) Context: Ancient classification of plane, solid, and linear…">Pappus, <em>Collection</em> Book VII</a> for the ancient root of projective cross-ratio invariance and <a class="person-ref" id="occ-person-staudt-1" href="../../people/staudt.html" data-person="staudt" title="Karl Georg Christian von Staudt (1798 – 1867): German Synthetic Projective Geometer">von Staudt's</a> <em>Geometrie der Lage</em> (1847) and <em>Beiträge zur Geometrie der Lage</em> (1856–1860) discussed in § 3.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="folio-audit-trail-scholarly-provenance">
+        <h2>Folio Audit Trail &amp; Scholarly Provenance<a class="headerlink" href="#folio-audit-trail-scholarly-provenance" title="Link to this heading">¶</a></h2>
+        <p>Primary source witness: Felix Klein, <em>Vergleichende Betrachtungen über neuere geometrische Forschungen</em> (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ <code class="docutils literal notranslate"><span class="pre">bsb11112449</span></code>).</p>
+        <table class="docutils align-default">
+        <colgroup>
+        <col style="width: 12.0%" />
+        <col style="width: 10.0%" />
+        <col style="width: 24.0%" />
+        <col style="width: 54.0%" />
+        </colgroup>
+        <thead>
+        <tr class="row-odd"><th class="head"><p>Folio</p></th>
+        <th class="head"><p>Page</p></th>
+        <th class="head"><p>Figures</p></th>
+        <th class="head"><p>Witness Notes &amp; Archival Links</p></th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr class="row-even"><td><p><a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.png">0012</a></p></td>
+        <td><p>10</p></td>
+        <td><p>—</p></td>
+        <td><p>Visually verified archival scan. (<a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.rst">folio</a> · <a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.notes.rst" title="Notes: Klein’s seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.">notes</a>)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.png">0013</a></p></td>
+        <td><p>11</p></td>
+        <td><p>—</p></td>
+        <td><p>Visually verified archival scan. (<a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.rst">folio</a> · <a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.notes.rst" title="Notes: Klein’s seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.">notes</a>)</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.png">0014</a></p></td>
+        <td><p>12</p></td>
+        <td><p>—</p></td>
+        <td><p>Visually verified archival scan. (<a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.rst">folio</a> · <a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.notes.rst" title="Notes: Klein’s seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.">notes</a>)</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.png">0015</a></p></td>
+        <td><p>13</p></td>
+        <td><p>—</p></td>
+        <td><p>Visually verified archival scan. (<a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.rst">folio</a> · <a class="reference external" href="https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.notes.rst" title="Notes: Klein’s seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.">notes</a>)</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
         </section>
 
       </div>
@@ -139,7 +197,7 @@
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../sec_02/notes.html" title="§ 2. Groups of Transformations, One of Which Includes the Other, Are Successively Adjoined. The Different Types of Geometrical Investigation and Their Relation to Each Other">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../sec_02/notes.html" title="§ 2. Transformation Groups, One Containing Another, Adjoined in Succession. The Different Types of Geometrical Research and Their Mutual Relation">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <div class="book-nav-center-row">
@@ -149,8 +207,15 @@
             </div>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../sec_04/notes.html" title="§ 4. Transfer of Properties by Representation (Abbildung)"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="../sec_04/notes.html" title="§ 4. Transference Through Representation (Abbildung)"><span class="nav-label">Next</span> &rarr;</a>
           </div>
+          <nav class="book-footer-folios" aria-label="Source Folios">
+            <span class="book-footer-folios-label">Folios</span>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/klein/main/resources/erlangen_program/folios/0012.png" target="_blank" rel="noopener" title="View Folio 0012 PNG" data-folio="0012">0012</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/klein/main/resources/erlangen_program/folios/0013.png" target="_blank" rel="noopener" title="View Folio 0013 PNG" data-folio="0013">0013</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/klein/main/resources/erlangen_program/folios/0014.png" target="_blank" rel="noopener" title="View Folio 0014 PNG" data-folio="0014">0014</a>
+            <a class="book-footer-folio-link" href="https://raw.githubusercontent.com/geometor/klein/main/resources/erlangen_program/folios/0015.png" target="_blank" rel="noopener" title="View Folio 0015 PNG" data-folio="0015">0015</a>
+          </nav>
         </div>
       </footer>
       <div class="book-outline-backdrop" data-outline-close hidden></div>
@@ -200,6 +265,7 @@
       <ul>
         <li><a href="../../types/book.html">book</a></li>
         <li><a href="../../types/book_title.html">book_title</a></li>
+        <li><a href="../../types/contents.html">contents</a></li>
         <li><a href="../../types/de.html">de</a></li>
         <li><a href="../../types/notes.html">notes</a></li>
         <li><a href="../../types/person.html">person</a></li>
@@ -207,6 +273,7 @@
         <li><a href="../../types/section.html">section</a></li>
         <li><a href="../../types/source_record.html">source_record</a></li>
         <li><a href="../../types/summary.html">summary</a></li>
+        <li><a href="../../types/translation.html">translation</a></li>
       </ul>
     </aside>
   </div>
@@ -228,7 +295,7 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=360bc84d"></script>
+  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../_static/js/collection_controls.js?v=aec22690"></script>

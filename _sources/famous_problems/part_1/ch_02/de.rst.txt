@@ -1,8 +1,12 @@
-:type: de
-:title: I. Teil, Kap. II: Delisches Problem & Winkeldreiteilung (1895 Deutsch)
 :layout: book
+:type: de
+:language: de
 :canonical_id: Ch. II
+:breadcrumb_title: Ch. II
 :order: 2
+:folios: 0022, 0023, 0024
+:page: 10–12
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_02-de:
 .. _fp-part1-ch_02-de:

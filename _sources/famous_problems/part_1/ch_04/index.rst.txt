@@ -1,7 +1,13 @@
-:title: Part I, Ch. IV: The Construction of the Regular Polygon of 17 Sides (1897 English)
 :layout: book
 :canonical_id: Ch. IV
+:breadcrumb_title: Ch. IV
 :order: 4
+:folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044
+:page: 19–32
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Gauss's 16-root period tower resolves the regular 17-gon into four nested quadratics and executes the construction with a single fixed circle and straightedge via von Staudt and Schröter.
+:card_image: 0032.g1.svg
+:media_style: vector
 
 .. _fp-part_1-ch_04-en:
 .. _fp-part1-ch_04-en:
@@ -32,7 +38,7 @@ and translate the resulting nested square-root expression into a geometric const
 
 with :math:`\varepsilon_k = \varepsilon_1^k`, represented geometrically in the complex plane by the :math:`16` vertices different from :math:`1` of the regular :math:`17`-gon inscribed in the unit circle centered at the origin. Once :math:`\varepsilon_1` is chosen as initial vertex, the angle belonging to :math:`\varepsilon_k` is :math:`k` times that of :math:`\varepsilon_1`.
 
-.. picture:: /_static/figures/fig_gauss_17gon_circle.svg
+.. picture:: 0032.g1.svg
    :alt: Regular Heptadecagon Roots eps_k on the Unit Circle and Semicircle Chords S_k
    :caption: Regular Heptadecagon Roots on the Unit Circle (Klein Figs. 3–4): Conjugate root pairs z_m = eps_r + eps_(17-r) = 2 cos(2r pi/17) and semicircle chord magnitudes S_k = 2 sin(k pi/34).
 
@@ -213,7 +219,7 @@ To solve any quadratic equation :math:`x^2 - px + q = 0` having real roots :math
 2. Connect :math:`\left(\frac{4}{p}, 2\right)` and :math:`\left(\frac{q}{p}, 0\right)` by the transversal **line 3**, meeting the fixed circle in two points.
 3. Project those two circle intersections from the upper pole :math:`A(0, 2)` by **lines 1 and 2** onto the :math:`X`-axis :math:`y = 0`: the intercepts cut off on the :math:`X`-axis are precisely :math:`x_1` and :math:`x_2`!
 
-.. picture:: /_static/figures/fig_von_staudt_quadratic.svg
+.. picture:: 0079.g1.svg
    :alt: Von Staudt-Schroeter Projective Quadratic Solver on the Fixed Circle C_0
    :caption: Von Staudt–Schröter Quadratic Solver (Klein § 8, Fig. 4): Transversal 3 joining (q/p, 0) and (4/p, 2) cuts C_0 in two points whose stereographic projections from A(0, 2) mark roots x_1, x_2 of x^2 - px + q = 0 on y = 0.
 
@@ -246,6 +252,13 @@ Setting :math:`y = 2` gives :math:`x = \frac{4}{p}`, and setting :math:`y = 0` g
 * **Step 3 — Solving** :math:`(\eta'): y^2 - x_2 y - 1 = 0` (**Fig. 7**): Likewise join :math:`\left(\frac{4}{x_2}, 2\right)` through the same division point :math:`\left(0, \frac{2}{5}\right)` to cut off :math:`-\frac{1}{x_2}` on :math:`y = 0`. Connect :math:`\left(-\frac{1}{x_2}, 0\right)` to :math:`\left(\frac{4}{x_2}, 2\right)` and project the positive-quadrant circle intersection from :math:`A(0, 2)` onto :math:`y = 0` to obtain :math:`y_4`.
 * **Step 4 — Solving** :math:`(\zeta): z^2 - y_1 z + y_4 = 0` **and Inscribing the** :math:`17`-**Gon (Figs. 8–9**): Project the circle intersection on ray :math:`A y_1` from :math:`O(0, 0)` onto :math:`y = 2` to get :math:`\frac{4}{y_1}`. Join :math:`(+4, 2)` above to :math:`(y_4, 0)` below, meeting the vertical axis :math:`x = 0` at :math:`\left(0, \frac{2y_4}{y_4 - 4}\right)`; then join that axial point to :math:`\left(\frac{4}{y_1}, 2\right)` (:math:`2y_1 x + (y_4 - 4)y = 2y_4`) to cut off :math:`\frac{y_4}{y_1}` on :math:`y = 0`! Connecting :math:`\left(\frac{y_4}{y_1}, 0\right)` to :math:`\left(\frac{4}{y_1}, 2\right)` and projecting the upper circle intersection from :math:`A(0, 2)` cuts off :math:`z_1 = 2\cos\frac{2\pi}{17}` on :math:`y = 0`, and simultaneously cuts off :math:`\cos\frac{2\pi}{17}` **directly on the horizontal diameter** :math:`y = 1`! Erecting the perpendicular chord at :math:`x = \cos\frac{2\pi}{17}` immediately marks the **first and sixteenth vertices** :math:`V_1, V_{16}` of the regular :math:`17`-gon on the fixed circle!
 
-.. picture:: /_static/figures/fig_von_staudt_17gon.svg
+.. picture:: 0079.g2.svg
    :alt: Complete Single-Circle Construction of the Regular Heptadecagon (17-Gon) in geometor.model
    :caption: Complete Single-Circle Construction of the Regular 17-Gon (Klein § 9, Fig. 9; rendered from geometor.klein.heptadecagon): Fixed circle C_0, periods X_1, X_2, Y_1, Y_4, Z_1, midpoint K_1 = (cos 2pi/17, 1), and all 17 exact vertices V_0..V_16.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

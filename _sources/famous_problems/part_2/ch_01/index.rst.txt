@@ -1,11 +1,16 @@
-:title: Part II, Ch. I: Cantor's Demonstration of Transcendental Numbers (1897 English)
 :layout: book
 :canonical_id: Ch. I
+:breadcrumb_title: Ch. I
 :order: 1
+:folios: 0050, 0051, 0052, 0053, 0054
+:page: 38–42
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Cantor proves the existence of transcendental numbers by ordering algebraic numbers by height into a countable sequence and constructing a real diagonal outside every enumeration.
+:card_image: ../ch_04/0077.g1.svg
+:media_style: vector
 
 .. _fp-part_2-ch_01-en:
 .. _fp-part2-ch_01-en:
-.. _fp-ch_01-en:
 .. _fp-part2-ch1-cantor-en:
 
 Part II, Chapter I — Cantor's Demonstration of the Existence of Transcendental Numbers
@@ -98,3 +103,10 @@ Write every real algebraic number :math:`\omega_1, \omega_2, \omega_3, \dots` in
 * In general, choose the :math:`(5 + k)`-**th decimal digit** different from :math:`9` and different from the :math:`(5 + k)`-th decimal digit of :math:`\omega_k`.
 
 The resulting decimal fraction never terminates in repeating :math:`9`'s and differs from *every* algebraic number :math:`\omega_k` in our complete table at the :math:`(5 + k)`-th decimal place! Hence it is necessarily a **transcendental number**. Indeed, because at every decimal step (avoiding :math:`9` and one diagonal digit) we retain a free choice among **eight** digits, we can form—so to speak—:math:`8^\infty` transcendental numbers inside any interval, however small: *there are infinitely more transcendental numbers than algebraic numbers*.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

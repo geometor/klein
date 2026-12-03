@@ -1,8 +1,12 @@
-:type: de
-:title: I. Teil, Kap. I: Durch Quadratwurzeln lösbare Gleichungen (1895 Deutsch)
 :layout: book
+:type: de
+:language: de
 :canonical_id: Ch. I
+:breadcrumb_title: Ch. I
 :order: 1
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:page: 4–10
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_01-de:
 .. _fp-part1-ch_01-de:
