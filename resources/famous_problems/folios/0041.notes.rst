@@ -1,0 +1,16 @@
+:folio: 0041
+:page: 29
+:language: de
+
+Philological Audit — Folio 0041 (p. 29)
+=======================================
+
+- **Printed page**: ``29`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, opening of § 9).
+- **Graphics**: ``0041.g1`` (**Fig. 5.**) — fixed circle between parallel tangents ``y = 2`` and ``y = 0``, transversal from ``-4`` (upper tangent) to ``+4`` (lower tangent), projections from upper vertex giving ``\eta_1`` and ``\eta_0``, and lines ``1`` and ``2`` locating ``\frac{4}{\eta_0}`` on the upper tangent.
+- **Printed erratum preserved diplomatically**:
+  - The first quadratic equation in the four-row summary table prints ``\eta^2 - \eta + 4 = 0`` with reversed signs on the last two terms (the true equation derived on p. 24 is ``\eta^2 + \eta - 4 = 0``, matching the intercepts ``oben: -4`` and ``unten: +4`` immediately below). Preserved verbatim as printed in 1895.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``construieren``, ``Uebrigens``, ``Construction``, ``x-Axe``, ``folgendermassen``, ``Projection``, ``giebt``.
+  - Italicized phrase ``*oberen Scheitel*`` preserved; ditto marks in the equation table rendered with ``„``.
+- **Boundary cues**: Ends mid-sentence ``eine weitere`` continuing directly into ``Gerade.`` at the top of folio ``0042`` / p. 30.

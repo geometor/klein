@@ -1,0 +1,63 @@
+:folio: 0070
+:page: 58
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+Wir haben
+
+.. math::
+
+   \begin{aligned}
+   \varphi(\varkappa_\nu + h) &= \frac{a^p (\varkappa_\nu + h)^{p-1}}{(p - 1)!} \cdot b^{Np} b^{N''p} \dots \\
+   &\quad \cdot a^{(N-1)p} [(\varkappa_1 - \varkappa_\nu - h)(\varkappa_2 - \varkappa_\nu - h) \dots (-h) \dots (\varkappa_N - \varkappa_\nu - h)]^p \\
+   &\quad \cdot a^{N'p} b^{N'p} [\lambda_1 - \varkappa_\nu - h)(\lambda_2 - \varkappa_\nu - h) \dots (\lambda_{N'} - \varkappa_\nu - h)]^p \\
+   &\qquad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\qquad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+Der :math:`\nu`\ te Factor des Ausdrucks
+
+.. math::
+
+   (\varkappa_1 - \varkappa_\nu - h)(\varkappa_2 - \varkappa_\nu - h) \dots (\varkappa_N - \varkappa_\nu - h)
+
+ist :math:`(-h)`, also ist, wenn wir nach Potenzen von :math:`h` ordnen, die niedrigste Potenz :math:`h^p`. Wir gewinnen demnach für :math:`\varphi(\varkappa_\nu + h)` einen Ausdruck von der Form
+
+.. math::
+
+   \varphi(\varkappa_\nu + h) = \sum_{r=p}^{r=Np+N'p+\dots+p-1} c_r' h^r,
+
+und analog ist
+
+.. math::
+
+   \sum_{\nu=1}^{\nu=N} \varphi(\varkappa_\nu + h) = \sum_{r=p}^{r=Np+N'p+\dots+p-1} C_r' h^r.
+
+Die Coefficienten :math:`C_r'` sind hier ganze und ganzzahlige symmetrische Functionen sowohl der Grössen
+
+.. math::
+
+   a \varkappa_1,\; a \varkappa_2, \dots a \varkappa_N
+
+als auch der Grössen
+
+.. math::
+
+   \begin{gathered}
+   b \lambda_1,\; b \lambda_2, \dots b \lambda_{N'}, \\
+   \text{etc.},
+   \end{gathered}
+
+also reelle ganze Zahlen, dividiert durch :math:`(p - 1)!`.
+
+Setzen wir dann wieder :math:`r!` statt :math:`h^r` ein, so hebt sich der Nenner in *jedem Gliede* fort, *jeder* Summand behält dabei den Factor :math:`p` und
+
+c\) :math:`\sum_{\nu=1}^{\nu=N} \varphi(\varkappa_\nu + h)` *ist somit eine ganze durch* :math:`p` *teilbare Zahl.*
+
+Das gleiche ergiebt sich in derselben Weise für
+
+.. math::
+
+   \sum_{\nu=1}^{\nu=N'} \varphi(\lambda_\nu + h) \quad \text{etc.}
+
+Wir haben so drei Eigenschaften des :math:`\varphi`, welche ganz den

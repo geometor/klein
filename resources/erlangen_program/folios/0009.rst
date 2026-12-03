@@ -1,0 +1,14 @@
+:folio: 0009
+:page: 7
+:language: de
+:unit: erlangen_program/sec_01
+
+*Transformationen der Hauptgruppe nicht geändert.* Auch umgekehrt kann man sagen: *Geometrische Eigenschaften sind durch ihre Unveränderlichkeit gegenüber den Transformationen der Hauptgruppe characterisirt.* Betrachtet man nämlich den Raum einen Augenblick als unbeweglich etc., als eine starre Mannigfaltigkeit, so hat jede Figur ein individuelles Interesse; von den Eigenschaften, die sie als Individuum hat, sind es nur die eigentlich geometrischen, welche bei den Aenderungen der Hauptgruppe erhalten bleiben. Dieser hier etwas unbestimmt formulirte Gedanke wird im weiteren Verlaufe der Auseinandersetzung deutlicher erscheinen.
+
+Streifen wird jetzt das mathematisch unwesentliche sinnliche Bild ab, und erblicken im Raume nur eine mehrfach ausgedehnte Mannigfaltigkeit, also, indem wir an der gewohnten Vorstellung des Punctes als Raumelement festhalten, eine dreifach ausgedehnte. Nach Analogie mit den räumlichen Transformationen reden wir von Transformationen der Mannigfaltigkeit; auch sie bilden Gruppen. Nur ist nicht mehr, wie im Raume, eine Gruppe vor den übrigen durch ihre Bedeutung ausgezeichnet; jede Gruppe ist mit jeder anderen gleichberechtigt. Als Verallgemeinerung der Geometrie entsteht so das folgende umfassende Problem:
+
+*Es ist eine Mannigfaltigkeit und in derselben eine Transformationsgruppe gegeben; man soll die der Mannigfaltigkeit angehörigen Gebilde hinsichtlich solcher Eigenschaften untersuchen, die durch die Transformationen der Gruppe nicht geändert werden.*
+
+In Anlehnung an die moderne Ausdrucksweise, die man freilich nur auf eine bestimmte Gruppe, die Gruppe aller linearen Umformungen, zu beziehen pflegt, mag man auch so sagen:
+
+*Es ist eine Mannigfaltigkeit und in derselben eine Transformationsgruppe gegeben. Man entwickele die auf die Gruppe bezügliche Invariantentheorie.*

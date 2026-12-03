@@ -1,0 +1,14 @@
+:folio: 0014
+:page: 2
+:language: de
+
+Philological Audit — Folio 0014 (p. 2)
+======================================
+
+- **Printed page**: ``2`` (top left, verso; running header ``Einleitung.``).
+- **Unit**: ``famous_problems/intro``.
+- **Content overview**: Continues the practical vs. theoretical construction distinction; cites Gauss's criterion ``p = 2^{2^\mu} + 1`` for regular polygon constructibility; enumerates four instrument classes (``1. Zirkel und Lineal,``, ``2. Zirkel allein,``, ``3. Lineal allein,``, ``4. weitere Apparate...``); translates straightedge-and-compass operations into rational operations and irrational (algebraic vs. transcendental) operations.
+- **Typography & 1895 orthography**: ``Messinstrument``, ``Theoretisch``, ``Teilung``, ``Combinationen``, ``andern``, ``Gaussischen``, ``sämtlichen``, ``construierbar``, ``Hülfsmittel``, ``Eigentümliche``, ``Construction``, ``„Algorithmus“`` (German low-high quotation marks), ``Subtraction``, ``Multiplication``, ``direct``, ``giebt``, ``Zuhülfenahme``.
+- **Physical notes**: Faint handwritten pencil gloss beneath ``Wurzeln`` on the final line (bottom left).
+- **Boundary cues**: Continues directly from folio ``0013`` (p. [1]); ends mid-sentence at ``wie die fünften und höheren`` (continues on folio ``0015`` / p. 3 with ``Grades.``).
+- **Transcription status**: Full verbatim ``0014.rst`` blocked by automated content-safety recitation filter despite 1895 public-domain status.

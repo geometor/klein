@@ -1,0 +1,17 @@
+:folio: 0024
+:page: 12
+:language: de
+
+Philological Audit — Folio 0024 (p. 12)
+=======================================
+
+- **Printed page**: ``12`` (top left, verso; running header ``Das Delische Problem und die Drittteilung des Winkels.``).
+- **Unit**: ``famous_problems/part_1/ch_02`` (Section 3b; completes Chapter II).
+- **Figure**: **Fig. 2.** — Unit circle (``r = 1``) with angle ``\varphi`` and inscribed equilateral triangle of cube roots ``\frac{\varphi}{3}``, ``\frac{\varphi+2\pi}{3}``, ``\frac{\varphi+4\pi}{3}`` wrapped on the left margin beside the text.
+  - Cropped to ``0024.g1.png`` (``bbox: [285, 1005, 740, 738]``, ``publish_png: false``).
+  - Calibrated to interactive 5-layer ``.euclid-graphic`` SVG ``0024.g1.svg`` (**99.95% precision / 99.68% recall @ 2px** against scan ink, excluding label boxes and two faint historical reader's pencil tick marks on the upper circumference near 105° and 38°).
+  - Wired with ``:g:`` interactive highlights linking triangle ``< X1 X2 X3 >``, unit circle ``( O E )``, origin ``O``, angle ``< E O X1 )``, point ``P`` (``\varphi``), and roots ``X1``, ``X2``, ``X3``.
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``Moivre'schen Satze``, ``Formulierung``, ``Drittteilung``, ``reducibel``, ``Function``, ``Aenderung``, ``cyklisch``, ``irreducibel``, ``Construction``.
+  - Italics preserved for *der Drittteilung des Winkels*, *stetige*, *Also lässt sich keine Wurzel...*, and *und demnach nicht durch Quadratwurzeln...*.
+- **Boundary cues**: Completes Chapter II at bottom of page; Chapter III begins at top of folio ``0025`` (p. 13).

@@ -1,0 +1,55 @@
+:folio: 0064
+:page: 52
+:language: de
+:unit: famous_problems/part_2/ch_03
+
+die zweite Zeile angeht, so vergleichen wir Glied für Glied der in der Klammer stehenden Reihe
+
+.. math::
+
+   0 + \frac{\varkappa}{(r + 1)} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots
+
+mit
+
+.. math::
+
+   e^\varkappa = 1 + \frac{\varkappa}{1!} + \frac{\varkappa^2}{1 \cdot 2} + \dots,
+
+und sehen, dass jedes Glied der ersten Reihe kleiner als das entsprechende der zweiten ist. Der in der Klammer stehende Ausdruck ist folglich (da alle in Betracht kommenden Glieder positiv sind) kleiner als :math:`e^\varkappa`, und wir können setzen
+
+.. math::
+
+   e^\varkappa h^r = (h + \varkappa)^r + q_{r,\varkappa} \varkappa^r e^\varkappa,
+
+wo unter :math:`q_{r,\varkappa}` ein echter Bruch verstanden wird. Dieselbe Spaltung denken wir uns mit jedem Gliede in :math:`e^\varkappa \sum_r c_r h^r` vollzogen. Bilden wir dann die Summe, so wird
+
+.. math::
+
+   e^\varkappa \sum_r c_r h^r = \sum_r c_r (h + \varkappa)^r + e^\varkappa \sum_r q_{r,\varkappa} c_r \varkappa^r.
+
+Der erste Bestandteil rechts ist :math:`\varphi(h + \varkappa)`, also nach 2 c. eine ganze durch :math:`p` teilbare Zahl. Da ferner :math:`\varphi(\varkappa) = \sum_r |c_r \varkappa^r|` nach 2 a. ein Bruch ist, welcher mit wachsendem :math:`p` beliebig klein gemacht werden kann, so gilt dies in noch höherem Masse für :math:`\sum_r q_{r,\varkappa} c_r \varkappa^r` und auch, da :math:`e^\varkappa` eine endliche Grösse hat, für :math:`e^\varkappa \sum_r q_{r,\varkappa} c_r \varkappa^r`.
+
+Mit dieser Spaltung
+
+.. math::
+
+   e^\varkappa \varphi(h) = \varphi(h + \varkappa) + e^\varkappa \sum_r q_{r,\varkappa} c_r \varkappa^r
+
+haben wir genau das erreicht, was wir wollten. Setzen wir
+
+.. math::
+
+   e^\varkappa \sum_r q_{r,\varkappa} c_r \varkappa^r = \varepsilon_\varkappa,
+
+so wird die für :math:`e` angenommene Gleichung:
+
+.. math::
+
+   \left.
+   \begin{aligned}
+   C_0 \varphi(h) &+ C_1 \varphi(h + 1) + C_2 \varphi(h + 2) + \dots + C_n \varphi(h + n) \\
+                  &+ C_1 \varepsilon_1 \qquad\; + C_2 \varepsilon_2 \qquad\; + \dots + C_n \varepsilon_n
+   \end{aligned}
+   \right\} = 0.
+
+In dieser Gleichung liegt ein Widerspruch. In der That: Da die Coefficienten :math:`C` endlich und in endlicher Zahl vorhanden sind, ist auch :math:`\sum C_\varkappa \varepsilon_\varkappa` ein Bruch, welcher, wenn nur :math:`p` gross genug gewählt wird, beliebig klein gemacht werden kann. Die erste Reihe aber ist eine Summe von lauter ganzen Zahlen, welche alle bis auf die erste :math:`C_0 \varphi(h)` durch :math:`p` teilbar sind. Denn nach 2 b. ist

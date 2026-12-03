@@ -1,0 +1,10 @@
+Folio 0043 (p. 41) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``41`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Opens the closing ``Noten.`` section (Roman-numbered notes printed in Sperrsatz): starts ``I.`` (``erlangen_program/notes/note_01``), emits ``.. unit-break:: erlangen_program/notes/note_02`` before ``II.``, and emits ``.. unit-break:: erlangen_program/notes/note_03`` before ``III.``.
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``Ueber`` (twice), ``Schlussweise``, ``allmählich``, ``„projectivische Geometrie“`` (German quotes), ``Entwickelungen``, ``ertheilt``, ``präcisen``, ``Vortheil`` / ``Vortheile``, ``dass``, ``gewissermassen``, ``so lange`` (two words), ``Disciplinen``, ``einigermassen``, ``projectivische``, ``Projectiviker``, ``lässt``, ``muss``, ``Wissen's`` (with apostrophe), ``Werth``, ``formulirenden``.
+  - ``Noten.`` is printed centered in bold Sperrsatz; each numbered note title ``I.``, ``II.``, ``III.`` is set in Sperrsatz.
+- **Boundary cues**: Opens ``Noten.`` cleanly at top after fol. ``0042`` (p. 40); breaks mid-sentence in Note III at bottom (``... Betrachtungen``) onto fol. ``0044`` (p. 42).

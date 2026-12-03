@@ -1,8 +1,10 @@
-:type: summary
-:title: Part I, Ch. III: Cyclotomy & Fermat Primes — Analytical Summary
 :layout: book
-:canonical_id: Ch. III
+:type: summary
+:canonical_id: Ch. III (Summary)
+:breadcrumb_title: Summary
 :order: 3
+:folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_03-summary:
 .. _fp-part1-ch_03-summary:

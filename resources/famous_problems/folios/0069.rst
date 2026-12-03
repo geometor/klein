@@ -1,0 +1,41 @@
+:folio: 0069
+:page: 57
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+Führen wir hier den wahren Wert :math:`h^{p-1} = (p - 1)!` ein, so hebt sich der Nenner fort, und wir erhalten nach dem, was wir über die Grösse von :math:`p` festsetzten, eine durch :math:`p` nicht teilbare ganze Zahl. Doch schon das zweite Reihenglied :math:`c_p h^p` ist ersichtlich durch :math:`p` teilbar, — dass es eine ganze Zahl ist, brauchen wir kaum zu betonen — und dasselbe gilt für alle folgenden Glieder.
+
+a\) *Darum ist* :math:`\varphi(h)` *selbst eine ganze durch* :math:`p` *nicht teilbare Zahl und kann als solche unmöglich gleich Null werden.*
+
+Indem wir ganz ähnlich wie beim Hermite’schen Satze weiter gehen, betrachten wir jetzt das Polynom :math:`\varphi` als Function von :math:`x`,
+
+.. math::
+
+   \varphi(x) = \sum_r c_r x^r.
+
+Es wird dann
+
+.. math::
+
+   \begin{aligned}
+   \varphi(x) = \frac{x^{p-1}}{(p - 1)!} &\left\{ a^N a^{N'} \dots b^N b^{N'} (\varkappa_1 - x)(\varkappa_2 - x) \dots (\varkappa_N - x) \right. \\
+   &\quad \left. \cdot (\lambda_1 - x)(\lambda_2 - x) \dots (\lambda_{N'} - x) \dots \right\}^p.
+   \end{aligned}
+
+Der eingeklammerte Ausdruck spielt bei gegebenem :math:`x` die Rolle einer Constanten, nennen wir ihn :math:`K`, so wird
+
+.. math::
+
+   \varphi(x) = \frac{x^{p-1} K^p}{(p - 1)!}.
+
+Lassen wir nun :math:`p` unbegrenzt wachsen, so wächst schliesslich bei gegebenem endlichen :math:`x` die Facultät im Nenner in beliebig hohem Maasse über die Potenz im Zähler hinaus. :math:`\sum_r c_r x^r` kann also durch ein hinreichend grosses :math:`p` beliebig klein gemacht werden. Der Schluss bleibt aber ersichtlich auch richtig, wenn wir in der Entwicklung von :math:`\varphi(x)` überall die absoluten Werte nehmen, und wir erhalten das Resultat:
+
+b\) *Bei gegebenem endlichen* :math:`x` *und unbegrenzt wachsendem* :math:`p` *wird* :math:`\varphi(x) = \sum_r c_r x^r` *und sogar* :math:`\sum_r |c^r x^r|` *beliebig klein.*
+
+Unter Festhaltung der Analogie mit dem Beweise des Hermiteschen Satzes beschäftigen wir uns jetzt mit den Summen
+
+.. math::
+
+   \sum_{\nu=1}^{\nu=N} \varphi(\varkappa_\nu + h),\quad \sum_{\nu=1}^{\nu=N'} \varphi(\lambda_\nu + h), \dots
+
+und werden sehen, dass jede derselben eine ganze durch :math:`p` teilbare Zahl ist.

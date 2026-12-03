@@ -1,0 +1,43 @@
+:folio: 0032
+:page: 20
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+.. picture:: 0032.g1.svg
+   :alt: Fig. 3. Das reguläre 17-Eck im Einheitskreis mit den Einheitswurzeln 1 und ε₁ bis ε₁₆.
+   :caption: Fig. 3.
+
+Geometrisch stellen sich diese Wurzeln in der complexen Ebene als die von :g:`1 <0032.g1:P0>` verschiedenen Ecken des regulären 17-Ecks dar, welches in den Einheitskreis, wie nebenstehend, eingezeichnet ist. Dabei ist es an sich willkürlich, dass wir die Wurzel :g:`ε_1 <0032.g1:e1>` bevorzugt haben; aber wenn wir uns die Aufgabe stellen, die verschiedenen :math:`\varepsilon` zu construieren, ist es zur Präcisierung der Frage notwendig, genau zu sagen, mit welchem :math:`\varepsilon` wir beginnen wollen, also ein :math:`\varepsilon`, z. B. :g:`ε_1 <0032.g1:e1>` auszuzeichnen. Haben wir erst speciell :g:`ε_1 <0032.g1:e1>` gefunden, so ergeben sich die zu den andern :math:`\varepsilon_\kappa` gehörigen Winkel einfach als das :math:`\kappa`-fache des zu :g:`ε_1 <0032.g1:e1>` gehörigen, wodurch auch die :math:`\varepsilon_\kappa` selbst bestimmt sind.
+
+Der Grundgedanke der Lösung geht davon aus, *dass man die 16 Wurzeln in bestimmter Weise in einen Cyklus ordnen kann, und zwar dadurch, dass man eine Primitivwurzel für den Zahlenmodul 17 heranzieht.*
+
+Wie wir bereits früher erwähnten, heisst eine Zahl :math:`a` Primitivwurzel zum Modul 17, wenn die Congruenz
+
+.. math::
+
+   a^s \equiv + 1 \quad (\text{mod. } 17)
+
+als kleinste Lösung :math:`s = 17 - 1 = 16` hat. Die Zahl 3 hat nun in Bezug auf mod. 17 diese Eigenschaft. Denn es ist:
+
+.. math::
+
+   \left.
+   \begin{aligned}
+   3^1 &\equiv 3 & 3^5 &\equiv 5 & 3^9 &\equiv 14 & 3^{13} &\equiv 12 \\
+   3^2 &\equiv 9 & 3^6 &\equiv 15 & 3^{10} &\equiv 8 & 3^{14} &\equiv 2 \\
+   3^3 &\equiv 10 & 3^7 &\equiv 11 & 3^{11} &\equiv 7 & 3^{15} &\equiv 6 \\
+   3^4 &\equiv 13 & 3^8 &\equiv 16 & 3^{12} &\equiv 4 & 3^{16} &\equiv 1
+   \end{aligned}
+   \right\} \text{ mod. } 17.
+
+Ordnen wir jetzt die Wurzeln :math:`\varepsilon_k` so, dass ihre Exponenten dieselbe Reihenfolge wie die obigen Reste bilden, so erhalten wir:
+
+.. math::
+
+   \varepsilon^3, \varepsilon^9, \varepsilon^{10}, \varepsilon^{13}, \varepsilon^5, \varepsilon^{15}, \varepsilon^{11}, \varepsilon^{16}, \varepsilon^{14}, \varepsilon^8, \varepsilon^7, \varepsilon^4, \varepsilon^{12}, \varepsilon^2, \varepsilon^6, \varepsilon^1.
+
+*Darin ist jede Wurzel die dritte Potenz der ihr vorangehenden.* Dies lässt sich leicht verificieren; z. B. ist
+
+.. math::
+
+   \varepsilon^{16} = (\varepsilon^{11})^3 = \varepsilon^{33} = \varepsilon^{17} \cdot \varepsilon^{16} = \varepsilon^{16}.

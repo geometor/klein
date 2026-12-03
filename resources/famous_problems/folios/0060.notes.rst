@@ -1,0 +1,14 @@
+:folio: 0060
+:page: 48
+:language: de
+
+Philological Audit — Folio 0060 (p. 48)
+=======================================
+
+- **Printed page**: ``48`` (verso; running head ``Die Transcendenz von e.``).
+- **Unit**: ``famous_problems/part_2/ch_03`` (Part II, Chapter III, closing of § 1 and opening of § 2 — Gordan's symbolic ``h^r = r!`` notation).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``ächten`` (with ``ä``, contrasting with ``echten`` on p. 47), ``\gtrless 0`` (historical German inequality sign meaning ``\neq 0``), ``successiven``, ``ausserordentlicher``, ``Facultäten``, ``neben einander``, ``irgend ein``.
+  - Escaped ``b\)`` and ``c\)`` prevent Docutils ordinal-1 warnings when parsed standalone while matching ``a\)`` on folio ``0059``.
+  - Note in final displayed formula: expansion prints ``c_1 \cdot 1! + c_2 \cdot 2! + \cdots + c_n \cdot n!.`` (omitting any ``c_0`` constant term, matching the polynomial without constant term constructed on the following page); preserved verbatim.
+- **Boundary cues**: Continues ``Dadurch wird`` from folio ``0059`` / p. 47; ends cleanly with displayed formula ``\varphi(h)``; § 2 continues on folio ``0061`` / p. 49.

@@ -1,0 +1,64 @@
+:folio: 0058
+:page: 46
+:language: de
+:unit: famous_problems/part_2/ch_02
+
+bei dem Engländer Napier (1614). Diese Zahl schien am Anfange zu
+den Kreisfunctionen und der Zahl :math:`\pi` gar keine Beziehungen
+zu haben, bis Euler den Mut hatte, die Betrachtung auf imaginäre
+Exponenten auszudehnen; auf diese Weise kam er zu der berühmten
+Formel
+
+.. math::
+
+   e^{ix} = \cos x + i\sin x,
+
+welche für :math:`x = \pi` in
+
+.. math::
+
+   e^{i\pi} = -1
+
+übergeht. Diese Formel ist ohne Zweifel eine der merkwürdigsten,
+welche es überhaupt in der Mathematik giebt. An sie knüpfen die
+modernen Beweise der Transcendenz von :math:`\pi` an, indem
+dieselben zuerst die Transcendenz von :math:`e` darthun.
+
+4. Nach 1770 kam die Kritik wieder mehr zu ihrem Recht. 1770
+erschien das Buch von Lambert: „Vorläufige Kenntnisse für die, so
+die Quadratur des Cirkuls suchen“. Es handelt sich dort u. a. um
+die Irrationalität von :math:`\pi`.
+
+1794 zeigte Legendre in seinen „Éléments de géométrie“ endgültig,
+dass :math:`\pi` und :math:`\pi^2` irrationale Zahlen sind.
+
+5. Aber erst 100 Jahre später setzen die modernen Untersuchungen
+ein.
+
+Den Ausgangspunkt hierfür bildet die Arbeit von Hermite: „Sur la
+fonction exponentielle“ (Compt. rend. 1873, als eigene Schrift
+1874). Hierin wird die Transcendenz von :math:`e` bewiesen.
+
+Den gleichen Beweis für :math:`\pi` führte im engen Anschluss an
+Hermite, Lindemann in einer Abhandlung: „Ueber die Zahl
+:math:`\pi`“ (Math. Ann. 20. 1882. Siehe auch Sitzungsberichte der
+Berliner und der Pariser Akademie). Damit war die Sache zum ersten
+Mal erledigt, doch sind die Betrachtungen von Hermite und
+Lindemann noch sehr compliciert.
+
+Die erste Vereinfachung gab dann Weierstrass in den Berliner
+Berichten 1885. Die hiermit genannten Arbeiten fasste Bachmann
+zusammen in einem Lehrbuche: „Vorlesungen über die Natur der
+Irrationalzahlen. 1892“.
+
+Aber das Frühjahr 1893 brachte neue, sehr bedeutende
+Vereinfachungen.
+
+In erster Linie sind hier die Entwickelungen von Hilbert in den
+Göttinger Nachrichten zu nennen. Der Hilbert’sche Beweis ist noch
+nicht ganz elementar; er enthält noch einen Restbestandteil des
+Hermite’schen Gedankenganges in dem Integral:
+
+.. math::
+
+   \int_0^\infty z^\varrho e^{-z}\, dz = \varrho!.

@@ -1,0 +1,75 @@
+:folio: 0045
+:page: 33
+:language: de
+:unit: famous_problems/part_1/ch_05
+
+Hermann Wiener hat angegeben\ [#f0045-1]_, wie man sich durch
+Papierfalten die Netze der regulären Körper verschaffen kann.
+Eigentümlicher Weise hat zu derselben Zeit ein indischer
+Mathematiker, Sundara Row, in Madras, ein kleines Buch: „On paper
+folding“, erscheinen lassen, in welchem derselbe Gedanke noch
+weitergehend verfolgt wird, indem beispielsweise gezeigt wird, wie
+man durch Papierfalten beliebig viele Punkte krummer Linien (z. B.
+Ellipse, Cissoide) construieren kann (London, Macmillan, 1893).
+
+2. Wir wenden uns jetzt zu der Frage: „Mit welchen Hülfsmitteln
+ist es möglich, und insbesondere, wie haben es die Alten erreicht,
+Probleme, welche sich algebraisch in Form von kubischen
+Gleichungen und solchen höherer Grade darstellen, geometrisch zu
+lösen?“ In erster Linie bieten sich hierzu die Kegelschnitte dar,
+und wurden auch in reichem Maasse von den Alten benutzt.
+Beispielsweise fanden sie, dass die Probleme der
+Würfelverdoppelung und der Drittteilung des Winkels sich in der
+That mit Zuhülfenahme der Kegelschnitte lösen lassen. Wir wollen
+hier nur im Allgemeinen das Verfahren skizzieren, wobei wir uns
+der leichteren Uebersicht wegen der Sprache der modernen
+Mathematik bedienen.
+
+Handelt es sich z. B. um die Auflösung einer kubischen Gleichung
+
+.. math::
+
+   x^3 + ax^2 + bx + c = 0,
+
+oder einer biquadratischen
+
+.. math::
+
+   x^4 + ax^3 + bx^2 + cx + d = 0,
+
+so setze man
+
+.. math::
+
+   x^2 = y.
+
+Man hat dann für die kubische Gleichung
+
+.. math::
+
+   x^2 = y
+
+und
+
+.. math::
+
+   xy + ay + bx + c = 0
+
+und für die biquadratische
+
+.. math::
+
+   x^2 = y
+
+und
+
+.. math::
+
+   y^2 + axy + by + cx + d = 0
+
+neben einander zu betrachten. Man findet also in beiden Fällen die
+Wurzeln als die Abscissen der Durchschnittspunkte, welche zwei
+Kegelschnitte mit einander gemeinsam haben.
+
+.. [#f0045-1] Vergl. den von Dyck herausgegebenen Katalog der
+   Münchener mathematischen Ausstellung von 1893, Nachtrag pag. 52.

@@ -1,0 +1,11 @@
+Folio 0036 (p. 34) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``34`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 9.`` (``erlangen_program/sec_09``).
+- **Footnotes**: None.
+- **Math notation**: Inline ``\infty^2`` (twice), ``x, y, z, p, q``, ``x+dx, y+dy, z+dz, p+dp, q+dq``, inline ``dz - pdx - qdy = 0``, and displayed centered equation ``dz - pdx - qdy = 0`` (the first minus sign in the displayed equation has a slight ink break in the scan resembling two short strokes; clearly ``-`` as confirmed by the inline occurrence below).
+- **1872 orthography & typography**:
+  - ``Standpuncte``, ``muss``, ``Punct``, ``Curve``, ``gleichmässig``, ``characteristische``, ``consecutiven`` / ``consecutiver``, ``characterisirt``, ``zu Grunde``, ``repräsentirt``, ``definirt``, ``Gesammtheit``, ``Variabeln``.
+  - Sperrsatz rendered as italics on ``*vereinigte Lage*``, ``*zweifach unendliche Mannigfaltigkeiten ... vereinigt liegt.*``, ``*diejenigen Substitutionen ... in sich selbst übergeführt wird.*``, and ``*partiellen Differentialgleichungen erster Ordnung und ihre Systeme.*``.
+- **Boundary cues**: Continues mid-sentence from fol. ``0035`` (p. 33: ``... ein neues; die`` / ``fünffach unendlich ...``); breaks mid-sentence at bottom (``... Eine Hauptfrage``) onto fol. ``0037`` (p. 35).

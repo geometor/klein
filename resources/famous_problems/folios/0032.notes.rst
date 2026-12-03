@@ -1,0 +1,14 @@
+:folio: 0032
+:page: 20
+:language: de
+
+Philological Audit — Folio 0032 (p. 20)
+=======================================
+
+- **Printed page**: ``20`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, § 1–2; note that no section number ``2.`` is printed on this page even though § 1 opened on p. 19 and § 3 opens on p. 21).
+- **Graphics**: ``0032.g1`` (**Fig. 3.**) — unit circle with inscribed regular 17-gon, radial spokes from center to all 17 vertices labeled ``1``, ``\varepsilon_1`` through ``\varepsilon_{16}`` counterclockwise. Embedded via ``.. picture:: 0032.g1.svg`` with ``:g:`` links to ``P0`` (``1``) and ``e1`` (``\varepsilon_1``).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``complexen``, ``construieren``, ``Präcisierung``, ``notwendig``, ``speciell``, ``andern``, ``Cyklus``, ``heisst``, ``Congruenz``, ``mod. 17``, ``verificieren``.
+  - Index shift preserved faithfully: ``\varepsilon_\kappa`` (Greek cursive kappa) in paragraph 1 vs. ``\varepsilon_k`` (Latin italic ``k``) in paragraph 4; subsequently simplified to ``\varepsilon^3, \varepsilon^9, \dots, \varepsilon^1`` (omitting the subscript ``1`` on ``\varepsilon_1``).
+- **Boundary cues**: Ends cleanly with displayed identity ``\varepsilon^{16} = \dots = \varepsilon^{16}.``; continues on folio ``0033`` / p. 21.

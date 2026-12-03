@@ -1,0 +1,15 @@
+:folio: 0046
+:page: 34
+:language: de
+
+Philological Audit — Folio 0046 (p. 34)
+=======================================
+
+- **Printed page**: ``34`` (verso; running head ``Allgemeines``).
+- **Unit**: ``famous_problems/part_1/ch_05`` (Chapter V, closing of § 2 and opening of § 3).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``vertical``, ``Axe``, ``Coordinatenaxen``, ``y-Axe``, ``Curven``, ``2te`` (superscript ``te``), ``Altertum``, ``Compendium``, ``Ausser``, ``grade``, ``construiert``, ``Cissoide``, ``Conchoide``, ``verticale``, ``Curve``, ``Radiusvector``, ``x-Axe``, ``Gesamtstrecke``.
+  - Italicized book titles and curve name preserved verbatim: ``*Geschichte der Mathematik*``, ``*die Kegelschnitte im Altertum*`` (lowercase ``die``), ``*Analytische Geometrie*``, ``*Cissoide des Diokles*``.
+  - Cross-references to folding plate: ``Fig. III der Tafel``, ``Fig. IV``, ``Fig. V der Tafel``.
+  - Greek angle variable printed as cursive ``\vartheta``.
+- **Boundary cues**: Ends cleanly with polar equation of the cissoid; § 3 continues on folio ``0047`` / p. 35.

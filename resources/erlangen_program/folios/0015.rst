@@ -1,0 +1,17 @@
+:folio: 0015
+:page: 13
+:language: de
+:unit: erlangen_program/sec_03
+
+Anschauungsmaterial nur solche Momente herausgreift, die auch bei projectivischen Umformungen erhalten bleiben. Wollte man weiterhin zur Betrachtung auch metrischer Eigenschaften übergehen, so hätte man die letzteren geradezu als Beziehungen zum Kugelkreise einzuführen. Der so vervollständigte Gedankengang ist für die hier vorliegenden Betrachtungen insofern von grosser Bedeutung, als ein entsprechender Aufbau der Geometrie im Sinne jeder einzelnen der noch anzuführenden Methoden möglich ist.
+
+.. unit-break:: erlangen_program/sec_04
+
+§. 4. Uebertragung durch Abbildung.
+-----------------------------------
+
+Ehe wir in der Besprechung der geometrischen Methoden, die sich neben die elementare und die projectivische Geometrie stellen, weiter gehen, mögen allgemein einige Betrachtungen entwickelt werden, die im Folgenden immer wieder vorkommen und zu denen die bisher berührten Dinge bereits hinreichend viele Beispiele liefern. Auf diese Erörterungen bezieht sich der gegenwärtige und der nächstfolgende Paragraph.
+
+Gesetzt, man habe eine Mannigfaltigkeit :math:`A` unter Zugrundelegung einer Gruppe :math:`B` untersucht. Führt man sodann :math:`A` durch irgendwelche Transformation in eine andere Mannigfaltigkeit :math:`A'` über, so wird aus der Gruppe :math:`B` von Aenderungen, die :math:`A` in sich transformirten, nunmehr eine Gruppe :math:`B'`, deren Transformationen sich auf :math:`A'` beziehen. Dann ist es ein selbstverständliches Princip, dass *die Behandlungsweise von* :math:`A` *unter Zugrundelegung von* :math:`B` *die Behandlungsweise von* :math:`A'` *unter Zugrundelegung von* :math:`B'` *ergibt*, d. h. jede Eigenschaft, welche ein in :math:`A` enthaltenes Gebilde mit Bezug auf die Gruppe :math:`B` hat, ergibt eine Eigenschaft des entsprechenden Gebildes in :math:`A'` mit Bezug auf die Gruppe :math:`B'`.
+
+Lassen wir z. B. :math:`A` eine gerade Linie, :math:`B` die dreifach unendlich vielen linearen Transformationen bedeuten, welche dieselbe in sich überführen. Die Behandlungsweise von :math:`A` ist dann eben diejenige, welche die neuere Algebra als

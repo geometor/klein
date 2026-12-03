@@ -1,0 +1,96 @@
+:folio: 0035
+:page: 23
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Zwischen den :math:`C` und :math:`S` bestehen aber folgende Relationen:
+
+.. math::
+
+   \begin{aligned}
+   C_1 &= S_{13}, & C_5 &= -S_3, \\
+   C_2 &= S_9,    & C_6 &= -S_7, \\
+   C_3 &= S_5,    & C_7 &= -S_{11}, \\
+   C_4 &= S_1,    & C_8 &= -S_{15}.
+   \end{aligned}
+
+Man überzeugt sich hiervon leicht, denn es ist beispielsweise
+
+.. math::
+
+   C_1 = 2\cos\frac{2\pi}{17}
+       = 2\cos\left(\frac{17\pi}{34} - \frac{13\pi}{34}\right)
+       = 2\sin\frac{13\pi}{34} = S_{13},
+
+oder
+
+.. math::
+
+   C_5 = 2\cos\frac{10\pi}{17}
+       = 2\cos\left(\frac{17\pi}{34} + \frac{3\pi}{34}\right)
+       = -2\sin\frac{3\pi}{34} = -S_3.
+
+Die Grössenverhältnisse der :math:`S` können wir nun unmittelbar aus
+der Figur ablesen, wobei wir sehen, dass deren Grössen mit ihren
+Indices wachsen.
+
+Bilden wir jetzt
+
+.. math::
+
+   \eta_0 - \eta_1 = S_{13} + S_9 + S_{11} + S_7 + S_3 + S_1 - S_{15} - S_5,
+
+so ist sicher :math:`S_{13} + S_9 > S_{15}` und :math:`S_{11} > S_5`,
+also ist
+
+.. math::
+
+   \eta_0 > \eta_1,
+
+Analog erhalten wir
+
+.. math::
+
+   (\eta_0') - (\eta_1') = S_{11} + S_7 + S_5 - S_3,
+
+was gewiss grösser als 0 ist, da schon :math:`S_5 > S_3`; daraus folgt
+
+.. math::
+
+   (\eta_0') > (\eta_1').
+
+In ähnlicher Weise ist
+
+.. math::
+
+   \eta_0' - \eta_1' = S_{15} + S_{13} - S_9 + S_1,
+
+wo :math:`S_{15}` und :math:`S_{13}` grösser als :math:`S_9` sind.
+Demnach ist
+
+.. math::
+
+   \eta_0' > \eta_1'.
+
+Endlich ist
+
+.. math::
+
+   \eta_0'' - \eta_1'' = C_1 - C_4 = S_{13} - S_1 > 0,
+
+so dass auch
+
+.. math::
+
+   \eta_0'' > \eta_1''
+
+ist. Alle diese Periodendifferenzen sind demnach reelle positive Zahlen.
+
+Uebrigens gilt auch die Beziehung:
+
+.. math::
+
+   (\eta_0' - \eta_1')\bigl((\eta_0') - (\eta_1')\bigr) = 2(\eta_0 - \eta_1).
+
+Führt man nämlich die Multiplication aus, so erhält man in vereinfachter
+Bezeichnung:

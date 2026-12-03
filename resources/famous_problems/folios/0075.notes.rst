@@ -1,0 +1,10 @@
+:folio: 0075
+:page: 63
+:language: de
+
+Philological Audit — Folio 0075 (p. 63)
+========================================
+
+- **Printed page**: ``63`` (1895 B. G. Teubner editio princeps, BSB MDZ ``bsb11651203``).
+- **Unit**: ``famous_problems/part_2/ch_04``.
+- **Status**: Part II Ch. IV Arts. 5–7 — Transcendence of :math:`\pi` from :math:`1 + e^{i\pi} = 0` and algebraic-point avoidance of :math:`y = e^x` (referencing ``Fig. XI``, Tafel II) and :math:`y = \arcsin x`. Verbatim German folio transcription pending manual vetting in ``publish folio``.

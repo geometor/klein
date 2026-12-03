@@ -1,0 +1,15 @@
+Folio 0049 (p. 47) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``47`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes Note ``VI.`` (``erlangen_program/notes/note_06``), then emits ``.. unit-break:: erlangen_program/notes/note_07`` before Note ``VII. Zur Interpretation der binären Formen.`` (printed in Sperrsatz).
+- **Footnotes**:
+  - ``1)`` -> ``[#f0049-1]_`` (anchored in Note VI) citing Klein's *Math. Ann.* Bd. V, p. 271 paper.
+  - ``2)`` -> ``[#f0049-2]_`` (anchored in Note VII) citing *Clebsch*, *Theorie der binären Formen*.
+  - ``3)`` -> ``[#f0049-3]_`` (anchored in Note VII) citing *Math. Ann.* IV, p. 352.
+- **Math notation**: Inline ``x+iy``, ``f``, ``Q``, ``\Delta``, ``R``, ``\Delta^3``, ``\lambda``, ``0^\circ, 120^\circ, 240^\circ``, ``60^\circ, 180^\circ, 300^\circ``, ``Q^2 + \lambda Rf^2``, ``\alpha``, ``\beta``; displayed formula ``Q^2 + \lambda \cdot Rf^2`` (printed with a dot between ``\lambda`` and ``Rf^2``, unlike the inline occurrence without dot); and 2x6 array schema with vertical dividers after each column (no degree signs printed on ``120`` and ``240`` in the schema).
+- **1872 orthography & printer quirks**:
+  - Note VII, paragraph 3, line 7: the letter ``Q`` in ``So wird Q durch die Puncte`` has an ink break across its upper arc in the scan; reading ``Q`` is confirmed by context and coordinates ``60^\circ, 180^\circ, 300^\circ``.
+  - ``Complex`` / ``Complexes``, ``specieller``, ``Bogenelement's`` (with apostrophe), ``mit einander``, ``cubischen`` / ``cubische``, ``ertheilt``, ``Covariante`` / ``Covarianten``, ``dass``, ``Puncten`` / ``Puncte``, ``muss``, ``complexe``, ``Werthe``, ``folgendermassen``, ``repräsentirt``, ``grössten``, ``Aequator`` / ``Aequator's``, ``hiezu`` (footnote 2), lowercase ``vergl.`` after period in footnote 3.
+  - Sperrsatz on ``*Clebsch*`` in footnote 2.
+- **Boundary cues**: Continues mid-sentence from fol. ``0048`` (p. 46: ``... verschwindende`` / ``Krümmung, ...``); ends cleanly with the displayed coordinate schema at bottom before fol. ``0050`` (p. 48).

@@ -1,0 +1,15 @@
+:folio: 0028
+:page: 16
+:language: de
+
+Philological Audit — Folio 0028 (p. 16)
+=======================================
+
+- **Printed page**: ``16`` (top left, verso; running header ``Die Kreisteilung.``).
+- **Unit**: ``famous_problems/part_1/ch_03`` (completes Art. 5; opens Art. 6, Gauss's Lemma).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``irreducibel``, ``Gauss'schen``, ``Gausssche`` (line-broken ``Gauss-`` / ``sche`` without apostrophe), ``Factoren``, ``andern``, ``Multiplicieren``, ``sämtliche``, ``Coefficienten``, ``Coefficient``, ``ausmultiplicierten Producte``.
+  - **Historical inequality symbol**: Line 26 prints the classic 19th-century German inequality sign ``a_0 b_0 \lessgtr 1`` (meaning ``a_0 b_0 \neq 1``; zoomed and visually verified from scan).
+  - **Author's degree notation**: The degree symbol ``m`` is used first for ``F(z)`` and then reused for the factor ``f(z)`` alongside ``m'`` for ``\varphi(z)``; preserved verbatim.
+  - Italics preserved for *dass obige Gleichung irreducibel ist.*, *Gausssche Lemma*, the italicized restatement of Gauss's Lemma, *kleinsten*, and *teilerfremde*.
+- **Boundary cues**: Continues Art. 5 from folio ``0027`` (p. 15); Art. 6 continues on folio ``0029`` (p. 17: ``Da nun nach unserer Annahme...``).

@@ -1,0 +1,12 @@
+:folio: 0029
+:page: 27
+:language: de
+:unit: erlangen_program/sec_07
+
+Diese linearen Transformationen der Fläche in sich selbst ergeben, durch (nicht stereographische) Projection auf die Ebene übertragen, zweideutige Puncttransformationen, vermöge deren aus jeder Tangente des Kegelschnittes, der die Uebergangscurve bildet, allerdings wieder eine Tangente wird, aus jeder anderen Geraden aber im Allgemeinen ein Kegelschnitt, der die Uebergangscurve doppelt berührt. Es lässt sich diese Transformationsgruppe passend characterisiren, wenn man auf den Kegelschnitt, der die Uebergangscurve bildet, eine projectivische Massbestimmung gründet. Die Transformationen haben dann die Eigenschaft, Puncte, welche im Sinne der Massbestimmung von einander eine Entfernung gleich Null haben, sowie Puncte, welche von einem anderen Puncte eine constante Entfernung haben, wieder in solche Puncte zu verwandeln.
+
+Alle diese Betrachtungen lassen sich auf beliebig viele Variabeln übertragen, insbesondere also für die ursprüngliche Fragestellung, die sich auf die Kugel und die Ebene als Element bezog, verwerthen. Man kann dem Resultate dabei eine besonders anschauliche Form geben, weil der Winkel, den zwei Ebenen im Sinne der auf eine Kugel gegründeten projectivischen Massbestimmung mit einander bilden, mit dem Winkel gleich ist, den ihre Durchschnittskreise mit der Kugel im gewöhnlichen Sinne mit einander bilden.
+
+Wir erhalten also auf der Kugel und weiterhin auf der Ebene eine Gruppe von Kreistransformationen, welche die Eigenschaft haben, *Kreise, die einander berühren (einen Winkel gleich Null einschliessen), sowie Kreise, die einen anderen Kreis unter gleichem Winkel schneiden, in eben solche Kreise überzuführen.* In der Gruppe dieser Transformationen sind auf der Kugel die bez. linearen, in der Ebene die Transformationen der Gruppe der reciproken Radien enthalten.
+
+Die auf diese Gruppe zu gründende Kreisgeometrie ist nun das Analogon zu der Kugelgeometrie, wie sie *Lie* für den Raum entworfen hat, und wie sie bei Unter-

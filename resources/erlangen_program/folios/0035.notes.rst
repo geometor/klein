@@ -1,0 +1,11 @@
+Folio 0035 (p. 33) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``33`` (centered at top over a small wavy rule); quire signature ``3`` at bottom right.
+- **Section / unit**: Continues ``§. 9.`` (``erlangen_program/sec_09``).
+- **Footnotes**: None.
+- **Math notation**: Inline ``x, y, z``, ``\frac{dz}{dx} = p, \frac{dz}{dy} = q``, ``x', y', z', p', q'``, and ``x, y, z, p, q`` (printed in upright Roman font in the 1872 edition).
+- **1872 orthography & typography**:
+  - ``Variabel-Werthe``, ``Puncte`` / ``Puncten`` / ``Punct``, ``Classen``, ``Puncttransformationen``, ``Curven`` / ``Curve``, ``Eintheilung``, ``Theilung``, ``statt fand`` (two words), ``coïncidirt`` (diaeresis over ``i``), ``Gesammtheit``, ``dass``, ``Problem's`` (with apostrophe), ``muss``, ``Punct- (oder Ebenen-) Coordinaten``, ``operirt``, ``zu Grunde``, ``gen.``, ``Nothwendigkeit``, ``Werthsystem``.
+  - Sperrsatz on ``*Flächenelement*`` and ``*Raumelement*``.
+- **Boundary cues**: Continues mid-sentence from fol. ``0034`` (p. 32: ``... welche die`` / ``Variabel-Werthe ...``); breaks mid-sentence at bottom (``... ein neues; die``) onto fol. ``0036`` (p. 34).

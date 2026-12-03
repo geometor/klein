@@ -1,0 +1,10 @@
+:folio: 0077
+:page: 65
+:language: de
+
+Philological Audit — Folio 0077 (p. 65)
+========================================
+
+- **Printed page**: ``65`` (1895 B. G. Teubner editio princeps, BSB MDZ ``bsb11651203``).
+- **Unit**: ``famous_problems/part_2/ch_04``.
+- **Status**: *Anhang* (*Der Integraph*) cont. — Auxiliary triangle slope linkage and circle quadrature :math:`Y = \int \sqrt{r^2 - x^2}\,dx`, with calibrated vector diagram **Fig. 10** (``0077.g1.svg``, 97.71% recall / 95.89% precision @ 2px). Quire signature ``Klein, Festschrift. 5``. Verbatim German folio transcription pending manual vetting in ``publish folio``.

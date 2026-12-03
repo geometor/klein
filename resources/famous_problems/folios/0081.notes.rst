@@ -1,0 +1,20 @@
+:folio: 0081
+:page: Tafel II
+:language: de
+
+Structural & Calibration Audit — Folio 0081 (Tafel II)
+======================================================
+
+- **Plate sheet**: Fold-out lithograph ``Tafel II`` bound at the back of the 1895 Editio Princeps (upper-left running label ``Klein, Festschrift.``, upper-right ``Tafel II.``, lower-right lithographer imprint ``Lith. u. Druck v. Eschenbach & Schaefer, Leipzig.``).
+- **Unit**: ``famous_problems/plates``.
+- **Archival plate crop** (``0081.g0.png``): Full printed lithograph region (``bbox: [598, 66, 1144, 834]``, ``1144 x 834`` px), excluding outer scanner frame, blank left binding flap, and bottom/right holding clips; flagged ``publish_png: true, invert_png: true`` (``:class: archival-plate``).
+- **Calibrated ``.euclid-graphic`` vector figures** (``0081.g1.svg``–``0081.g6.svg``, ``publish_png: false``):
+
+  - ``0081.g1`` (**Fig. VII.**) — Looped Conchoid of Nicomedes (*verschlungene Conchoide*, ``b > a``) with pole ``O``, vertical asymptote ``x = a``, horizontal ``X``-axis, four oblique construction rays, curly brace for total radius ``r``, and segment label ``b`` (cited on folios ``0047``–``0048``, pp. 35–36).
+  - ``0081.g2`` (**Fig. VIII.**) — Stretched/open Conchoid of Nicomedes (*gestreckte Conchoide*, ``b < a``; note that while folio ``0047`` mentions the cusped boundary case ``b = a`` in prose, the lithograph itself depicts the open stretched branch ``b < a`` clearly separated from pole ``O``), with curly brace ``a`` and equal intervals ``b`` marked on both sides of the vertical asymptote (cited on folio ``0047``, p. 35).
+  - ``0081.g3`` (**Fig. IX.**) — Conchoid angle trisection of ``φ = ∠MOY`` using circle ``(M, b)`` and the looped conchoid with pole ``O`` and vertical asymptote through ``M``; preserves all three real trisecting intersections ``A``, ``A'``, ``A''``, the rational intersection ``B``, axes ``X, Y``, segment labels ``a`` and ``b`` (on ``OM``, ``MA``, ``AC``), and the six engraved proof angle arcs (``γ``, ``2γ``, ``φ``) verifying ``∠MOY = 3∠AOY`` (cited on folio ``0048``, p. 36).
+  - ``0081.g4`` (**Fig. X.**) — Multi-branch Quadratrix of Dinostratus (``y/x = tan(πy/2)``) showing the generating unit circle centered on ``y = 0``, the central branch passing through ``(2/π, 0)`` and ``(0, ±1)``, the upper branch (``2 < y < 4``), the lower branch (``−4 < y < −2``), and horizontal asymptotes ``4, 2, 0, −2, −4`` (cited on folio ``0057``, p. 45).
+  - ``0081.g5`` (**Fig. XI.**) — Transcendental exponential curve ``y = e^x`` passing through ``(0, 1)`` on the ``Y``-axis while avoiding all ``65`` engraved algebraic-point crosses (``×``) densely surrounding the curve (illustrating Lindemann–Weierstrass avoidance of ``Q̄²`` in Part II, Ch. IV).
+  - ``0081.g6`` (**Fig. XII.**) — Transcendental inverse sine curve ``y = arcsin x`` (``x = sin y``) passing through the origin ``(0, 0)`` while avoiding all ``62`` engraved algebraic-point crosses (``×``) flanking every arch (one stray paper ink speck below the positive ``X``-axis at local ``(147, 248)`` is omitted from the vector construction).
+
+- **Verification**: All six calibrated SVGs pass strict 5-layer ``.euclid-graphic`` structural validation (``class="geometor-svg euclid-graphic"``, ``data-coord-space="pixel"``, layers ``graphics`` → ``highlights`` → ``elements`` → ``points`` → ``labels``, ``--geom-*`` tokens + SVG presentation fallbacks, ``#geom-tick-1..3``, 3-vertex midpoint paths, zero ``<script>``) and achieve ``>= 98.5%`` ink recall and precision at 2.0 px tolerance against their cropped scan plates.

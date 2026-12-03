@@ -1,0 +1,14 @@
+:folio: 0029
+:page: 17
+:language: de
+
+Philological Audit — Folio 0029 (p. 17)
+=======================================
+
+- **Printed page**: ``17`` (top right, recto; running header ``Die Kreisteilung.``).
+- **Quire signature**: ``Klein, Festschrift.`` (bottom left) and ``2`` (bottom right; second octavo gathering).
+- **Unit**: ``famous_problems/part_1/ch_03`` (completes Art. 6; opens Art. 7, Eisenstein's irreducibility proof).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``muss``, ``Factor``, ``sämtlichen``, ``thatsächlichen``, ``irreducibel``, ``Gauss'schen``, ``Eisenstein'schen``, ``Crelle Journ. 39, p. 167``, ``Coefficienten``, ``Factoren``, ``Coefficient``, ``Das gleiche``.
+  - Binomial denominators print baseline dot ``1.2`` (rendered ``1\cdot 2`` in LaTeX); ``f(x + 1)`` continuation line begins with multiplication sign ``\times``.
+- **Boundary cues**: Continues Art. 6 from folio ``0028`` (p. 16); ends mid-parenthetical at ``teilen und`` (continues on folio ``0030`` / p. 18 with ``in dem ersten ist b_{m'} = \pm 1).``).

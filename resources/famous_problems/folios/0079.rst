@@ -1,0 +1,36 @@
+:folio: 0079
+:page: Tafel I
+:language: de
+:unit: famous_problems/plates
+
+Tafel I
+=======
+
+.. picture:: 0079.g0.png
+   :alt: Tafel I. Fold-out lithograph plate (Klein, Festschrift, 1895) containing Figs. I–VI.
+   :caption: Tafel I. (Klein, Festschrift.)
+   :class: archival-plate
+
+.. picture:: 0079.g1.svg
+   :alt: Fig. I. Staudt–Schröter construction of quadratic roots x₁, x₂ using a fixed unit circle, parallel tangents with 4/p and +q/p, transversal 3, and projection rays 1 and 2.
+   :caption: Fig. I.
+
+.. picture:: 0079.g2.svg
+   :alt: Fig. II. Poncelet–Steiner single-circle straightedge construction of the regular 17-gon showing the four quadratic steps for the Gauss periods η₀, η₁, η₀′, (η₀′), and η₀″ = 2 cos(2π/17).
+   :caption: Fig. II.
+
+.. picture:: 0079.g3.svg
+   :alt: Fig. III. Cubic equation solved by intersecting the parabola x² = y with a rectangular hyperbola whose asymptotes X₁, Y₁ are parallel to the coordinate axes X, Y (three finite intersections).
+   :caption: Fig. III.
+
+.. picture:: 0079.g4.svg
+   :alt: Fig. IV. Biquadratic equation solved by intersecting the parabola x² = y with a hyperbola having horizontal asymptote X₁ and inclined asymptote Y₁ (four finite intersections).
+   :caption: Fig. IV.
+
+.. picture:: 0079.g5.svg
+   :alt: Fig. V. Construction of the Cissoid of Diocles from a generating circle, vertical asymptote tangent, radial chords through O, and angle ϑ.
+   :caption: Fig. V.
+
+.. picture:: 0079.g6.svg
+   :alt: Fig. VI. Duplication of the cube (Delian problem) using the Cissoid of Diocles to construct λ³ on the Y-axis from λ on the vertical tangent.
+   :caption: Fig. VI.

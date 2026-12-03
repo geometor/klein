@@ -1,0 +1,17 @@
+:folio: 0034
+:page: 32
+:language: de
+:unit: erlangen_program/sec_08
+
+Ebene eine Ebene zuordnen: sie sind diejenigen Puncttransformationen, vermöge deren die Mannigfaltigkeit der Ebenen (oder, was auf dasselbe hinaus kommt, der geraden Linien) erhalten bleibt. *Die projectivische Geometrie ist aus der Geometrie aller Puncttransformation ebenso durch Adjunction der Mannigfaltigkeit der Ebenen zu gewinnen, wie die elementare Geometrie aus der projectivischen durch Adjunction des unendlich fernen Kugelkreises.* Insbesondere haben wir z. B. vom Standpuncte aller Puncttransformationen die Bezeichnung einer Fläche als einer algebraischen von einer gewissen Ordnung als eine invariante Beziehung zur Mannigfaltigkeit der Ebenen aufzufassen. Es wird dies recht deutlich, wenn man, mit *Grassmann*, die Erzeugung der algebraischen Gebilde an ihre lineale Construction knüpft.
+
+.. unit-break:: erlangen_program/sec_09
+
+§. 9. Von der Gruppe aller Berührungstransformationen.
+------------------------------------------------------
+
+Berührungstransformationen sind zwar in einzelnen Fällen schon lange betrachtet; auch hat *Jacobi* bei analytischen Untersuchungen bereits von den allgemeinsten Berührungstransformationen Gebrauch gemacht; aber in die lebendige geometrische Anschauung wurden sie erst durch neuere Arbeiten von *Lie* eingeführt [#f0034-1]_. Es ist daher wohl nicht überflüssig, hier ausdrücklich auseinanderzusetzen, was eine Berührungstransformation ist, wobei wir uns, wie immer, auf den Punctraum mit seinen drei Dimensionen beschränken.
+
+Unter einer Berührungstransformation hat man, analytisch zu reden, jede Substitution zu verstehen, welche die
+
+.. [#f0034-1] Vergl. bes. die bereits citirte Arbeit: Ueber partielle Differentialgleichungen und Complexe. Math. Ann. V. Die im Texte gegebenen Ausführungen betr. partielle Differentialgleichungen habe ich wesentlich mündlichen Mittheilungen von *Lie* entnommen; vergl. dessen Note: Zur Theorie partieller Differentialgleichungen. Göttinger Nachrichten. Oct. 1872.

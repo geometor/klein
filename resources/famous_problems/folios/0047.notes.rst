@@ -1,0 +1,16 @@
+:folio: 0047
+:page: 35
+:language: de
+
+Philological Audit — Folio 0047 (p. 35)
+=======================================
+
+- **Printed page**: ``35`` (recto; running head ``über algebraische Constructionen.``).
+- **Quire signature**: ``3*`` at lower right.
+- **Unit**: ``famous_problems/part_1/ch_05`` (Chapter V, closing of § 3 and opening of § 4).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Coordinaten``, ``Curvengleichung``, ``ergiebt``, ``Curve``, ``x-Axe``, ``verticale``, ``Construction``, ``Cissoide``, ``Uebrigens``, ``Construieren``, ``y-Axe``, ``construieren``, ``Conchoide``.
+  - Italicized names preserved: ``*Delische Problem*``, ``*Conchoide des Nikomedes*``.
+  - Compound comparison operator ``b \lessgtr a`` (stacked ``<`` over ``>`` corresponding in order to ``„gestreckte“`` vs. ``„verschlungene“``).
+  - Cross-references to folding plate: ``Fig. VI der Tafel``, ``Fig. VII und VIII``.
+- **Boundary cues**: Ends cleanly at paragraph end ``eine Spitze.``; § 4 continues on folio ``0048`` / p. 36.

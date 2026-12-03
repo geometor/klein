@@ -1,0 +1,30 @@
+{
+  "folio": "0077",
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0077.g1",
+      "file": "0077.g1.png",
+      "svg_file": "0077.g1.svg",
+      "svg": "0077.g1.svg",
+      "bbox": [
+        316,
+        1676,
+        1050,
+        750
+      ],
+      "bbox_xyxy": [
+        316,
+        1676,
+        1366,
+        2426
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 10.",
+      "caption": "Integraph curve Y = integral(sqrt(r^2 - x^2) dx) and generating circle x^2 + y^2 = r^2",
+      "white_point": 246,
+      "publish_png": false
+    }
+  ]
+}

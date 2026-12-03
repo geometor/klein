@@ -1,0 +1,15 @@
+:folio: 0019
+:page: 7
+:language: de
+
+Philological Audit — Folio 0019 (p. 7)
+======================================
+
+- **Printed page**: ``7`` (top right, recto; running header ``die sich durch Quadratwurzeln lösen lassen.``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Art. 9; Art. 10).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``Factoren``, ``Coefficienten``, ``conjugierten``, ``ausser``, ``in Bezug auf``, ``liesse``, ``von einander``, ``im Widerspruche``.
+  - Italics preserved for the conjugate-root theorem (*Genügt eine unserer conjugierten Grössen...*) and the intermediate result (*Ist f(x_1) = 0, so wird...*).
+  - **Compositor variant**: Bottom displayed equation label prints ``(a`` (inverted parenthesis before ``a``) rather than ``a)`` (compare ``Die obige Gleichung a)``, ``b)``, ``c)``, ``d)`` on folio ``0020`` / p. 8); preserved verbatim as ``(a``.
+  - Faint reader's pencil underlining beneath ``x'_1 = \alpha - \beta\sqrt{Q}`` and ``conjugierte Grösse``.
+- **Boundary cues**: Continues directly from folio ``0018`` (p. 6); completes the sentence with displayed equation ``(a``; Art. 10 continues on folio ``0020`` (p. 8).

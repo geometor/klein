@@ -1,0 +1,16 @@
+:folio: 0064
+:page: 52
+:language: de
+
+Philological Audit — Folio 0064 (p. 52)
+=======================================
+
+- **Printed page**: ``52`` (top left); running header ``Die Transcendenz von e.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. III, § 3 (``famous_problems/part_2/ch_03``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``dass``, ``echter`` (contrasting with ``ächten`` on p. 48), ``Bestandteil``, ``teilbare``, ``Masse``, ``Grösse``, ``In der That``, ``Coefficienten``, ``gross``.
+  - Line 15 prints ``\varphi(\varkappa) = \sum_r |c_r \varkappa^r|`` (combining ``\varphi(\varkappa)`` with the absolute-value sum notation from 2 a.); preserved verbatim as printed.
+  - Brace display around the two-line equation reproduced with ``\left. \begin{aligned} ... \end{aligned} \right\} = 0.``.
+- **Boundary cues**: Continues sentence from folio ``0063`` (p. 51); ends mid-sentence at ``Denn nach 2 b. ist`` (continues on folio ``0065`` / p. 53 with ``\varphi(h) nicht durch p teilbar,``).

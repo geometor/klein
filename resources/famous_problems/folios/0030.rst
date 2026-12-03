@@ -1,0 +1,54 @@
+:folio: 0030
+:page: 18
+:language: de
+:unit: famous_problems/part_1/ch_03
+
+in dem ersten ist :math:`b_{m'} = \pm 1`). Ebenso finden wir, dass auch alle übrigen Coefficienten des Factors :math:`(x^m + a_1 x^{m-1} + \cdots + a_{m-1} x + a_m)` durch :math:`p` teilbar sein müssen. Dies trifft aber für den Coefficienten von :math:`x^m` nicht zu, der gleich 1 ist. Dieser bei gegenteiliger Annahme eintretende Widerspruch beweist, *dass die Kreisteilungsgleichung irreducibel ist*, wenn die Zahl der Teile :math:`p` eine Primzahl ist.
+
+8. Wir untersuchen jetzt den Fall einer Primzahlpotenz (wobei im Grunde nur die Gauss'schen Primzahlen Interesse haben). Wir werden zeigen, dass für :math:`p > 2` eine Teilung des Kreises in :math:`p^2` Teile unmöglich ist. Hiermit ist die Sache für :math:`p > 2` überhaupt erledigt, da Teilungen nach höheren Primzahlpotenzen stets die :math:`p^2`\-Teilung enthalten müssen.
+
+Hier lautet die allgemeine Gleichung:
+
+.. math::
+
+   z^{p^2} - 1 = 0,
+
+aus welcher wir zunächst durch die Division mit :math:`z - 1` die Wurzel 1 abspalten:
+
+.. math::
+
+   \frac{z^{p^2} - 1}{z - 1} = 0.
+
+Aber auch dieser Ausdruck hat noch fremde Wurzeln, indem er ja auch alle diejenigen enthält, welche sich auf die :math:`p`\-Teilung beziehen, d. h. alle Wurzeln der Gleichung
+
+.. math::
+
+   \frac{z^p - 1}{z - 1} = 0.
+
+Beseitigen wir analog durch Division auch diese Wurzeln, so erhalten wir endgültig:
+
+.. math::
+
+   f(z) = \frac{z^{p^2} - 1}{z^p - 1} = 0.
+
+(Auch geometrisch ist diese Gemeinsamkeit der Wurzeln klar, indem ja z. B. bei der Neunteilung auch die Drittteile mit auftreten.)
+
+Führen wir jetzt die Division aus, so erhalten wir die :math:`p` Glieder:
+
+.. math::
+
+   z^{p(p-1)} + z^{p(p-2)} + \cdots + z^p + 1,
+
+und durch die Substitution
+
+.. math::
+
+   z = x + 1
+
+folgt:
+
+.. math::
+
+   (x + 1)^{p(p-1)} + (x + 1)^{p(p-2)} + \cdots + (x + 1)^p + 1.
+
+Da wir hier :math:`p` Glieder haben, so lautet nach der Entwicklung das constante Glied jedenfalls: :math:`p`, und die ganze Summe hat augenscheinlich die Form:

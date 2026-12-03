@@ -1,0 +1,14 @@
+:folio: 0020
+:page: 18
+:language: de
+
+Philological Audit — Folio 0020 (p. 18)
+=======================================
+
+- **Printed page**: ``18`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 5.`` (unit ``erlangen_program/sec_05``).
+- **Footnotes**: ``1)`` → ``[#f0020-1]`` (``Vergl. Note VI.``).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Die Theorie der quaternären Formen deckt sich mit der projectivischen Massbestimmung in einer durch 6 homogene Veränderliche erzeugten Mannigfaltigkeit.``
+  - Authentic 1872 forms preserved: ``Fasst``, ``ertheilt``, ``Coordinaten``, ``Statt findet`` (two words, capitalized ``Statt``), ``Ueberlegungen``, ``Massbestimmung``, ``„Ueber die sogenannte Nicht-Euklidische Geometrie“``, ``Mittheilung``, ``implicite``, ``Missverständnissen``, ``von Vorne herein`` (two words), ``bez.``, ``müssten``.
+- **Boundary cues**: Continues cross-folio hyphen ``Theo-`` from folio ``0019`` with ``rie der quaternären Formen.``; ends mid-sentence at ``von beliebig vielen`` (continues on folio ``0021`` / p. 19).

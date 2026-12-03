@@ -1,0 +1,14 @@
+:folio: 0035
+:page: 23
+:language: de
+
+Philological Audit — Folio 0035 (p. 23)
+=======================================
+
+- **Printed page**: ``23`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, continuation of § 5).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Grössenverhältnisse``, ``Grössen``, ``Indices``, ``grösser``, ``Uebrigens``, ``Multiplication``.
+  - Punctuation preserved verbatim: comma after ``\eta_0 > \eta_1,`` before capitalized new paragraph ``Analog erhalten wir`` (exact 1895 print).
+  - Mathematical note: The two sample identities ``C_1 = 2\sin\frac{13\pi}{34} = S_{13}`` and ``C_5 = -2\sin\frac{3\pi}{34} = -S_3`` confirm the intended formula ``S_\kappa = 2\sin\frac{\kappa\pi}{34}`` (vs. the erratum ``2\kappa\pi`` printed on p. 22).
+- **Boundary cues**: Ends with colon ``Bezeichnung:`` introducing the expanded 8×8 period product displayed at the top of folio ``0036`` / p. 24.

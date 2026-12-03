@@ -1,0 +1,10 @@
+Folio 0031 (p. 29) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``29`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 8.`` (``erlangen_program/sec_08``), introducing subsection ``1. Die Gruppe der rationalen Umformungen.`` (printed in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``Masse``, ``projectivische``, ``selbständigen`` (single ``s``), ``Disciplinen``, ``muss``, ``Puncte``, ``operirt``, ``Curve`` / ``Curven``, ``Standpuncte``, ``studirt``, ``Criterien``, ``in einander`` (two words), ``transformirt``, ``Gesammtheit``, ``Gesichtspunct``.
+  - Sperrsatz on ``*alle*`` and on ``*Cremona*`` in ``*Cremona*'schen``.
+- **Boundary cues**: Continues mid-sentence from fol. ``0030`` (p. 28: ``... übereinstimmen,`` / ``hervorheben.``); breaks mid-sentence at bottom (``... Transformationen), man``) onto fol. ``0032`` (p. 30).

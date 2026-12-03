@@ -1,0 +1,57 @@
+:folio: 0067
+:page: 55
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+erhalten. Diese Grössen sind *ganze* zusammengehörige algebraische Zahlen und ihre rationalen symmetrischen Functionen demnach reelle ganze Zahlen.
+
+In unseren weiteren Untersuchungen werden wir nun Schritt für Schritt denselben Weg innehalten, welchem wir beim Beweise des Hermite’schen Satzes folgten:
+
+Wir multiplicieren die Gleichung, deren Unmöglichkeit nachgewiesen werden soll, mit einer ganzen Zahl :math:`M` und werden versuchen, die Producte
+
+.. math::
+
+   \begin{aligned}
+   &M \left( e^{\varkappa_1} + e^{\varkappa_2} + \dots + e^{\varkappa_N} \right), \\
+   &M \left( e^{\lambda_1} + e^{\lambda_2} + \dots + e^{\lambda_{N'}} \right), \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+jedes für sich in einen ganzzahligen Bestandteil und einen Bruch zu spalten, so dass
+
+.. math::
+
+   \begin{aligned}
+   &M \left( e^{\varkappa_1} + e^{\varkappa_2} + \dots + e^{\varkappa_N} \right) = M_1 + \varepsilon_1, \\
+   &M \left( e^{\lambda_1} + e^{\lambda_2} + \dots + e^{\lambda_{N'}} \right) = M_2 + \varepsilon_2, \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+Wir bekommen so die Gleichung
+
+.. math::
+
+   \left.
+   \begin{aligned}
+   C_0 M &+ C_1 M_1 + C_2 M_2 + \dots \\
+         &+ C_1 \varepsilon_1 \ + C_2 \varepsilon_2 \ + \dots
+   \end{aligned}
+   \right\} = 0
+
+und hier werden wir es wieder so einrichten können, dass *der ganzzahlige Bestandteil*
+
+.. math::
+
+   C_0 M + C_1 M_1 + C_2 M_2 + \dots
+
+*gewiss nicht gleich Null, der andere Teil aber*
+
+.. math::
+
+   C_1 \varepsilon_1 + C_2 \varepsilon_2 + \dots
+
+*ein beliebig kleiner Bruch ist*, womit wir denselben Widerspruch wie früher haben.
+
+2\. Wir benutzen wieder das früher eingeführte Symbol :math:`h^r = r!` und wählen als Multiplicator die Grösse :math:`M = \varphi(h)`, wo :math:`\varphi(h)` in Verallgemeinerung des früheren Ausdrucks folgendermassen gebildet ist:

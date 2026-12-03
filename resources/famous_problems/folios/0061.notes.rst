@@ -1,0 +1,18 @@
+:folio: 0061
+:page: 49
+:language: de
+
+Philological Audit — Folio 0061 (p. 49)
+=======================================
+
+- **Printed page**: ``49`` (top right); running header ``Die Transcendenz von e.``.
+- **Quire signature**: ``Klein, Festschrift.`` (bottom left) and ``4`` (bottom right).
+- **Section / unit**: Part II, Ch. III, § 2 (``famous_problems/part_2/ch_03``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``dass``, ``grösser``, ``construieren``, ``Curve``, ``x-Axe``, ``Function``, ``unsern``, ``schliesslich``, ``Facultät``, ``das gleiche`` (lowercase ``gleiche``).
+  - Internal orthographic variation preserved verbatim: ``Werthe`` (lines 20, 22) vs. ``Werte`` (lines 33, 38).
+  - Printed ``wo die c von \varkappa abhängen.`` omits the prime on ``c`` (referring mathematically to ``c_r'``); preserved verbatim.
+  - Printed ``im Punkte O`` uses italic capital ``O`` (origin) whereas ``zwischen 0 und n`` uses numeral ``0``.
+  - Teubner cursive kappa rendered as ``\varkappa``.
+- **Boundary cues**: Opens mid-section continuing § 2 from folio ``0060`` (p. 48); ends mid-sentence at ``dass wir dieselbe bekommen,`` (continues on folio ``0062`` / p. 50).

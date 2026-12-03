@@ -1,0 +1,10 @@
+Folio 0029 (p. 27) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``27`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 7.`` (``erlangen_program/sec_07``).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``Projection``, ``Puncttransformationen``, ``Uebergangscurve``, ``lässt``, ``characterisiren``, ``projectivische``, ``Massbestimmung``, ``Puncte``, ``constante``, ``Variabeln``, ``verwerthen``, ``mit einander`` (two words, twice), ``einschliessen``, ``eben solche`` (two words), ``bez.``, ``reciproken``.
+  - Sperrsatz rendered as italics on ``*Kreise, die einander berühren ... in eben solche Kreise überzuführen.*`` and on ``*Lie*``.
+- **Boundary cues**: Starts a new paragraph at top after fol. ``0028`` (p. 26); breaks mid-word at bottom (``... bei Unter-``) onto fol. ``0030`` (p. 28).

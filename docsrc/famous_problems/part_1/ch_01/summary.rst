@@ -1,8 +1,10 @@
-:type: summary
-:title: Part I, Ch. I: Square-Root Equations — Analytical Summary
 :layout: book
-:canonical_id: Ch. I
+:type: summary
+:canonical_id: Ch. I (Summary)
+:breadcrumb_title: Summary
 :order: 1
+:folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_01-summary:
 .. _fp-part1-ch_01-summary:

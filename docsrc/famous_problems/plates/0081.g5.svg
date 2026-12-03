@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 314" width="248" height="314" class="geometor-svg euclid-graphic" data-coord-space="pixel" data-graphic-id="0081.g5" data-folio="0081" data-graphic="g5">
+  <style>
+    :root {
+      --geom-fg: #18181b;
+      --geom-bg: #ffffff;
+      --geom-point-stroke: #ffffff;
+      --geom-poly-fill: #000000;
+      --geom-accent: #c88a1e;
+      --geom-assert: #16a34a;
+      --geom-coincide: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --geom-fg: #d6cfc5;
+        --geom-bg: #1e1e20;
+        --geom-point-stroke: #1e1e20;
+        --geom-poly-fill: #d6cfc5;
+        --geom-accent: #e8b85a;
+        --geom-assert: #5ec27e;
+        --geom-coincide: #60a5fa;
+      }
+    }
+    .euclid-graphic {
+      font-family: 'Fira Sans Condensed', 'Fira Sans', 'DejaVu Sans', sans-serif;
+      background-color: var(--geom-bg);
+    }
+    .geom-line, .geom-axis {
+      stroke: var(--geom-fg);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-curve, .geom-circle, .geom-arc {
+      stroke: var(--geom-fg);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s, stroke-width 0.15s;
+    }
+    .geom-brace {
+      stroke: var(--geom-fg);
+      stroke-width: 1.1;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s;
+    }
+    .geom-cross {
+      stroke: var(--geom-fg);
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      fill: none;
+      transition: stroke 0.15s;
+    }
+    .geom-tick-mark {
+      stroke: var(--geom-assert);
+      stroke-width: 2.0;
+      stroke-linecap: round;
+      fill: none;
+    }
+    .geom-ang-arc {
+      fill: none;
+      stroke: var(--geom-assert);
+      stroke-width: 2.2;
+      stroke-linecap: round;
+    }
+    .geom-polygon {
+      fill: var(--geom-poly-fill);
+      fill-opacity: 0.04;
+      stroke: none;
+      transition: fill-opacity 0.15s, stroke 0.15s;
+    }
+    .wedge, .angle {
+      fill: var(--geom-accent);
+      fill-opacity: 0.20;
+      stroke: var(--geom-accent);
+      stroke-width: 1.6;
+      stroke-linejoin: round;
+      transition: opacity 0.12s ease, fill-opacity 0.12s ease;
+    }
+    .geom-point {
+      fill: var(--geom-fg);
+      stroke: var(--geom-point-stroke);
+      stroke-width: 0.9;
+      transition: fill 0.15s, r 0.15s;
+    }
+    .geom-label {
+      font-family: 'STIX Two Text', 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+      font-size: 16px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-roman {
+      font-family: 'STIX Two Text', 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+      font-size: 15px;
+      font-weight: 700;
+      font-style: normal;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-label-sm {
+      font-family: 'STIX Two Text', 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+      font-size: 11px;
+      font-weight: 700;
+      font-style: italic;
+      fill: var(--geom-fg);
+      user-select: none;
+    }
+    .geom-overlay {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.12s ease;
+    }
+    [data-ref]:hover, .highlight, .geom-highlight-active {
+      opacity: 1 !important;
+      stroke: var(--geom-accent) !important;
+      cursor: pointer;
+    }
+    text[data-ref]:hover, text.highlight, text.geom-highlight-active, text.geom-highlight-secondary,
+    g[data-ref]:hover text, g.geom-highlight-active text {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-polygon:hover, .geom-polygon.highlight, polygon.geom-highlight-active,
+    .wedge:hover, .wedge.highlight, path.wedge.geom-highlight-active {
+      opacity: 1 !important;
+      fill-opacity: 0.24 !important;
+      fill: var(--geom-accent) !important;
+      stroke: var(--geom-accent) !important;
+    }
+    .geom-point:hover, .geom-point.highlight, circle.geom-point.geom-highlight-active {
+      opacity: 1 !important;
+      fill: var(--geom-accent) !important;
+      stroke: none !important;
+    }
+    .geom-assert-active {
+      opacity: 1 !important;
+      stroke: var(--geom-assert) !important;
+    }
+    text.geom-assert-active, g.geom-assert-active text {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    polygon.geom-assert-active, path.wedge.geom-assert-active {
+      opacity: 1 !important;
+      fill-opacity: 0.22 !important;
+      fill: var(--geom-assert) !important;
+      stroke: var(--geom-assert) !important;
+    }
+    path.geom-ang-arc.geom-assert-active {
+      opacity: 1 !important;
+      fill: none !important;
+      stroke: var(--geom-assert) !important;
+    }
+    circle.geom-point.geom-assert-active {
+      opacity: 1 !important;
+      fill: var(--geom-assert) !important;
+      stroke: none !important;
+    }
+    path.geom-assert-active.geom-tick-1 { marker-mid: url(#geom-tick-1); }
+    path.geom-assert-active.geom-tick-2 { marker-mid: url(#geom-tick-2); }
+    path.geom-assert-active.geom-tick-3 { marker-mid: url(#geom-tick-3); }
+  </style>
+  <defs>
+    <marker id="geom-tick-1" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-2" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+      <line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+    </marker>
+    <marker id="geom-tick-3" viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto">
+      <line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+      <line x1="0" y1="-4.5" x2="0" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+      <line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" stroke="#16a34a" stroke-width="2.0" stroke-linecap="round" class="geom-tick-mark" />
+    </marker>
+  </defs>
+  <g data-layer="graphics" id="graphics">
+    <g id="el-alg-points" data-ref="alg_points" data-type="points">
+      <path id="el-alg-1" d="M 189.05 18.90 L 194.43 23.42 M 193.99 18.47 L 189.48 23.85" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-2" d="M 200.69 24.78 L 204.40 28.49 M 204.40 24.78 L 200.69 28.49" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-3" d="M 187.19 26.41 L 192.69 31.03 M 192.25 25.97 L 187.64 31.47" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-4" d="M 186.76 34.82 L 191.68 39.74 M 191.68 34.82 L 186.76 39.74" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-5" d="M 199.12 38.19 L 203.65 42.73 M 203.65 38.19 L 199.12 42.73" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-6" d="M 186.79 43.94 L 191.71 48.86 M 191.71 43.94 L 186.79 48.86" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-7" d="M 198.86 47.70 L 203.14 51.30 M 202.80 47.36 L 199.20 51.64" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-8" d="M 206.72 50.97 L 210.95 55.20 M 210.95 50.97 L 206.72 55.20" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-9" d="M 186.76 53.86 L 190.44 57.54 M 190.44 53.86 L 186.76 57.54" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-10" d="M 177.25 58.20 L 182.15 63.10 M 182.15 58.20 L 177.25 63.10" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-11" d="M 197.68 58.93 L 201.95 63.20 M 201.95 58.93 L 197.68 63.20" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-12" d="M 184.29 65.70 L 189.71 65.70 M 187.00 62.99 L 187.00 68.41" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-13" d="M 177.26 66.40 L 182.17 71.31 M 182.17 66.40 L 177.26 71.31" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-14" d="M 195.49 70.55 L 200.62 74.86 M 200.21 70.14 L 195.91 75.27" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-15" d="M 190.40 73.50 L 195.60 73.50 M 193.00 70.90 L 193.00 76.10" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-16" d="M 170.69 72.58 L 176.58 77.52 M 176.10 72.11 L 171.16 78.00" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-17" d="M 204.28 72.94 L 209.17 77.83 M 209.17 72.94 L 204.28 77.83" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-18" d="M 187.79 79.89 L 195.32 81.22 M 192.22 76.79 L 190.89 84.32" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-19" d="M 192.15 85.91 L 197.26 90.20 M 196.85 85.50 L 192.56 90.62" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-20" d="M 200.29 88.49 L 205.21 93.41 M 205.21 88.49 L 200.29 93.41" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-21" d="M 184.98 90.97 L 193.45 92.46 M 189.96 87.48 L 188.47 95.95" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-22" d="M 175.36 94.30 L 179.97 99.80 M 180.42 94.74 L 174.92 99.35" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-23" d="M 189.16 99.43 L 194.62 104.02 M 194.18 98.99 L 189.60 104.46" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-24" d="M 176.66 100.66 L 180.34 104.34 M 180.34 100.66 L 176.66 104.34" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-25" d="M 182.38 101.95 L 190.69 104.18 M 187.65 98.91 L 185.42 107.22" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-26" d="M 198.15 101.41 L 202.58 106.69 M 203.01 101.84 L 197.73 106.27" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-27" d="M 158.84 102.90 L 163.75 107.81 M 163.75 102.90 L 158.84 107.81" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-28" d="M 168.65 106.51 L 172.77 110.63 M 172.77 106.51 L 168.65 110.63" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-29" d="M 184.50 109.48 L 189.43 116.52 M 190.49 110.53 L 183.44 115.47" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-30" d="M 173.20 114.50 L 178.80 114.50 M 176.00 111.70 L 176.00 117.30" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-31" d="M 195.45 116.57 L 200.55 121.66 M 200.55 116.57 L 195.45 121.66" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-32" d="M 166.54 119.86 L 171.14 124.46 M 171.14 119.86 L 166.54 124.46" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-33" d="M 183.47 130.37 L 189.47 133.16 M 187.87 128.76 L 185.07 134.77" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-34" d="M 161.98 131.36 L 166.76 135.38 M 166.38 130.98 L 162.36 135.76" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-35" d="M 122.52 140.38 L 129.58 142.95 M 127.33 138.14 L 124.76 145.20" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-36" d="M 160.93 144.47 L 166.20 148.16 M 165.41 143.68 L 161.72 148.95" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-37" d="M 176.83 147.65 L 183.06 149.91 M 181.08 145.67 L 178.81 151.89" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-38" d="M 151.72 156.37 L 157.12 160.16 M 156.31 155.56 L 152.53 160.97" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-39" d="M 169.80 157.06 L 175.45 159.69 M 173.94 155.55 L 171.31 161.20" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-40" d="M 121.53 163.23 L 128.37 165.07 M 125.87 160.73 L 124.03 167.57" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-41" d="M 151.48 164.57 L 156.65 167.56 M 155.56 163.48 L 152.57 168.65" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-42" d="M 172.95 168.11 L 179.26 171.05 M 177.58 166.42 L 174.63 172.74" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-43" d="M 140.25 172.85 L 145.27 177.06 M 144.87 172.45 L 140.66 177.46" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-44" d="M 148.01 173.82 L 153.21 178.18 M 152.80 173.40 L 148.43 178.60" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-45" d="M 160.49 177.80 L 165.11 181.67 M 164.74 177.43 L 160.86 182.04" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-46" d="M 142.92 181.65 L 146.02 187.02 M 147.15 182.78 L 141.78 185.88" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-47" d="M 155.07 183.52 L 161.76 185.31 M 159.31 181.07 L 157.52 187.76" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-48" d="M 165.86 186.18 L 171.82 190.35 M 170.93 185.28 L 166.76 191.24" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-49" d="M 154.38 190.47 L 156.37 197.86 M 159.07 193.18 L 151.68 195.16" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-50" d="M 107.10 193.41 L 112.19 196.35 M 111.12 192.34 L 108.18 197.43" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-51" d="M 118.78 199.00 L 126.17 200.30 M 123.13 195.96 L 121.83 203.35" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-52" d="M 145.12 207.68 L 151.88 210.14 M 149.73 205.52 L 147.27 212.29" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-53" d="M 84.09 214.85 L 90.39 218.49 M 89.06 213.52 L 85.42 219.82" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-54" d="M 137.73 216.09 L 144.88 218.00 M 142.26 213.47 L 140.35 220.62" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-55" d="M 105.76 217.89 L 112.72 218.49 M 109.54 214.71 L 108.93 221.67" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-56" d="M 99.16 225.28 L 99.67 231.05 M 102.30 227.91 L 96.53 228.42" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-57" d="M 117.87 227.37 L 124.46 232.90 M 123.93 226.84 L 118.40 233.43" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-58" d="M 84.93 230.25 L 88.57 234.58 M 88.91 230.60 L 84.59 234.23" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-59" d="M 70.80 230.76 L 77.20 235.24 M 76.24 229.80 L 71.76 236.20" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-60" d="M 139.77 231.60 L 146.65 234.81 M 144.81 229.77 L 141.60 236.65" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-61" d="M 59.52 234.43 L 60.64 240.80 M 63.26 237.05 L 56.89 238.18" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-62" d="M 99.66 240.95 L 105.09 246.38 M 105.09 240.95 L 99.66 246.38" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-63" d="M 74.99 244.10 L 80.41 244.10 M 77.70 241.39 L 77.70 246.81" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-64" d="M 87.83 241.79 L 90.99 247.27 M 92.15 242.95 L 86.67 246.11" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+      <path id="el-alg-65" d="M 61.40 245.00 L 66.60 245.00 M 64.00 242.40 L 64.00 247.60" fill="none" stroke="#18181b" stroke-width="1.25" stroke-linecap="round" class="geom-cross" />
+    </g>
+  </g>
+  <g data-layer="highlights" id="highlights" style="pointer-events: none;">
+    <path id="hl-axis-OX" data-ref="[ O X ]" fill="none" stroke="#c88a1e" stroke-width="2.2" opacity="0" class="geom-axis geom-overlay" d="M 4.00 247.18 L 122.00 249.09 L 240.00 251.00" />
+    <path id="hl-axis-OY" data-ref="[ O Y ]" fill="none" stroke="#c88a1e" stroke-width="2.2" opacity="0" class="geom-axis geom-overlay" d="M 134.74 306.00 L 135.37 157.00 L 136.01 8.00" />
+    <path id="hl-curve-exp" data-ref="curve_exp" fill="none" stroke="#c88a1e" stroke-width="2.4" opacity="0" class="geom-curve geom-overlay" d="M 49.71 243.56 L 49.96 243.53 L 50.21 243.51 L 50.46 243.49 L 50.71 243.46 L 50.95 243.44 L 51.20 243.41 L 51.45 243.39 L 51.70 243.36 L 51.95 243.34 L 52.19 243.32 L 52.44 243.29 L 52.69 243.27 L 52.94 243.24 L 53.19 243.21 L 53.43 243.19 L 53.68 243.16 L 53.93 243.14 L 54.18 243.11 L 54.43 243.08 L 54.67 243.06 L 54.92 243.03 L 55.17 243.00 L 55.42 242.98 L 55.67 242.95 L 55.92 242.92 L 56.16 242.89 L 56.41 242.86 L 56.66 242.84 L 56.91 242.81 L 57.16 242.78 L 57.40 242.75 L 57.65 242.72 L 57.90 242.69 L 58.15 242.66 L 58.40 242.63 L 58.64 242.60 L 58.89 242.57 L 59.14 242.54 L 59.39 242.51 L 59.64 242.48 L 59.88 242.45 L 60.13 242.42 L 60.38 242.38 L 60.63 242.35 L 60.88 242.32 L 61.12 242.29 L 61.37 242.25 L 61.62 242.22 L 61.87 242.19 L 62.12 242.16 L 62.37 242.12 L 62.61 242.09 L 62.86 242.05 L 63.11 242.02 L 63.36 241.99 L 63.61 241.95 L 63.85 241.92 L 64.10 241.88 L 64.35 241.84 L 64.60 241.81 L 64.85 241.77 L 65.09 241.74 L 65.34 241.70 L 65.59 241.66 L 65.84 241.63 L 66.09 241.59 L 66.33 241.55 L 66.58 241.51 L 66.83 241.47 L 67.08 241.44 L 67.33 241.40 L 67.57 241.36 L 67.82 241.32 L 68.07 241.28 L 68.32 241.24 L 68.57 241.20 L 68.82 241.16 L 69.06 241.12 L 69.31 241.08 L 69.56 241.04 L 69.81 240.99 L 70.06 240.95 L 70.30 240.91 L 70.55 240.87 L 70.80 240.82 L 71.05 240.78 L 71.30 240.74 L 71.54 240.69 L 71.79 240.65 L 72.04 240.61 L 72.29 240.56 L 72.54 240.52 L 72.78 240.47 L 73.03 240.43 L 73.28 240.38 L 73.53 240.33 L 73.78 240.29 L 74.02 240.24 L 74.27 240.19 L 74.52 240.14 L 74.77 240.10 L 75.02 240.05 L 75.27 240.00 L 75.51 239.95 L 75.76 239.90 L 76.01 239.85 L 76.26 239.80 L 76.51 239.75 L 76.75 239.70 L 77.00 239.65 L 77.25 239.60 L 77.50 239.55 L 77.75 239.49 L 77.99 239.44 L 78.24 239.39 L 78.49 239.33 L 78.74 239.28 L 78.99 239.23 L 79.23 239.17 L 79.48 239.12 L 79.73 239.06 L 79.98 239.01 L 80.23 238.95 L 80.47 238.89 L 80.72 238.84 L 80.97 238.78 L 81.22 238.72 L 81.47 238.66 L 81.71 238.61 L 81.96 238.55 L 82.21 238.49 L 82.46 238.43 L 82.71 238.37 L 82.96 238.31 L 83.20 238.25 L 83.45 238.18 L 83.70 238.12 L 83.95 238.06 L 84.20 238.00 L 84.44 237.93 L 84.69 237.87 L 84.94 237.81 L 85.19 237.74 L 85.44 237.68 L 85.68 237.61 L 85.93 237.55 L 86.18 237.48 L 86.43 237.41 L 86.68 237.35 L 86.92 237.28 L 87.17 237.21 L 87.42 237.14 L 87.67 237.07 L 87.92 237.00 L 88.16 236.93 L 88.41 236.86 L 88.66 236.79 L 88.91 236.72 L 89.16 236.65 L 89.41 236.57 L 89.65 236.50 L 89.90 236.43 L 90.15 236.35 L 90.40 236.28 L 90.65 236.20 L 90.89 236.13 L 91.14 236.05 L 91.39 235.98 L 91.64 235.90 L 91.89 235.82 L 92.13 235.74 L 92.38 235.66 L 92.63 235.58 L 92.88 235.50 L 93.13 235.42 L 93.37 235.34 L 93.62 235.26 L 93.87 235.18 L 94.12 235.09 L 94.37 235.01 L 94.61 234.93 L 94.86 234.84 L 95.11 234.76 L 95.36 234.67 L 95.61 234.59 L 95.86 234.50 L 96.10 234.41 L 96.35 234.32 L 96.60 234.23 L 96.85 234.14 L 97.10 234.05 L 97.34 233.96 L 97.59 233.87 L 97.84 233.78 L 98.09 233.69 L 98.34 233.59 L 98.58 233.50 L 98.83 233.41 L 99.08 233.31 L 99.33 233.21 L 99.58 233.12 L 99.82 233.02 L 100.07 232.92 L 100.32 232.82 L 100.57 232.73 L 100.82 232.63 L 101.06 232.52 L 101.31 232.42 L 101.56 232.32 L 101.81 232.22 L 102.06 232.12 L 102.31 232.01 L 102.55 231.91 L 102.80 231.80 L 103.05 231.69 L 103.30 231.59 L 103.55 231.48 L 103.79 231.37 L 104.04 231.26 L 104.29 231.15 L 104.54 231.04 L 104.79 230.93 L 105.03 230.82 L 105.28 230.70 L 105.53 230.59 L 105.78 230.47 L 106.03 230.36 L 106.27 230.24 L 106.52 230.13 L 106.77 230.01 L 107.02 229.89 L 107.27 229.77 L 107.51 229.65 L 107.76 229.53 L 108.01 229.41 L 108.26 229.28 L 108.51 229.16 L 108.76 229.03 L 109.00 228.91 L 109.25 228.78 L 109.50 228.66 L 109.75 228.53 L 110.00 228.40 L 110.24 228.27 L 110.49 228.14 L 110.74 228.01 L 110.99 227.87 L 111.24 227.74 L 111.48 227.60 L 111.73 227.47 L 111.98 227.33 L 112.23 227.20 L 112.48 227.06 L 112.72 226.92 L 112.97 226.78 L 113.22 226.64 L 113.47 226.49 L 113.72 226.35 L 113.96 226.21 L 114.21 226.06 L 114.46 225.92 L 114.71 225.77 L 114.96 225.62 L 115.20 225.47 L 115.45 225.32 L 115.70 225.17 L 115.95 225.02 L 116.20 224.86 L 116.45 224.71 L 116.69 224.55 L 116.94 224.40 L 117.19 224.24 L 117.44 224.08 L 117.69 223.92 L 117.93 223.76 L 118.18 223.60 L 118.43 223.44 L 118.68 223.27 L 118.93 223.11 L 119.17 222.94 L 119.42 222.77 L 119.67 222.60 L 119.92 222.43 L 120.17 222.26 L 120.41 222.09 L 120.66 221.91 L 120.91 221.74 L 121.16 221.56 L 121.41 221.39 L 121.65 221.21 L 121.90 221.03 L 122.15 220.85 L 122.40 220.66 L 122.65 220.48 L 122.90 220.30 L 123.14 220.11 L 123.39 219.92 L 123.64 219.73 L 123.89 219.54 L 124.14 219.35 L 124.38 219.16 L 124.63 218.97 L 124.88 218.77 L 125.13 218.57 L 125.38 218.38 L 125.62 218.18 L 125.87 217.98 L 126.12 217.77 L 126.37 217.57 L 126.62 217.37 L 126.86 217.16 L 127.11 216.95 L 127.36 216.74 L 127.61 216.53 L 127.86 216.32 L 128.10 216.10 L 128.35 215.89 L 128.60 215.67 L 128.85 215.45 L 129.10 215.24 L 129.35 215.01 L 129.59 214.79 L 129.84 214.57 L 130.09 214.34 L 130.34 214.11 L 130.59 213.88 L 130.83 213.65 L 131.08 213.42 L 131.33 213.19 L 131.58 212.95 L 131.83 212.72 L 132.07 212.48 L 132.32 212.24 L 132.57 211.99 L 132.82 211.75 L 133.07 211.51 L 133.31 211.26 L 133.56 211.01 L 133.81 210.76 L 134.06 210.51 L 134.31 210.25 L 134.55 210.00 L 134.80 209.74 L 135.05 209.48 L 135.30 209.22 L 135.55 208.96 L 135.80 208.69 L 136.04 208.42 L 136.29 208.16 L 136.54 207.89 L 136.79 207.61 L 137.04 207.34 L 137.28 207.06 L 137.53 206.78 L 137.78 206.50 L 138.03 206.22 L 138.28 205.94 L 138.52 205.65 L 138.77 205.37 L 139.02 205.08 L 139.27 204.78 L 139.52 204.49 L 139.76 204.19 L 140.01 203.90 L 140.26 203.60 L 140.51 203.29 L 140.76 202.99 L 141.00 202.68 L 141.25 202.37 L 141.50 202.06 L 141.75 201.75 L 142.00 201.44 L 142.24 201.12 L 142.49 200.80 L 142.74 200.48 L 142.99 200.15 L 143.24 199.83 L 143.49 199.50 L 143.73 199.17 L 143.98 198.84 L 144.23 198.50 L 144.48 198.16 L 144.73 197.82 L 144.97 197.48 L 145.22 197.14 L 145.47 196.79 L 145.72 196.44 L 145.97 196.09 L 146.21 195.73 L 146.46 195.38 L 146.71 195.02 L 146.96 194.66 L 147.21 194.29 L 147.45 193.92 L 147.70 193.55 L 147.95 193.18 L 148.20 192.81 L 148.45 192.43 L 148.69 192.05 L 148.94 191.67 L 149.19 191.28 L 149.44 190.89 L 149.69 190.50 L 149.94 190.11 L 150.18 189.71 L 150.43 189.31 L 150.68 188.91 L 150.93 188.51 L 151.18 188.10 L 151.42 187.69 L 151.67 187.28 L 151.92 186.86 L 152.17 186.44 L 152.42 186.02 L 152.66 185.60 L 152.91 185.17 L 153.16 184.74 L 153.41 184.30 L 153.66 183.87 L 153.90 183.43 L 154.15 182.98 L 154.40 182.54 L 154.65 182.09 L 154.90 181.64 L 155.14 181.18 L 155.39 180.72 L 155.64 180.26 L 155.89 179.80 L 156.14 179.33 L 156.39 178.86 L 156.63 178.38 L 156.88 177.90 L 157.13 177.42 L 157.38 176.94 L 157.63 176.45 L 157.87 175.96 L 158.12 175.46 L 158.37 174.96 L 158.62 174.46 L 158.87 173.95 L 159.11 173.44 L 159.36 172.93 L 159.61 172.41 L 159.86 171.89 L 160.11 171.37 L 160.35 170.84 L 160.60 170.31 L 160.85 169.78 L 161.10 169.24 L 161.35 168.70 L 161.59 168.15 L 161.84 167.60 L 162.09 167.05 L 162.34 166.49 L 162.59 165.93 L 162.84 165.36 L 163.08 164.79 L 163.33 164.22 L 163.58 163.64 L 163.83 163.06 L 164.08 162.47 L 164.32 161.88 L 164.57 161.29 L 164.82 160.69 L 165.07 160.09 L 165.32 159.48 L 165.56 158.87 L 165.81 158.25 L 166.06 157.63 L 166.31 157.01 L 166.56 156.38 L 166.80 155.75 L 167.05 155.11 L 167.30 154.47 L 167.55 153.82 L 167.80 153.17 L 168.04 152.52 L 168.29 151.86 L 168.54 151.19 L 168.79 150.52 L 169.04 149.85 L 169.29 149.17 L 169.53 148.49 L 169.78 147.80 L 170.03 147.10 L 170.28 146.41 L 170.53 145.70 L 170.77 144.99 L 171.02 144.28 L 171.27 143.56 L 171.52 142.84 L 171.77 142.11 L 172.01 141.38 L 172.26 140.64 L 172.51 139.90 L 172.76 139.15 L 173.01 138.39 L 173.25 137.63 L 173.50 136.87 L 173.75 136.10 L 174.00 135.32 L 174.25 134.54 L 174.49 133.75 L 174.74 132.96 L 174.99 132.16 L 175.24 131.36 L 175.49 130.55 L 175.73 129.73 L 175.98 128.91 L 176.23 128.08 L 176.48 127.25 L 176.73 126.41 L 176.98 125.57 L 177.22 124.72 L 177.47 123.86 L 177.72 123.00 L 177.97 122.13 L 178.22 121.25 L 178.46 120.37 L 178.71 119.49 L 178.96 118.59 L 179.21 117.69 L 179.46 116.79 L 179.70 115.87 L 179.95 114.95 L 180.20 114.03 L 180.45 113.10 L 180.70 112.16 L 180.94 111.21 L 181.19 110.26 L 181.44 109.30 L 181.69 108.33 L 181.94 107.36 L 182.18 106.38 L 182.43 105.40 L 182.68 104.40 L 182.93 103.40 L 183.18 102.39 L 183.43 101.38 L 183.67 100.36 L 183.92 99.33 L 184.17 98.29 L 184.42 97.25 L 184.67 96.19 L 184.91 95.14 L 185.16 94.07 L 185.41 92.99 L 185.66 91.91 L 185.91 90.82 L 186.15 89.73 L 186.40 88.62 L 186.65 87.51 L 186.90 86.39 L 187.15 85.26 L 187.39 84.12 L 187.64 82.98 L 187.89 81.82 L 188.14 80.66 L 188.39 79.49 L 188.63 78.31 L 188.88 77.13 L 189.13 75.93 L 189.38 74.73 L 189.63 73.52 L 189.88 72.30 L 190.12 71.07 L 190.37 69.83 L 190.62 68.58 L 190.87 67.33 L 191.12 66.06 L 191.36 64.79 L 191.61 63.50 L 191.86 62.21 L 192.11 60.91 L 192.36 59.60 L 192.60 58.28 L 192.85 56.95 L 193.10 55.61 L 193.35 54.26 L 193.60 52.91 L 193.84 51.54 L 194.09 50.16 L 194.34 48.77 L 194.59 47.38 L 194.84 45.97 L 195.08 44.55 L 195.33 43.12 L 195.58 41.69 L 195.83 40.24 L 196.08 38.78 L 196.33 37.31 L 196.57 35.83 L 196.82 34.34 L 197.07 32.84 L 197.32 31.33 L 197.57 29.81 L 197.81 28.27 L 198.06 26.73 L 198.31 25.17 L 198.56 23.61 L 198.81 22.03 L 199.05 20.44 L 199.30 18.84 L 199.55 17.23 L 199.80 15.60 L 200.05 13.97" />
+  </g>
+  <g data-layer="elements" id="elements">
+    <path id="el-axis-OX" data-ref="[ O X ]" data-type="line" fill="none" stroke="#18181b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="geom-axis" d="M 4.00 247.18 L 122.00 249.09 L 240.00 251.00" />
+    <path id="el-axis-OY" data-ref="[ O Y ]" data-type="line" fill="none" stroke="#18181b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="geom-axis" d="M 134.74 306.00 L 135.37 157.00 L 136.01 8.00" />
+    <path id="el-curve-exp" data-ref="curve_exp" data-type="curve" fill="none" stroke="#18181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="geom-curve" d="M 49.71 243.56 L 49.96 243.53 L 50.21 243.51 L 50.46 243.49 L 50.71 243.46 L 50.95 243.44 L 51.20 243.41 L 51.45 243.39 L 51.70 243.36 L 51.95 243.34 L 52.19 243.32 L 52.44 243.29 L 52.69 243.27 L 52.94 243.24 L 53.19 243.21 L 53.43 243.19 L 53.68 243.16 L 53.93 243.14 L 54.18 243.11 L 54.43 243.08 L 54.67 243.06 L 54.92 243.03 L 55.17 243.00 L 55.42 242.98 L 55.67 242.95 L 55.92 242.92 L 56.16 242.89 L 56.41 242.86 L 56.66 242.84 L 56.91 242.81 L 57.16 242.78 L 57.40 242.75 L 57.65 242.72 L 57.90 242.69 L 58.15 242.66 L 58.40 242.63 L 58.64 242.60 L 58.89 242.57 L 59.14 242.54 L 59.39 242.51 L 59.64 242.48 L 59.88 242.45 L 60.13 242.42 L 60.38 242.38 L 60.63 242.35 L 60.88 242.32 L 61.12 242.29 L 61.37 242.25 L 61.62 242.22 L 61.87 242.19 L 62.12 242.16 L 62.37 242.12 L 62.61 242.09 L 62.86 242.05 L 63.11 242.02 L 63.36 241.99 L 63.61 241.95 L 63.85 241.92 L 64.10 241.88 L 64.35 241.84 L 64.60 241.81 L 64.85 241.77 L 65.09 241.74 L 65.34 241.70 L 65.59 241.66 L 65.84 241.63 L 66.09 241.59 L 66.33 241.55 L 66.58 241.51 L 66.83 241.47 L 67.08 241.44 L 67.33 241.40 L 67.57 241.36 L 67.82 241.32 L 68.07 241.28 L 68.32 241.24 L 68.57 241.20 L 68.82 241.16 L 69.06 241.12 L 69.31 241.08 L 69.56 241.04 L 69.81 240.99 L 70.06 240.95 L 70.30 240.91 L 70.55 240.87 L 70.80 240.82 L 71.05 240.78 L 71.30 240.74 L 71.54 240.69 L 71.79 240.65 L 72.04 240.61 L 72.29 240.56 L 72.54 240.52 L 72.78 240.47 L 73.03 240.43 L 73.28 240.38 L 73.53 240.33 L 73.78 240.29 L 74.02 240.24 L 74.27 240.19 L 74.52 240.14 L 74.77 240.10 L 75.02 240.05 L 75.27 240.00 L 75.51 239.95 L 75.76 239.90 L 76.01 239.85 L 76.26 239.80 L 76.51 239.75 L 76.75 239.70 L 77.00 239.65 L 77.25 239.60 L 77.50 239.55 L 77.75 239.49 L 77.99 239.44 L 78.24 239.39 L 78.49 239.33 L 78.74 239.28 L 78.99 239.23 L 79.23 239.17 L 79.48 239.12 L 79.73 239.06 L 79.98 239.01 L 80.23 238.95 L 80.47 238.89 L 80.72 238.84 L 80.97 238.78 L 81.22 238.72 L 81.47 238.66 L 81.71 238.61 L 81.96 238.55 L 82.21 238.49 L 82.46 238.43 L 82.71 238.37 L 82.96 238.31 L 83.20 238.25 L 83.45 238.18 L 83.70 238.12 L 83.95 238.06 L 84.20 238.00 L 84.44 237.93 L 84.69 237.87 L 84.94 237.81 L 85.19 237.74 L 85.44 237.68 L 85.68 237.61 L 85.93 237.55 L 86.18 237.48 L 86.43 237.41 L 86.68 237.35 L 86.92 237.28 L 87.17 237.21 L 87.42 237.14 L 87.67 237.07 L 87.92 237.00 L 88.16 236.93 L 88.41 236.86 L 88.66 236.79 L 88.91 236.72 L 89.16 236.65 L 89.41 236.57 L 89.65 236.50 L 89.90 236.43 L 90.15 236.35 L 90.40 236.28 L 90.65 236.20 L 90.89 236.13 L 91.14 236.05 L 91.39 235.98 L 91.64 235.90 L 91.89 235.82 L 92.13 235.74 L 92.38 235.66 L 92.63 235.58 L 92.88 235.50 L 93.13 235.42 L 93.37 235.34 L 93.62 235.26 L 93.87 235.18 L 94.12 235.09 L 94.37 235.01 L 94.61 234.93 L 94.86 234.84 L 95.11 234.76 L 95.36 234.67 L 95.61 234.59 L 95.86 234.50 L 96.10 234.41 L 96.35 234.32 L 96.60 234.23 L 96.85 234.14 L 97.10 234.05 L 97.34 233.96 L 97.59 233.87 L 97.84 233.78 L 98.09 233.69 L 98.34 233.59 L 98.58 233.50 L 98.83 233.41 L 99.08 233.31 L 99.33 233.21 L 99.58 233.12 L 99.82 233.02 L 100.07 232.92 L 100.32 232.82 L 100.57 232.73 L 100.82 232.63 L 101.06 232.52 L 101.31 232.42 L 101.56 232.32 L 101.81 232.22 L 102.06 232.12 L 102.31 232.01 L 102.55 231.91 L 102.80 231.80 L 103.05 231.69 L 103.30 231.59 L 103.55 231.48 L 103.79 231.37 L 104.04 231.26 L 104.29 231.15 L 104.54 231.04 L 104.79 230.93 L 105.03 230.82 L 105.28 230.70 L 105.53 230.59 L 105.78 230.47 L 106.03 230.36 L 106.27 230.24 L 106.52 230.13 L 106.77 230.01 L 107.02 229.89 L 107.27 229.77 L 107.51 229.65 L 107.76 229.53 L 108.01 229.41 L 108.26 229.28 L 108.51 229.16 L 108.76 229.03 L 109.00 228.91 L 109.25 228.78 L 109.50 228.66 L 109.75 228.53 L 110.00 228.40 L 110.24 228.27 L 110.49 228.14 L 110.74 228.01 L 110.99 227.87 L 111.24 227.74 L 111.48 227.60 L 111.73 227.47 L 111.98 227.33 L 112.23 227.20 L 112.48 227.06 L 112.72 226.92 L 112.97 226.78 L 113.22 226.64 L 113.47 226.49 L 113.72 226.35 L 113.96 226.21 L 114.21 226.06 L 114.46 225.92 L 114.71 225.77 L 114.96 225.62 L 115.20 225.47 L 115.45 225.32 L 115.70 225.17 L 115.95 225.02 L 116.20 224.86 L 116.45 224.71 L 116.69 224.55 L 116.94 224.40 L 117.19 224.24 L 117.44 224.08 L 117.69 223.92 L 117.93 223.76 L 118.18 223.60 L 118.43 223.44 L 118.68 223.27 L 118.93 223.11 L 119.17 222.94 L 119.42 222.77 L 119.67 222.60 L 119.92 222.43 L 120.17 222.26 L 120.41 222.09 L 120.66 221.91 L 120.91 221.74 L 121.16 221.56 L 121.41 221.39 L 121.65 221.21 L 121.90 221.03 L 122.15 220.85 L 122.40 220.66 L 122.65 220.48 L 122.90 220.30 L 123.14 220.11 L 123.39 219.92 L 123.64 219.73 L 123.89 219.54 L 124.14 219.35 L 124.38 219.16 L 124.63 218.97 L 124.88 218.77 L 125.13 218.57 L 125.38 218.38 L 125.62 218.18 L 125.87 217.98 L 126.12 217.77 L 126.37 217.57 L 126.62 217.37 L 126.86 217.16 L 127.11 216.95 L 127.36 216.74 L 127.61 216.53 L 127.86 216.32 L 128.10 216.10 L 128.35 215.89 L 128.60 215.67 L 128.85 215.45 L 129.10 215.24 L 129.35 215.01 L 129.59 214.79 L 129.84 214.57 L 130.09 214.34 L 130.34 214.11 L 130.59 213.88 L 130.83 213.65 L 131.08 213.42 L 131.33 213.19 L 131.58 212.95 L 131.83 212.72 L 132.07 212.48 L 132.32 212.24 L 132.57 211.99 L 132.82 211.75 L 133.07 211.51 L 133.31 211.26 L 133.56 211.01 L 133.81 210.76 L 134.06 210.51 L 134.31 210.25 L 134.55 210.00 L 134.80 209.74 L 135.05 209.48 L 135.30 209.22 L 135.55 208.96 L 135.80 208.69 L 136.04 208.42 L 136.29 208.16 L 136.54 207.89 L 136.79 207.61 L 137.04 207.34 L 137.28 207.06 L 137.53 206.78 L 137.78 206.50 L 138.03 206.22 L 138.28 205.94 L 138.52 205.65 L 138.77 205.37 L 139.02 205.08 L 139.27 204.78 L 139.52 204.49 L 139.76 204.19 L 140.01 203.90 L 140.26 203.60 L 140.51 203.29 L 140.76 202.99 L 141.00 202.68 L 141.25 202.37 L 141.50 202.06 L 141.75 201.75 L 142.00 201.44 L 142.24 201.12 L 142.49 200.80 L 142.74 200.48 L 142.99 200.15 L 143.24 199.83 L 143.49 199.50 L 143.73 199.17 L 143.98 198.84 L 144.23 198.50 L 144.48 198.16 L 144.73 197.82 L 144.97 197.48 L 145.22 197.14 L 145.47 196.79 L 145.72 196.44 L 145.97 196.09 L 146.21 195.73 L 146.46 195.38 L 146.71 195.02 L 146.96 194.66 L 147.21 194.29 L 147.45 193.92 L 147.70 193.55 L 147.95 193.18 L 148.20 192.81 L 148.45 192.43 L 148.69 192.05 L 148.94 191.67 L 149.19 191.28 L 149.44 190.89 L 149.69 190.50 L 149.94 190.11 L 150.18 189.71 L 150.43 189.31 L 150.68 188.91 L 150.93 188.51 L 151.18 188.10 L 151.42 187.69 L 151.67 187.28 L 151.92 186.86 L 152.17 186.44 L 152.42 186.02 L 152.66 185.60 L 152.91 185.17 L 153.16 184.74 L 153.41 184.30 L 153.66 183.87 L 153.90 183.43 L 154.15 182.98 L 154.40 182.54 L 154.65 182.09 L 154.90 181.64 L 155.14 181.18 L 155.39 180.72 L 155.64 180.26 L 155.89 179.80 L 156.14 179.33 L 156.39 178.86 L 156.63 178.38 L 156.88 177.90 L 157.13 177.42 L 157.38 176.94 L 157.63 176.45 L 157.87 175.96 L 158.12 175.46 L 158.37 174.96 L 158.62 174.46 L 158.87 173.95 L 159.11 173.44 L 159.36 172.93 L 159.61 172.41 L 159.86 171.89 L 160.11 171.37 L 160.35 170.84 L 160.60 170.31 L 160.85 169.78 L 161.10 169.24 L 161.35 168.70 L 161.59 168.15 L 161.84 167.60 L 162.09 167.05 L 162.34 166.49 L 162.59 165.93 L 162.84 165.36 L 163.08 164.79 L 163.33 164.22 L 163.58 163.64 L 163.83 163.06 L 164.08 162.47 L 164.32 161.88 L 164.57 161.29 L 164.82 160.69 L 165.07 160.09 L 165.32 159.48 L 165.56 158.87 L 165.81 158.25 L 166.06 157.63 L 166.31 157.01 L 166.56 156.38 L 166.80 155.75 L 167.05 155.11 L 167.30 154.47 L 167.55 153.82 L 167.80 153.17 L 168.04 152.52 L 168.29 151.86 L 168.54 151.19 L 168.79 150.52 L 169.04 149.85 L 169.29 149.17 L 169.53 148.49 L 169.78 147.80 L 170.03 147.10 L 170.28 146.41 L 170.53 145.70 L 170.77 144.99 L 171.02 144.28 L 171.27 143.56 L 171.52 142.84 L 171.77 142.11 L 172.01 141.38 L 172.26 140.64 L 172.51 139.90 L 172.76 139.15 L 173.01 138.39 L 173.25 137.63 L 173.50 136.87 L 173.75 136.10 L 174.00 135.32 L 174.25 134.54 L 174.49 133.75 L 174.74 132.96 L 174.99 132.16 L 175.24 131.36 L 175.49 130.55 L 175.73 129.73 L 175.98 128.91 L 176.23 128.08 L 176.48 127.25 L 176.73 126.41 L 176.98 125.57 L 177.22 124.72 L 177.47 123.86 L 177.72 123.00 L 177.97 122.13 L 178.22 121.25 L 178.46 120.37 L 178.71 119.49 L 178.96 118.59 L 179.21 117.69 L 179.46 116.79 L 179.70 115.87 L 179.95 114.95 L 180.20 114.03 L 180.45 113.10 L 180.70 112.16 L 180.94 111.21 L 181.19 110.26 L 181.44 109.30 L 181.69 108.33 L 181.94 107.36 L 182.18 106.38 L 182.43 105.40 L 182.68 104.40 L 182.93 103.40 L 183.18 102.39 L 183.43 101.38 L 183.67 100.36 L 183.92 99.33 L 184.17 98.29 L 184.42 97.25 L 184.67 96.19 L 184.91 95.14 L 185.16 94.07 L 185.41 92.99 L 185.66 91.91 L 185.91 90.82 L 186.15 89.73 L 186.40 88.62 L 186.65 87.51 L 186.90 86.39 L 187.15 85.26 L 187.39 84.12 L 187.64 82.98 L 187.89 81.82 L 188.14 80.66 L 188.39 79.49 L 188.63 78.31 L 188.88 77.13 L 189.13 75.93 L 189.38 74.73 L 189.63 73.52 L 189.88 72.30 L 190.12 71.07 L 190.37 69.83 L 190.62 68.58 L 190.87 67.33 L 191.12 66.06 L 191.36 64.79 L 191.61 63.50 L 191.86 62.21 L 192.11 60.91 L 192.36 59.60 L 192.60 58.28 L 192.85 56.95 L 193.10 55.61 L 193.35 54.26 L 193.60 52.91 L 193.84 51.54 L 194.09 50.16 L 194.34 48.77 L 194.59 47.38 L 194.84 45.97 L 195.08 44.55 L 195.33 43.12 L 195.58 41.69 L 195.83 40.24 L 196.08 38.78 L 196.33 37.31 L 196.57 35.83 L 196.82 34.34 L 197.07 32.84 L 197.32 31.33 L 197.57 29.81 L 197.81 28.27 L 198.06 26.73 L 198.31 25.17 L 198.56 23.61 L 198.81 22.03 L 199.05 20.44 L 199.30 18.84 L 199.55 17.23 L 199.80 15.60 L 200.05 13.97" />
+  </g>
+  <g data-layer="points" id="points">
+    <circle id="el-pt-O" data-ref="O" data-type="point" cx="134.98" cy="249.30" r="1.8" fill="#18181b" stroke="#ffffff" stroke-width="0.6" class="geom-point" />
+    <circle id="el-pt-P01" data-ref="P01" data-type="point" cx="134.98" cy="209.55" r="2.0" fill="#18181b" stroke="#ffffff" stroke-width="0.7" class="geom-point" />
+  </g>
+  <g data-layer="labels" id="labels">
+    <text id="lbl-Y" data-ref="[ O Y ]" x="126.5" y="25.5" text-anchor="middle" font-family="DejaVu Serif, STIX Two Text, Georgia, serif" font-size="15" font-weight="700" font-style="normal" fill="#18181b" class="geom-label-roman">Y</text>
+    <text id="lbl-X" data-ref="[ O X ]" x="229.0" y="264.0" text-anchor="middle" font-family="DejaVu Serif, STIX Two Text, Georgia, serif" font-size="15" font-weight="700" font-style="normal" fill="#18181b" class="geom-label-roman">X</text>
+  </g>
+</svg>

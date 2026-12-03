@@ -1,0 +1,13 @@
+:folio: 0017
+:page: 5
+:language: de
+
+Philological Audit — Folio 0017 (p. 5)
+======================================
+
+- **Printed page**: ``5`` (top right, recto; running header ``die sich durch Quadratwurzeln lösen lassen.``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Art. 4, opens Art. 5).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``reduciert``, ``Reduction``, ``explicite``, ``implicite``, ``Functionen``, ``Multiplicieren``, ``ausser``, ``u. s. f.``, ``Producte``, ``\mu``\ ``ten`` / ``\mu``\ ``ter`` (unhyphenated), ``(\mu - 1)-ter`` (hyphenated).
+  - Italics preserved for the independence hypothesis (*Wir setzen also fortan voraus...*), *Normalform*, and the linearity theorem (*Das x lässt sich also so umrechnen...*).
+- **Boundary cues**: Continues directly from folio ``0016`` (p. 4); ends mid-sentence at ``abhängen,`` (continues on folio ``0018`` / p. 6 with the displayed equations for ``\alpha`` and ``\beta``).

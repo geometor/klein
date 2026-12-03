@@ -1,0 +1,15 @@
+:folio: 0057
+:page: 45
+:language: de
+
+Philological Audit — Folio 0057 (p. 45)
+=======================================
+
+- **Printed page**: ``45`` (recto; running head ``Geschichtliches über \pi.``).
+- **Unit**: ``famous_problems/part_2/ch_02`` (Part II, Chapter II, closing of § 2 and opening of § 3).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``arc tg``, ``tg``, ``ergiebt``, ``Curvengleichung``, ``x-Axe``, ``Abscisse``, ``Rectification``, ``Formulirung`` (without ``e``), ``Rectificationsproblems``, ``so lange``, ``continuierlichem``, ``Curve``, ``giebt``, ``Aeste``, ``resp.``, ``Alterthum`` (with ``th``, contrasting with ``Altertum`` on p. 34), ``grossen``, ``Entwickelung``, ``grosse``, ``Leibniz’sche``, ``Exponentialfunction``, ``Principe``.
+  - Typesetting blemish: In ``vornehmlich`` (§ 3, line 5), the ``l`` sort appears broken or replaced by an ``i`` (``vornehmiich``); transcribed as ``vornehmlich``.
+  - Cross-reference to folding plate: ``Fig. X der Tafel``.
+  - Marginalia: Handwritten pencil note in right margin (``r^2 = \frac{\pi}{2} \cdot \frac{2}{\pi}``); omitted from diplomatic transcription.
+- **Boundary cues**: Continues ``so haben wir`` from folio ``0056`` / p. 44; ends mid-sentence ``im Principe zuerst`` continuing into ``bei dem Engländer Napier (1614).`` at the top of folio ``0058`` / p. 46.

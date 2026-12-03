@@ -1,43 +1,56 @@
-:title: Note VI: Line Geometry as a Manifoldness of Constant Curvature (1893 English)
 :layout: book
 :canonical_id: Note VI
+:breadcrumb_title: Note VI
 :order: 6
+:folios: 0047, 0048, 0049
+:page: 45–47
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein shows that an ambient projective metric founded on a quadric vanishes identically on the quadric itself, so inducing a constant- or zero-curvature metric on a quadric or in Plücker's line-space requires fixing an external point or a linear line complex.
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-note_06-en:
 .. _ep-note-06-en:
 .. _ep-notes-note_06-en:
 
-VI. Line Geometry as a Study of a Manifoldness of Constant Curvature
-====================================================================
+Note VI. Line Geometry as the Investigation of a Manifold of Constant Curvature
+===============================================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — Note VI (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 242–249)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 45–47)
 
+When we bring line geometry into connection with the projective metric in a fivefold extended :term:`manifold <manifold>`, we must keep in mind that in the straight lines we have before us only the elements at infinity of the manifold (in the sense of the metric). It therefore becomes necessary to consider what significance a projective metric has for its elements at infinity; and this may be set forth here at some length in order to remove difficulties that otherwise stand in the way of conceiving line geometry as a metric geometry. We attach these explanations to the intuitive example furnished by the projective metric founded upon a surface of the second degree.
 
-In combining line geometry with the projective measurement in a manifoldness of five dimensions, we must remember that the straight lines represent elements of the manifoldness which, metrically speaking, are at infinity. It then becomes necessary to consider what the value of a system of a projective measurement is for the elements at infinity; and this may here be set forth somewhat at length, in order to remove any difficulties which might else seem to stand in the way of conceiving of line geometry as a metrical geometry. We shall illustrate these expositions by the graphic example of the projective measurement based on a quadric surface.
+Any two arbitrarily chosen points of space possess an absolute invariant with respect to the surface: their cross-ratio with the two points of intersection of their joining line with the surface. If, however, the two points move onto the surface, this cross-ratio becomes equal to zero independently of the position of the points—except in the case where the two points come to lie on a generator, where it becomes indeterminate. This is the only specialization that can arise in their mutual relation when they do not coincide, and we therefore have the theorem:
 
-Any two points in space have with respect to the surface an absolute invariant, — the anharmonic ratio of the two points together with the two points of intersection of the line joining them with the surface. But when the two points move up to the surface, this anharmonic ratio becomes zero independently of the position of the points, except in the case where the two points fall upon a generator, when it becomes indeterminate. This is the only special case which can occur in their relative position unless they coincide, and we have therefore the theorem:
+   *The projective metric that can be founded in space upon a surface of the second degree does not yet yield a metric for geometry on the surface.*
 
-   *The projective measurement in space based upon a quadric surface does not yet furnish a measurement for the geometry on the surface.*
+With this is connected the fact that through linear transformations of the surface into itself, any three points of the surface can be brought into coincidence with any three others\ [#ep_note_06_1]_.
 
-This is connected with the fact that by linear transformations of the surface into itself any three points of the surface can be brought into coincidence with three others [#ep_u6_en42]_.
+If one wishes to have a metric **on** the surface itself, one must restrict the group of transformations, and this is achieved by holding fixed an arbitrary point of space (or its polar plane). Suppose first that this spatial point does not lie on the surface. Project the surface from that point onto a plane, so that a conic section appears as the outline curve (*Uebergangscurve*). Upon this conic section found a projective metric in the plane, which is then transferred back onto the surface\ [#ep_note_06_2]_. This is a genuine metric of constant curvature, and one thus has the theorem:
 
-If a measurement on the surface itself be desired, we must limit the group of transformations, and this result is obtained by supposing any arbitrary point of space (or its polar plane) to be fixed. Let us first take a point not on the surface. We can then project the surface from the point upon a plane, when a conic will appear as the boundary curve. Upon this conic we can base a projective measurement in the plane, which must then be transferred back to the surface [#ep_u6_en43]_. This is a measurement with constant curvature in the true sense, and we have then the theorem:
+   *On the surface one obtains such a metric as soon as one holds fixed a point lying outside the surface.*
 
-   *Such a measurement on the surface is obtained by keeping fixed a point not on the surface.*
+Correspondingly, one finds\ [#ep_note_06_3]_:
 
-Correspondingly, we find [#ep_u6_en44]_:
+   *One obtains a metric of vanishing curvature on the surface when one chooses as the fixed point a point of the surface itself.*
 
-   *A measurement with zero curvature on the surface is obtained by choosing as the fixed point a point of the surface itself.*
+For all these metrics on the surface, the generators of the surface are lines of vanishing length. The expression for the arc-element on the surface therefore differs for the various determinations only by a factor. There is no absolute arc-element on the surface. One can, however, speak of the angle that directions of displacement on the surface form with one another.
 
-In all these measurements on the surface the generators of the surface are lines of zero length. The expression for the element of arc on the surface differs therefore only by a factor in the different cases. There is no absolute element of arc upon the surface; but we can of course speak of the angle formed by two directions on the surface.
-
-All these theorems and considerations can now be applied immediately to line geometry. Line-space itself admits at the outset no measurement, properly speaking. A measurement is only obtained by regarding a linear complex as fixed; and the measurement is of constant or zero curvature, according as the complex is a general or a special one (a line). The selection of a particular complex carries with it further the acceptation of an absolute element of arc. Independently of this, the directions to adjoining lines cutting the given line are of zero length, and we can besides speak of the angle between any two directions (:cite:`*Math. Ann.* 5, 1872, 257–277 <klein:1872:linien>`).
+All these theorems and considerations can now be utilized directly for line geometry. For line-space itself there exists at first no genuine metric. Such a metric arises only when we hold fixed a linear complex—and specifically it receives constant or vanishing curvature according as the complex is a general one or a special one (a straight line). To the singling out of a complex is bound in particular the validity of an absolute arc-element as well. Independently of this, the directions of displacement to neighboring lines that intersect the given line have length zero, and one can also speak of an angle formed by any two directions of displacement with one another\ [#ep_note_06_4]_.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u6_en42] These relations are different in ordinary metrical geometry; for there it is true that two points at infinity have an absolute invariant. The contradiction which might thus be found in the enumeration of the linear transformations of the surface at infinity into itself is removed by the fact that the translations and transformations of similarity contained in this group do not alter the region at infinity at all.
-.. [#ep_u6_en43] See § 7 of the text.
-.. [#ep_u6_en44] See § 4 of the text.
+.. [#ep_note_06_1] These relations change in ordinary metric geometry; for there two points at infinity indeed possess an absolute invariant. The contradiction one might find here when counting the linear transformations of the surface at infinity into itself is resolved by the fact that the translations and similarity transformations contained among them do not alter the region at infinity at all.
+.. [#ep_note_06_2] Compare § 7 of the text.
+.. [#ep_note_06_3] Compare § 4 of the text.
+.. [#ep_note_06_4] Compare the paper: :cite:`*Ueber Liniengeometrie und metrische Geometrie*, *Math. Ann.* vol. V, p. 271 <klein:1872:linien>`.
 
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

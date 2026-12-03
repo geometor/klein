@@ -1,0 +1,13 @@
+:folio: 0040
+:page: 38
+:language: de
+:unit: erlangen_program/sec_10
+
+der projectivischen dadurch ausgeschieden werden, dass man ein Gebilde fest hält, welches durch zwei Gleichungen, eine lineare und eine quadratische, dargestellt wird. Dabei hat man zwischen Reellem und Imaginärem zu unterscheiden, wenn man sich der Form, unter der die Theorie gewöhnlich dargestellt wird, anschliessen will. Hierher zu rechnen sind vor Allem die elementare Geometrie selbst, dann z. B. die in neuerer Zeit entwickelten Verallgemeinerungen der gewöhnlichen Krümmungstheorie u. s. w.
+
+Schlussbemerkungen.
+~~~~~~~~~~~~~~~~~~~
+
+Zum Schlusse mögen noch zwei Bemerkungen ihre Stelle finden, die mit dem bisher Vorgetragenen in enger Beziehung stehen; die eine betrifft den Formalismus, durch welche man die begrifflichen Entwickelungen den Vorangehenden repräsentiren will, die andere soll einige Probleme kennzeichnen, deren Inangriffnahme nach den hier gegebenen Auseinandersetzungen als wichtig und lohnend erscheint.
+
+Man hat der analytischen Geometrie häufig den Vorwurf gemacht, durch Einführung des Coordinatensystem's willkürliche Elemente zu bevorzugen, und dieser Vorwurf trifft gleichmässig jede Behandlungsweise ausgedehnter Mannigfaltigkeiten, welche das Einzelne durch die Werthe von Veränderlichen characterisirt. War dieser Vorwurf bei der mangelhaften Art, mit der man namentlich früher die Coordinatenmethode handhabte, nur zu oft gerechtfertigt, so verschwindet er bei einer rationellen Behandlung der Methode. Die analytischen Ausdrücke, welche bei der Untersuchung einer Mannigfaltigkeit im Sinne einer Gruppe entstehen können, müssen, ihrer Bedeutung nach, von dem Coordinatensysteme, insofern es zufällig gewählt ist, unabhängig sein, und es gilt nun, diese Unabhängigkeit auch formal in Evidenz zu setzen. Dass dies möglich ist und wie es zu geschehen hat, zeigt die moderne Algebra, in der der formale Invariantenbegriff, um den es sich hier handelt, am deutlichsten ausgeprägt ist. Sie besitzt ein allgemeines und erschöpfendes Bildungsgesetz für invariante

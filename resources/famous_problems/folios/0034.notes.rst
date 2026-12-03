@@ -1,0 +1,16 @@
+:folio: 0034
+:page: 22
+:language: de
+
+Philological Audit — Folio 0034 (p. 22)
+=======================================
+
+- **Printed page**: ``22`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, end of § 3, full § 4, opening of § 5).
+- **Graphics**: ``0034.g1`` (**Fig. 4.**) — unit circle with right semicircle divided into 17 equal arcs from top vertex ``O`` through ``S_1, S_2, \dots, S_{17}`` (with chord ``O S_{17}`` forming the vertical diameter). Embedded via ``.. picture:: 0034.g1.svg`` with ``:g:`` references for ``O``, ``S_1``, ``S_2``, and ``S_{17}``.
+- **Printed erratum preserved diplomatically**:
+  - Bottom displayed equation prints ``S_\kappa = 2\sin\frac{2\kappa\pi}{34}.`` with an erroneous factor ``2`` in the numerator; the chord subtending central angle ``\kappa\pi/17`` on the unit circle has length ``2\sin(\kappa\pi/34)`` (which Klein himself uses on the very next page, p. 23, e.g. ``S_{13} = 2\sin\frac{13\pi}{34}`` and ``S_3 = 2\sin\frac{3\pi}{34}``). Retained verbatim here as printed in the 1895 *editio princeps*.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``successive``, ``Hülfsbetrachtung``, ``conjugiert``, ``Ueberblick``, ``Grössenverhältnisse``, ``nötig``, ``u. s. f.``.
+  - Italic emphasis preserved: ``*Diese Perioden können nun successive durch Quadratwurzeln berechnet werden*``.
+- **Boundary cues**: Continues opening formula from folio ``0033`` / p. 21; § 5 continues on folio ``0035`` / p. 23.

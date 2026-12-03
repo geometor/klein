@@ -1,0 +1,74 @@
+:folio: 0040
+:page: 28
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+.. math::
+
+   x^2 - px + q = 0.
+
+Die Aufgabe sei die, die beiden Wurzeln :math:`x_1` und :math:`x_2`
+auf der :math:`x`-Axe zu construieren. Dazu verfährt man
+folgendermassen:
+
+Man trägt auf der oberen Tangente von :math:`A` aus nach rechts das
+Stück :math:`\frac{4}{p}` und auf der :math:`x`-Axe von :math:`O`
+aus das Stück :math:`\frac{q}{p}` ab. Verbindet man dann die
+Endpunkte dieser beiden Strecken durch die Gerade 3 und projiciert
+man die Durchschnittspunkte dieser Geraden mit dem Kreise von
+:math:`A` aus durch die Strahlen 1 und 2 auf die :math:`x`-Axe, so
+schneiden diese beiden auf der letzteren die gesuchten Stücke
+:math:`x_1` und :math:`x_2` ab.
+
+Beweis: Wir wollen die Abschnitte auf der :math:`x`-Axe bereits
+:math:`x_1` und :math:`x_2` nennen, dann lautet die Gleichung
+
+.. math::
+
+   \text{der Linie } 1\colon \quad 2x + x_1(y - 2) = 0
+
+und die
+
+.. math::
+
+   \text{der Linie } 2\colon \quad 2x + x_2(y - 2) = 0.
+
+Multiplicieren wir die linken Seiten der beiden Gleichungen mit
+einander, so folgt
+
+.. math::
+
+   x^2 + \frac{x_1 + x_2}{2}\, x(y - 2) + \frac{x_1 x_2}{4}(y - 2)^2 = 0
+
+als Gleichung des von 1 und 2 gebildeten Linienpaares. Zieht man
+hiervon die Kreisgleichung ab, so ergiebt sich:
+
+.. math::
+
+   \frac{x_1 + x_2}{2}\, x(y - 2) + \frac{x_1 x_2}{4}(y - 2)^2 - y(y - 2) = 0.
+
+Das ist jedenfalls die Gleichung eines Kegelschnitts, der durch die
+vier Schnittpunkte der Linien 1 und 2 mit dem Kreise hindurchgeht.
+Von dieser Gleichung können wir aber die Tangente
+
+.. math::
+
+   y - 2 = 0
+
+abtrennen, so dass nur übrig bleibt:
+
+.. math::
+
+   \frac{x_1 + x_2}{2}\, x + \frac{x_1 x_2}{4}(y - 2) - y = 0.
+
+Das ist also die Gleichung der geraden Linie 3. Setzen wir jetzt
+:math:`x_1 + x_2 = p` und :math:`x_1 x_2 = q`, so erhalten wir:
+
+.. math::
+
+   \frac{p}{2}\, x + \frac{q}{4}(y - 2) - y = 0,
+
+und *die Transversale* 3 *schneidet demnach von der Linie* :math:`y = 2`
+*das Stück* :math:`\frac{4}{p}` *und von der Linie* :math:`y = 0` *das
+Stück* :math:`\frac{q}{p}` *ab.* Damit ist die Richtigkeit der
+Construction erwiesen.

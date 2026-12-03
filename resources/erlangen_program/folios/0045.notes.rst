@@ -1,0 +1,10 @@
+Folio 0045 (p. 43) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``43`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Completes Note ``IV.`` (``erlangen_program/notes/note_04``), then emits ``.. unit-break:: erlangen_program/notes/note_05`` before Note ``V. Ueber die sogenannte Nicht-Euklidische Geometrie.`` (printed in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``Verständniss``, ``nachtheilige``, ``dass``, ``betr.``, ``Werth``, ``Etwas ganz anders``, ``Curve``, ``vergl. §. 5``, ``Puncte``, ``eigenthümlichen``, ``Vortheil``, ``Ueber``, ``projectivische``, ``Massgeometrie``, ``coïncidirt`` (diaeresis over ``i``), ``Nicht-Annahme``, ``Parallelen-Axiom's`` (with apostrophe), ``disputirt``.
+  - Sperrsatz on ``*Plücker*``, ``*Grassmann*``, ``*Gauss*``, ``*Riemann*'s``, ``*Grassmann*'sche``, and ``*Plücker*'sche``.
+- **Boundary cues**: Continues mid-sentence from fol. ``0044`` (p. 42: ``... eines`` / ``höheren Raumes etc.``); breaks mid-word in Note V at bottom (``... Aus-``) onto fol. ``0046`` (p. 44).

@@ -1,0 +1,14 @@
+:folio: 0017
+:page: 15
+:language: de
+
+Philological Audit — Folio 0017 (p. 15)
+=======================================
+
+- **Printed page**: ``15`` (centered over wavy rule; recto).
+- **Section**: Conclusion of ``§. 4.`` (unit ``erlangen_program/sec_04``).
+- **Footnotes**: ``1)`` → ``[#f0017-1]`` (Klein, *Ueber Liniengeometrie und metrische Geometrie*, *Math. Annalen*, t. V, 2; and Lie's papers).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Die elementare Geometrie der Ebene und die projectivische Untersuchung einer Fläche zweiten Grades unter Hinzunahme eines ihrer Puncte sind dasselbe.``
+  - Authentic 1872 forms preserved: ``Fundamentalpuncte``, ``Projectionspunct``, ``Puncte`` / ``Punctes``, ``nichts Anderes, als``, ``Punctepaar``, ``Kreispuncte``, ``schliesslich``, ``liessen``, ``Bez.`` / ``bez.``, ``Lie'schen``.
+- **Boundary cues**: Continues ``Man`` from folio ``0016``; closes ``§. 4.`` cleanly at ``zurückzukommen.`` before ``§. 5.`` begins on folio ``0018`` / p. 16.

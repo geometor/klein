@@ -1,0 +1,12 @@
+:folio: 0006
+:page: 4
+:language: de
+:unit: erlangen_program/prefatory-intro
+
+gedacht worden ist. Aber es schien um so berechtigter, derartige zusammenfassende Betrachtungen zu publiciren, als die Geometrie, die doch ihrem Stoffe nach einheitlich ist, bei der raschen Entwicklung, die sie in der letzten Zeit genommen hat, nur zu sehr in eine Reihe von beinahe getrennten Disciplinen zerfallen ist\ [#f0006-1]_, die sich ziemlich unabhängig von einander weiter bilden. Es lag dabei aber auch noch die besondere Absicht vor, Methoden und Gesichtspuncte darzulegen, welche von Lie und mir in neueren Arbeiten entwickelt wurden. Es haben unsere beiderseitigen Arbeiten, auf wie verschiedenartige Gegenstände sie sich auch bezogen, übereinstimmend auf die hier dargelegte allgemeine Auffassungsweise hingedrängt, so dass es eine Art von Nothwendigkeit war, auch einmal diese zu erörtern und von ihr aus die betr. Arbeiten nach Inhalt und Tendenz zu characterisiren.
+
+War bisher nur von geometrischen Forschungen die Rede, so sollen darunter mit verstanden sein die Untersuchungen über beliebig ausgedehnte Mannigfaltigkeiten, die sich, unter Abstreifung des für die rein mathematische Betrachtung unwesentlichen räumlichen Bildes\ [#f0006-2]_, aus der Geometrie entwickelt haben\ [#f0006-3]_. Es gibt bei der Untersuchung von Mannigfaltigkeiten eben solche verschiedene Typen, wie in der Geometrie, und es gilt, wie bei der Geometrie, das Gemeinsame und das Unterscheidende unabhängig von einander unternommener Forschungen hervorzuheben. Abstract genommen wär es im Folgenden nur nöthig, schlechthin von mehrfach ausgedehnten Mannigfaltigkeiten zu reden; aber durch Anknüpfung an die geläufigeren räumlichen Vorstellungen wird die Auseinandersetzung einfacher und verständlicher. Indem wir von der Betrachtung der geometrischen Dinge ausgehen und an ihnen als einem Beispiele die allgemeinen Gedanken entwickeln, verfolgen wir den Gang, den die Wissenschaft in ihrer Ausbildung genommen hat, und den bei der Darstellung zu Grunde zu legen gewöhnlich das Vortheilhafteste ist. —
+
+.. [#f0006-1] Vergl. Note II.
+.. [#f0006-2] Vergl. Note III.
+.. [#f0006-3] Vergl. Note IV.

@@ -1,0 +1,17 @@
+:folio: 0015
+:page: 13
+:language: de
+
+Philological Audit — Folio 0015 (p. 13)
+=======================================
+
+- **Printed page**: ``13`` (centered over wavy rule; recto).
+- **Sections**:
+  - Closing paragraph of ``§. 3.`` (unit ``erlangen_program/sec_03``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_04`` immediately before ``§. 4.`` (*Uebertragung durch Abbildung.*).
+- **Footnotes**: None.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``die Behandlungsweise von A unter Zugrundelegung von B die Behandlungsweise von A' unter Zugrundelegung von B' ergibt``.
+  - Mathematical symbols ``A``, ``B``, ``A'``, ``B'`` set as inline ``:math:`` (printed upright in the 1872 edition).
+  - Authentic 1872 forms preserved: ``grosser``, ``Uebertragung``, ``weiter gehen`` (two words), ``transformirten``, ``Princip``, ``z. B.``.
+- **Boundary cues**: Continues ``aus dem gewöhnlichen`` from folio ``0014``; ends mid-sentence at ``die neuere Algebra als`` (continues on folio ``0016`` / p. 14).

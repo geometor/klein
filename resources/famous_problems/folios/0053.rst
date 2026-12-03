@@ -1,0 +1,201 @@
+:folio: 0053
+:page: 41
+:language: de
+:unit: famous_problems/part_2/ch_01
+
+.. list-table::
+   :header-rows: 1
+
+   * - :math:`N`
+     - :math:`n`
+     - :math:`|a_0|`
+     - :math:`|a_1|`
+     - :math:`|a_2|`
+     - :math:`|a_3|`
+     - :math:`|a_4|`
+     - Gleichung
+     - :math:`\varphi(N)`
+     - :math:`\omega`
+   * - 4
+     - 1
+     - 4
+     - 0
+     -
+     -
+     -
+     - —
+     - 12
+     - :math:`-3;`
+   * -
+     -
+     - 3
+     - 1
+     -
+     -
+     -
+     - :math:`3x \pm 1 = 0`
+     -
+     - :math:`-1{,}61803;`
+   * -
+     -
+     -
+     -
+     -
+     -
+     -
+     -
+     -
+     - :math:`-1{,}41421;`
+   * -
+     -
+     - 2
+     - 2
+     -
+     -
+     -
+     - —
+     -
+     - :math:`-0{,}70711;`
+   * -
+     -
+     - 1
+     - 3
+     -
+     -
+     -
+     - :math:`x \pm 3 = 0`
+     -
+     - :math:`-0{,}61803;`
+   * -
+     - 2
+     - 3
+     - 0
+     - 0
+     -
+     -
+     - —
+     -
+     - :math:`-0{,}3333.;`
+   * -
+     -
+     - 2
+     - 1
+     - 0
+     -
+     -
+     - —
+     -
+     - :math:`+0{,}3333.;`
+   * -
+     -
+     - 2
+     - 0
+     - 1
+     -
+     -
+     - :math:`2x^2 - 1 = 0`
+     -
+     - :math:`+0{,}61803;`
+   * -
+     -
+     - 1
+     - 2
+     - 0
+     -
+     -
+     - —
+     -
+     - :math:`+0{,}70711;`
+   * -
+     -
+     - 1
+     - 1
+     - 1
+     -
+     -
+     - :math:`x^2 + x - 1 = 0`, :math:`x^2 - x + 1 = 0`
+     -
+     - :math:`+1{,}41421;`, :math:`+1{,}61803;`
+   * -
+     -
+     - 1
+     - 0
+     - 2
+     -
+     -
+     - :math:`x^2 - 2 = 0`
+     -
+     - :math:`+3.`
+   * -
+     - 3
+     - 2
+     - 0
+     - 0
+     - 0
+     -
+     - —
+     -
+     -
+   * -
+     -
+     - 1
+     - 1
+     - 0
+     - 0
+     -
+     - —
+     -
+     -
+   * -
+     -
+     - 1
+     - 0
+     - 1
+     - 0
+     -
+     - —
+     -
+     -
+   * -
+     -
+     - 1
+     - 0
+     - 0
+     - 1
+     -
+     - —
+     -
+     -
+   * -
+     - 4
+     - 1
+     - 0
+     - 0
+     - 0
+     - 0
+     - —
+     -
+     -
+
+*Wir ordnen nun die algebraischen Zahlen nach ihrer Höhe* :math:`N`
+*und die zu einem einzelnen* :math:`N` *gehörigen Zahlen nach ihrer
+Grösse;* dadurch erhalten wir sie sämtlich und jede an einer
+bestimmten Stelle. Es ist dies in der letzten Columne der
+vorstehenden Tabelle bereits geschehen. Damit ist die Abzählbarkeit
+der algebraischen Zahlen evident.
+
+3. Wir behaupten nun allgemein: *Nimmt man ein noch so kleines
+Stück der Abscissenaxe, so giebt es darin allemal unendlich viele
+Punkte, welche irgend einer vorgegebenen abzählbaren Zahlenmenge
+nicht angehören.* Oder mit anderen Worten:
+
+*Das Continuum der Zahlenwerte, welches durch ein beliebig kleines
+Stück der Abscissenaxe dargestellt wird, hat eine grössere
+Mächtigkeit als eine abzählbare Menge.*
+
+Damit wird, wie man sieht, die Existenz transcendenter Zahlen
+behauptet; man hat als abzählbare Menge nur den Inbegriff der
+algebraischen Zahlen zu Grunde zu legen.
+
+Zum Beweise des Satzes denken wir uns die Zahlen der abzählbaren
+Menge in der verabredeten Reihenfolge tabellarisch als

@@ -1,0 +1,13 @@
+:folio: 0005
+:page: [3]
+:language: de
+:unit: erlangen_program/prefatory-intro
+:signature: 1*
+
+Unter den Leistungen der letzten fünfzig Jahre auf dem Gebiete der Geometrie nimmt die Ausbildung der *projectivischen*\ [#f0005-1]_ *Geometrie* die erste Stelle ein. Wenn es anfänglich schien, als sollten die sogenannten metrischen Beziehungen ihrer Behandlung nicht zugänglich sein, da sie beim Projiciren nicht ungeändert bleiben, so hat man in neuerer Zeit gelernt, auch sie vom projectivischen Standpuncte aufzufassen, so dass nun die projectivische Methode die gesammte Geometrie umspannt. Die metrischen Eigenschaften erscheinen in ihr nur nicht mehr als Eigenschaften der räumlichen Dinge an sich, sondern als Beziehungen derselben zu einem Fundamental-Gebilde, dem unendlich fernen Kugelkreise.
+
+Vergleicht man mit der so allmählich gewonnenen Auffassungsweise der räumlichen Dinge die Vorstellungen der gewöhnlichen (elementaren) Geometrie, so entsteht die Frage nach einem allgemeinen Principe, nach welchem die beiden Methoden sich ausbilden konnten. Diese Frage erscheint um so wichtiger als sich neben die elementare und die projectivische Geometrie, ob auch minder entwickelt, eine Reihe anderer Methoden stellt, denen man dasselbe Recht selbständiger Existenz zugestehen muss. Dahin gehören die Geometrie der reciproken Radien, die Geometrie der rationalen Umformungen etc., wie sie in der Folge noch erwähnt und dargestellt werden sollen.
+
+Wenn wir es im Nachstehenden unternehmen, ein solches Princip aufzustellen, so entwickeln wir wohl keinen eigentlich neuen Gedanken, sondern umgränzen nur klar und deutlich, was mehr oder minder bestimmt von Manchem
+
+.. [#f0005-1] Vergl. Note I. des Anhangs.

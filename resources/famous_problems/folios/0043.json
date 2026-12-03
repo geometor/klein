@@ -1,0 +1,53 @@
+{
+  "folio": "0043",
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0043.g1",
+      "file": "0043.g1.png",
+      "svg_file": "0043.g1.svg",
+      "svg": "0043.g1.svg",
+      "bbox": [
+        395,
+        625,
+        846,
+        383
+      ],
+      "bbox_xyxy": [
+        395,
+        625,
+        1241,
+        1008
+      ],
+      "type": "diagram",
+      "label": "Fig. 6.",
+      "caption": "Fig. 6. Construction von −1/η₀ und η₀' am festen Einheitskreis.",
+      "white_point": 231,
+      "publish_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0043.g2",
+      "file": "0043.g2.png",
+      "svg_file": "0043.g2.svg",
+      "svg": "0043.g2.svg",
+      "bbox": [
+        760,
+        1637,
+        723,
+        353
+      ],
+      "bbox_xyxy": [
+        760,
+        1637,
+        1483,
+        1990
+      ],
+      "type": "diagram",
+      "label": "Fig. 7.",
+      "caption": "Fig. 7. Construction von 4/η₁, −1/η₁ und (η₀') am festen Einheitskreis.",
+      "white_point": 247,
+      "publish_png": false
+    }
+  ]
+}

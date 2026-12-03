@@ -1,0 +1,15 @@
+:folio: 0018
+:page: 6
+:language: de
+
+Philological Audit — Folio 0018 (p. 6)
+======================================
+
+- **Printed page**: ``6`` (top left, verso; running header ``Algebraische Gleichungen,``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Art. 5; Arts. 6, 7, 8, and opening of Art. 9).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``explicite``, ``Function``, ``schliesslich``, ``bez.``, ``Gesamtzahl``, ``unsrer``, ``von einander`` (two words), ``Aendern``, ``conjugierte``, ``Ausmultiplicieren``, ``Coefficienten``, ``Aendert``, ``muss``, ``multiplicativen``, ``Aenderung``.
+  - Italics preserved for *die Normalform*, *conjugierte* (only the adjective is italicized on line 21; ``Grössen`` on line 22 is roman), and *dass F(x) nur rationale Coefficienten hat.*.
+  - Note absence of comma after ellipsis in ``x_1, x_2, \dots x_{2^m}`` as printed.
+- **Physical notes**: Faint reader's pencil vertical bracket marks in both margins beside lines 30–32 of Art. 9 (``Wir werden zeigen...``).
+- **Boundary cues**: Continues directly from folio ``0017`` (p. 5); ends mid-sentence at ``die ganze Aenderung`` (continues on folio ``0019`` / p. 7 with ``darin, dass die Reihenfolge...``).

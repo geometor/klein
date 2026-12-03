@@ -1,0 +1,14 @@
+:folio: 0033
+:page: 21
+:language: de
+
+Philological Audit — Folio 0033 (p. 21)
+=======================================
+
+- **Printed page**: ``21`` (recto; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, closing of § 2 and opening of § 3).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Gauss’sche``, ``Cyklus``, ``Factoren``, ``specieller``, ``im Allgemeinen``, ``vermittelst``, ``cyklisch``, ``Hülfsgleichungen``, ``Primfactoren``, ``grade`` (colloquial/historical form for ``gerade``), ``2ten``, ``ausser``, ``unsern``, ``addieren``, ``Princip``, ``u. s. f.``.
+  - Italicized word ``*Summe*`` preserved; low-high German quotation marks ``„Perioden“``, ``„Periode“``, ``„Die Lehre von der Kreisteilung“`` preserved verbatim.
+  - Note that section numbering jumps from ``1.`` (p. 19) directly to ``3.`` here without a printed ``2.`` on p. 20.
+- **Boundary cues**: Ends with displayed period expressions ``16 + 1 = \eta_0''``, ``13 + 4 = \eta_1'' u. s. f.``; sentence continues seamlessly onto folio ``0034`` / p. 22 (``und \eta_0''' = 1, ...``).

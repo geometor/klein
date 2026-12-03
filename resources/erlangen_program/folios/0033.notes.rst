@@ -1,0 +1,11 @@
+Folio 0033 (p. 31) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``31`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 8.`` (``erlangen_program/sec_08``), subsection ``3.``.
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``zu Grunde``, ``Processe``, ``Puncttransformationen``, ``bewusst``, ``vor allen`` (not ``vor allem``), ``Discussion``, ``vortheilhafter``, ``dass``, ``Werth`` (twice), ``Entwickelungen``, ``projectivischen``, ``Unendlichkleine`` (one word), ``Character`` / ``Characteristische``, ``Verhältnisse``, ``einschliessende``, ``§. 2``, ``Standpuncte``, ``andern``, ``Gesammtheit``.
+  - German quotation marks ``„aller Puncttransformationen“`` preserved verbatim.
+  - Sperrsatz rendered as italics on ``*dass eine Puncttransformation ... Transformation hat.*`` and ``*ein auszeichnender Character für die projectivische Anschauungsweise.*``.
+- **Boundary cues**: Continues mid-word from fol. ``0032`` (p. 30: ``Auf-`` / ``fassung ...``); breaks mid-sentence at bottom (``... dass sie jeder``) onto fol. ``0034`` (p. 32).

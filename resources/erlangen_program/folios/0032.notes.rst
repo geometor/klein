@@ -1,0 +1,10 @@
+Folio 0032 (p. 30) — Philological & Scan Notes
+==============================================
+
+- **Printed page**: ``30`` (centered at top over a small wavy rule); no quire signature.
+- **Section / unit**: Continues ``§. 8.`` (``erlangen_program/sec_08``), completing subsection ``1.``, presenting subsection ``2. Die Analysis situs.`` (printed centered in Sperrsatz), and opening subsection ``3. Die Gruppe aller Puncttransformationen.`` (printed centered in Sperrsatz).
+- **Footnotes**: None.
+- **1872 orthography & typography**:
+  - ``weiss``, ``dass``, ``Charactere``, ``Curven``, ``sog.``, ``muss``, ``Object``, ``zu Grunde``, ``constituirt``, ``umfasst``, ``Puncttransformationen``, ``principielle``, ``Function``, ``Collineationen``, ``modificiren``, ``Vortheil``.
+  - Trailing em-dashes ``—`` at the end of subsections 1 and 2; preserved verbatim.
+- **Boundary cues**: Continues mid-sentence from fol. ``0031`` (p. 29: ``... man`` / ``weiss, dass ...``); breaks mid-word at bottom (``... Bei der Auf-``) onto fol. ``0033`` (p. 31).

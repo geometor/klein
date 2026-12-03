@@ -1,0 +1,15 @@
+:folio: 0018
+:page: 16
+:language: de
+
+Philological Audit — Folio 0018 (p. 16)
+=======================================
+
+- **Printed page**: ``16`` (centered over wavy rule; verso).
+- **Section**: Opening of ``§. 5.`` (*Von der Willkürlichkeit in der Wahl des Raumelements. Das Hesse'sche Uebertragungsprincip. Die Liniengeometrie.*); unit ``erlangen_program/sec_05``.
+- **Footnotes**: ``1)`` → ``[#f0018-1]`` (``Vergl. Note III.``).
+- **1872 printer's misnumbering**: The in-text footnote callout at line 5 literally prints superscript ``2)`` (``verwandt werden 2).``), whereas the single footnote at the foot of the page is numbered ``1)``. Linked to ``[#f0018-1]`` in RST and documented here.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Aber so lange wir der geometrischen Untersuchung dieselbe Gruppe von Aenderungen zu Grunde legen, bleibt der Inhalt der Geometrie unverändert``.
+  - Authentic 1872 forms preserved: ``Hesse'sche Uebertragungsprincip``, ``Punctes``, ``Punctgruppe``, ``ev.``, ``Curve``, ``u. s. w.``, ``Vornherein``, ``gar Nichts fest steht``, ``Elementes`` / ``Raumelements``, ``heisst``, ``Secundäres``, ``Princip``, ``Punctepaar``.
+- **Boundary cues**: Fresh section start at top of page; ends cleanly at sentence/paragraph boundary ``Element betrachten.`` (continues in ``§. 5.`` on folio ``0019`` / p. 17).

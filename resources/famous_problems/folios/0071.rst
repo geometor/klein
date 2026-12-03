@@ -1,0 +1,62 @@
+:folio: 0071
+:page: 59
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+früher beim Hermite’schen Satz entwickelten Eigenschaften von :math:`\varphi` entsprechen.
+
+3\. Nach diesen Vorbereitungen wenden wir uns zu dem Beweise, dass die angenommene Gleichung
+
+.. math::
+
+   C_0 + C_1 \left( e^{\varkappa_1} + e^{\varkappa_2} + \dots + e^{\varkappa_N} \right) + C_2 \left( e^{\lambda_1} + e^{\lambda_2} + \dots + e^{\lambda_{N'}} \right) + \dots = 0
+
+nicht richtig sein kann. Zu diesem Zweck multiplicieren wir sie mit :math:`\varphi(h)`:
+
+.. math::
+
+   C_0 \varphi(h) + C_1 \left( e^{\varkappa_1} \varphi(h) + e^{\varkappa_2} \varphi(h) \dots e^{\varkappa_N} \varphi(h) \right) + \dots = 0
+
+und versuchen, jede der auftretenden Summen
+
+.. math::
+
+   e^{\varkappa_1} \varphi(h) + e^{\varkappa_2} \varphi(h) + \dots + e^{\varkappa_N} \varphi(h) \quad \text{etc.}
+
+in eine ganze Zahl und einen Bruch zu spalten. Dies wird um eine Kleinigkeit umständlicher als früher. :math:`\varkappa` kann nämlich complex sein, gleich :math:`\varkappa' + i \varkappa''`; wir müssen dann den absoluten Betrag :math:`|\varkappa| = +\sqrt{\varkappa'^2 + \varkappa''^2}` heranziehen.
+
+Ein Glied der obigen Summe ist
+
+.. math::
+
+   e^\varkappa \varphi(h) = e^\varkappa \sum_r c_r h^r = \sum_r c_r h^r e^\varkappa.
+
+Sehen wir von der Constanten :math:`c_r` ab, so ist der einzelne Bestandteil dieses Ausdruckes :math:`e^\varkappa h^r`, und dieser lässt sich, wie früher gezeigt wurde, folgendermassen schreiben:
+
+.. math::
+
+   e^\varkappa h^r = (h + \varkappa)^r + \varkappa^r \left[ \frac{\varkappa}{(r + 1)} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots \right].
+
+Ersichtlich ist jedes Glied der Reihe
+
+.. math::
+
+   0 + \frac{\varkappa}{r + 1} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots
+
+*dem absoluten Betrage nach* kleiner als der absolute Betrag des entsprechenden Gliedes in der Reihe
+
+.. math::
+
+   e^\varkappa = 1 + \frac{\varkappa}{1!} + \frac{\varkappa^2}{2!} + \dots.
+
+Also ist
+
+.. math::
+
+   \left| \frac{\varkappa}{r + 1} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots \right| < e^{|\varkappa|}
+
+oder
+
+.. math::
+
+   \frac{\varkappa}{r + 1} + \frac{\varkappa^2}{(r + 1)(r + 2)} + \dots = q_{r,\varkappa} e^{|\varkappa|},

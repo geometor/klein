@@ -1,0 +1,16 @@
+:folio: 0069
+:page: 57
+:language: de
+
+Philological Audit — Folio 0069 (p. 57)
+=======================================
+
+- **Printed page**: ``57`` (top right); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Part II, Ch. IV, § 2, properties ``a)`` and ``b)`` (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Wert``, ``nach dem`` (two words), ``Grösse``, ``teilbare``, ``dass``, ``Hermite’schen`` (line 8) vs. ``Hermiteschen`` (broken across lines as ``Hermite- / schen`` without apostrophe, lines 25–26), ``weiter gehen``, ``Function``, ``Constanten``, ``schliesslich``, ``Facultät``, ``Maasse`` (double ``a`` and ``s``), ``grosses``, ``Entwicklung``, ``Werte``.
+  - **Authentic 1895 printer error**: In property ``b)``, the absolute-value sum is printed ``\sum_r |c^r x^r|`` with superscript ``r`` on ``c`` instead of subscript ``c_r``; preserved verbatim as printed.
+  - Paragraph markers ``a)`` and ``b)`` escaped as ``a\)`` / ``b\)``.
+- **Boundary cues**: Opens a new paragraph continuing § 2 from folio ``0068`` (p. 56); ends at sentence period before ``Wir haben`` on folio ``0070`` (p. 58).

@@ -1,0 +1,13 @@
+:folio: 0042
+:page: 30
+:language: de
+
+Philological Audit — Folio 0042 (p. 30)
+=======================================
+
+- **Printed page**: ``30`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, continuation of § 9).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Coordinaten``, ``elementar-projectiven``, ``Construction``, ``Abscisse``, ``const.``, ``x-Axe``, ``verticalen``, ``verticale``.
+  - Cross-folio ``:g:`` links wire ``Geraden 1`` and ``Geraden 2`` back to Fig. 5 (``0041.g1``); note that the final paragraph introduces a new ``Gerade 1`` and ``Geraden 2`` referring ahead to Fig. 6 on p. 31 (``0043.g1``).
+- **Boundary cues**: Continues ``eine weitere`` from folio ``0041`` / p. 29; ends mid-sentence ``die Gleichung der Geraden 2`` introducing ``5y - 2\eta_0 x = 2,`` at the top of folio ``0043`` / p. 31.

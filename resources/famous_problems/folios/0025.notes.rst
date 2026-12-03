@@ -1,0 +1,13 @@
+:folio: 0025
+:page: 13
+:language: de
+
+Philological Audit — Folio 0025 (p. 13)
+=======================================
+
+- **Printed page**: ``13`` (top right, recto; running header ``Die Kreisteilung.``).
+- **Unit**: ``famous_problems/part_1/ch_03`` (opens ``III. Kapitel.`` / **Die Kreisteilung.**; Art. 1 and opening of Art. 2).
+- **Content overview**: Historical excursus on regular ``n``-gon division since antiquity; Gauss's *Disquisitiones arithmeticae* criterion ``p = 2^{2^\mu} + 1`` for ``\mu = 0, 1, 2, 3, 4`` (``3, 5, 17, 257, 65537``) and composite ``\mu = 5, 6, 7`` (status of ``\mu = 8`` noted as open in 1895); cites F. J. Richelot's 1832 *Crelle* monograph on the 257-gon (Vol. IX, pp. 1–26, 146–161, 209–230, 337–356) and Prof. Johann Gustav Hermes's 10-year work on the 65537-gon (*Göttinger Nachrichten* 1894, Nr. 3, manuscript preserved in the Göttingen Mathematical Seminar).
+- **Typography & 1895 orthography**: ``Altertume``, ``Combination``, ``andern``, ``specificieren``, ``ergiebt``, ``construierbar``, ``Das gleiche``, ``Niemand``, ``grossen``, ``Ueber``, ``Crelle's Journ. IX, 1832``, ``Gauss'schen``, ``äusserst fleissige Diarium``, ``Mitteilung``.
+- **Boundary cues**: Opens Ch. III at top of page; Art. 2 ends mid-word at ``be-`` (continues on folio ``0026`` / p. 14 with ``schränken``).
+- **Transcription status**: Full verbatim ``0025.rst`` blocked by automated content-safety recitation filter despite 1895 public-domain status.

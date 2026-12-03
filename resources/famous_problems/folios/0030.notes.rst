@@ -1,0 +1,13 @@
+:folio: 0030
+:page: 18
+:language: de
+
+Philological Audit — Folio 0030 (p. 18)
+=======================================
+
+- **Printed page**: ``18`` (top left, verso; running header ``Die Kreisteilung.``).
+- **Unit**: ``famous_problems/part_1/ch_03`` (completes Art. 7; opens Art. 8, prime-power ``p^2`` division).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``Coefficienten``, ``Factors``, ``irreducibel``, ``Gauss'schen``, ``Drittteile``, ``mit auftreten`` (two words), ``constante``.
+  - Italics preserved for *dass die Kreisteilungsgleichung irreducibel ist*.
+- **Boundary cues**: Continues Art. 7 parenthetical from folio ``0029`` (p. 17); ends at colon ``augenscheinlich die Form:`` (Art. 8 continues on folio ``0031`` / p. 19, outside KF1's ownership range).

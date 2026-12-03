@@ -1,0 +1,628 @@
+{
+  "edition": "erlangen_program",
+  "title": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen, 1872)",
+  "source": "Bayerische Staatsbibliothek München (MDZ): bsb11112449",
+  "collections": [
+    {
+      "path": "",
+      "title": "The Erlangen Program",
+      "rubric": "*Vergleichende Betrachtungen über neuere geometrische Forschungen* — Felix Klein (Erlangen, 1872 / tr. M. W. Haskell, 1893)",
+      "anchors": [
+        "ep-index"
+      ],
+      "meta": {
+        "type": "book",
+        "navigation": "header",
+        "order": 2,
+        "nav_title": "Erlangen Program",
+        "breadcrumb_title": "Erlangen Program",
+        "layout": "book",
+        "title": "The Erlangen Program",
+        "book_title": "The Erlangen Program",
+        "book_subtitle": "Vergleichende Betrachtungen über neuere geometrische Forschungen — Felix Klein (1872 / tr. M. W. Haskell, 1893)",
+        "author": "Felix Klein",
+        "year": 1872,
+        "edition_year": 1893,
+        "folios": "0003, 0004",
+        "tracks": "English: index | German (1872): title-de | Summary: summary",
+        "excerpt": "Klein's landmark 1872 inaugural monograph synthesizing geometry through the invariant theory of transformation groups.",
+        "kicker": "Editio Princeps · 1872 (Deichert) / tr. Haskell 1893 · §§ 1–10 & Notes I–VII · 5 Tracks",
+        "description": "Klein's 1872 program classifying Euclidean, affine, projective, conformal (Möbius), and Cayley–Klein geometries via transformation-group invariants.",
+        "card_image": "_static/figures/fig_cayley_klein_metric.svg",
+        "media_style": "vector"
+      },
+      "collection": {
+        "sort": "order"
+      },
+      "collection_heading": "Sections & Notes",
+      "intro": [
+        ".. container:: title-page\n\n   | **Felix Klein**\n   | *The Erlangen Program* (1872 / 1893)\n   | *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen, 1872)\n   |\n   | Comparative Review of Recent Researches in Geometry & the Group-Theoretic Invariant Hierarchy\n   |\n   | **Editio Princeps (1872):** Erlangen: Verlag von Andreas Deichert, 1872 (BSB MDZ ``bsb11112449``, 52 folios)\n   | **Historical English Companion (1893):** Translated by :person:`Mellen Woodman Haskell <haskell>`, *Bulletin of the New York Mathematical Society* 2 (10), pp. 215–249\n   | **Digital Edition:** Synchronized 5-Track Codex (*English · German 1872 · Haskell 1893 · Summary · Notes*) assembled from archival scans",
+        ".. epigraph::\n\n   “Given a manifold and a group of transformations of the same; to investigate the configurations belonging to the manifold with regard to such properties as are not altered by the transformations of the group.”\n\n   — :person:`Felix Klein <klein>`, *Erlangen Program*, § 1 (1872, S. 7 · 1893, p. 218)"
+      ],
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`People </people/index>` — Prosopographical register of 52 geometers, algebraists, and translators.\n* :doc:`Bibliography </bibliography/index>` — Systematic bibliography of 36 primary imprints, editions, and sister treatises.\n* :doc:`Concordance </concordance/index>` — Cross-corpus concordance across nine GEOMETOR sister repositories.\n* :doc:`Glossary </glossary>` — Bilingual technical glossary defining foundational concepts.",
+        ".. toctree::\n   :hidden:\n\n   title-de\n   summary"
+      ]
+    },
+    {
+      "path": "notes",
+      "title": "Notes I–VII: Historical & Foundational Appendices",
+      "rubric": "*Vergleichende Betrachtungen über neuere geometrische Forschungen* — Author's Appendix Notes I–VII (1872, S. 41–48 · Haskell 1893, pp. 242–249)",
+      "anchors": [
+        "ep-notes-index",
+        "ep-notes-i-vii"
+      ],
+      "meta": {
+        "type": "section",
+        "layout": "book",
+        "order": 12,
+        "canonical_id": "Notes",
+        "breadcrumb_title": "Notes I–VII",
+        "title": "Notes I–VII: Historical & Foundational Appendices",
+        "folios": "0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Klein's seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.",
+        "card_image": "../_static/figures/fig_cayley_klein_metric.svg",
+        "media_style": "vector"
+      },
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    }
+  ],
+  "folios": {
+    "0001": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Outer front wrapper (BSB MDZ copy, Erlangen 1872)"
+    },
+    "0002": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Front wrapper verso / library stamp"
+    },
+    "0003": {
+      "printed_page": "[1]",
+      "kind": "title_page",
+      "unit": "title-de"
+    },
+    "0004": {
+      "printed_page": "[2]",
+      "kind": "title_page",
+      "unit": "title-de"
+    },
+    "0005": {
+      "printed_page": "[3]",
+      "kind": "body",
+      "unit": "prefatory-intro"
+    },
+    "0006": {
+      "printed_page": "4",
+      "kind": "body",
+      "unit": "prefatory-intro"
+    },
+    "0007": {
+      "printed_page": "5",
+      "kind": "body",
+      "unit": "prefatory-intro",
+      "unit_breaks": [
+        "sec_01"
+      ]
+    },
+    "0008": {
+      "printed_page": "6",
+      "kind": "body",
+      "unit": "sec_01"
+    },
+    "0009": {
+      "printed_page": "7",
+      "kind": "body",
+      "unit": "sec_01"
+    },
+    "0010": {
+      "printed_page": "8",
+      "kind": "body",
+      "unit": "sec_01",
+      "unit_breaks": [
+        "sec_02"
+      ]
+    },
+    "0011": {
+      "printed_page": "9",
+      "kind": "body",
+      "unit": "sec_02"
+    },
+    "0012": {
+      "printed_page": "10",
+      "kind": "body",
+      "unit": "sec_02",
+      "unit_breaks": [
+        "sec_03"
+      ]
+    },
+    "0013": {
+      "printed_page": "11",
+      "kind": "body",
+      "unit": "sec_03"
+    },
+    "0014": {
+      "printed_page": "12",
+      "kind": "body",
+      "unit": "sec_03"
+    },
+    "0015": {
+      "printed_page": "13",
+      "kind": "body",
+      "unit": "sec_03",
+      "unit_breaks": [
+        "sec_04"
+      ]
+    },
+    "0016": {
+      "printed_page": "14",
+      "kind": "body",
+      "unit": "sec_04"
+    },
+    "0017": {
+      "printed_page": "15",
+      "kind": "body",
+      "unit": "sec_04"
+    },
+    "0018": {
+      "printed_page": "16",
+      "kind": "body",
+      "unit": "sec_05"
+    },
+    "0019": {
+      "printed_page": "17",
+      "kind": "body",
+      "unit": "sec_05"
+    },
+    "0020": {
+      "printed_page": "18",
+      "kind": "body",
+      "unit": "sec_05"
+    },
+    "0021": {
+      "printed_page": "19",
+      "kind": "body",
+      "unit": "sec_05"
+    },
+    "0022": {
+      "printed_page": "20",
+      "kind": "body",
+      "unit": "sec_05",
+      "unit_breaks": [
+        "sec_06"
+      ]
+    },
+    "0023": {
+      "printed_page": "21",
+      "kind": "body",
+      "unit": "sec_06"
+    },
+    "0024": {
+      "printed_page": "22",
+      "kind": "body",
+      "unit": "sec_06"
+    },
+    "0025": {
+      "printed_page": "23",
+      "kind": "body",
+      "unit": "sec_06",
+      "unit_breaks": [
+        "sec_07"
+      ]
+    },
+    "0026": {
+      "printed_page": "24",
+      "kind": "body",
+      "unit": "sec_07"
+    },
+    "0027": {
+      "printed_page": "25",
+      "kind": "body",
+      "unit": "sec_07"
+    },
+    "0028": {
+      "printed_page": "26",
+      "kind": "body",
+      "unit": "sec_07"
+    },
+    "0029": {
+      "printed_page": "27",
+      "kind": "body",
+      "unit": "sec_07"
+    },
+    "0030": {
+      "printed_page": "28",
+      "kind": "body",
+      "unit": "sec_07",
+      "unit_breaks": [
+        "sec_08"
+      ]
+    },
+    "0031": {
+      "printed_page": "29",
+      "kind": "body",
+      "unit": "sec_08"
+    },
+    "0032": {
+      "printed_page": "30",
+      "kind": "body",
+      "unit": "sec_08"
+    },
+    "0033": {
+      "printed_page": "31",
+      "kind": "body",
+      "unit": "sec_08"
+    },
+    "0034": {
+      "printed_page": "32",
+      "kind": "body",
+      "unit": "sec_08",
+      "unit_breaks": [
+        "sec_09"
+      ]
+    },
+    "0035": {
+      "printed_page": "33",
+      "kind": "body",
+      "unit": "sec_09"
+    },
+    "0036": {
+      "printed_page": "34",
+      "kind": "body",
+      "unit": "sec_09"
+    },
+    "0037": {
+      "printed_page": "35",
+      "kind": "body",
+      "unit": "sec_09"
+    },
+    "0038": {
+      "printed_page": "36",
+      "kind": "body",
+      "unit": "sec_09",
+      "unit_breaks": [
+        "sec_10"
+      ]
+    },
+    "0039": {
+      "printed_page": "37",
+      "kind": "body",
+      "unit": "sec_10"
+    },
+    "0040": {
+      "printed_page": "38",
+      "kind": "body",
+      "unit": "sec_10"
+    },
+    "0041": {
+      "printed_page": "39",
+      "kind": "body",
+      "unit": "sec_10"
+    },
+    "0042": {
+      "printed_page": "40",
+      "kind": "body",
+      "unit": "sec_10"
+    },
+    "0043": {
+      "printed_page": "41",
+      "kind": "body",
+      "unit": "notes/note_01",
+      "unit_breaks": [
+        "notes/note_02",
+        "notes/note_03"
+      ]
+    },
+    "0044": {
+      "printed_page": "42",
+      "kind": "body",
+      "unit": "notes/note_03",
+      "unit_breaks": [
+        "notes/note_04"
+      ]
+    },
+    "0045": {
+      "printed_page": "43",
+      "kind": "body",
+      "unit": "notes/note_04",
+      "unit_breaks": [
+        "notes/note_05"
+      ]
+    },
+    "0046": {
+      "printed_page": "44",
+      "kind": "body",
+      "unit": "notes/note_05"
+    },
+    "0047": {
+      "printed_page": "45",
+      "kind": "body",
+      "unit": "notes/note_05",
+      "unit_breaks": [
+        "notes/note_06"
+      ]
+    },
+    "0048": {
+      "printed_page": "46",
+      "kind": "body",
+      "unit": "notes/note_06"
+    },
+    "0049": {
+      "printed_page": "47",
+      "kind": "body",
+      "unit": "notes/note_06",
+      "unit_breaks": [
+        "notes/note_07"
+      ]
+    },
+    "0050": {
+      "printed_page": "48",
+      "kind": "body",
+      "unit": "notes/note_07"
+    },
+    "0051": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Rear flyleaf / blank"
+    },
+    "0052": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Outer rear wrapper"
+    }
+  },
+  "units": {
+    "prefatory-intro": {
+      "order": 1,
+      "canonical_id": "Intro",
+      "title_en": "Introduction",
+      "title_de": "Einleitung",
+      "folios": [
+        "0005",
+        "0006",
+        "0007"
+      ],
+      "pages": "[3]–5",
+      "figures": []
+    },
+    "sec_01": {
+      "order": 2,
+      "canonical_id": "§ 1",
+      "title_en": "§ 1. Groups of Space-Transformations. Principal Group. Formulation of a General Problem",
+      "title_de": "§ 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems.",
+      "folios": [
+        "0007",
+        "0008",
+        "0009",
+        "0010"
+      ],
+      "pages": "5–8",
+      "figures": []
+    },
+    "sec_02": {
+      "order": 3,
+      "canonical_id": "§ 2",
+      "title_en": "§ 2. Groups of Transformations, One Including the Other, Are Successively Adjoined. Different Types of Geometrical Investigation and Their Relation to One Another",
+      "title_de": "§ 2. Transformationsgruppen, deren eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihre Beziehung zu einander.",
+      "folios": [
+        "0010",
+        "0011",
+        "0012"
+      ],
+      "pages": "8–10",
+      "figures": []
+    },
+    "sec_03": {
+      "order": 4,
+      "canonical_id": "§ 3",
+      "title_en": "§ 3. Projective Geometry",
+      "title_de": "§ 3. Die projectivische Geometrie.",
+      "folios": [
+        "0012",
+        "0013",
+        "0014",
+        "0015"
+      ],
+      "pages": "10–13",
+      "figures": []
+    },
+    "sec_04": {
+      "order": 5,
+      "canonical_id": "§ 4",
+      "title_en": "§ 4. Transfer by Representation",
+      "title_de": "§ 4. Uebertragung durch Abbildung.",
+      "folios": [
+        "0015",
+        "0016",
+        "0017"
+      ],
+      "pages": "13–15",
+      "figures": []
+    },
+    "sec_05": {
+      "order": 6,
+      "canonical_id": "§ 5",
+      "title_en": "§ 5. On the Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry",
+      "title_de": "§ 5. Ueber die Willkürlichkeit in der Wahl des Raumelementes. Das Uebertragungsprincip von Hesse. Die Liniengeometrie.",
+      "folios": [
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022"
+      ],
+      "pages": "16–20",
+      "figures": []
+    },
+    "sec_06": {
+      "order": 7,
+      "canonical_id": "§ 6",
+      "title_en": "§ 6. Geometry of Reciprocal Radii. Interpretation of x + iy",
+      "title_de": "§ 6. Die Geometrie der reciproken Radien. Die Deutung von x + iy.",
+      "folios": [
+        "0022",
+        "0023",
+        "0024",
+        "0025"
+      ],
+      "pages": "20–23",
+      "figures": []
+    },
+    "sec_07": {
+      "order": 8,
+      "canonical_id": "§ 7",
+      "title_en": "§ 7. Extension of the Preceding Considerations. Lie's Sphere Geometry",
+      "title_de": "§ 7. Erweiterung des Vorhergehenden. Lie's Kugelgeometrie.",
+      "folios": [
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030"
+      ],
+      "pages": "23–28",
+      "figures": []
+    },
+    "sec_08": {
+      "order": 9,
+      "canonical_id": "§ 8",
+      "title_en": "§ 8. Enumeration of Other Methods Based on a Group of Point-Transformations",
+      "title_de": "§ 8. Aufzählung weiterer Methoden, denen eine Gruppe von Puncttransformationen zu Grunde liegt.",
+      "folios": [
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034"
+      ],
+      "pages": "28–32",
+      "figures": []
+    },
+    "sec_09": {
+      "order": 10,
+      "canonical_id": "§ 9",
+      "title_en": "§ 9. On the Group of All Contact-Transformations",
+      "title_de": "§ 9. Ueber die Gruppe aller Berührungstransformationen.",
+      "folios": [
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038"
+      ],
+      "pages": "32–36",
+      "figures": []
+    },
+    "sec_10": {
+      "order": 11,
+      "canonical_id": "§ 10",
+      "title_en": "§ 10. On Manifolds of Any Number of Dimensions",
+      "title_de": "§ 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten.",
+      "folios": [
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042"
+      ],
+      "pages": "36–40",
+      "figures": []
+    },
+    "notes/note_01": {
+      "order": 1,
+      "canonical_id": "Note I",
+      "title_en": "Note I. On the Antithesis Between the Synthetic and the Analytic Method in Modern Geometry",
+      "title_de": "Note I. Ueber den Gegensatz der synthetischen und der analytischen Richtung in der neueren Geometrie.",
+      "folios": [
+        "0043"
+      ],
+      "pages": "41",
+      "figures": []
+    },
+    "notes/note_02": {
+      "order": 2,
+      "canonical_id": "Note II",
+      "title_en": "Note II. Division of Modern Geometry into Disciplines",
+      "title_de": "Note II. Abtheilung der neueren Geometrie nach Disciplinen.",
+      "folios": [
+        "0043"
+      ],
+      "pages": "41",
+      "figures": []
+    },
+    "notes/note_03": {
+      "order": 3,
+      "canonical_id": "Note III",
+      "title_en": "Note III. On the Value of Spatial Intuition",
+      "title_de": "Note III. Ueber den Werth räumlicher Anschauung.",
+      "folios": [
+        "0043",
+        "0044"
+      ],
+      "pages": "41–42",
+      "figures": []
+    },
+    "notes/note_04": {
+      "order": 4,
+      "canonical_id": "Note IV",
+      "title_en": "Note IV. On Manifolds of Any Number of Dimensions",
+      "title_de": "Note IV. Ueber beliebig ausgedehnte Mannigfaltigkeiten.",
+      "folios": [
+        "0044",
+        "0045"
+      ],
+      "pages": "42–43",
+      "figures": []
+    },
+    "notes/note_05": {
+      "order": 5,
+      "canonical_id": "Note V",
+      "title_en": "Note V. On the So-Called Non-Euclidean Geometry",
+      "title_de": "Note V. Ueber die sogenannte Nicht-Euklidische Geometrie.",
+      "folios": [
+        "0045",
+        "0046",
+        "0047"
+      ],
+      "pages": "43–45",
+      "figures": []
+    },
+    "notes/note_06": {
+      "order": 6,
+      "canonical_id": "Note VI",
+      "title_en": "Note VI. Line Geometry as the Investigation of a Manifold of Constant Curvature",
+      "title_de": "Note VI. Die Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constanter Krümmung.",
+      "folios": [
+        "0047",
+        "0048",
+        "0049"
+      ],
+      "pages": "45–47",
+      "figures": []
+    },
+    "notes/note_07": {
+      "order": 7,
+      "canonical_id": "Note VII",
+      "title_en": "Note VII. On the Interpretation of Binary Forms",
+      "title_de": "Note VII. Ueber die Interpretation der binären Formen.",
+      "folios": [
+        "0049",
+        "0050"
+      ],
+      "pages": "47–48",
+      "figures": []
+    }
+  }
+}

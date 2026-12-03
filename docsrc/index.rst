@@ -14,7 +14,7 @@ Felix Klein
    :alt: Felix Klein Medallion
    :class: repo-medallion-hero
 
-:person:`Felix Klein <klein>` (1849–1925) unified modern geometry around two transformative ideas: that every geometry is defined by the invariants of a continuous group of transformations, and that classical compass-and-straightedge constructibility reduces to towers of quadratic field extensions. This synchronized four-track German–English archive unites both his *Famous Problems of Elementary Geometry* (1895 / 1897) and *The Erlangen Program* (1872 / 1893) with calibrated vector diagrams and exact symbolic verifiers in ``geometor.klein``.
+:person:`Felix Klein <klein>` (1849–1925) unified modern geometry around two transformative ideas: that every geometry is defined by the invariants of a continuous group of transformations, and that classical compass-and-straightedge constructibility reduces to towers of quadratic field extensions. This synchronized archival archive unites both his *Famous Problems of Elementary Geometry* (1895 / 1897, 88 archival scans & 22 calibrated vector diagrams + Tafel I–II) and *The Erlangen Program* (1872 / 1893, 52 archival scans across 5 synchronized tracks) with exact symbolic verifiers in ``geometor.klein``.
 
 Books in This Collection
 ------------------------

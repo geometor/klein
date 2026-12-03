@@ -1,0 +1,13 @@
+:folio: 0037
+:page: 35
+:language: de
+:unit: erlangen_program/sec_09
+:signature: 3*
+
+wird, wie sich aus den Mannigfaltigkeiten von Elementen, die gegebenen Gleichungen genügen, einfach, zweifach unendliche Reihen von Elementen ausscheiden lassen, deren jedes mit einem benachbarten vereinigt liegt. Auf eine solche Frage läuft z. B. die Aufgabe der Lösung einer partiellen Differentialgleichung erster Ordnung hinaus. Man soll — so kann man sie formuliren — aus den vierfach unendlich vielen Elementen, die der Gleichung genügen, alle zweifach unendlichen Mannigfaltigkeiten der bewussten Art ausscheiden. Insbesondere die Aufgabe der vollständigen Lösung nimmt jetzt die präcise Form an: man soll die vierfach unendlich vielen Elemente, die der Gleichung genügen, auf eine Weise in zweifach unendlich viele derartige Mannigfaltigkeiten zerlegen.
+
+Ein Verfolg dieser Betrachtung über partielle Differentialgleichungen kann hier nicht in der Absicht liegen; ich verweise in Bezug hierauf auf die citirten *Lie*\ 'schen Arbeiten. Es sei nur noch hervorgehoben, dass für den Standpunct der Berührungstransformationen eine partielle Differentialgleichung erster Ordnung keine Invariante hat, dass jede in jede andere übergeführt werden kann, dass also namentlich die linearen Gleichungen nicht weiter ausgezeichnet sind. Unterscheidungen treten erst ein, wenn man zu dem Standpuncte der Puncttransformationen zurückgeht.
+
+Die Gruppen der Berührungstransformationen, der Puncttransformationen, endlich der projectivischen Umformungen lassen sich in einer einheitlichen Weise characterisiren, die ich hier nicht unterdrücken mag [#f0037-1]_. Berührungstransformationen wurden bereits definirt als diejenigen Umformungen, bei denen die vereinigte Lage consecutiver Flächenelemente erhalten bleibt. Die Puncttransformationen haben dagegen die characteristische Eigenschaft, vereinigt gelegene consecutive Linienelemente in eben solche zu verwandeln: die linearen und dualistischen Transformationen endlich bewahren die vereinigte Lage consecu-
+
+.. [#f0037-1] Ich verdanke diese Definitionen einer Bemerkung von *Lie*.

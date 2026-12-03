@@ -1,0 +1,12 @@
+:folio: 0027
+:page: 25
+:language: de
+:unit: erlangen_program/sec_07
+
+trägt sich dann durch die Abbildung ohne Weiteres auf ebene Geometrie.
+
+Statt der linearen Transformationen des aus Ebenen bestehenden Raumes, welche die Kugel in sich überführen, liegt es nahe, entweder die Gesammtheit der linearen Transformationen des Raumes, oder die Gesammtheit der Ebenen-Transformationen des Raumes zu wählen, welche die Kugel ungeändert lassen, indem wir das eine Mal von der Kugel, das andere Mal von dem linearen Character der anzuwendenden Transformationen absehen. Die erste Verallgemeinerung ist ohne Weiteres verständlich und wir mögen sie also zuerst betrachten und in ihrer Bedeutung für ebene Geometrie verfolgen; auf die zweite kommen wir hernach zurück, wobei es sich denn zunächst darum handelt, die allgemeinste betreffende Transformation zu bestimmen.
+
+Die linearen Transformationen des Raumes haben die Eigenschaft gemein, Ebenenbüschel und Ebenenbündel wieder in solche überzuführen. Aber auf die Kugel übertragen ergibt das Ebenenbüschel ein Kreisbüschel, d. h. eine einfach unendliche Reihe von Kreisen mit gemeinsamen Schnittpunkten; das Ebenenbündel ergibt ein Kreisbündel, d. h. eine zweifach unendliche Schaar von Kreisen, die auf einem festen Kreise senkrecht stehen (dem Kreise, dessen Ebene die Polarebene des den Ebenen des geg. Bündels gemeinsamen Punctes ist). Den linearen Transformationen des Raumes entsprechen also auf der Kugel und weiterhin in der Ebene Kreistransformationen von der characteristischen Eigenschaft, Kreisbüschel und Kreisbündel in ebensolche überzuführen [#f0027-1]_. *Die ebene Geometrie welche die Gruppe der so gewonnenen Transformationen benutzt, ist das Bild der gewöhnlichen projectivischen Raumgeometrie.* Als Element der Ebene wird man in dieser Geometrie nicht den Punct benutzen können, da die Puncte für die gewählte
+
+.. [#f0027-1] Diese Transformationen werden gelegentlich in *Grassmann's* Ausdehnungslehre betrachtet (in der Auflage von 1862, p. 278).

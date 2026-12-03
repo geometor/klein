@@ -1,0 +1,14 @@
+:folio: 0013
+:page: 11
+:language: de
+
+Philological Audit — Folio 0013 (p. 11)
+=======================================
+
+- **Printed page**: ``11`` (centered over wavy rule; recto).
+- **Section**: Continuation of ``§. 3.`` (unit ``erlangen_program/sec_03``).
+- **Footnotes**: None.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Gruppe aller projectivischen Umformungen zu Grunde gelegt und dadurch eben der Gegensatz zwischen projectivischer und gewöhnlicher Geometrie geschaffen.``
+  - Authentic 1872 forms preserved: ``Projiciren``, ``§. 1``, ``Standpunct``, ``unterschiedene sondern`` (no comma before ``sondern``), ``bez. imaginären``, ``Punct``, ``Zweckmässigkeit``, ``Anschluss``, ``muss``.
+- **Boundary cues**: Continues ``als man sich`` from folio ``0012``; ends mid-sentence at ``bei den letzteren auf`` (continues on folio ``0014`` / p. 12).

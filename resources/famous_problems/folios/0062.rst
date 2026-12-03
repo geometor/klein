@@ -1,0 +1,50 @@
+:folio: 0062
+:page: 50
+:language: de
+:unit: famous_problems/part_2/ch_03
+
+wenn wir in die unentwickelte Form des :math:`\varphi(x)` für :math:`(-x)` überall :math:`(x)` eintragen.
+
+b\) Für :math:`x` setzen wir nun im ausgerechneten Polynome :math:`h` und darauf statt :math:`h^r` seinen Wert :math:`r!`. *Die so entstandene Grösse* :math:`\varphi(h)` *ist dann eine ganze, nicht durch* :math:`p` *teilbare und deshalb von Null verschiedene Zahl.*
+
+Die Reihenentwicklung von :math:`\varphi(h)` hat nämlich als niedrigsten Exponenten offenbar :math:`p - 1`, während der höchste :math:`np + p - 1` ist, so dass wir also haben:
+
+.. math::
+
+   \varphi(h) = \sum_{r=p-1}^{r=np+p-1} c_r h^r.
+
+Die :math:`c_r` sind, abgesehen von dem überall auftretenden Nenner :math:`(p - 1)!`, ganze Zahlen. Dieser Nenner hebt sich aber überall fort, sobald wir :math:`h^r` als :math:`r!` deuten. Die niedrigste Facultät ist ja gerade :math:`(p - 1)!`. Alle Reihenglieder sind ferner durch :math:`p` teilbare ganze Zahlen bis auf das erste, welches lautet:
+
+.. math::
+
+   \frac{(1 \cdot 2 \cdot 3 \dots n)^p (p - 1)!}{(p - 1)!} = (n!)^p.
+
+Dieses ist gewiss nicht durch :math:`p` teilbar, denn es war ja :math:`p > n` angenommen. Es ist also
+
+.. math::
+
+   \varphi(h) \equiv (n!)^p \ (\text{mod.}\ p),
+
+demnach gewiss von Null verschieden.
+
+Dieses :math:`\varphi(h)` ist übrigens jedenfalls eine sehr grosse Zahl. Einigermassen erhalten wir einen Massstab für seine Grösse, wenn wir das letzte Glied betrachten:
+
+.. math::
+
+   \frac{(np + p - 1)!}{(p - 1)!} = p(p + 1) \dots (np + p - 1).
+
+c\) Wir untersuchen weiterhin :math:`\varphi(h + \varkappa)`, wo :math:`\varkappa` eine der Zahlen :math:`1, 2, \dots n` bedeute. Es ist
+
+.. math::
+
+   \varphi(h + \varkappa) = \sum_r c_r (h + \varkappa)^r = \sum_r c_r' h^r.
+
+Die Einführung von :math:`r!` an Stelle von :math:`h^r` darf unserer Verabredung gemäss erst nach der Anordnung nach Potenzen von :math:`h` erfolgen.
+
+Nach den Regeln des formalen Rechnens haben wir ferner:
+
+.. math::
+
+   \varphi(h + \varkappa) = (h + \varkappa)^{p-1} \frac{[(1 - \varkappa - h)(2 - \varkappa - h) \dots (n - \varkappa - h)]^p}{(p - 1)!}.
+
+Einer der in der Klammer stehenden Factoren wird gleich :math:`-h`,

@@ -1,0 +1,15 @@
+:folio: 0038
+:page: 36
+:language: de
+:unit: erlangen_program/sec_09
+
+tiver Connex-Elemente. Unter einem Connex-Elemente verstehe ich die Vereinigung eines Flächenelementes mit einem in ihm enthaltenen Linienelemente; consecutive Connexelemente heissen vereinigt gelegen, wenn nicht nur der Punct sondern auch das Linienelement des einen in dem Flächenelemente des anderen enthalten ist. Die (übrigens vorläufige) Bezeichnung: Connexelement bezieht sich auf die von *Clebsch* neuerdings [#f0038-1]_ in die Geometrie eingeführten Gebilde, welche durch eine Gleichung dargestellt werden, die gleichzeitig eine Reihe Punct- eine Reihe Ebenen- und eine Reihe Liniencoordinaten enthalten, und deren Analoga in der Ebene *Clebsch* als Connexe bezeichnet.
+
+.. unit-break:: erlangen_program/sec_10
+
+§. 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten.
+-----------------------------------------------------
+
+Es wurde bereits wiederholt hervorgehoben, wie bei der Anknüpfung der bisherigen Auseinandersetzungen an die räumliche Vorstellung nur der Wunsch massgebend war, die abstracten Begriffe durch Anlehnung an anschauliche Beispiele leichter entwickeln zu können. An und für sich sind die Betrachtungen von dem sinnlichen Bilde unabhängig und gehören dem allgemeinen Gebiete mathematischer Forschung an, das man als die Lehre von den ausgedehnten Mannigfaltigkeiten, oder (nach *Grassmann*) kurz als *Ausdehnungslehre* bezeichnet. Wie man die Uebertragung des Vorhergehenden vom Raume auf den blossen Mannigfaltigkeitsbegriff zu bewerkstelligen hat, ist ersichtlich. Es sei dabei nur noch einmal bemerkt, dass wir bei der abstracten Untersuchung, der Geometrie gegenüber, den Vortheil haben, die Gruppe von Transformationen, welche wir zu Grunde legen wollen, ganz willkürlich wählen zu können, während in der Geometrie eine kleinste Gruppe, die Hauptgruppe, von Vornherein gegeben war.
+
+.. [#f0038-1] Gött. Abhandlungen. 1872. (Bd. 17): Ueber eine Fundamentalaufgabe der Invariantentheorie, sowie namentlich Gött. Nachrichten 1872. Nr. 22: Ueber ein neues Grundgebilde der analytischen Geometrie der Ebene.

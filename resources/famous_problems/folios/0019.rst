@@ -1,0 +1,40 @@
+:folio: 0019
+:page: 7
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+darin, dass die Reihenfolge der Factoren von :math:`F(x)` eine andere wird. Man sieht also, dass :math:`F(x)` in der Weise von den Quadratwurzeln abhängig ist, dass es einerlei bleibt, ob diese positiv oder negativ genommen werden, d. h. in :math:`F(x)` können nur deren Quadrate vorkommen. :math:`F(x)` hat demnach rationale Coefficienten.
+
+10. Wir leiten nun folgenden Satz ab: *Genügt eine unserer conjugierten Grössen einer gegebenen Gleichung mit rationalen Coefficienten* :math:`f(x) = 0`, *so sind auch die übrigen conjugierten Grössen Wurzeln dieser Gleichung.*
+
+:math:`f(x)` braucht hier nicht gleich :math:`F(x)` zu sein und kann ausser den :math:`x_i` noch andere Wurzeln haben.
+
+Es sei eine der Grössen :math:`x`
+
+.. math::
+
+   x_1 = \alpha + \beta\sqrt{Q},
+
+wo :math:`\sqrt{Q}` einer der in :math:`x_1` enthaltenen Bestandteile :math:`\mu`\ ter Ordnung ist und :math:`\alpha` und :math:`\beta` nur noch von den übrigen Gliedern :math:`\mu`\ ter und niederer Ordnung abhängen. Dann muss es eine conjugierte Grösse
+
+.. math::
+
+   x'_1 = \alpha - \beta\sqrt{Q}
+
+geben. Setzen wir nun :math:`x_1` in die Gleichung :math:`f(x_1) = 0` ein und bringen wir :math:`f(x_1)` in Bezug auf :math:`\sqrt{Q}` in die Normalform, also
+
+.. math::
+
+   f(x_1) = A + B\sqrt{Q},
+
+so kann dieser Ausdruck nur Null werden, wenn :math:`A` und :math:`B` für sich verschwinden. Denn wäre dies nicht der Fall, so erhielten wir :math:`\sqrt{Q} = -\frac{A}{B}`; d. h. :math:`\sqrt{Q}` liesse sich durch die in :math:`A` und :math:`B` enthaltenen Ausdrücke :math:`\mu`\ ter und niederer Ordnung rational ausdrücken, was mit der von uns gemachten Annahme (siehe 4.), die Quadratwurzeln sollten unabhängig von einander sein, im Widerspruche ist.
+
+Setzen wir jetzt :math:`x'_1` in die Gleichung :math:`f(x)`, so erhalten wir :math:`f(x'_1) = A - B\sqrt{Q}`, und dies ist sicher gleich 0, da ja :math:`A` und :math:`B` einzeln verschwinden. Ist also :math:`x_1` eine Wurzel von :math:`f(x) = 0`, so ist es auch :math:`x'_1`. So fahren wir fort und erhalten das Resultat:
+
+*Ist* :math:`f(x_1) = 0`, *so wird* :math:`f(x)` *jedenfalls auch für alle diejenigen mit* :math:`x_1` *conjugierten Grössen verschwinden, die sich aus* :math:`x_1` *dadurch ergeben, dass man die Wurzeln* :math:`\mu`\ *ter Ordnung im Vorzeichen ändert.*
+
+Der Beweis für die übrigen conjugierten Grössen gestaltet sich in analoger Weise. Es hänge der Ausdruck :math:`x_1`, wie wir ohne Beschränkung der Allgemeinheit annehmen können, nur von zwei Bestandteilen :math:`\mu`\ ter Ordnung :math:`\sqrt{Q}` und :math:`\sqrt{Q'}` ab, so lässt sich :math:`f(x_1)` bezüglich dieser in folgende Normalform bringen:
+
+.. math::
+
+   \text{(a} \quad f(x_1) = p + q\sqrt{Q} + r\sqrt{Q'} + s\sqrt{Q}\sqrt{Q'} = 0.

@@ -1,7 +1,13 @@
-:title: Prefaces & Introduction (1897 English)
 :layout: book
 :canonical_id: Intro
+:breadcrumb_title: Intro
 :order: 1
+:folios: 0009, 0013, 0014, 0015
+:page: [III]–3
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Klein distinguishes practical drawing from theoretical straightedge-and-compass constructibility and states the fundamental theorem reducing constructions to rational operations and square roots.
+:card_image: part_1/ch_04/0079.g2.svg
+:media_style: vector
 
 .. _fp-intro-en:
 
@@ -72,3 +78,10 @@ Accordingly, to demonstrate that a geometric problem is *impossible* with straig
 
 * **Part I (Algebraic Expressions):** Problems whose unknown :math:`x` satisfies an algebraic equation over the :term:`domain of rationality <domain-of-rationality>` of the given data, where we determine the exact algebraic conditions for solvability by square roots—settling the Delian cube, angle trisection, the regular heptagon, and :person:`Gauss's <gauss>` constructible regular :math:`17`-gon.
 * **Part II (Transcendental Numbers and** :math:`\pi`): Problems—above all the quadrature and rectification of the circle—whose characteristic constant (:math:`e` or :math:`\pi`) satisfies *no* algebraic equation with rational coefficients whatsoever, culminating in :person:`Cantor's <cantor>` continuum proof, :person:`Gordan's <gordan>` proofs of :person:`Hermite's <hermite>` and :person:`Lindemann's <lindemann>` theorems, and mechanical integration via :person:`Abdank-Abakanowicz's <abakanowicz>` :term:`integraph <integraph>`.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

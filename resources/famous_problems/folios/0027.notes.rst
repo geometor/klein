@@ -1,0 +1,14 @@
+:folio: 0027
+:page: 15
+:language: de
+
+Philological Audit — Folio 0027 (p. 15)
+=======================================
+
+- **Printed page**: ``15`` (top right, recto; running header ``Die Kreisteilung.``).
+- **Unit**: ``famous_problems/part_1/ch_03`` (completes Art. 3; Art. 4; Art. 5).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``Congruenz``, ``muss``, ``ergiebt``, ``in der That``, ``repräsentieren``, ``andern``, ``Dividieren``, ``heisst``.
+  - Italics preserved for *Kreisteilungsgleichung*.
+  - Notice exact mathematical phrasing in Art. 3: ``h`` is called ``die kleinste Potenz von 2`` (meaning exponent of 2, faithfully transcribed as printed).
+- **Boundary cues**: Continues Art. 3 from folio ``0026`` (p. 14); Art. 5 continues on folio ``0028`` (p. 16: ``Der wesentliche Punkt des Beweises ist...``).

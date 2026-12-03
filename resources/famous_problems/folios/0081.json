@@ -1,0 +1,180 @@
+{
+  "folio": "0081",
+  "graphics": [
+    {
+      "id": "g0",
+      "graphic_id": "0081.g0",
+      "file": "0081.g0.png",
+      "svg_file": "",
+      "bbox": [
+        598,
+        66,
+        1144,
+        834
+      ],
+      "bbox_xyxy": [
+        598,
+        66,
+        1742,
+        900
+      ],
+      "type": "plate",
+      "kind": "plate",
+      "label": "Tafel II",
+      "caption": "Tafel II. Folding lithograph plate (Klein, Festschrift, 1895; Lith. u. Druck v. Eschenbach & Schaefer, Leipzig) showing Figs. VII–XII.",
+      "white_point": 247,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g1",
+      "graphic_id": "0081.g1",
+      "file": "0081.g1.png",
+      "svg_file": "0081.g1.svg",
+      "svg": "0081.g1.svg",
+      "bbox": [
+        620,
+        134,
+        214,
+        384
+      ],
+      "bbox_xyxy": [
+        620,
+        134,
+        834,
+        518
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. VII.",
+      "caption": "Fig. VII. Looped Conchoid of Nicomedes (verschlungene Conchoide, b > a) with pole O, vertical asymptote x = a, radial pencil of rays, and parameters a, b, r.",
+      "white_point": 247,
+      "publish_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0081.g2",
+      "file": "0081.g2.png",
+      "svg_file": "0081.g2.svg",
+      "svg": "0081.g2.svg",
+      "bbox": [
+        898,
+        138,
+        234,
+        358
+      ],
+      "bbox_xyxy": [
+        898,
+        138,
+        1132,
+        496
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. VIII.",
+      "caption": "Fig. VIII. Stretched Conchoid of Nicomedes (gestreckte Conchoide, b < a) with pole O, vertical asymptote x = a, radial pencil, and equal intervals b on both sides of the asymptote.",
+      "white_point": 247,
+      "publish_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0081.g3",
+      "file": "0081.g3.png",
+      "svg_file": "0081.g3.svg",
+      "svg": "0081.g3.svg",
+      "bbox": [
+        820,
+        480,
+        198,
+        356
+      ],
+      "bbox_xyxy": [
+        820,
+        480,
+        1018,
+        836
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. IX.",
+      "caption": "Fig. IX. Trisection of angle φ = ∠MOY using the Conchoid of Nicomedes and circle (M, b), showing all three real trisecting intersections A, A', A'' together with the rational intersection B.",
+      "white_point": 232,
+      "publish_png": false
+    },
+    {
+      "id": "g4",
+      "graphic_id": "0081.g4",
+      "file": "0081.g4.png",
+      "svg_file": "0081.g4.svg",
+      "svg": "0081.g4.svg",
+      "bbox": [
+        1236,
+        162,
+        442,
+        272
+      ],
+      "bbox_xyxy": [
+        1236,
+        162,
+        1678,
+        434
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. X.",
+      "caption": "Fig. X. Multi-branch Quadratrix of Dinostratus (y/x = tan(πy/2)) with generating unit circle and horizontal asymptotes y = 0, ±2, ±4.",
+      "white_point": 247,
+      "publish_png": false
+    },
+    {
+      "id": "g5",
+      "graphic_id": "0081.g5",
+      "file": "0081.g5.png",
+      "svg_file": "0081.g5.svg",
+      "svg": "0081.g5.svg",
+      "bbox": [
+        1092,
+        524,
+        248,
+        314
+      ],
+      "bbox_xyxy": [
+        1092,
+        524,
+        1340,
+        838
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. XI.",
+      "caption": "Fig. XI. Transcendental exponential curve y = e^x winding densely through the algebraic points (×) of the plane while meeting none except (0, 1).",
+      "white_point": 232,
+      "publish_png": false
+    },
+    {
+      "id": "g6",
+      "graphic_id": "0081.g6",
+      "file": "0081.g6.png",
+      "svg_file": "0081.g6.svg",
+      "svg": "0081.g6.svg",
+      "bbox": [
+        1460,
+        514,
+        208,
+        336
+      ],
+      "bbox_xyxy": [
+        1460,
+        514,
+        1668,
+        850
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. XII.",
+      "caption": "Fig. XII. Transcendental inverse sine curve y = arcsin x (x = sin y) winding densely through the algebraic points (×) of the plane while meeting none except the origin (0, 0).",
+      "white_point": 247,
+      "publish_png": false
+    }
+  ]
+}

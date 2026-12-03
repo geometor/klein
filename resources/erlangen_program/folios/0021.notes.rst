@@ -1,0 +1,15 @@
+:folio: 0021
+:page: 19
+:language: de
+
+Philological Audit — Folio 0021 (p. 19)
+=======================================
+
+- **Printed page**: ``19`` (centered over wavy rule; recto).
+- **Quire signature**: ``2*`` (bottom right).
+- **Section**: Continuation of ``§. 5.`` (unit ``erlangen_program/sec_05``).
+- **Footnotes**: ``1)`` → ``[#f0021-1]`` (Dedekind's algebraic *Körper* term from the 2nd ed. of Dirichlet's *Vorlesungen*). **Cross-folio footnote**: on p. 19 the footnote breaks after ``bezeichnet, wenn`` and concludes at the foot of p. 20 (folio ``0022``) with ``es aus gegebenen Elementen durch gegebene Operationen entstanden ist. (Zweite Auflage von Dirichlet's Vorlesungen.)``. Kept complete on ``0021.rst`` for Docutils and assembly integrity.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``dass bei dieser Repräsentation ... auszubilden haben.``, ``Körper``, and ``Dedekind`` (in footnote 1). Note period precedes the superscript footnote marker in ``ein Körper. 1)``.
+  - Authentic 1872 forms preserved: ``repräsentirt``, ``Vorneherein`` (one word here, vs. ``von Vorne herein`` on p. 18), ``Coordinaten``, ``eben so``, ``Coëfficienten`` (with diaeresis ``ë``, three times, including ``Kegelschnitts-Coëfficienten``), ``Gesammtheit``, ``bez.``, ``Punct``, ``heisse``, ``Dirichlet's``.
+- **Boundary cues**: Continues ``von beliebig vielen`` from folio ``0020``; ends cleanly at sentence boundary ``ein Körper.`` (prose continues flush-left at top of folio ``0022`` / p. 20; footnote 1 spills onto p. 20).

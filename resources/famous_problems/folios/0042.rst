@@ -1,0 +1,72 @@
+:folio: 0042
+:page: 30
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+Gerade. Diese schneidet auf der oberen Tangente
+:math:`\frac{4}{\eta_0}` ab. Es lässt sich dies leicht analytisch
+beweisen.
+
+Die Gleichung der Geraden :g:`1 <0041.g1:/ T E0 />` (s. Fig. 5)
+
+.. math::
+
+   2x + \eta_0 y = 2\eta_0
+
+und die des Kreises
+
+.. math::
+
+   x^2 + y(y - 2) = 0
+
+geben als die Coordinaten ihres Durchschnittspunktes:
+
+.. math::
+
+   x_1 = \frac{4\eta_0}{\eta_0^2 + 4}, \qquad
+   y_1 = \frac{2\eta_0^2}{\eta_0^2 + 4}.
+
+Dann wird die Gleichung der Geraden :g:`2 <0041.g1:/ O F0 />`:
+
+.. math::
+
+   y = \frac{\eta_0}{2}\, x.
+
+Ihr Durchschnittspunkt mit :math:`y = 2` ist folglich
+
+.. math::
+
+   x_2 = \frac{4}{\eta_0}.
+
+Noch einfacher gelangen wir mit einigen elementar-projectiven
+Betrachtungen zu demselben Ziel. Durch unsere Construction haben
+wir offenbar jedem Punkte :math:`x` der unteren Punktreihe einen
+und nur einen Punkt :math:`x'` der oberen zugeordnet, so zwar,
+dass dem Punkte :math:`x = \infty` der Punkt :math:`x' = 0`
+entspricht und umgekehrt. Da bei einer solchen Zuordnung ein
+linearer Zusammenhang bestehen muss, so wird die Abscisse
+:math:`x'` des oberen Punktes die Gleichung erfüllen:
+
+.. math::
+
+   x' = \frac{\text{const.}}{x}.
+
+Setzen wir :math:`x = 2`, so muss auch, wie aus der Figur
+hervorgeht, :math:`x' = 2` sein; es ist also
+:math:`\text{const.} = 4`.
+
+Zur Bestimmung von :math:`-\frac{1}{\eta_0}` auf der :math:`x`-Axe
+verbinden wir den Punkt :math:`-4` auf der oberen mit dem Punkte
+:math:`+1` auf der unteren Tangente. Den hierdurch auf dem
+verticalen Durchmesser bestimmten Punkt verbinden wir mit dem
+Punkte :math:`\frac{4}{\eta_0}` oben. Diese Gerade schneidet auf
+der :math:`x`-Axe das Stück :math:`-\frac{1}{\eta_0}` ab. Denn die
+Gerade 1
+
+.. math::
+
+   5y + 2x = 2
+
+und der verticale Durchmesser schneiden sich im Punkte
+:math:`x_1 = 0`, :math:`y_1 = \frac{2}{5}`; folglich ist die
+Gleichung der Geraden 2

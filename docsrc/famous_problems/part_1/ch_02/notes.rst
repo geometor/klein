@@ -1,8 +1,10 @@
-:type: notes
-:title: Part I, Ch. II: Delian Problem & Angle Trisection — Critical & Symbolic Notes
 :layout: book
-:canonical_id: Ch. II
+:type: notes
+:canonical_id: Ch. II (Notes)
+:breadcrumb_title: Notes
 :order: 2
+:folios: 0022, 0023, 0024
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_1-ch_02-notes:
 .. _fp-part1-ch_02-notes:
@@ -32,3 +34,29 @@ Cross-Corpus Links in GEOMETOR
 
 * **Pappus's Plane, Solid, and Linear Classification (`geometor/pappus`):** In :cite:`*Synagoge* Books III & IV <pappus:collection>`, :person:`Pappus <pappus>` reproved the failure of planar geometers who tried to solve *solid* problems (cube duplication and angle trisection) by *plane* loci (lines and circles) instead of conic sections. Klein's Chapter II supplies the exact algebraic proof that Pappus's ancient intuition lacked (and :ref:`Chapter V <fp-part1-ch5-higher-constructions-en>` exhibits the exact conic and conchoid/cissoid constructions).
 * **Euclid's Angle Bisection vs. Trisection (`geometor/euclid`):** Compare quadratic angle bisection (:cite:`*Elements* I.9 <euclid:elements>`, solving :math:`2\cos^2(\varphi/2) - 1 = \cos\varphi` of degree :math:`2^1`) with cubic trisection of degree :math:`3`.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0022 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0022.png>`__
+     - 10
+     - —
+     - Part I Ch. I Arts. 13–15 conclusion and Ch. II opening (Delian problem & trisection). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0022.notes.rst>`__)
+   * - `0023 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0023.png>`__
+     - 11
+     - Fig. 1. (``0023.g1.svg``)
+     - Part I Ch. II Arts. 2–3a with calibrated Fig. 1 (0023.g1.svg). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0023.notes.rst>`__)
+   * - `0024 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0024.png>`__
+     - 12
+     - Fig. 2. (``0024.g1.svg``)
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0024.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0024.notes.rst>`__)

@@ -1,0 +1,13 @@
+:folio: 0049
+:page: 37
+:language: de
+
+Philological Audit — Folio 0049 (p. 37)
+=======================================
+
+- **Printed page**: ``37`` (recto; running head ``über algebraische Constructionen.``).
+- **Unit**: ``famous_problems/part_1/ch_05`` (final page of Part I, Chapter V § 5).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Construction``, ``Conchoide``, ``construierter``, ``Dyck’schen``, ``pag. 227–230``, ``pag. 42–43``.
+  - Short closing page with a centered horizontal printer's tailpiece rule below the final paragraph, concluding the *Erster Abschnitt* (*Part I*).
+- **Boundary cues**: Continues ``praktischen Ausführung`` from folio ``0048`` / p. 36; *Zweiter Abschnitt* opens at the top of folio ``0050`` / p. 38.

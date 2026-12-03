@@ -1,0 +1,180 @@
+{
+  "folio": "0079",
+  "graphics": [
+    {
+      "id": "g0",
+      "graphic_id": "0079.g0",
+      "file": "0079.g0.png",
+      "svg_file": "",
+      "bbox": [
+        445,
+        55,
+        1280,
+        645
+      ],
+      "bbox_xyxy": [
+        445,
+        55,
+        1725,
+        700
+      ],
+      "type": "plate",
+      "kind": "plate",
+      "label": "Tafel I",
+      "caption": "Tafel I. Folding lithograph plate (Klein, Festschrift, 1895) showing Figs. I–VI.",
+      "white_point": 248,
+      "publish_png": true,
+      "invert_png": true
+    },
+    {
+      "id": "g1",
+      "graphic_id": "0079.g1",
+      "file": "0079.g1.png",
+      "svg_file": "0079.g1.svg",
+      "svg": "0079.g1.svg",
+      "bbox": [
+        606,
+        114,
+        428,
+        240
+      ],
+      "bbox_xyxy": [
+        606,
+        114,
+        1034,
+        354
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. I.",
+      "caption": "Fig. I. Staudt–Schröter construction of quadratic roots x₁, x₂ using a fixed unit circle and straightedge.",
+      "white_point": 248,
+      "publish_png": false
+    },
+    {
+      "id": "g2",
+      "graphic_id": "0079.g2",
+      "file": "0079.g2.png",
+      "svg_file": "0079.g2.svg",
+      "svg": "0079.g2.svg",
+      "bbox": [
+        460,
+        396,
+        754,
+        231
+      ],
+      "bbox_xyxy": [
+        460,
+        396,
+        1214,
+        627
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. II.",
+      "caption": "Fig. II. Poncelet–Steiner single-circle straightedge construction of the regular 17-gon (Gauss periods η₀, η₁, η₀', (η₀'), η₀'').",
+      "white_point": 248,
+      "publish_png": false
+    },
+    {
+      "id": "g3",
+      "graphic_id": "0079.g3",
+      "file": "0079.g3.png",
+      "svg_file": "0079.g3.svg",
+      "svg": "0079.g3.svg",
+      "bbox": [
+        1152,
+        144,
+        214,
+        194
+      ],
+      "bbox_xyxy": [
+        1152,
+        144,
+        1366,
+        338
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. III.",
+      "caption": "Fig. III. Cubic equation solved by intersecting the parabola x² = y with a rectangular hyperbola having asymptotes X₁, Y₁ parallel to the axes (three finite intersections).",
+      "white_point": 248,
+      "publish_png": false
+    },
+    {
+      "id": "g4",
+      "graphic_id": "0079.g4",
+      "file": "0079.g4.png",
+      "svg_file": "0079.g4.svg",
+      "svg": "0079.g4.svg",
+      "bbox": [
+        1450,
+        148,
+        226,
+        202
+      ],
+      "bbox_xyxy": [
+        1450,
+        148,
+        1676,
+        350
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. IV.",
+      "caption": "Fig. IV. Biquadratic equation solved by intersecting the parabola x² = y with a hyperbola having horizontal asymptote X₁ and inclined asymptote Y₁ (four finite intersections).",
+      "white_point": 248,
+      "publish_png": false
+    },
+    {
+      "id": "g5",
+      "graphic_id": "0079.g5",
+      "file": "0079.g5.png",
+      "svg_file": "0079.g5.svg",
+      "svg": "0079.g5.svg",
+      "bbox": [
+        1302,
+        383,
+        146,
+        281
+      ],
+      "bbox_xyxy": [
+        1302,
+        383,
+        1448,
+        664
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. V.",
+      "caption": "Fig. V. Geometric construction of the Cissoid of Diocles from a generating circle, vertical tangent, and radial chords through O.",
+      "white_point": 248,
+      "publish_png": false
+    },
+    {
+      "id": "g6",
+      "graphic_id": "0079.g6",
+      "file": "0079.g6.png",
+      "svg_file": "0079.g6.svg",
+      "svg": "0079.g6.svg",
+      "bbox": [
+        1522,
+        410,
+        160,
+        250
+      ],
+      "bbox_xyxy": [
+        1522,
+        410,
+        1682,
+        660
+      ],
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. VI.",
+      "caption": "Fig. VI. Duplication of the cube (Delian problem) using the Cissoid of Diocles to construct λ³ on the Y-axis from λ on the vertical tangent.",
+      "white_point": 248,
+      "publish_png": false
+    }
+  ]
+}

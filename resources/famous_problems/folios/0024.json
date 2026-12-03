@@ -1,0 +1,23 @@
+{
+  "folio": "0024",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0024.g1.png",
+      "svg_file": "0024.g1.svg",
+      "svg": "0024.g1.svg",
+      "bbox": [
+        285,
+        1005,
+        740,
+        738
+      ],
+      "white_point": 247,
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 2.",
+      "caption": "Fig. 2. Geometrische Deutung der Wurzeln von x³ = cos φ + i sin φ als Ecken eines gleichseitigen Dreiecks auf dem Einheitskreise.",
+      "publish_png": false
+    }
+  ]
+}

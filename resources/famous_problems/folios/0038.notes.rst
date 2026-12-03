@@ -1,0 +1,15 @@
+:folio: 0038
+:page: 26
+:language: de
+
+Philological Audit — Folio 0038 (p. 26)
+=======================================
+
+- **Printed page**: ``26`` (verso; running head ``Das reguläre 17-Eck.``).
+- **Unit**: ``famous_problems/part_1/ch_04`` (Chapter IV, closing of § 6 and opening of § 7).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Construction``, ``giebt``, ``Uebersetzung``, ``Excurs``, ``gegen einander`` (two words), ``Unnötiges``, ``Dem gegenüber`` (two words), ``geometria del compasso`` (lowercase as printed), ``Mascheroni’s``, ``Mascheroni’schen``, ``Carnot’s``, ``géométrie de position``, ``construieren``, ``Vergl.``, ``Perspective``.
+  - Notation detail: In the fourth displayed equation, the third term is printed ``(\eta_0)'`` (with prime outside the closing parenthesis, whereas p. 22–25 print ``(\eta_0')``); preserved faithfully.
+  - Ink speck: A small vertical print mark appears immediately above the closing parenthesis in ``- 2(1 - \sqrt{17})\sqrt{34 - 2\sqrt{17}}``; verified mathematically as a non-textual type-edge speck rather than a prime.
+  - Punctuation preserved verbatim: ``die Mascheroni’schen Constructionen. (1880, Halle.)``.
+- **Boundary cues**: Ends cleanly at paragraph end ``1774.)``; § 7 continues on folio ``0039`` / p. 27.

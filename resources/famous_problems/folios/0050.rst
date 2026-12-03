@@ -1,0 +1,47 @@
+:folio: 0050
+:page: 38
+:language: de
+:unit: famous_problems/part_2/ch_01
+
+Zweiter Abschnitt. Die transcendenten Zahlen und die Quadratur des Kreises.
+===========================================================================
+
+I. Kapitel. Der Cantor’sche Beweis von der Existenz transcendenter Zahlen.
+--------------------------------------------------------------------------
+
+1. Trägt man, wie üblich, die Zahlen als Punkte auf der
+Abscissenaxe auf, und beschränkt man sich dabei auf die rationalen
+Zahlen, so wird die Abscissenaxe durch die erhaltene Punktreihe
+„überall dicht“ erfüllt, d. h. in jedem noch so kleinen
+Zwischenraume liegen unendlich viele solche Punkte. Doch wird, wie
+schon die Alten erkannten, hierdurch das Continuum nicht erschöpft;
+zwischen die rationalen schieben sich vielmehr die irrationalen
+Zahlen ein; die Frage müsste sein, ob sich innerhalb der
+irrationalen Zahlen auch noch Unterscheidungen machen lassen.
+
+Wir definieren zunächst die sogenannten *algebraischen Zahlen*,
+indem wir sagen: Ist
+
+.. math::
+
+   a_0 \omega^n + a_1 \omega^{n-1} + \cdots + a_{n-1} \omega + a_n = 0
+
+eine algebraische Gleichung mit ganzzahligen Coefficienten, so soll
+jede Wurzel dieser Gleichung (wobei für uns selbstverständlich nur
+die reellen Wurzeln in Betracht kommen) eine algebraische Zahl
+heissen. Die rationalen Zahlen ergeben sich hier als Specialfall
+aus der Gleichung
+
+.. math::
+
+   a_0 \omega + a_1 = 0.
+
+Wir fragen nun insbesondere: Ist durch die Gesamtheit der reellen
+algebraischen Grössen ein Continuum hergestellt, oder haben wir in
+ihnen noch eine discrete Punktreihe, in deren Lücken sich andere
+Zahlen einreihen lassen? Diese neuen, die sogenannten
+*transcendenten* Zahlen, müssten also dadurch charakterisiert sein,
+dass sie nicht als Wurzeln einer algebraischen Gleichung mit
+ganzzahligen Coefficienten erhalten werden können.
+
+Die berührte Frage ist zuerst von Liouville (Comptes rendus

@@ -1,0 +1,15 @@
+:folio: 0022
+:page: 10
+:language: de
+
+Philological Audit — Folio 0022 (p. 10)
+=======================================
+
+- **Printed page**: ``10`` (top left, verso; running header ``Das Delische Problem``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Arts. 13–15), followed by mid-page ``.. unit-break:: famous_problems/part_1/ch_02`` immediately before ``II. Kapitel.`` / **Das Delische Problem und die Drittteilung des Winkels.** (Arts. 1–2).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``constant``, ``u. s. w.``, ``Schliesslich``, ``In der That``, ``Constant(en)``, ``\nu``\ ``te``, ``gewiss``, ``ergiebt``, ``Drittteilung``, ``irreducibel``, ``existieren``, ``reducibel``, ``Factor``, ``complex``, ``Vervielfältigung``.
+  - Italics used for the minimal-polynomial power statement, the main theorem (*Der Grad der irreduciblen Gleichung...*), its converse (Art. 15), *Delische Problem*, *Verdoppelung des Würfels*, and *geometrische Construction mit Zirkel und Lineal unausführbar*.
+  - Displayed equation ``2^m = \nu \cdot M.`` prints a low dot ``\nu . M.`` on the baseline.
+- **Physical notes**: Faint reader's pencil underlining beneath ``Polynom`` and diagonal tick mark near ``\varphi(x)`` in Art. 13.
+- **Boundary cues**: Continues Art. 13 from folio ``0021`` (p. 9); Art. 2 of Ch. II ends mid-sentence at ``als eine rationale`` (continues on folio ``0023`` / p. 11 with ``Function von \lambda bestimmen lässt.``).

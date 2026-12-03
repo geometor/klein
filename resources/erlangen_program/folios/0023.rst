@@ -1,0 +1,18 @@
+:folio: 0023
+:page: 21
+:language: de
+:unit: erlangen_program/sec_06
+
+sind; den einzelnen Autoren, die in dieser Richtung arbeiteten, wird eine solche methodische Auffassung nicht fern gelegen haben.
+
+Die Parallele zwischen dieser Geometrie der reciproken Radien und der projectivischen ergibt sich, sowie einmal die Frage nach einem Vergleiche vorhanden ist, von selbst, und es mag daher nur ganz im Allgemeinen auf die folgenden Puncte aufmerksam gemacht werden:
+
+In der projectivischen Geometrie sind Punct, Gerade, Ebene die Elementar-Begriffe. Kreis und Kugel sind nur specielle Fälle von Kegelschnitt und Fläche zweiten Grades. Das unendlich Ferne der elementaren Geometrie erscheint als Ebene; das Fundamentalgebilde, auf welches sich die elementare Geometrie bezieht, ist ein unendlich ferner, imaginärer Kegelschnitt.
+
+In der Geometrie der reciproken Radien sind Punct, Kreis und Kugel die Elementarbegriffe. Gerade und Ebene sind specielle Fälle der letzteren, dadurch charakterisirt, dass sie einen, im Sinne der Methode übrigens nicht weiter ausgezeichneten Punct, den unendlich fernen Punct enthalten. Die elementare Geometrie erwächst, so wie man diesen Punct fest denkt.
+
+Die Geometrie der reciproken Radien ist einer Einkleidung fähig, welche sie neben die Theorie der binären Formen und die Liniengeometrie stellt, falls man die letzteren in der Weise behandelt, wie das im vorigen Paragraphen angedeutet wurde. Wir mögen zu diesem Zwecke die Betrachtung zunächst auf ebene Geometrie und also auf Geometrie der reciproken Radien in der Ebene\ [#f0023-1]_ beschränken.
+
+Es wurde bereits des Zusammenhangs gedacht, der zwischen der elementaren Geometrie der Ebene und der projectivischen Geometrie der mit einem ausgezeichneten
+
+.. [#f0023-1] Geometrie der reciproken Radien auf der Geraden ist mit der projectivischen Untersuchung der Geraden gleichbedeutend, da die bez. Umformungen die nämlichen sind. Man kann daher auch in der Geometrie der reciproken Radien von einem *Doppelverhältnisse* von vier Puncten einer Geraden und weiterhin eines Kreises reden.

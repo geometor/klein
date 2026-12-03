@@ -1,0 +1,16 @@
+:folio: 0024
+:page: 22
+:language: de
+:unit: erlangen_program/sec_06
+
+Puncte versehenen Fläche zweiten Grades besteht (§. 4). Sieht man von dem ausgezeichneten Puncte ab und betrachtet also die projectivische Geometrie auf der Fläche an sich, so hat man ein Bild der Geometrie der reciproken Radien in der Ebene. Denn man überzeugt sich leicht\ [#f0024-1]_, dass der Transformationsgruppe der reciproken Radien in der Ebene vermöge der Abbildung der Fläche zweiten Grades die Gesammtheit der linearen Transformationen der letzteren in sich selbst entspricht. Man hat also:
+
+*Geometrie der reciproken Radien in der Ebene und projectivische Geometrie auf einer Fläche zweiten Grades ist dasselbe,* und ganz entsprechend:
+
+*Geometrie der reciproken Radien im Raume ist mit der projectivischen Behandlung einer Mannigfaltigkeit gleichbedeutend, die durch eine quadratische Gleichung zwischen fünf homogenen Veränderlichen dargestellt wird.*
+
+Die Raumgeometrie ist also durch die Geometrie der reciproken Radien in ganz dieselbe Verbindung mit einer Mannigfaltigkeit von vier Dimensionen gesetzt, wie vermöge der Liniengeometrie mit einer Mannigfaltigkeit von fünf Ausdehnungen.
+
+Die Geometrie der reciproken Radien in der Ebene gestattet, sofern man nur auf reelle Transformationen achten will, noch nach einer anderen Seite eine interessante Darstellung, resp. Verwendung. Breitet man nämlich eine complexe Variable :math:`x+iy` in gewöhnlicher Weise in der Ebene aus, so entspricht ihren linearen Transformationen die Gruppe der reciproken Radien, mit der erwähnten Beschränkung auf das Reelle. Die Untersuchung der Functionen einer complexen Veränderlichen, die beliebigen linearen Transformationen unterworfen gedacht ist, ist aber nichts Anderes, als was bei einer etwas abgeänderten Darstellungsweise Theorie der binären Formen genannt wird. Also:
+
+.. [#f0024-1] Vergleiche die bereits genannte Arbeit: Ueber Liniengeometrie und metrische Geometrie. Math. Annalen Bd. V.

@@ -1,0 +1,16 @@
+:folio: 0053
+:page: 41
+:language: de
+
+Philological Audit — Folio 0053 (p. 41)
+=======================================
+
+- **Printed page**: ``41`` (recto; running head ``transcendenter Zahlen.``).
+- **Unit**: ``famous_problems/part_2/ch_01`` (Part II, Chapter I, closing of § 2 and opening of § 3).
+- **Printed erratum preserved diplomatically**:
+  - In the ``N = 4, n = 2, |a_0| = |a_1| = |a_2| = 1`` row of the table, the second quadratic equation prints ``x^2 - x + 1 = 0`` (whose roots are non-real) instead of ``x^2 - x - 1 = 0`` (whose real roots ``-0,61803`` and ``+1,61803`` appear in the ``\omega`` column). Retained verbatim as printed in 1895.
+  - Repeating decimals ``\pm 1/3`` printed as ``-0,3333.;`` and ``+0,3333.;`` with a single trailing period.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Grösse``, ``Columne``, ``Abscissenaxe``, ``giebt``, ``irgend einer``, ``Continuum``, ``grössere``, ``transcendenter``, ``zu Grunde``.
+  - Italicized sentences preserved verbatim.
+- **Boundary cues**: Continues the Cantor height table from folio ``0052`` / p. 40; ends mid-sentence ``tabellarisch als`` continuing into ``Decimalbrüche aufgeschrieben,`` at the top of folio ``0054`` / p. 42.

@@ -1,0 +1,60 @@
+:folio: 0068
+:page: 56
+:language: de
+:unit: famous_problems/part_2/ch_04
+
+.. math::
+
+   \begin{aligned}
+   \varphi(h) = \frac{h^{p-1}}{(p - 1)!} &\left\{ (\varkappa_1 - h)(\varkappa_2 - h) \dots (\varkappa_N - h) \right\}^p \cdot a^{Np} a^{N'p} a^{N''p} \dots \\
+   &\left\{ (\lambda_1 - h)(\lambda_2 - h) \dots (\lambda_{N'} - h) \right\}^p \cdot b^{Np} b^{N'p} b^{N''p} \dots \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot ,
+   \end{aligned}
+
+indem wir unter :math:`p` eine Primzahl verstehen, welche wir
+
+.. math::
+
+   > |C_0|,\; > |a|,\; > |b|,\; \dots > |a_N|,\; > |b_{N'}|,\; \dots
+
+machen und später sogar unbegrenzt wachsen lassen.
+
+Die Potenzen :math:`a^{Np}, b^{N'p}, \dots` sind hinzugefügt worden, damit wir bei der Entwicklung nach Potenzen von :math:`h` symmetrische Functionen der Grössen
+
+.. math::
+
+   \begin{aligned}
+   &a \varkappa_1,\; a \varkappa_2, \dots a \varkappa_N, \\
+   &b \lambda_1,\; b \lambda_2, \dots b \lambda_{N'}, \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot
+   \end{aligned}
+
+also reelle rationale ganze Zahlen erhalten. Weiter unten werden wir noch die Ausdrücke
+
+.. math::
+
+   \sum_\nu \varphi(\varkappa_\nu + h),\quad \sum_\nu \varphi(\lambda_\nu + h) \dots
+
+entwickeln; und damit auch hier die Coefficienten (abgesehen von dem Nenner :math:`(p - 1)!`) reelle rationale ganze Zahlen sind, ist die Hinzunahme der Potenzen :math:`a^{N'p}, a^{N''p} \dots b^{Np}, b^{N''p} \dots` erforderlich.
+
+Es handelt sich zuerst darum, einzusehen, dass :math:`\varphi(h)` eine von Null verschiedene ganze Zahl ist. Nach Potenzen von :math:`h` geordnet, wird
+
+.. math::
+
+   \varphi(h) = \sum_{r=p-1}^{r=Np+N'p+\dots+p-1} c_r h^r.
+
+Alle Coefficienten sind hierin, abgesehen von dem überall auftretenden Nenner :math:`(p - 1)!`, ganze Zahlen.
+
+Der Factor des ersten Gliedes :math:`h^{p-1}` beispielsweise ist:
+
+.. math::
+
+   \begin{aligned}
+   &\frac{1}{(p - 1)!} (a \varkappa_1 \cdot a \varkappa_2 \dots a \varkappa_N)^p a^{N'p} a^{N''p} \dots \\
+   &\quad \cdot (b \lambda_1 \cdot b \lambda_2 \dots b \lambda_{N'})^p b^{Np} b^{N''p} \dots \\
+   &\qquad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &\qquad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \quad \cdot \\
+   &= \frac{1}{(p - 1)!} (-1)^{Np+N'p+\dots} (a_N a^{N-1})^p a^{N'p} a^{N''p} \dots (b_{N'} b^{N'-1})^p b^{Np} b^{N''p} \dots.
+   \end{aligned}

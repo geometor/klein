@@ -1,11 +1,16 @@
-:title: Part II, Chs. IV–V: The Transcendence of π and the Integraph (1897 English)
 :layout: book
 :canonical_id: Ch. IV
+:breadcrumb_title: Ch. IV
 :order: 4
+:folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
+:page: 53–66
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Generalizing Gordan's method to symmetric sums over algebraic conjugates proves Lindemann's theorem, the transcendence of pi, and Abakanowicz's mechanical integraph quadrature.
+:card_image: 0081.g5.svg
+:media_style: vector
 
 .. _fp-part_2-ch_04-en:
 .. _fp-part2-ch_04-en:
-.. _fp-ch_04-en:
 .. _fp-part2-ch4-lindemann-pi-en:
 
 Part II, Chapters IV–V — The Transcendence of π and the Integraph
@@ -137,7 +142,7 @@ A weighted, sharp-edged vertical steering roller is held strictly parallel to th
 
 in one continuous stroke!
 
-.. picture:: /_static/figures/fig_integraph_quadrature.svg
+.. picture:: 0077.g1.svg
    :alt: Abdank-Abakanowicz's Mechanical Integraph Quadrature of the Circle x^2 + y^2 = r^2
    :caption: Mechanical Quadrature of the Circle by Abdank-Abakanowicz's Integraph (Klein Ch. V, §§ 2–3, Fig. 16): Guiding stylus on x^2 + y^2 = r^2 sets roller slope tan(theta) = y, tracing Y = (r^2/2) arcsin(x/r) + (x/2) sqrt(r^2 - x^2) with exact intercepts +-pi*r^2/4 and +-pi*r^2/2.
 
@@ -153,3 +158,18 @@ consisting of congruent repeating branches:
 * Along the **vertical tangents** :math:`X = \pm r`, the branches cut off :math:`\pm\frac{\pi r^2}{4},\; \pm\frac{3\pi r^2}{4},\; \dots`.
 
 Setting :math:`r = 1`, the integraph pen traces :math:`\frac{\pi}{4}`, :math:`\frac{\pi}{2}`, and :math:`\pi` directly, smoothly, and sharply—realizing an actual constructive quadrature of the circle by continuous mechanical motion along the very path envisioned by the ancient inventors of the :term:`quadratrix <quadratrix>`.
+
+.. picture:: 0081.g5.svg
+   :alt: Exponential curve y = e^x winding through algebraic points (1895 Tafel II Fig. XI)
+   :caption: **Fig. XI (1895, Tafel II).** The curve :math:`y = e^x` threading between the dense algebraic points of the plane without meeting any save :math:`(0, 1)`.
+
+.. picture:: 0081.g6.svg
+   :alt: Inverse sine curve y = arcsin x winding through algebraic points (1895 Tafel II Fig. XII)
+   :caption: **Fig. XII (1895, Tafel II).** The curve :math:`y = \arcsin x` avoiding every algebraic point of the plane except the origin :math:`(0, 0)`.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

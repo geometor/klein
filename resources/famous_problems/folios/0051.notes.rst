@@ -1,0 +1,14 @@
+:folio: 0051
+:page: 39
+:language: de
+
+Philological Audit — Folio 0051 (p. 39)
+=======================================
+
+- **Printed page**: ``39`` (recto; running head ``transcendenter Zahlen.``).
+- **Unit**: ``famous_problems/part_2/ch_01`` (Part II, Chapter I, closing of § 1 and opening of § 2).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Liouville’s``, ``in der That``, ``transcendenter``, ``compliciert``, ``Ueber``, ``in Folgendem`` (exact printed phrasing), ``gewissermassen``, ``numerierten``, ``ein-eindeutig``, ``auf einander``, ``grossen``, ``„gross“``, ``Gesamtheit``.
+  - Italicized technical terms and theorem formulations preserved verbatim (``*abzählbare Menge*``, ``„*Mächtigkeit*“``, and the three displayed/inline italicized statements).
+  - Bijection display preserves ``0, 1, 2, 3, \dots, n, \dots`` aligned over ``0, 2, 4, 6, \dots, 2n, \dots`` verbatim from the 1895 scan (including initial ``0``).
+- **Boundary cues**: Continues ``(Comptes rendus`` from folio ``0050`` / p. 38; ends mid-sentence ``algebraischen Zahlen,`` continuing into ``indem wir alle reellen Wurzeln`` at the top of folio ``0052`` / p. 40.

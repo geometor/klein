@@ -1,0 +1,16 @@
+:folio: 0071
+:page: 59
+:language: de
+
+Philological Audit — Folio 0071 (p. 59)
+=======================================
+
+- **Printed page**: ``59`` (top right); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Completes Part II, Ch. IV, § 2 and begins § 3 (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Hermite’schen``, ``dass``, ``multiplicieren``, ``complex``, ``Constanten``, ``Bestandteil``, ``lässt``, ``folgendermassen``.
+  - In the second displayed equation, Teubner omits the plus signs flanking the ellipsis inside parentheses: ``e^{\varkappa_2}\varphi(h) \dots e^{\varkappa_N}\varphi(h)``; preserved verbatim.
+  - Section number ``3.`` escaped as ``3\.``.
+- **Boundary cues**: Continues sentence from folio ``0070`` (p. 58); ends at trailing comma of the final equation (continues on folio ``0072`` / p. 60 with ``wo q_{r,\varkappa} eine complexe Grösse bedeutet,``).

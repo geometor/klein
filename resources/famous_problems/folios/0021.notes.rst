@@ -1,0 +1,14 @@
+:folio: 0021
+:page: 9
+:language: de
+
+Philological Audit — Folio 0021 (p. 9)
+======================================
+
+- **Printed page**: ``9`` (top right, recto; running header ``die sich durch Quadratwurzeln lösen lassen.``).
+- **Unit**: ``famous_problems/part_1/ch_01`` (completes Art. 12a; Arts. 12b–12e; opens Art. 13).
+- **Typography & 1895 orthography**:
+  - Authentic 1895 forms preserved: ``liesse``, ``liessen``, ``conjugierten``, ``irreducibel``, ``andern``, ``sämtliche``, ``von einander``, ``multiplicative Constante``, ``Coefficienten``, ``reducibel``, ``unsrer``, ``mit einander``, ``ausserdem``, ``muss``.
+  - Italics preserved for each theorem clause in 12b–12d, ``*Gleichung*``, ``*einzige*``, and ``*die*``.
+- **Physical notes**: Faint reader's pencil letter ``P`` in right margin beside line 32 (Art. 13).
+- **Boundary cues**: Continues Art. 12a proof from folio ``0020`` (p. 8); Art. 13 continues on folio ``0022`` (p. 10: ``Dasselbe gilt, wenn F_2(x) nicht constant ist...``).

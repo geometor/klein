@@ -1,12 +1,13 @@
-:type: summary
-:title: Part II, Ch. II: Historical Survey of π — Analytical Summary
 :layout: book
-:canonical_id: Ch. II
+:type: summary
+:canonical_id: Ch. II (Summary)
+:breadcrumb_title: Summary
 :order: 2
+:folios: 0055, 0056, 0057, 0058, 0059
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_2-ch_02-summary:
 .. _fp-part2-ch_02-summary:
-.. _fp-ch_02-summary:
 .. _fp-part2-ch2-history-pi-summary:
 
 Part II, Chapter II — Analytical Summary

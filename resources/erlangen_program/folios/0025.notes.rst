@@ -1,0 +1,18 @@
+:folio: 0025
+:page: 23
+:language: de
+
+Philological Audit — Folio 0025 (p. 23)
+=======================================
+
+- **Printed page**: ``23`` (centered over wavy rule; recto).
+- **Sections**:
+  - Closing of ``§. 6.`` (unit ``erlangen_program/sec_06``).
+  - Mid-page ``.. unit-break:: erlangen_program/sec_07`` immediately before ``§. 7.`` (*Erweiterungen des Vorangehenden. Lie's Kugelgeometrie.*).
+- **Footnotes**: ``1)`` → ``[#f0025-1]`` (``Vergl. Note VII.``), ``2)`` → ``[#f0025-2]`` (Lie, *Partielle Differentialgleichungen und Complexe. Math. Annalen V.* — faint high-space ink mark after ``Differentialgleichungen`` is non-textual).
+- **1872 printer's typo & orthographic variants**:
+  - ``namentlieh`` (line 31, printer's typo ``e`` for ``c`` in ``namentlich``; preserved verbatim).
+  - Coexisting plural variants on the same page: ``Variabeln`` (line 4) and ``Variablen`` (line 16).
+  - *Sperrdruck* rendered as italics: both theorems on the real-plane and real-sphere representations of binary forms.
+  - Authentic 1872 forms preserved: ``reciproken``, ``Werthe``, ``repräsentirt``, ``thut``, ``cubischen``, ``Lie's``, ``coordinirt``, ``Complexe``.
+- **Boundary cues**: Follows ``Also:`` at bottom of folio ``0024``; ends mid-sentence at ``in ihrer Beziehung`` (continues on folio ``0026`` / p. 24).

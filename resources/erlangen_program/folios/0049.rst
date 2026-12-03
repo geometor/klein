@@ -1,0 +1,36 @@
+:folio: 0049
+:page: 47
+:language: de
+:unit: erlangen_program/notes/note_06
+
+Krümmung, je nachdem der Complex ein allgemeiner oder ein specieller (eine Gerade) ist. An die Auszeichnung eines Complexes ist namentlich auch die Geltung eines absoluten Bogenelement's geknüpft. Unabhängig davon sind die Fortschreitungsrichtungen zu benachbarten Geraden, welche die gegebene schneiden, von der Länge Null, und auch kann man von einem Winkel reden, den zwei beliebige Fortschreitungsrichtungen mit einander bilden [#f0049-1]_.
+
+.. unit-break:: erlangen_program/notes/note_07
+
+VII. Zur Interpretation der binären Formen.
+-------------------------------------------
+
+Es mag hier der übersichtlichen Gestalt gedacht werden, welche, unter Zugrundelegung der Interpretation von :math:`x+iy` auf der Kugelfläche, dem Formensysteme der cubischen und der biquadratischen binären Form ertheilt werden kann.
+
+Eine cubische binäre Form :math:`f` hat eine cubische Covariante :math:`Q`, eine quadratische :math:`\Delta`, und eine Invariante :math:`R` [#f0049-2]_. Aus :math:`f` und :math:`Q` setzt sich eine ganze Reihe von Covarianten sechsten Grades
+
+.. math::
+
+   Q^2 + \lambda \cdot Rf^2
+
+zusammen, unter denen auch :math:`\Delta^3` enthalten ist. Man kann zeigen [#f0049-3]_, dass jede Covariante der cubischen Form in solche Gruppen von sechs Puncten zerfallen muss. Insofern :math:`\lambda` complexe Werthe annehmen kann, gibt es zweifach unendlich viele derselben.
+
+Das ganze so umgrenzte Formensystem kann auf der Kugel nun folgendermassen repräsentirt werden. Durch geeignete lineare Transformation der Kugel in sich selbst bringe man die drei Puncte, welche :math:`f` repräsentiren, in drei äquidistante Puncte eines grössten Kreises. Derselbe mag als Aequator bezeichnet sein; auf ihm haben die drei Puncte :math:`f` die geographische Länge :math:`0^\circ, 120^\circ, 240^\circ`. So wird :math:`Q` durch die Puncte des Aequator's mit der Länge :math:`60^\circ, 180^\circ, 300^\circ`, :math:`\Delta` durch die beiden Pole vorgestellt. Jede Form :math:`Q^2 + \lambda Rf^2` ist durch 6 Puncte repräsentirt, deren geographische Breite und Länge, unter :math:`\alpha` und :math:`\beta` beliebige Zahlen verstanden, in dem folgenden Schema enthalten ist:
+
+.. math::
+
+   \begin{array}{c|c|c|c|c|c|}
+   \alpha & \alpha & \alpha & -\alpha & -\alpha & -\alpha \\
+   \beta & 120+\beta & 240+\beta & -\beta & 120-\beta & 240-\beta
+   \end{array}
+
+.. [#f0049-1] Vergl. den Aufsatz: Ueber Liniengeometrie und metrische Geometrie. Math. Ann. Bd. V. p. 271.
+
+.. [#f0049-2] Vergl. hiezu die betr. Abschnitte von *Clebsch*: Theorie der binären Formen.
+
+.. [#f0049-3] Durch Betrachtung der linearen Transformationen von :math:`f` in sich selbst. vergl. Math. Ann. IV. p. 352.

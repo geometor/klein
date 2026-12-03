@@ -1,0 +1,15 @@
+:folio: 0009
+:page: 7
+:language: de
+
+Philological Audit — Folio 0009 (p. 7)
+======================================
+
+- **Printed page**: ``7`` (centered over wavy rule; recto).
+- **Section**: Continuation of ``§. 1.`` (unit ``erlangen_program/sec_01``) — contains the celebrated two-part formulation of the Erlangen Program.
+- **Footnotes**: None.
+- **1872 printer's typo**: Line 12 literally prints ``Streifen wird jetzt`` (for ``Streifen wir jetzt``); preserved verbatim in the diplomatic transcription.
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: opening continuation ``Transformationen der Hauptgruppe nicht geändert.``, the converse thesis ``Geometrische Eigenschaften sind durch ihre Unveränderlichkeit gegenüber den Transformationen der Hauptgruppe characterisirt.``, and both standalone display formulations of the general problem. Note that ``Gruppen.`` (line 18) is set in normal Roman type (not letter-spaced).
+  - Authentic 1872 forms preserved: ``characterisirt``, ``formulirte``, ``Punctes``, ``entwickele``.
+- **Boundary cues**: Continues ``durch die`` from folio ``0008``; closes with complete paragraph ``Invariantentheorie.`` before closing paragraph of ``§. 1.`` on folio ``0010`` / p. 8.

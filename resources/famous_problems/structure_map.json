@@ -1,0 +1,1034 @@
+{
+  "edition": "famous_problems",
+  "title": "Vorträge über ausgewählte Fragen der Elementargeometrie (Leipzig: B. G. Teubner, 1895)",
+  "source": "Bayerische Staatsbibliothek München (MDZ): bsb11651203",
+  "collections": [
+    {
+      "path": "",
+      "title": "Famous Problems of Elementary Geometry",
+      "rubric": "*Vorträge über ausgewählte Fragen der Elementargeometrie* — Felix Klein (Leipzig, 1895 / tr. W. W. Beman & D. E. Smith, 1897)",
+      "anchors": [
+        "fp-index"
+      ],
+      "meta": {
+        "type": "book",
+        "navigation": "header",
+        "order": 1,
+        "nav_title": "Famous Problems",
+        "breadcrumb_title": "Famous Problems",
+        "layout": "book",
+        "title": "Famous Problems of Elementary Geometry",
+        "book_title": "Famous Problems of Elementary Geometry",
+        "book_subtitle": "Vorträge über ausgewählte Fragen der Elementargeometrie — Felix Klein (1895 / tr. Beman & Smith, 1897)",
+        "author": "Felix Klein",
+        "year": 1895,
+        "edition_year": 1897,
+        "folios": "0007, 0008",
+        "tracks": "English: index | German (1895): title-de | Summary: summary",
+        "excerpt": "Klein's celebrated lectures establishing the algebraic criteria for geometric constructibility and proving the transcendence of e and pi.",
+        "kicker": "Editio Princeps · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II + Tafel I–II · 4 Tracks",
+        "description": "Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon, and the transcendence of e and pi.",
+        "card_image": "part_1/ch_04/0079.g2.svg",
+        "media_style": "vector"
+      },
+      "collection": {
+        "sort": "order"
+      },
+      "collection_heading": "Parts & Plates",
+      "intro": [
+        ".. container:: title-page\n\n   | **Felix Klein**\n   | *Famous Problems of Elementary Geometry* (1897)\n   | *Vorträge über ausgewählte Fragen der Elementargeometrie* (1895)\n   |\n   | The Duplication of the Cube, Trisection of an Angle, and Quadrature of the Circle\n   |\n   | **Editio Princeps (1895):** Ausgearbeitet von :person:`F. Tägert <taegert>`, Leipzig: B. G. Teubner, 1895 (BSB MDZ ``bsb11651203``, 88 folios, 22 calibrated diagrams + Tafel I–II)\n   | **Authorized English Edition (1897):** Translated by :person:`W. W. Beman <beman>` and :person:`D. E. Smith <smith>`, Boston & London: Ginn & Company, 1897\n   | **Digital Edition:** Synchronized 4-Track Codex (*English · German 1895 · Summary · Notes*) with exact symbolic verifiers",
+        ".. epigraph::\n\n   “An analytic expression is constructible with straightedge and compasses if, and only if, it can be derived from the known quantities by a finite number of rational operations and square roots.”\n\n   — :person:`Felix Klein <klein>`, *Introduction* (1895, S. 3 · 1897, p. 4)"
+      ],
+      "extra_blocks": [
+        "Scholarly Apparatus\n-------------------\n\n* :doc:`People </people/index>` — Prosopographical register of 52 geometers, algebraists, and translators.\n* :doc:`Bibliography </bibliography/index>` — Systematic bibliography of 36 primary imprints, editions, and sister treatises.\n* :doc:`Concordance </concordance/index>` — Cross-corpus concordance across nine GEOMETOR sister repositories.\n* :doc:`Glossary </glossary>` — Bilingual technical glossary defining foundational concepts.",
+        ".. toctree::\n   :hidden:\n\n   title-de\n   summary"
+      ]
+    },
+    {
+      "path": "part_1",
+      "title": "Part I: The Possibility of the Construction of Algebraic Expressions",
+      "rubric": "*Vorträge über ausgewählte Fragen der Elementargeometrie* — I. Abschnitt: Die Möglichkeit der Construction algebraischer Ausdrücke (1895, S. 4–37)",
+      "anchors": [
+        "fp-part_1-index",
+        "fp-part-1-index"
+      ],
+      "meta": {
+        "type": "section",
+        "layout": "book",
+        "order": 2,
+        "canonical_id": "Part I",
+        "breadcrumb_title": "Part I",
+        "title": "Part I: The Possibility of the Construction of Algebraic Expressions",
+        "folios": "0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0049",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Quadratic extension degree theorem, impossibility of cube duplication and angle trisection, Gauss–Wantzel cyclotomy, single-circle 17-gon, and higher algebraic constructions.",
+        "card_image": "ch_04/0079.g2.svg",
+        "media_style": "vector"
+      },
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    },
+    {
+      "path": "part_2",
+      "title": "Part II: Transcendence of the Numbers e and π",
+      "rubric": "*Vorträge über ausgewählte Fragen der Elementargeometrie* — II. Abschnitt: Die transcendenten Zahlen und die Quadratur des Kreises (1895, S. 38–66)",
+      "anchors": [
+        "fp-part_2-index",
+        "fp-part-2-index"
+      ],
+      "meta": {
+        "type": "section",
+        "layout": "book",
+        "order": 3,
+        "canonical_id": "Part II",
+        "breadcrumb_title": "Part II",
+        "title": "Part II: Transcendence of the Numbers e and π",
+        "folios": "0050, 0051, 0052, 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078",
+        "tracks": "English: index | Summary: summary",
+        "excerpt": "Cantor's proof of transcendental numbers, historical survey of pi, Hermite's transcendence of e, Lindemann's transcendence of pi, and Abakanowicz's mechanical integraph.",
+        "card_image": "ch_04/0077.g1.svg",
+        "media_style": "vector"
+      },
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :hidden:\n\n   summary"
+      ]
+    }
+  ],
+  "folios": {
+    "0001": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Front marbled library binding board"
+    },
+    "0002": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Inside front pastedown with BSB shelfmark Math. P. 255 kg"
+    },
+    "0003": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank front flyleaf recto"
+    },
+    "0004": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank front flyleaf verso"
+    },
+    "0005": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Outer printed paper front wrapper with BSB stamp"
+    },
+    "0006": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Inside front wrapper verso (B. G. Teubner 1894/1895 catalog ad)"
+    },
+    "0007": {
+      "printed_page": "[I]",
+      "kind": "title_page",
+      "unit": "title-de"
+    },
+    "0008": {
+      "printed_page": "[II]",
+      "kind": "title_page",
+      "unit": "title-de"
+    },
+    "0009": {
+      "printed_page": "[III]",
+      "kind": "body",
+      "unit": "intro",
+      "transcription_status": "pending_manual_review",
+      "note": "Vorwort (Ostern 1895, F. Klein). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0010": {
+      "printed_page": "[IV]",
+      "kind": "body",
+      "unit": "contents"
+    },
+    "0011": {
+      "printed_page": "V",
+      "kind": "body",
+      "unit": "contents"
+    },
+    "0012": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank verso of Inhaltsverzeichnis p. V"
+    },
+    "0013": {
+      "printed_page": "[1]",
+      "kind": "body",
+      "unit": "intro",
+      "transcription_status": "pending_manual_review",
+      "note": "Einleitung opening (three classical problems). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0014": {
+      "printed_page": "2",
+      "kind": "body",
+      "unit": "intro",
+      "transcription_status": "pending_manual_review",
+      "note": "Einleitung cont. (Gauss primes, four instrument classes). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0015": {
+      "printed_page": "3",
+      "kind": "body",
+      "unit": "intro",
+      "transcription_status": "pending_manual_review",
+      "note": "Einleitung conclusion (Hauptsatz of straightedge-and-compass constructibility). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0016": {
+      "printed_page": "4",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0017": {
+      "printed_page": "5",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0018": {
+      "printed_page": "6",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0019": {
+      "printed_page": "7",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0020": {
+      "printed_page": "8",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0021": {
+      "printed_page": "9",
+      "kind": "body",
+      "unit": "part_1/ch_01"
+    },
+    "0022": {
+      "printed_page": "10",
+      "kind": "body",
+      "unit": "part_1/ch_01",
+      "transcription_status": "pending_manual_review",
+      "note": "Part I Ch. I Arts. 13–15 conclusion and Ch. II opening (Delian problem & trisection). Verbatim German folio transcription pending manual vetting in publish folio.",
+      "unit_breaks": [
+        "part_1/ch_02"
+      ]
+    },
+    "0023": {
+      "printed_page": "11",
+      "kind": "body",
+      "unit": "part_1/ch_02",
+      "transcription_status": "pending_manual_review",
+      "note": "Part I Ch. II Arts. 2–3a with calibrated Fig. 1 (0023.g1.svg). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0024": {
+      "printed_page": "12",
+      "kind": "body",
+      "unit": "part_1/ch_02"
+    },
+    "0025": {
+      "printed_page": "13",
+      "kind": "body",
+      "unit": "part_1/ch_03",
+      "transcription_status": "pending_manual_review",
+      "note": "Part I Ch. III opening (cyclotomy historical survey: Richelot, Hermes). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0026": {
+      "printed_page": "14",
+      "kind": "body",
+      "unit": "part_1/ch_03"
+    },
+    "0027": {
+      "printed_page": "15",
+      "kind": "body",
+      "unit": "part_1/ch_03"
+    },
+    "0028": {
+      "printed_page": "16",
+      "kind": "body",
+      "unit": "part_1/ch_03"
+    },
+    "0029": {
+      "printed_page": "17",
+      "kind": "body",
+      "unit": "part_1/ch_03"
+    },
+    "0030": {
+      "printed_page": "18",
+      "kind": "body",
+      "unit": "part_1/ch_03"
+    },
+    "0031": {
+      "printed_page": "19",
+      "kind": "body",
+      "unit": "part_1/ch_03",
+      "unit_breaks": [
+        "part_1/ch_04"
+      ]
+    },
+    "0032": {
+      "printed_page": "20",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0033": {
+      "printed_page": "21",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0034": {
+      "printed_page": "22",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0035": {
+      "printed_page": "23",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0036": {
+      "printed_page": "24",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0037": {
+      "printed_page": "25",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0038": {
+      "printed_page": "26",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0039": {
+      "printed_page": "27",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0040": {
+      "printed_page": "28",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0041": {
+      "printed_page": "29",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0042": {
+      "printed_page": "30",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0043": {
+      "printed_page": "31",
+      "kind": "body",
+      "unit": "part_1/ch_04"
+    },
+    "0044": {
+      "printed_page": "32",
+      "kind": "body",
+      "unit": "part_1/ch_04",
+      "unit_breaks": [
+        "part_1/ch_05"
+      ]
+    },
+    "0045": {
+      "printed_page": "33",
+      "kind": "body",
+      "unit": "part_1/ch_05"
+    },
+    "0046": {
+      "printed_page": "34",
+      "kind": "body",
+      "unit": "part_1/ch_05"
+    },
+    "0047": {
+      "printed_page": "35",
+      "kind": "body",
+      "unit": "part_1/ch_05"
+    },
+    "0048": {
+      "printed_page": "36",
+      "kind": "body",
+      "unit": "part_1/ch_05"
+    },
+    "0049": {
+      "printed_page": "37",
+      "kind": "body",
+      "unit": "part_1/ch_05"
+    },
+    "0050": {
+      "printed_page": "38",
+      "kind": "body",
+      "unit": "part_2/ch_01"
+    },
+    "0051": {
+      "printed_page": "39",
+      "kind": "body",
+      "unit": "part_2/ch_01"
+    },
+    "0052": {
+      "printed_page": "40",
+      "kind": "body",
+      "unit": "part_2/ch_01"
+    },
+    "0053": {
+      "printed_page": "41",
+      "kind": "body",
+      "unit": "part_2/ch_01"
+    },
+    "0054": {
+      "printed_page": "42",
+      "kind": "body",
+      "unit": "part_2/ch_01"
+    },
+    "0055": {
+      "printed_page": "43",
+      "kind": "body",
+      "unit": "part_2/ch_02"
+    },
+    "0056": {
+      "printed_page": "44",
+      "kind": "body",
+      "unit": "part_2/ch_02"
+    },
+    "0057": {
+      "printed_page": "45",
+      "kind": "body",
+      "unit": "part_2/ch_02"
+    },
+    "0058": {
+      "printed_page": "46",
+      "kind": "body",
+      "unit": "part_2/ch_02"
+    },
+    "0059": {
+      "printed_page": "47",
+      "kind": "body",
+      "unit": "part_2/ch_02",
+      "unit_breaks": [
+        "part_2/ch_03"
+      ]
+    },
+    "0060": {
+      "printed_page": "48",
+      "kind": "body",
+      "unit": "part_2/ch_03"
+    },
+    "0061": {
+      "printed_page": "49",
+      "kind": "body",
+      "unit": "part_2/ch_03"
+    },
+    "0062": {
+      "printed_page": "50",
+      "kind": "body",
+      "unit": "part_2/ch_03"
+    },
+    "0063": {
+      "printed_page": "51",
+      "kind": "body",
+      "unit": "part_2/ch_03"
+    },
+    "0064": {
+      "printed_page": "52",
+      "kind": "body",
+      "unit": "part_2/ch_03"
+    },
+    "0065": {
+      "printed_page": "53",
+      "kind": "body",
+      "unit": "part_2/ch_03",
+      "unit_breaks": [
+        "part_2/ch_04"
+      ]
+    },
+    "0066": {
+      "printed_page": "54",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0067": {
+      "printed_page": "55",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0068": {
+      "printed_page": "56",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0069": {
+      "printed_page": "57",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0070": {
+      "printed_page": "58",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0071": {
+      "printed_page": "59",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0072": {
+      "printed_page": "60",
+      "kind": "body",
+      "unit": "part_2/ch_04"
+    },
+    "0073": {
+      "printed_page": "61",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Part II Ch. IV Art. 4 (Lindemann's Corollary for unrelated algebraic exponents). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0074": {
+      "printed_page": "62",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Part II Ch. IV Art. 4 cont. (Lindemann's Corollary for arbitrary algebraic coefficients and exponents). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0075": {
+      "printed_page": "63",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Part II Ch. IV Arts. 5–7 (transcendence of pi via 1 + e^(i*pi) = 0; algebraic-point avoidance of y = e^x and y = arcsin x). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0076": {
+      "printed_page": "64",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Part II Ch. IV Art. 7 conclusion and Anhang (Der Integraph von Abdank-Abakanowicz). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0077": {
+      "printed_page": "65",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Anhang (Der Integraph) cont., geometric construction of pi with calibrated Fig. 10 (0077.g1.svg). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0078": {
+      "printed_page": "66",
+      "kind": "body",
+      "unit": "part_2/ch_04",
+      "transcription_status": "pending_manual_review",
+      "note": "Anhang closing page (constructive quadrature of the circle via the integraph; BSB library stamp below closing rule). Verbatim German folio transcription pending manual vetting in publish folio."
+    },
+    "0079": {
+      "printed_page": "Tafel I",
+      "kind": "plate",
+      "unit": "plates"
+    },
+    "0080": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank verso of fold-out plate Tafel I"
+    },
+    "0081": {
+      "printed_page": "Tafel II",
+      "kind": "plate",
+      "unit": "plates"
+    },
+    "0082": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank verso of fold-out plate Tafel II with BSB stamp"
+    },
+    "0083": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear Teubner publisher catalog advertisement (Grassmann–Kronecker)"
+    },
+    "0084": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear Teubner publisher catalog advertisement (Muth–Zeitschrift)"
+    },
+    "0085": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank rear flyleaf recto"
+    },
+    "0086": {
+      "printed_page": "",
+      "kind": "blank",
+      "unit": "",
+      "note": "Blank rear flyleaf verso"
+    },
+    "0087": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Inside rear pastedown with contemporary reader pencil calculation of h^r = r!"
+    },
+    "0088": {
+      "printed_page": "",
+      "kind": "archive_boilerplate",
+      "unit": "",
+      "note": "Rear marbled library binding board"
+    }
+  },
+  "units": {
+    "contents": {
+      "order": 0,
+      "canonical_id": "Inhaltsverzeichnis (1895)",
+      "title_en": "Contents (1895 Editio Princeps)",
+      "title_de": "Inhaltsverzeichnis (1895)",
+      "folios": [
+        "0010",
+        "0011"
+      ],
+      "pages": "[IV]–V",
+      "de_source": "folios",
+      "figures": []
+    },
+    "intro": {
+      "order": 1,
+      "canonical_id": "Intro",
+      "title_en": "Preface & Introduction",
+      "title_de": "Vorwort & Einleitung",
+      "folios": [
+        "0009",
+        "0013",
+        "0014",
+        "0015"
+      ],
+      "pages": "[III]–3",
+      "de_source": "fallback",
+      "figures": []
+    },
+    "part_1/ch_01": {
+      "order": 1,
+      "canonical_id": "Ch. I",
+      "title_en": "Part I, Chapter I — Algebraic Equations Solvable by Square Roots",
+      "title_de": "I. Kapitel — Die Möglichkeit der Construction algebraischer Ausdrücke",
+      "folios": [
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022"
+      ],
+      "pages": "4–10",
+      "de_source": "fallback",
+      "figures": []
+    },
+    "part_1/ch_02": {
+      "order": 2,
+      "canonical_id": "Ch. II",
+      "title_en": "Part I, Chapter II — The Delian Problem and the Trisection of the Angle",
+      "title_de": "II. Kapitel — Das Delische Problem und die Drittteilung des Winkels",
+      "folios": [
+        "0022",
+        "0023",
+        "0024"
+      ],
+      "pages": "10–12",
+      "de_source": "fallback",
+      "figures": [
+        {
+          "folio": "0023",
+          "id": "g1",
+          "label": "Fig. 1.",
+          "svg": "0023.g1.svg"
+        },
+        {
+          "folio": "0024",
+          "id": "g1",
+          "label": "Fig. 2.",
+          "svg": "0024.g1.svg"
+        }
+      ]
+    },
+    "part_1/ch_03": {
+      "order": 3,
+      "canonical_id": "Ch. III",
+      "title_en": "Part I, Chapter III — The Division of the Circle into Equal Parts",
+      "title_de": "III. Kapitel — Die Kreisteilung",
+      "folios": [
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031"
+      ],
+      "pages": "13–19",
+      "de_source": "fallback",
+      "figures": []
+    },
+    "part_1/ch_04": {
+      "order": 4,
+      "canonical_id": "Ch. IV",
+      "title_en": "Part I, Chapter IV — The Construction of the Regular Polygon of 17 Sides",
+      "title_de": "IV. Kapitel — Die Construction des regulären 17-Ecks",
+      "folios": [
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044"
+      ],
+      "pages": "19–32",
+      "de_source": "folios",
+      "figures": [
+        {
+          "folio": "0032",
+          "id": "g1",
+          "label": "Fig. 3.",
+          "svg": "0032.g1.svg"
+        },
+        {
+          "folio": "0034",
+          "id": "g1",
+          "label": "Fig. 4.",
+          "svg": "0034.g1.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g1",
+          "label": "Fig. I (Tafel I).",
+          "svg": "0079.g1.svg"
+        },
+        {
+          "folio": "0041",
+          "id": "g1",
+          "label": "Fig. 5.",
+          "svg": "0041.g1.svg"
+        },
+        {
+          "folio": "0043",
+          "id": "g1",
+          "label": "Fig. 6.",
+          "svg": "0043.g1.svg"
+        },
+        {
+          "folio": "0043",
+          "id": "g2",
+          "label": "Fig. 7.",
+          "svg": "0043.g2.svg"
+        },
+        {
+          "folio": "0044",
+          "id": "g1",
+          "label": "Fig. 8.",
+          "svg": "0044.g1.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g2",
+          "label": "Fig. II (Tafel I).",
+          "svg": "0079.g2.svg"
+        }
+      ]
+    },
+    "part_1/ch_05": {
+      "order": 5,
+      "canonical_id": "Ch. V",
+      "title_en": "Part I, Chapter V — General Considerations on Algebraic Constructions",
+      "title_de": "V. Kapitel — Allgemeines über algebraische Constructionen",
+      "folios": [
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049"
+      ],
+      "pages": "32–37",
+      "de_source": "folios",
+      "figures": [
+        {
+          "folio": "0079",
+          "id": "g3",
+          "label": "Fig. III (Tafel I).",
+          "svg": "0079.g3.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g4",
+          "label": "Fig. IV (Tafel I).",
+          "svg": "0079.g4.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g5",
+          "label": "Fig. V (Tafel I).",
+          "svg": "0079.g5.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g6",
+          "label": "Fig. VI (Tafel I).",
+          "svg": "0079.g6.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g1",
+          "label": "Fig. VII (Tafel II).",
+          "svg": "0081.g1.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g2",
+          "label": "Fig. VIII (Tafel II).",
+          "svg": "0081.g2.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g3",
+          "label": "Fig. IX (Tafel II).",
+          "svg": "0081.g3.svg"
+        }
+      ]
+    },
+    "part_2/ch_01": {
+      "order": 1,
+      "canonical_id": "Ch. I",
+      "title_en": "Part II, Chapter I — Cantor's Demonstration of the Existence of Transcendental Numbers",
+      "title_de": "I. Kapitel — Der Cantor'sche Beweis von der Existenz transcendenter Zahlen",
+      "folios": [
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054"
+      ],
+      "pages": "38–42",
+      "de_source": "folios",
+      "figures": []
+    },
+    "part_2/ch_02": {
+      "order": 2,
+      "canonical_id": "Ch. II",
+      "title_en": "Part II, Chapter II — Historical Survey of the Attempts at the Computation and Construction of π",
+      "title_de": "II. Kapitel — Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von π",
+      "folios": [
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059"
+      ],
+      "pages": "43–47",
+      "de_source": "folios",
+      "figures": [
+        {
+          "folio": "0056",
+          "id": "g1",
+          "label": "Fig. 9.",
+          "svg": "0056.g1.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g4",
+          "label": "Fig. X (Tafel II).",
+          "svg": "0081.g4.svg"
+        }
+      ]
+    },
+    "part_2/ch_03": {
+      "order": 3,
+      "canonical_id": "Ch. III",
+      "title_en": "Part II, Chapter III — The Transcendence of the Number e",
+      "title_de": "III. Kapitel — Die Transcendenz der Zahl e",
+      "folios": [
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065"
+      ],
+      "pages": "47–53",
+      "de_source": "folios",
+      "figures": []
+    },
+    "part_2/ch_04": {
+      "order": 4,
+      "canonical_id": "Ch. IV",
+      "title_en": "Part II, Chapters IV–V — The Transcendence of π and the Integraph",
+      "title_de": "IV. Kapitel & Anhang — Die Transcendenz der Zahl π und der Integraph",
+      "folios": [
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078"
+      ],
+      "pages": "53–66",
+      "de_source": "fallback",
+      "figures": [
+        {
+          "folio": "0081",
+          "id": "g5",
+          "label": "Fig. XI (Tafel II).",
+          "svg": "0081.g5.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g6",
+          "label": "Fig. XII (Tafel II).",
+          "svg": "0081.g6.svg"
+        },
+        {
+          "folio": "0077",
+          "id": "g1",
+          "label": "Fig. 10.",
+          "svg": "0077.g1.svg"
+        }
+      ]
+    },
+    "plates": {
+      "order": 4,
+      "canonical_id": "Tafel I–II",
+      "title_en": "Plates (Tafel I & Tafel II)",
+      "title_de": "Tafel I & Tafel II (Lithographierte Figurentafeln)",
+      "folios": [
+        "0079",
+        "0081"
+      ],
+      "pages": "Tafel I–Tafel II",
+      "de_source": "folios",
+      "figures": [
+        {
+          "folio": "0079",
+          "id": "g0",
+          "label": "Tafel I (Plate)",
+          "png": "0079.g0.png"
+        },
+        {
+          "folio": "0079",
+          "id": "g1",
+          "label": "Fig. I.",
+          "svg": "0079.g1.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g2",
+          "label": "Fig. II.",
+          "svg": "0079.g2.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g3",
+          "label": "Fig. III.",
+          "svg": "0079.g3.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g4",
+          "label": "Fig. IV.",
+          "svg": "0079.g4.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g5",
+          "label": "Fig. V.",
+          "svg": "0079.g5.svg"
+        },
+        {
+          "folio": "0079",
+          "id": "g6",
+          "label": "Fig. VI.",
+          "svg": "0079.g6.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g0",
+          "label": "Tafel II (Plate)",
+          "png": "0081.g0.png"
+        },
+        {
+          "folio": "0081",
+          "id": "g1",
+          "label": "Fig. VII.",
+          "svg": "0081.g1.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g2",
+          "label": "Fig. VIII.",
+          "svg": "0081.g2.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g3",
+          "label": "Fig. IX.",
+          "svg": "0081.g3.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g4",
+          "label": "Fig. X.",
+          "svg": "0081.g4.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g5",
+          "label": "Fig. XI.",
+          "svg": "0081.g5.svg"
+        },
+        {
+          "folio": "0081",
+          "id": "g6",
+          "label": "Fig. XII.",
+          "svg": "0081.g6.svg"
+        }
+      ]
+    }
+  }
+}

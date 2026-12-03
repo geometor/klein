@@ -1,0 +1,63 @@
+:folio: 0059
+:page: 47
+:language: de
+:unit: famous_problems/part_2/ch_02
+
+Aber Hurwitz und Gordan haben bald darauf gezeigt, dass sich auch
+dieser transcendente Bestandteil noch abstreifen lässt (Göttinger
+Nachrichten, bez. Comptes rendus; alle drei Abhandlungen sind in
+den Math. Annalen Bd. 43 abgedruckt, bez. etwas erweitert).
+Dadurch ist nun der Gegenstand so elementar geworden, dass er
+allgemein zugänglich scheint. Wir werden uns in der Hauptsache an
+die Darstellung von Gordan anschliessen.
+
+.. unit-break:: famous_problems/part_2/ch_03
+
+III. Kapitel. Die Transcendenz der Zahl :math:`e`.
+--------------------------------------------------
+
+1. An die Spitze unserer Untersuchung stellen wir die bekannte
+Reihe
+
+.. math::
+
+   e^x = 1 + \frac{x}{1!} + \frac{x^2}{2!} + \cdots,
+
+welche für alle endlichen Werte von :math:`x` convergiert. Wir
+betonen hier aber den Unterschied zwischen praktischer und
+theoretischer Convergenz. Wäre z. B. :math:`x = 1000`, so ist
+offenbar eine Berechnung von :math:`e^{1000}` auf Grund dieser
+Reihe nicht ausführbar. Theoretisch convergiert dieselbe aber
+doch; denn, wie man sieht, wächst vom 1000sten Glied an die
+Facultät im Nenner rascher als die Potenz im Zähler. Gerade der
+Umstand, dass :math:`\frac{x^s}{s!}` bei beliebigem endlichen
+:math:`x` für :math:`\lim s = \infty` gleich 0 wird, wird für
+unsern späteren Beweis von wesentlicher Bedeutung sein.
+
+Unsere Behauptung ist nun folgende:
+
+:math:`e` *ist keine algebraische Zahl*, d. h. eine Gleichung mit
+ganzzahligen Coefficienten:
+
+.. math::
+
+   F(e) = C_0 + C_1 e + C_2 e^2 + \cdots + C_n e^n = 0
+
+ist unmöglich. Die Coefficienten können hierbei als teilerfremd
+gelten.
+
+Wir bedienen uns der indirecten Beweismethode, indem wir zeigen,
+dass wir bei Annahme obiger Gleichung auf einen Widerspruch
+stossen. Und zwar wird sich der Widerspruch in folgender Weise
+herausstellen. Wir multiplicieren die Gleichung :math:`F(e) = 0`
+mit einer gewissen ganzen Zahl :math:`M`, so dass
+
+.. math::
+
+   MF(e) = MC_0 + MC_1 e + MC_2 e^2 + \cdots MC_n e^n = 0.
+
+Es wird uns nun gelingen, dieses :math:`M` so zu wählen, dass
+
+a\) jedes der Producte :math:`Me, Me^2, \dots` sich leicht in eine
+ganze Zahl :math:`M_\kappa` und einen echten Bruch
+:math:`\varepsilon_k` spalten lässt. Dadurch wird

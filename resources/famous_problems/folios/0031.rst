@@ -1,0 +1,47 @@
+:folio: 0031
+:page: 19
+:language: de
+:unit: famous_problems/part_1/ch_03
+
+.. math::
+
+   x^{p(p-1)} + p \cdot \chi(x),
+
+wo :math:`\chi(x)` ein Polynom mit ganzen Coefficienten darstellt, dessen Glied nullter Ordnung gleich 1 ist. Wie wir aber in 7. zeigten, ist ein solcher Ausdruck ganz allgemein irreducibel. Also ist auch *die neue Kreisteilungsgleichung* :math:`f(z) = 0` *wiederum irreducibel*.
+
+Nun ist der Grad dieser Gleichung :math:`p(p - 1)`. Da aber eine irreducible Gleichung nur dann (möglicherweise) durch Quadratwurzeln gelöst werden kann, wenn ihr Grad eine Potenz von 2 ist, *so beschränkt sich die Möglichkeit der Kreisteilung in Primzahlquadratteile auf den Fall* :math:`p = 2`, *also* :math:`p^2 = 4`.
+
+Mit der Unmöglichkeit der Teilung in :math:`p^2` Teile ist aber, wie wir bemerkten, die Unmöglichkeit der Teilung in :math:`p^\alpha` Teile, wo :math:`\alpha > 2`, von selbst gegeben.
+
+.. unit-break:: famous_problems/part_1/ch_04
+
+IV. Kapitel. Die Construction des regulären 17-Ecks.
+----------------------------------------------------
+
+1. Nachdem wir somit eingesehen haben, dass nur für die oben angegebenen Gauss’schen Primzahlen die Kreisteilung durch Zirkel und Lineal möglich sein kann, wird es von Interesse sein, zu erfahren, dass sich und wie sich im Einzelnen die Construction wirklich ausführen lässt. So soll es denn Aufgabe dieses Kapitels sein, in elementarer Weise die Methode auseinanderzulegen, nach der sich speciell das reguläre Siebzehneck in den Kreis einzeichnen lässt.
+
+Da wohl bislang aus rein geometrischen Erwägungen noch keine Constructionsmethode gefunden ist, so werden wir zu diesem Zwecke denselben Weg einschlagen müssen, auf dem sich unsere allgemeinen Betrachtungen bewegten. Danach haben wir zunächst die algebraische Seite der Aufgabe ins Auge zu fassen, d. h. die Wurzeln der in Betracht kommenden Gleichung 16ten Grades:
+
+.. math::
+
+   x^{16} + x^{15} + \cdots + x^2 + x + 1 = 0
+
+zu untersuchen und dann den aus ihr resultierenden Quadratwurzelausdruck geometrisch zu construieren.
+
+Nun ist bekanntlich die transcendente Form der Wurzeln:
+
+.. math::
+
+   \varepsilon_\kappa = \cos\frac{2\kappa\pi}{17} + i\sin\frac{2\kappa\pi}{17} \quad (\kappa = 1, 2, \dots 16),
+
+und wenn wir
+
+.. math::
+
+   \varepsilon_1 = \cos\frac{2\pi}{17} + i\sin\frac{2\pi}{17}
+
+setzen, so ist
+
+.. math::
+
+   \varepsilon_\kappa = \varepsilon_1^\kappa.

@@ -1,0 +1,14 @@
+:folio: 0058
+:page: 46
+:language: de
+
+Philological Audit — Folio 0058 (p. 46)
+=======================================
+
+- **Printed page**: ``46`` (verso; running head ``Geschichtliches über \pi.``).
+- **Unit**: ``famous_problems/part_2/ch_02`` (Part II, Chapter II, closing of § 3, full § 4, and opening of § 5).
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Kreisfunctionen``, ``giebt``, ``Transcendenz``, ``darthun``, ``Cirkuls``, ``Éléments de géométrie``, ``Compt. rend.``, ``Ueber``, ``compliciert``, ``Weierstrass``, ``Entwickelungen``, ``Hilbert’sche``, ``Hermite’schen``.
+  - Punctuation preserved verbatim: comma after ``an Hermite,`` before ``Lindemann``; ``„Vorlesungen über die Natur der Irrationalzahlen. 1892“.``; period following factorial in ``\varrho!.``.
+  - Greek exponent printed as cursive ``\varrho``.
+- **Boundary cues**: Continues ``im Principe zuerst`` from folio ``0057`` / p. 45; ends cleanly with Hilbert's gamma integral; § 5 concludes at the top of folio ``0059`` / p. 47.

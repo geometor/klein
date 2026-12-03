@@ -1,0 +1,24 @@
+:folio: 0048
+:page: 46
+:language: de
+:unit: erlangen_program/notes/note_06
+
+formationen der Fläche in sich selbst drei beliebige Puncte derselben mit drei anderen zusammenfallen lassen kann [#f0048-1]_.
+
+Will man **auf** der Fläche selbst eine Massbestimmung haben, so muss man die Gruppe der Transformationen beschränken, und dies erreicht man, indem man einen beliebigen Raumpunct (oder seine Polarebene) festhält. Der Raumpunct sei zunächst nicht auf der Fläche gelegen. So projicire man die Fläche von dem Puncte auf eine Ebene, wobei ein Kegelschnitt als Uebergangscurve auftritt. Auf diesen Kegelschnitt gründe man in der Ebene eine projectivische Massbestimmung, die man dann rückwärts auf die Fläche überträgt [#f0048-2]_. Dies ist eine eigentliche Massbestimmung von constanter Krümmung und man hat also den Satz:
+
+*Auf der Fläche erhält man eine solche Massbestimmung, sowie man einen ausserhalb der Fläche gelegenen Punct festhält.*
+
+Entsprechend findet man [#f0048-3]_:
+
+*Eine Massbestimmung von verschwindender Krümmung erhält man auf der Fläche, wenn man für den festen Punct einen Punct der Fläche selbst wählt.*
+
+Für alle diese Massbestimmungen auf der Fläche sind die Erzeugenden der Fläche Linien von verschwindender Länge Der Ausdruck für das Bogenelement auf der Fläche ist also für die verschiedenen Bestimmungen nur um einen Factor verschieden. Ein absolutes Bogenelement auf der Fläche gibt es nicht. Wohl aber kann man von dem Winkel sprechen, den Fortschreitungsrichtungen auf der Fläche mit einander bilden. —
+
+Alle diese Sätze und Betrachtungen können nun ohne Weiteres für Liniengeometrie benutzt werden. Für den Linienraum selbst existirt zunächst keine eigentliche Massbestimmung. Eine solche erwächst erst, wenn wir einen linearen Complex fest halten, und zwar erhält sie constante oder verschwindende
+
+.. [#f0048-1] Diese Verhältnisse ändern sich bei der gew. Massgeometrie; zwei unendlich ferne Puncte haben für sie freilich eine absolute Invariante. Der Widerspruch, den man in der Abzählung der linearen Transformationen der unendlich fernen Fläche in sich selbst hiermit finden könnte, erledigt sich dadurch, dass die unter ihnen befindlichen Translationen und Aehnlichkeitstransformationen das Unendlich-Ferne überhaupt nicht ändern.
+
+.. [#f0048-2] Vergl. §. 7 des Textes.
+
+.. [#f0048-3] Vergl. §. 4 des Textes.

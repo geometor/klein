@@ -1,0 +1,32 @@
+:folio: 0016
+:page: 4
+:language: de
+:unit: famous_problems/part_1/ch_01
+
+Erster Abschnitt. Die Möglichkeit der Construction algebraischer Ausdrücke.
+===========================================================================
+
+I. Kapitel. Ueber diejenigen algebraischen Gleichungen, welche sich durch Quadratwurzeln lösen lassen.
+------------------------------------------------------------------------------------------------------
+
+Die folgenden Sätze aus der Theorie der algebraischen Gleichungen werden zwar allgemeiner bekannt sein, doch sollen sie der grösseren Uebersichtlichkeit halber hier noch einmal kurz abgeleitet werden.
+
+Liegt zur Construction irgend eine Grösse :math:`x` vor, welche nur durch rationale Ausdrücke und Quadratwurzeln bestimmt ist, so kann dieselbe jedenfalls erhalten werden als Wurzel einer irreduciblen Gleichung :math:`f(x) = 0`, und es handelt sich zunächst darum, den Grad dieser Gleichung zu untersuchen. Es wird sich herausstellen, dass derselbe immer eine Potenz von 2 sein muss.
+
+1. Es sei, um eine klare Auffassung von dem Bau der Grösse :math:`x` zu gewinnen,
+
+.. math::
+
+   \text{z. B. } x = \frac{\sqrt{a + \sqrt{c + ef}} + \sqrt{d + \sqrt{b}}}{\sqrt{a} + \sqrt{b}} + \frac{p + \sqrt{q}}{\sqrt{r}},
+
+wobei :math:`a, b, c, d, e, f, p, q, r` rationale Ausdrücke sein sollen. Wir erhalten dann folgenden Einteilungsgrund.
+
+2. Wir sehen zu, wie viel Quadratwurzeln in einem Bestandteile des :math:`x` über einander stehen, und nennen die Zahl derselben die *Ordnung dieses Bestandteils*; so haben wir in unserm Beispiele Ausdrücke von der 0ten, 1ten und 2ten Ordnung.
+
+3. Bezeichnen wir mit :math:`\mu` die *Maximalordnung*, die in unserm Ausdruck :math:`x` vorkommt, so dürfen also in demselben nirgendwo mehr als :math:`\mu` Wurzeln über einander stehen.
+
+4. Bei dem Beispiele :math:`x = \sqrt{2} + \sqrt{3} + \sqrt{6}` haben wir zunächst drei Ausdrücke erster Ordnung. Wir können für :math:`x` aber auch setzen
+
+.. math::
+
+   x = \sqrt{2} + \sqrt{3} + \sqrt{2} \cdot \sqrt{3},

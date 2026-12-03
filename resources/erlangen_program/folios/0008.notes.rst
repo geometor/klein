@@ -1,0 +1,14 @@
+:folio: 0008
+:page: 6
+:language: de
+
+Philological Audit — Folio 0008 (p. 6)
+======================================
+
+- **Printed page**: ``6`` (centered over wavy rule; verso).
+- **Section**: Continuation of ``§. 1.`` (unit ``erlangen_program/sec_01``).
+- **Footnotes**: ``1)`` → ``[#f0008-1]`` (Camille Jordan, *Sur les groupes de mouvements. Annali di Matematica. t. II.* — printed verbatim without year or page range), ``2)`` → ``[#f0008-2]`` (discrete groups, regular solids, sinusoid), ``3)`` → ``[#f0008-3]`` (orientation / handedness), ``4)`` → ``[#f0008-4]`` (group property of Hauptgruppe).
+- **Typography & 1872 orthography**:
+  - *Sperrdruck* rendered as italics: ``Hauptgruppe`` and the concluding emphasized clause ``geometrische Eigenschaften werden durch die`` (closed at folio boundary for standalone RST validity; continues in italics on folio ``0009``).
+  - Authentic 1872 forms preserved: ``Gesammtheit``, ``Punct``, ``umfasst``, ``Grösse``, ``Theile``, ``Process``, ``regelmässigen``, ``discrete``, ``superponiren``, ``rechts- und eine linksgewundene``, ``nothwendig``.
+- **Boundary cues**: Ends mid-sentence and mid-emphasis at ``durch die`` (continues on folio ``0009`` / p. 7 with ``Transformationen der Hauptgruppe nicht geändert.``).

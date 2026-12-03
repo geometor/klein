@@ -1,11 +1,16 @@
-:title: Part II, Ch. III: The Transcendence of the Number e (1897 English)
 :layout: book
 :canonical_id: Ch. III
+:breadcrumb_title: Ch. III
 :order: 3
+:folios: 0059, 0060, 0061, 0062, 0063, 0064, 0065
+:page: 47–53
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
+:excerpt: Using Gordan's umbral factorial symbol h^r = r! and a prime-divisibility auxiliary polynomial, Klein proves Hermite's theorem that e is transcendental.
+:card_image: ../ch_04/0077.g1.svg
+:media_style: vector
 
 .. _fp-part_2-ch_03-en:
 .. _fp-part2-ch_03-en:
-.. _fp-ch_03-en:
 .. _fp-part2-ch3-hermite-e-en:
 
 Part II, Chapter III — The Transcendence of the Number e
@@ -132,3 +137,10 @@ By Property (1), :math:`|\varepsilon_k| \le e^k \sum_r |c_r|\,k^r \to 0` as :mat
    \bigl[C_0 \varphi(h) + C_1 \varphi(h + 1) + \dots + C_n \varphi(h + n)\bigr] + \bigl[C_1 \varepsilon_1 + \dots + C_n \varepsilon_n\bigr] = 0.
 
 By Properties (2) and (3) and :math:`p > |C_0| > 0`, the first bracket is an integer congruent to :math:`C_0 (n!)^p \not\equiv 0 \pmod p`, hence **at least** :math:`1` **in absolute value**; by Property (1), choosing the prime :math:`p` sufficiently large makes :math:`|C_1 \varepsilon_1 + \dots + C_n \varepsilon_n| < 1`. This contradiction proves **Hermite's Theorem**: :math:`e` **is transcendental**.
+
+.. toctree::
+   :hidden:
+
+   de
+   summary
+   notes

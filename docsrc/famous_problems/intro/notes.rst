@@ -1,8 +1,10 @@
-:type: notes
-:title: Prefaces & Introduction — Critical & Symbolic Notes
 :layout: book
-:canonical_id: Intro
+:type: notes
+:canonical_id: Intro (Notes)
+:breadcrumb_title: Notes
 :order: 1
+:folios: 0009, 0013, 0014, 0015
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-intro-notes:
 
@@ -35,3 +37,33 @@ Cross-Corpus Links Across GEOMETOR
 * **Julius Petersen (`geometor/petersen`):** Klein's explicit tribute on p. 2 / S. 2 points directly to :person:`Petersen's <petersen>` :cite:`*Methods and Theories* (1879) <petersen:1879>` and *Theorie der algebraischen Gleichungen* (1878).
 * **Hilbert's Gauge-Compass Refinement (`geometor/hilbert`):** Four years after Klein's Göttingen lectures, :person:`David Hilbert <hilbert>` (:cite:`*Grundlagen der Geometrie*, 1899, Ch. VII, §§ 36–39 <hilbert:1899>`) refined Klein's square-root tower by characterizing the *Pythagorean* sub-tower (:math:`\sqrt{1 + \omega^2}`) constructible with straightedge and a fixed unit segment-transferrer (*Eichmaß*) alone.
 * **Erlangen Program Connection:** In terms of :ref:`Erlangen § 1 <ep-sec-01-02-principal-hierarchy-en>`, theoretical constructibility is an invariant property under the :term:`Principal Group <principal-group>` of similarities, since isotropic rescaling, rotation, and translation leave coordinate ratios in :math:`K_0` unchanged.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0009 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0009.png>`__
+     - [III]
+     - —
+     - Vorwort (Ostern 1895, F. Klein). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0009.notes.rst>`__)
+   * - `0013 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0013.png>`__
+     - [1]
+     - —
+     - Einleitung opening (three classical problems). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0013.notes.rst>`__)
+   * - `0014 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0014.png>`__
+     - 2
+     - —
+     - Einleitung cont. (Gauss primes, four instrument classes). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0014.notes.rst>`__)
+   * - `0015 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0015.png>`__
+     - 3
+     - —
+     - Einleitung conclusion (Hauptsatz of straightedge-and-compass constructibility). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0015.notes.rst>`__)

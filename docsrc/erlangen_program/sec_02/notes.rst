@@ -1,8 +1,10 @@
-:type: notes
-:title: § 2: Erlangen Subsumption Ladder & Exact Invariant Survival — Symbolic Notes
 :layout: book
-:canonical_id: § 2
+:type: notes
+:canonical_id: § 2 (Notes)
+:breadcrumb_title: Notes
 :order: 3
+:folios: 0010, 0011, 0012
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 
 .. _ep-sec_02-notes:
 .. _ep-sec-02-notes:
@@ -73,3 +75,34 @@ Using Rational Trigonometry invariants (:person:`Norman Wildberger <wildberger>`
      - **Preserved** (:math:`\frac{16}{9}`)
      - **Preserved** (:math:`\frac{16}{9}`)
 
+Philological Collation (1872 Deichert vs. 1893 Haskell)
+-------------------------------------------------------
+
+* **1872 Qualifier** *„ob auch nur formal“* **(p. 8, folio** ``0010``\ **):**
+  In the second sentence of § 2, the 1872 Deichert text reads *„Diese Fragestellung wird indess berechtigt, ob auch nur formal, wenn wir die räumlichen Gebilde in ihrer Beziehung zu fest gedachten Elementen untersuchen.“* :person:`Haskell <haskell>`'s 1893 translation silently omits the parenthetical *„ob auch nur formal“* ("even if only formally"), which is restored on the GEOMETOR English track.
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
+
+.. list-table::
+   :header-rows: 1
+   :widths: 12 10 24 54
+
+   * - Folio
+     - Page
+     - Figures
+     - Witness Notes & Archival Links
+   * - `0010 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.png>`__
+     - 8
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.notes.rst>`__)
+   * - `0011 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.png>`__
+     - 9
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.notes.rst>`__)
+   * - `0012 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.png>`__
+     - 10
+     - —
+     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.notes.rst>`__)

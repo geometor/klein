@@ -1,0 +1,15 @@
+:folio: 0005
+:page: [3]
+:language: de
+
+Philological Audit — Folio 0005 (p. [3])
+========================================
+
+- **Printed page**: ``[3]`` (unnumbered opening text page; recto, printed ``4`` bleeds through from verso ``0006``).
+- **Quire signature**: ``1*`` (bottom right).
+- **Section**: Opening untitled prefatory introduction (unit ``erlangen_program/prefatory-intro``). Begins directly with raised initial ``U`` in ``Unter den Leistungen`` (no section heading or 1893 *Vorbemerkung*).
+- **Footnotes**: ``1)`` → ``[#f0005-1]`` (``Vergl. Note I. des Anhangs.``).
+- **Typography & 1872 orthography**:
+  - Letter-spaced emphasis (*Sperrdruck*): ``projectivischen`` and ``Geometrie`` (line 3) rendered as italics.
+  - Authentic 1872 forms preserved: ``Projiciren``, ``Standpuncte``, ``so dass``, ``gesammte``, ``Fundamental-Gebilde``, ``um so wichtiger als`` (no comma before ``als``), ``selbständiger``, ``muss``, ``reciproken`` (with ``k``), ``umgränzen`` (with ``ä``).
+- **Boundary cues**: Ends mid-sentence at ``von Manchem`` (continues immediately on folio ``0006`` / p. 4 with ``gedacht worden ist.``).

@@ -1,0 +1,15 @@
+:folio: 0031
+:page: 29
+:language: de
+:unit: erlangen_program/sec_08
+
+hervorheben. Sind diese Methoden auch lange nicht in dem Masse, wie die projectivische Geometrie, zu selbständigen Disciplinen entwickelt, so treten sie doch deutlich erkennbar in den neueren Untersuchungen auf.
+
+1. Die Gruppe der rationalen Umformungen.
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Bei rationalen Umformungen muss wohl unterschieden werden, ob dieselben für *alle* Puncte des Gebietes, in welchem man operirt, also des Raumes oder der Ebene etc., rational sind, oder nur für die Puncte einer in dem Gebiete enthaltenen Mannigfaltigkeit, einer Fläche, einer Curve. Nur die ersteren sind zu verwenden, wenn es gilt, im bisherigen Sinne eine Geometrie des Raumes, der Ebene zu entwerfen; die letzteren gewinnen von dem hier gegebenen Standpuncte aus erst Bedeutung, wenn Geometrie auf einer gegebenen Fläche, Curve studirt werden soll. Dieselbe Unterscheidung gilt bei der sogleich anzuführenden Analysis situs.
+
+Die seitherigen Untersuchungen, hier wie dort, haben sich aber wesentlich mit Transformationen der zweiten Art beschäftigt. Insofern dabei nicht die Frage nach der Geometrie auf der Fläche, der Curve war, es sich vielmehr darum handelte, Criterien zu finden, damit zwei Flächen, Curven in einander transformirt werden können, treten diese Untersuchungen aus dem Kreise der hier zu betrachtenden heraus. Der hier aufgestellte allgemeine Schematismus umspannt eben nicht die Gesammtheit mathematischer Forschung überhaupt, sondern er bringt nur gewisse Richtungen unter einen gemeinsamen Gesichtspunct.
+
+Für eine Geometrie der rationalen Umformungen, wie sie sich unter Zugrundelegung der Transformationen der ersten Art ergeben muss, sind bis jetzt erst die Anfänge vorhanden. Im Gebiete erster Stufe, auf der geraden Linie, sind die rationalen Umformungen mit den linearen identisch und liefern also nichts Neues. In der Ebene kennt man freilich die Gesammtheit der rationalen Umformungen (der *Cremona*\ 'schen Transformationen), man

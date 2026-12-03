@@ -1,12 +1,13 @@
-:type: summary
-:title: Part II, Ch. III: Transcendence of e — Analytical Summary
 :layout: book
-:canonical_id: Ch. III
+:type: summary
+:canonical_id: Ch. III (Summary)
+:breadcrumb_title: Summary
 :order: 3
+:folios: 0059, 0060, 0061, 0062, 0063, 0064, 0065
+:tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 
 .. _fp-part_2-ch_03-summary:
 .. _fp-part2-ch_03-summary:
-.. _fp-ch_03-summary:
 .. _fp-part2-ch3-hermite-e-summary:
 
 Part II, Chapter III — Analytical Summary

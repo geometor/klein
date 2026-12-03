@@ -1,0 +1,15 @@
+:folio: 0055
+:page: 43
+:language: de
+
+Philological Audit — Folio 0055 (p. 43)
+=======================================
+
+- **Printed page**: ``43`` (recto; running head ``Geschichtliches über \pi.``).
+- **Unit**: ``famous_problems/part_2/ch_02`` (opening of Part II, Chapter II and § 1).
+- **Printed erratum preserved diplomatically**:
+  - Paragraph 2, line 2 prints ``durch Zirkel and Lineal`` (English ``and`` for German ``und``). Retained verbatim as printed in 1895.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Ueberblick``, ``Construction``, ``im Folgenden``, ``transcendenten``, ``In der That``, ``construieren``, ``Uebersicht``, ``Uebersetzung``, ``fern steht``, ``gleichgrosses``, ``giebt``, ``übrig bleibenden``.
+  - Italicized phrases preserved verbatim: ``*Quadratur des Kreises*``, ``*die Quadratur des Kreises also, in dem Sinne, wie die Alten sie verstanden, ist unmöglich.*``, ``*empirische Stadium*``, ``*Papyrus Rhind*``.
+- **Boundary cues**: Opens Part II Chapter II cleanly at top of page; ends mid-sentence ``Weit`` continuing into ``weniger richtig`` at the top of folio ``0056`` / p. 44.

@@ -1,0 +1,61 @@
+:folio: 0034
+:page: 22
+:language: de
+:unit: famous_problems/part_1/ch_04
+
+und
+
+.. math::
+
+   \begin{aligned}
+   \eta_0''' &= 1, \\
+   \eta_1''' &= 16 \quad \text{u. s. f.}
+   \end{aligned}
+
+*Diese Perioden können nun successive durch Quadratwurzeln
+berechnet werden*, wie wir sofort zeigen werden. Vorab eine
+kleine Hülfsbetrachtung.
+
+4. Da, wie die Figur 3 zeigt, die Wurzeln 1 und 16, 2 und 15
+etc. conjugiert imaginär sind, so dürfen wir setzen
+
+.. math::
+
+   \begin{aligned}
+   16 + 1 &= 2\cos\frac{2\pi}{17} = C_1, \\
+   15 + 2 &= 2\cos\frac{4\pi}{17} = C_2 \quad \text{u. s. f.,}
+   \end{aligned}
+
+wo die :math:`C_\kappa` reell sind. Die Perioden, welche wir
+sofort zu berechnen haben werden, nehmen dadurch folgende
+Gestalt an:
+
+.. math::
+
+   \begin{aligned}
+   \eta_0 &= C_1 + C_2 + C_4 + C_8, \\
+   \eta_1 &= C_3 + C_5 + C_6 + C_7, \\
+   \eta_0' &= C_4 + C_1, & (\eta_0') &= C_3 + C_5, \\
+   \eta_1' &= C_8 + C_2, & (\eta_1') &= C_6 + C_7.
+   \end{aligned}
+
+Diese Perioden sind demnach alle reelle Zahlen.
+
+.. picture:: 0034.g1.svg
+   :alt: Fig. 4. Halbkreis des Einheitskreises in 17 gleiche Teile geteilt mit Sehnen von O nach S₁ bis S₁₇.
+   :caption: Fig. 4.
+
+5. Um nun auf eine bestimmte Einheitswurzel z. B. :math:`\varepsilon_1`
+hinauszukommen, ist es nötig, einen vorläufigen Ueberblick
+über die gegenseitigen Grössenverhältnisse der Perioden zu
+gewinnen. Zu diesem Zwecke bedienen wir uns des folgenden
+Kunstgriffes. Wir teilen die Hälfte des Einheitskreises in 17
+gleiche Teile und bezeichnen der Reihe nach die Entfernungen
+der Teilpunkte vom Punkte :g:`O <0034.g1:O>` mit
+:g:`S_1 <0034.g1:/ O S1 />`, :g:`S_2 <0034.g1:/ O S2 />`, … :g:`S_{17} <0034.g1:/ O S17 />`,
+welches letztere den Durchmesser des Einheitskreises bedeutet,
+also gleich 2 ist. Dann folgt daraus, dass
+
+.. math::
+
+   S_\kappa = 2\sin\frac{2\kappa\pi}{34}.

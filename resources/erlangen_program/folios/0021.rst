@@ -1,0 +1,11 @@
+:folio: 0021
+:page: 19
+:language: de
+:unit: erlangen_program/sec_05
+:signature: 2*
+
+Ausdehnungen repräsentirt, so wichtig ist es, hinzuzufügen, *dass bei dieser Repräsentation entweder von Vorneherein eine bestimmte Gruppe der Behandlung der Mannigfaltigkeit zu Grunde zu legen ist, oder dass wir, wollen wir über die Gruppe verfügen, unsere geometrische Auffassung entsprechend auszubilden haben.* — Es könnte, ohne diese Bemerkung, z. B. eine Repräsentation der Liniengeometrie in der folgenden Weise gesucht werden. Die Gerade erhält in der Liniengeometrie sechs Coordinaten; eben so viele Coëfficienten besitzt der Kegelschnitt in der Ebene. Das Bild der Liniengeometrie würde also die Geometrie in einem Kegelschnittsysteme sein, das aus der Gesammtheit der Kegelschnitte durch eine quadratische Gleichung zwischen den Coëfficienten ausgesondert wird. Das ist richtig, sowie wir als Gruppe der ebenen Geometrie die Gesammtheit der Transformationen zu Grunde legen, die durch lineare Umformungen der Kegelschnitts-Coëfficienten repräsentirt werden, welche die quadratische Bedingungsgleichung in sich überführen. Halten wir aber an der elementaren bez. der projectivischen Auffassung der ebenen Geometrie fest, so haben wir eben kein Bild.
+
+Die zweite Bemerkung bezieht sich auf folgende Begriffsbildung. Sei im Raume irgend eine Gruppe, etwa die Hauptgruppe gegeben. So wähle man ein einzelnes räumliches Gebilde, etwa einen Punct, oder eine Gerade, oder auch ein Ellipsoid etc. aus und wende auf dasselbe alle Transformationen der Hauptgruppe an. Man erhält dann eine mehrfach unendliche Mannigfaltigkeit mit einer Anzahl von Dimensionen, die im Allgemeinen gleich der Zahl der in der Gruppe enthaltenen willkürlichen Parameter ist, die in besonderen Fällen herabsinkt, wenn nämlich das ursprünglich gewählte Gebilde die Eigenschaft besitzt, durch unendlich viele Transformationen der Gruppe in sich übergeführt zu werden. Jede so erzeugte Mannigfaltigkeit heisse mit Bezug auf die erzeugende Gruppe ein *Körper*.\ [#f0021-1]_
+
+.. [#f0021-1] Ich wähle den Namen nach dem Vorgange von *Dedekind*, der in der Zahlentheorie ein Zahlengebiet als Körper bezeichnet, wenn es aus gegebenen Elementen durch gegebene Operationen entstanden ist. (Zweite Auflage von Dirichlet's Vorlesungen.)

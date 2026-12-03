@@ -1,0 +1,18 @@
+:folio: 0031
+:page: 19
+:language: de
+
+Philological Audit — Folio 0031 (p. 19)
+=======================================
+
+- **Printed page**: ``19`` (recto; running head ``Das reguläre 17-Eck.`` already anticipates Chapter IV).
+- **Quire signature**: ``2*`` at lower right.
+- **Units & boundaries**:
+  - Opening lines finish Chapter III (``famous_problems/part_1/ch_03``), continuing the displayed polynomial from p. 18 (folio ``0030``).
+  - Mid-page ``.. unit-break:: famous_problems/part_1/ch_04`` before centered heading ``IV. Kapitel.`` / bold ``Die Construction des regulären 17-Ecks.``.
+- **Typography & 1895 Teubner orthography**:
+  - Authentic 1895 forms preserved: ``Coefficienten``, ``irreducibel``, ``Kreisteilungsgleichung``, ``Teilung``, ``Gauss’schen``, ``Construction``, ``speciell``, ``Constructionsmethode``, ``16ten``, ``resultierenden``, ``construieren``, ``transcendente``.
+  - Italicized statements rendered as ``*...*``: ``*die neue Kreisteilungsgleichung*``, ``*wiederum irreducibel*``, ``*so beschränkt sich die Möglichkeit der Kreisteilung in Primzahlquadratteile auf den Fall* ... *also* ...``.
+  - Greek index printed as cursive ``\kappa`` (``\varepsilon_\kappa``).
+- **Marginalia**: Faint pencil underline under ``Constructionsmethode gefunden ist`` and ``algebraische``, plus faint pencil note in the right margin; excluded from diplomatic text.
+- **Boundary cues**: Ends cleanly with displayed equation ``\varepsilon_\kappa = \varepsilon_1^\kappa.``; Chapter IV § 1 continues on folio ``0032`` / p. 20.

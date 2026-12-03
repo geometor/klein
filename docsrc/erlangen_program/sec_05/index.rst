@@ -1,53 +1,65 @@
-:title: § 5: Choice of Space-Element & Hesse's Principle (1893 English)
 :layout: book
 :canonical_id: § 5
+:breadcrumb_title: § 5
 :order: 6
+:folios: 0018, 0019, 0020, 0021, 0022
+:page: 16–20
+:tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
+:excerpt: Klein shows that dimensionality depends on the chosen space-element while the transformation group fixes geometric content, unifying Hesse's transference principle, Plücker's line geometry, and Dedekind-inspired group bodies.
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:media_style: vector
 
 .. _ep-sec_05-en:
 .. _ep-sec-05-en:
 
-§ 5. On the Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry
---------------------------------------------------------------------------------------------------------------
+§ 5. On Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry
+==========================================================================================================
 
-.. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 5 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 224–226)
+.. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 16–20)
 
+As the :term:`element <space-element>` of the straight line, the plane, space, or in general of any :term:`manifold <manifold>` to be investigated, we may employ instead of the point any configuration contained within the manifold—a point-group, or a curve, a surface, and so forth\ [#ep_sec_05_1]_. Since nothing whatever is settled beforehand regarding the number of arbitrary parameters upon which one chooses to make these configurations depend, the line, plane, space, and so forth appear endowed with arbitrarily many dimensions according to the choice of element. *Yet as long as we base the geometric investigation upon the same group of changes, the substance of the geometry remains unaltered*—that is, every theorem arising under one choice of space-element remains a theorem under any other choice; only the arrangement and linkage of the theorems change.
 
-As :term:`element <space-element>` of the straight line, of the plane, of space, or of any manifoldness to be investigated, we may use instead of the point any configuration contained in the manifoldness, — a group of points, a curve or surface [#ep_u3_en19]_, etc. As there is nothing at all determined at the outset about the number of arbitrary parameters upon which these configurations shall depend, the number of dimensions of our line, plane, space, etc., may be anything we like, according to our choice of the element. *But as long as we base our geometrical investigation upon the same group of transformations, the substance of the geometry remains unchanged.* That is to say, every proposition resulting from one choice of the space-element will be a true proposition under any other assumption; but the arrangement and correlation of the propositions will be changed.
+The essential thing, therefore, is the :term:`transformation group <transformation-group>`; the number of dimensions we choose to assign to a manifold appears as something secondary.
 
-The essential thing is, then, the transformation group; the number of dimensions to be assigned to a manifoldness appears of secondary importance.
+Combining this observation with the principle of the preceding section yields a series of striking applications, several of which we shall now develop, as these examples seem better suited than any lengthy exposition to clarify the sense of the general consideration.
 
-The combination of this remark with the principle of the last section furnishes many interesting applications, some of which we will now develop, as these examples seem better fitted to explain the meaning of the general theory than any lengthy exposition.
+By the preceding section, projective geometry on the straight line (the theory of binary forms) is equivalent to projective geometry on a conic section. On the conic, let us now regard the point-pair as element instead of the point. The totality of point-pairs on the conic can, however, be placed in correspondence with the totality of straight lines in the plane by assigning to every straight line the pair of points in which it meets the conic. Under this representation (*Abbildung*), the linear transformations of the conic into itself pass into those linear transformations of the plane (conceived as composed of straight lines) that leave the conic unaltered. Yet by § 2 it is equivalent whether we consider the group formed by the latter or lay the totality of linear transformations of the plane at the foundation while always adjoining the conic to the planar configurations under investigation. Bringing all these reflections together, we have:
 
-Projective geometry on the straight line (the theory of binary forms) is, by the last section, equivalent to projective geometry on the conic. Let us now regard as element on the conic the point-pair instead of the point. Now, the totality of the point-pairs of the conic may be brought into correspondence with the totality of the straight lines in the plane, by letting every line correspond to that point-pair in which it intersects the conic. By this representation (*Abbildung*) the linear transformations of the conic into itself are converted into those linear transformations of the plane (regarded as made up of straight lines) which leave the conic unaltered. But whether we consider the group of the latter, or whether we base our investigation on the totality of the linear transformations of the plane, always adjoining the conic to the plane configurations under investigation, is by § 2 one and the same thing. Uniting all these considerations, we have:
+   *The theory of binary forms and the projective geometry of the plane based upon a conic section are equivalent.*
 
-   *The theory of binary forms and projective geometry of the plane with reference to a conic are identical.*
+Since, finally, projective geometry of the plane based upon a conic coincides—precisely because of the identity of its group—with the projective metric geometry that can be founded upon a conic in the plane\ [#ep_sec_05_2]_, we may also say:
 
-Finally, as projective geometry of the plane with reference to a conic, by reason of the equality of its group, coincides with that projective metrical geometry which in the plane can be based upon a conic [#ep_u3_en20]_, we can also say:
+   *The theory of binary forms and general projective metric geometry in the plane are one and the same.*
 
-   *The theory of binary forms and general projective metrical geometry in the plane are one and the same.*
+Instead of the conic in the plane we may substitute in the foregoing consideration the twisted cubic curve in space, and so on, though we shall leave this undeveloped. The connection set forth here between the geometry of the plane—and further of space or of an arbitrarily extended manifold—coincides in essence with the :term:`principle of transference <transference-principle>` proposed by :person:`Hesse <hesse>` (*Borchardt's Journal*, vol. 66).
 
-In the preceding consideration the conic in the plane might be replaced by the twisted cubic, etc., but we will not carry this out further. The correlation here explained between the geometry of the plane, of space, or of a manifoldness of any number of dimensions is essentially identical with the :term:`principle of transference <transference-principle>` proposed by :person:`Hesse <hesse>` (*Borchardt's Journal*, vol. 66).
+An example of quite a similar kind is furnished by the projective geometry of space, or—expressed differently—the theory of quaternary forms. If we take the straight line as space-element and assign to it, as is done in line geometry, six homogeneous coordinates between which a quadratic equation of condition holds, then the linear and dualistic transformations of space appear as those linear transformations of the six variables (conceived as independent) that carry the equation of condition into itself. Combining reflections analogous to those just developed yields the theorem:
 
-An example of much the same kind is furnished by the projective geometry of space; or, in other words, the theory of quaternary forms. If the straight line be taken as space-element and be determined, as in line geometry (:person:`Plücker <pluecker>`), by six homogeneous co-ordinates connected by a quadratic equation of condition, the linear and dualistic transformations of space are seen to be those linear transformations of the six variables (regarded as independent) which transform the equation of condition into itself. By a combination of considerations similar to those just developed, we obtain the following theorem:
+   *The theory of quaternary forms coincides with projective measurement in a manifold generated by six homogeneous variables.*
 
-   *The theory of quaternary forms is equivalent to projective measurement in a manifoldness generated by six homogeneous variables.*
+For a fuller elaboration of this conception I refer to a paper appearing shortly in *Mathematische Annalen* (vol. VI), :cite:`*Über die sogenannte Nicht-Euklidische Geometrie* <klein:1871:noneuclid>`, as well as to a note at the close of the present monograph\ [#ep_sec_05_3]_.
 
-For a detailed exposition of this view I will refer to :cite:`*Über die sogenannte Nicht-Euklidische Geometrie* (Math. Ann. 6, 1873) <klein:1871:noneuclid>`, and to a note at the close of this paper [#ep_u3_en21]_.
+To the preceding expositions I attach two further remarks, the first of which is indeed already implicitly contained in what has been said, yet deserves to be spelled out because the matter to which it pertains is all too easily misunderstood.
 
-To the foregoing expositions I will append two remarks, the first of which is to be sure implicitly contained in what has already been said, but needs to be brought out at length, because the subject to which it applies is only too likely to be misunderstood.
+When we introduce arbitrary configurations as space-elements, space acquires arbitrarily many dimensions. If, however, we then hold fast to the (elementary or projective) mode of spatial intuition familiar to us, the group to be laid at the foundation of the multiply extended manifold is fixed from the outset: it is precisely the :term:`principal group <principal-group>` or, respectively, the group of projective transformations. Should we wish to adopt a different group as our foundation, we would have to depart from the ordinary or, respectively, the projective intuition. Thus, true as it is that by a skilful choice of space-elements space represents manifolds of arbitrarily many dimensions, it is equally important to add *that in this representation either a definite group must be laid at the foundation of the manifold's treatment from the outset, or, if we wish to dispose freely of the group, we must develop our geometric conception correspondingly.* Without this remark, one might, for instance, seek a representation of line geometry in the following way. In line geometry the straight line receives six coordinates; the conic section in the plane has the same number of coefficients. The image of line geometry would thus be the geometry within a system of conics singled out from the totality of conics by a quadratic equation among the coefficients. This is correct as soon as we adopt as the group of plane geometry the totality of transformations represented by those linear transformations of the conic coefficients that carry the quadratic equation of condition into itself. If, however, we hold fast to the elementary or projective conception of plane geometry, we have no image at all.
 
-Through the introduction of arbitrary configurations as space-elements, space becomes of any number of dimensions we like. But if we then keep to the (elementary or projective) space-perception with which we are familiar, the fundamental group for the manifoldness of :math:`n` dimensions is given at the outset; in the one case it is the principal group, in the other the group of projective transformations. If we wished to take a different group as a basis, we should have to depart from the ordinary (or from the projective) space-perception. Thus, while it is correct to say that, with a proper choice of space-elements, space represents manifoldnesses of any number of dimensions, it is equally important to add *that in this representation either a definite group must form the basis of the investigation of the manifoldness, or else, if we wish to choose the group, we must broaden our geometrical perception accordingly*. If this were overlooked, an interpretation of line geometry, for instance, might be sought in the following way. In line geometry the straight line has six co-ordinates; the conic in the plane has the same number of coefficients. The interpretation of line geometry would then be the geometry in a system of conics separated from the aggregation of all conics by a quadratic equation between the coefficients. This is correct, provided we take as fundamental group for the plane geometry the totality of the transformations represented by the linear transformations of the coefficients of the conic which transform the quadratic equation into itself. But if we retain the elementary or the projective view of plane geometry, we have no interpretation at all.
+The second remark concerns the following conceptual formation. Suppose some group or other—say the principal group—is given in space. Choose a single spatial configuration, such as a point, or a straight line, or even an ellipsoid, and apply to it all transformations of the principal group. One thereby obtains a multiply infinite manifold whose number of dimensions equals in general the number of arbitrary parameters contained in the group, dropping lower in special cases—namely, when the originally chosen configuration possesses the property of being carried into itself by infinitely many transformations of the group. Every manifold generated in this manner shall be called, with respect to the generating group, a :term:`body <body-group>` (*Körper*).\ [#ep_sec_05_4]_
 
-The second remark has reference to the following line of reasoning: Suppose in space some group or other, the principal group for instance, be given. Let us then select a single configuration, say a point, or a straight line, or even an ellipsoid, etc., and apply to it all the transformations of the principal group. We thus obtain an infinite manifoldness with a number of dimensions in general equal to the number of arbitrary parameters contained in the group, but reducing in special cases, namely, when the configuration originally selected has the property of being transformed into itself by an infinite number of the transformations of the group. Every manifoldness generated in this way may be called, with reference to the generating group, a :term:`body <body-group>` [#ep_u3_en22]_.
-
-If now we desire to base our investigations upon the group, selecting at the same time certain definite configurations as space-elements, and if we wish to represent uniformly things which are of like characteristics, *we must evidently choose our space-elements in such a way that their manifoldness either is itself a body or can be decomposed into bodies*. This remark, whose correctness is evident, will find application later (§ 9). This idea of a body will come under discussion once more in the closing section, in connection with certain related ideas [#ep_u3_en23]_.
+If now we wish to investigate space in the sense of the group while singling out definite configurations as space-elements, and if we do not wish things of equal standing to be represented in dissimilar ways, *we must evidently choose our space-elements such that their manifold either forms a body itself or can be decomposed into bodies.* An application of this evident remark will be made later (§ 9). The concept of a body itself will come up for discussion once more in the closing section in connection with related ideas.
 
 ----
 
-.. rubric:: Footnotes (1893 Edition)
+.. rubric:: Footnotes (1872 Edition)
 
-.. [#ep_u3_en19] See :ref:`Note III <ep-notes-i-vii-en>`.
-.. [#ep_u3_en20] See :ref:`Note V <ep-notes-i-vii-en>`.
-.. [#ep_u3_en21] See :ref:`Note VI <ep-notes-i-vii-en>`.
-.. [#ep_u3_en22] In choosing this name I follow the precedent established by Dedekind in the theory of numbers, where he applies the name *body* (*Körper*) to a system of numbers formed from given elements by given operations (*Dirichlet's Vorlesungen über Zahlentheorie*, 2nd ed., Braunschweig, Vieweg, 1871).
-.. [#ep_u3_en23] ``[``\ In the text sufficient attention is not paid to the fact that the proposed group may contain so-called *self-conjugate* (normal) subgroups. If a geometrical configuration remain unchanged by the operations of a self-conjugate subgroup, the same is true for all configurations into which it is transformed by the operations of the whole group; i.e., for all configurations of the body arising from it. But a body so formed would be absolutely unsuited to represent the operations of the group. In the text, therefore, are to be admitted only bodies formed of space-elements which remain unchanged by no self-conjugate subgroup of the given group whatever.\ ``]``
+.. [#ep_sec_05_1] See :ref:`Note III <ep-note_03-en>`.
+.. [#ep_sec_05_2] See :ref:`Note V <ep-note_05-en>`.
+.. [#ep_sec_05_3] See :ref:`Note VI <ep-note_06-en>`.
+.. [#ep_sec_05_4] I adopt this name following the precedent of *Dedekind*, who in number theory designates a domain of numbers as a *body* (*Körper*) when it has arisen from given elements by given operations (2nd edition of Dirichlet's *Vorlesungen*).
+
+.. toctree::
+   :hidden:
+
+   de
+   haskell
+   summary
+   notes

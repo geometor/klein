@@ -1,0 +1,15 @@
+:folio: 0022
+:page: 20
+:language: de
+:unit: erlangen_program/sec_05
+
+Wollen wir nun den Raum im Sinne der Gruppe untersuchen und dabei bestimmte Gebilde als Raumelemente auszeichnen, und wollen wir nicht, dass Gleichberechtigtes ungleichartig dargestellt werde, *so müssen wir die Raumelemente ersichtlich so wählen, dass ihre Mannigfaltigkeit entweder selbst einen Körper bildet oder in Körper zerlegt werden kann.* Von dieser evidenten Bemerkung soll später (§. 9) eine Anwendung gemacht werden. Der Körper-Begriff selbst wird im Schlussparagraphen in Verbindung mit verwandten Begriffen noch einmal zur Sprache kommen.
+
+.. unit-break:: erlangen_program/sec_06
+
+§. 6. Die Geometrie der reciproken Radien. Die Interpretation von :math:`x+iy`.
+-------------------------------------------------------------------------------
+
+Wir kehren mit diesem Paragraphen zur Besprechung der verschiedenen Richtungen der geometrischen Forschung zurück, wie sie in §§. 2. 3 begonnen wurde.
+
+Als ein Seitenstück zu den Betrachtungsweisen der projectivischen Geometrie kann man in vielfacher Hinsicht eine Classe geometrischer Ueberlegungen betrachten, bei denen von der Umformung durch reciproke Radien fortlaufender Gebrauch gemacht wird. Es gehören hierher die Untersuchungen über die sog. Cycliden und anallagmatische Flächen, über die allgemeine Theorie der Orthogonalsysteme, ferner Untersuchungen über das Potential etc. Wenn man die in denselben enthaltenen Betrachtungen noch nicht gleich den projectivischen zu einer besonderen Geometrie zusammengefasst hat, die dann als Gruppe die *Gesammtheit derjenigen Umformungen zu Grunde zu legen hätte, welche durch Verbindung der Hauptgruppe mit der Transformation durch reciproke Radien entstehen*, so ist das wohl dem zufälligen Umstande zuzuschreiben, dass die genannten Theorien seither nicht im Zusammenhange dargestellt worden

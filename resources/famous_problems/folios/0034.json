@@ -1,0 +1,29 @@
+{
+  "folio": "0034",
+  "graphics": [
+    {
+      "id": "g1",
+      "graphic_id": "0034.g1",
+      "file": "0034.g1.png",
+      "svg_file": "0034.g1.svg",
+      "svg": "0034.g1.svg",
+      "bbox": [
+        330,
+        1493,
+        750,
+        787
+      ],
+      "bbox_xyxy": [
+        330,
+        1493,
+        1080,
+        2280
+      ],
+      "type": "diagram",
+      "label": "Fig. 4.",
+      "caption": "Fig. 4. Halbkreis des Einheitskreises in 17 gleiche Teile geteilt mit Sehnen von O nach S₁ bis S₁₇.",
+      "white_point": 246,
+      "publish_png": false
+    }
+  ]
+}

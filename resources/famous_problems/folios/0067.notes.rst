@@ -1,0 +1,15 @@
+:folio: 0067
+:page: 55
+:language: de
+
+Philological Audit — Folio 0067 (p. 55)
+=======================================
+
+- **Printed page**: ``55`` (top right); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Completes Part II, Ch. IV, § 1 and begins § 2 (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``Grössen``, ``Functionen``, ``innehalten``, ``Hermite’schen``, ``multiplicieren``, ``Producte``, ``Bestandteil``, ``so dass``, ``gewiss``, ``Teil``, ``Multiplicator``, ``Grösse``, ``folgendermassen``.
+  - Section number ``2.`` escaped as ``2\.``.
+- **Boundary cues**: Continues sentence from folio ``0066`` (p. 54) with ``erhalten.``; ends at colon before the displayed definition of ``\varphi(h)`` at the top of folio ``0068`` (p. 56).

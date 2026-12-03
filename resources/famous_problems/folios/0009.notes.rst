@@ -1,0 +1,15 @@
+:folio: 0009
+:page: [III]
+:language: de
+
+Philological Audit — Folio 0009 (p. [III])
+==========================================
+
+- **Printed page**: ``[III]`` (unnumbered recto).
+- **Unit**: ``famous_problems/vorwort``.
+- **Heading**: Centered ``Vorwort.``.
+- **1895 orthography & authentic printer's variant**:
+  - ``abstract``, ``Specialisten``, ``grösseren``, ``Constructionen``, ``weiss``, ``Teilnehmern``, ``Feriencurses``, ``Feriencurs``, ``Teil genommen`` (two words), ``fertig gestellt`` (two words), ``Collegheft``.
+  - Line 17 prints ``ein kurze Ausarbeitung`` (authentic 1895 Teubner compositor's slip for ``eine kurze Ausarbeitung``), preserved verbatim in the diplomatic transcription.
+- **Dateline & signature**: ``Göttingen, Ostern 1895.`` at lower left; bold ``F. Klein.`` at lower right.
+- **Physical notes**: Faint show-through of ``Inhaltsverzeichnis.`` (p. [IV], folio ``0010``) behind the upper half of the page.

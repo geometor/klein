@@ -1,0 +1,13 @@
+:folio: 0007
+:page: [I]
+:language: de
+
+Philological Audit — Folio 0007 (p. [I])
+========================================
+
+- **Printed page**: ``[I]`` (unnumbered interior title page; recto).
+- **Unit**: ``title-de``.
+- **Typography & ornaments**: Centered roman display capitals throughout; ``ELEMENTARGEOMETRIE.`` and ``F. TÄGERT.`` set in heavy display type; two short horizontal typographic rules divide title/author, Festschrift occasion, and figure count.
+- **Vignette**: Clean B. G. Teubner publisher monogram (``BGT``) cropped as ``0007.g1.png`` (``bbox: [760, 2058, 150, 150]``, ``publish_png: true``, ``invert_png: true``).
+- **Bibliographic detail**: Imprint year prints ``1895`` without trailing period (contrast outer printed paper wrapper ``0005.png``, which prints ``1895.`` with period and carries the ``BIBLIOTHECA REGIA MONACENSIS`` stamp and handwritten shelfmarks).
+- **Physical notes**: Clean interior leaf; small ink fleck left of ``LEIPZIG,``; no library stamps on this recto.

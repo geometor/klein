@@ -1,0 +1,23 @@
+{
+  "folio": "0023",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0023.g1.png",
+      "svg_file": "0023.g1.svg",
+      "svg": "0023.g1.svg",
+      "bbox": [
+        1045,
+        985,
+        455,
+        383
+      ],
+      "white_point": 246,
+      "type": "diagram",
+      "kind": "diagram",
+      "label": "Fig. 1.",
+      "caption": "Fig. 1. Polardarstellung der complexen Grösse λ = r(cos φ + i sin φ).",
+      "publish_png": false
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+:folio: 0072
+:page: 60
+:language: de
+
+Philological Audit — Folio 0072 (p. 60)
+=======================================
+
+- **Printed page**: ``60`` (top left); running header ``Die Transcendenz von π.``.
+- **Quire signature**: None.
+- **Section / unit**: Completes Part II, Ch. IV, § 3 and begins § 4 (``famous_problems/part_2/ch_04``).
+- **Footnotes**: None.
+- **Orthography & typography (1895 Teubner)**:
+  - Preserved authentic forms: ``complexe``, ``Grösse``, ``andern``, ``grosses``, ``Coefficienten``, ``dass``, ``teilbar``, ``teilbare``.
+  - **Authentic 1895 printer errors**:
+    1. Both displays of the finite exponential sum print ``e^{\varkappa_\nu}\varphi(h)`` (Greek ``\nu`` instead of ``N``) as the final term; preserved verbatim.
+    2. Inside the braced sum ``\sum_{\nu=1}^{\nu=N} \{ e^{|\varkappa_\nu|} \sum_r c_r \varkappa_\nu^r q_{r,\varkappa} \}``, the factor is printed ``q_{r,\varkappa}`` (omitting subscript ``\nu`` on ``\varkappa``), whereas the next displayed equation prints ``q_{r,\varkappa_\nu}`` and ``q_{r,\lambda_\nu}``; preserved verbatim.
+  - Em-dash closing § 3 (``Widerspruch. —``) preserved verbatim.
+  - Section number ``4.`` escaped as ``4\.``.
+- **Boundary cues**: Continues sentence from folio ``0071`` (p. 59); ends mid-sentence at ``viel allgemeiner ist`` (continues on folio ``0073`` / p. 61 with ``als der jetzt bewiesene,``).
