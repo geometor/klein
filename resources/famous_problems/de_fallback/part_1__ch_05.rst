@@ -3,8 +3,8 @@
 .. _fp-ch_05-de:
 .. _fp-part1-ch5-higher-constructions-de:
 
-I. Teil, V. Kapitel — Allgemeines über algebraische Konstruktionen
-==================================================================
+V. Kapitel. Allgemeines über algebraische Constructionen
+========================================================
 
 .. rubric:: I. Abschnitt, V. Kapitel (§§ 1–5; :cite:`B. G. Teubner, 1895, S. 32–37 <klein:1895>`)
 

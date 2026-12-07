@@ -3,8 +3,8 @@
 .. _fp-ch_01-notes:
 .. _fp-part1-ch1-square-roots-notes:
 
-Part I, Chapter I — Critical & Symbolic Notes
-=============================================
+Part I, Chapter I — Notes
+=========================
 
 .. rubric:: Galois-Theoretic Refinement of § 15 and Exact Quartic Resolvent Tests in ``geometor.klein``
 

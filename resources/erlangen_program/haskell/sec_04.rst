@@ -1,8 +1,8 @@
 .. _ep-sec_04-haskell:
 .. _ep-sec-04-haskell:
 
-§ 4. Transfer of Properties by Representation (*Abbildung*)
------------------------------------------------------------
+§ 4. Transfer of Properties by Representation
+=============================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 4 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 222–224)
 

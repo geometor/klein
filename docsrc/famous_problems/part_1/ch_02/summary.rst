@@ -11,8 +11,8 @@
 .. _fp-ch_02-summary:
 .. _fp-part1-ch2-delian-trisection-summary:
 
-Part I, Chapter II — Analytical Summary
-=======================================
+Part I, Chapter II — Summary
+============================
 
 .. rubric:: Impossibility of Cube Duplication and General Angle Trisection (§§ 1–3)
 

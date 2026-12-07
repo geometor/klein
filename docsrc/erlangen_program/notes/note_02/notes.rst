@@ -10,8 +10,8 @@
 .. _ep-note-02-notes:
 .. _ep-notes-note_02-notes:
 
-Note II: Division of Modern Geometry into Theories — Critical Notes
-===================================================================
+Note II — Notes
+===============
 
 .. rubric:: Overcoming Fragmentation Between Mathematical Physics and Geometry
 
@@ -32,20 +32,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * ***Geometrischen Wissen's* vs. “mathematical knowledge” (p. 41, folio ``0043``):**
   The 1872 Deichert text reads *„den gegenwärtigen Zustand des geometrischen Wissen's“* (“the present state of geometric knowledge”), whereas :person:`Haskell <haskell>`'s 1893 translation broadens this to “mathematical knowledge.”
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0043 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.png>`__
-     - 41
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.notes.rst>`__)
+   **Archival Provenance:** Folio ``0043`` (p. 41) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/notes/note_02>`_.

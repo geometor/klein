@@ -3,8 +3,8 @@
 .. _fp-ch_04-notes:
 .. _fp-part2-ch4-lindemann-pi-notes:
 
-Part II, Chapters IV–V — Critical & Symbolic Notes
-==================================================
+Part II, Chapters IV–V — Notes
+==============================
 
 .. rubric:: Structural Collation (*Anhang* vs. *Chapter V*), Non-Zero Leading Terms in Galois Products, and Non-Holonomic Kinematics
 

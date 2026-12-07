@@ -2,7 +2,7 @@
 .. _ep-sec-02-haskell:
 
 § 2. Groups of Transformations, One of Which Includes the Other, Are Successively Adjoined. The Different Types of Geometrical Investigation and Their Relation to Each Other
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+=============================================================================================================================================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 2 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 219–221)
 

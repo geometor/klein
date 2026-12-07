@@ -13,8 +13,8 @@
 .. _fp-part2-ch_03-en:
 .. _fp-part2-ch3-hermite-e-en:
 
-Part II, Chapter III — The Transcendence of the Number e
-========================================================
+Chapter III. The Transcendence of the Number e
+==============================================
 
 .. rubric:: Part II, Chapter III (§§ 1–3; :cite:`Ginn & Co., 1897, pp. 61–67 <klein:1897>`)
 

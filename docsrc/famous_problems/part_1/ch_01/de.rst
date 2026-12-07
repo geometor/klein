@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. I
-:breadcrumb_title: Ch. I
+:breadcrumb_title: I. Kapitel
 :order: 1
 :folios: 0016, 0017, 0018, 0019, 0020, 0021, 0022
 :page: 4–10
@@ -13,8 +13,8 @@
 .. _fp-ch_01-de:
 .. _fp-part1-ch1-square-roots-de:
 
-Erster Abschnitt, I. Kapitel — Über diejenigen algebraischen Gleichungen, welche sich durch Quadratwurzeln lösen lassen
-=======================================================================================================================
+I. Kapitel. Ueber diejenigen algebraischen Gleichungen, welche sich durch Quadratwurzeln lösen lassen
+=====================================================================================================
 
 .. rubric:: Erster Abschnitt: Die Möglichkeit der Konstruktion algebraischer Ausdrücke — I. Kapitel (§§ 1–15; :cite:`B. G. Teubner, 1895, S. 4–10 <klein:1895>`)
 

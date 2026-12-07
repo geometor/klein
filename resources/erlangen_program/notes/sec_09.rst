@@ -1,8 +1,8 @@
 .. _ep-sec_09-notes:
 .. _ep-sec-09-notes:
 
-§ 9: Jet-Bundle Hierarchy & Contact Invariance — Critical & Symbolic Notes
-==========================================================================
+§ 9 — Notes
+===========
 
 .. rubric:: Contact Jets, Pfaffian Geometry, Clebsch's Connexes, and 1872 vs. 1893 Collation
 

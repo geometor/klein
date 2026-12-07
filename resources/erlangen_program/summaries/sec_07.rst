@@ -1,8 +1,8 @@
 .. _ep-sec_07-summary:
 .. _ep-sec-07-summary:
 
-§ 7. Lie's Sphere Geometry & Contact Transformations — Summary
-==============================================================
+§ 7 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Stereographic Circle Extensions, Pentaspherical Coordinates & Lie Contact Duality
 

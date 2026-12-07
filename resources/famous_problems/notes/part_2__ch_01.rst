@@ -3,8 +3,8 @@
 .. _fp-ch_01-notes:
 .. _fp-part2-ch1-cantor-notes:
 
-Part II, Chapter I — Critical & Symbolic Notes
-==============================================
+Part II, Chapter I — Notes
+==========================
 
 .. rubric:: Cantor's 1874 vs. 1891 Proofs, Golden Section at Height :math:`N = 4`, and Foundational Impact
 

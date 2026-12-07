@@ -8,8 +8,8 @@
 
 .. _ep-prefatory-intro-notes:
 
-Introduction — Critical & Symbolic Notes
-========================================
+Introduction — Notes
+====================
 
 .. rubric:: Philological Collation (1872 Deichert vs. 1893 Haskell) and Reception Across the GEOMETOR Canon
 
@@ -33,28 +33,6 @@ Cross-Corpus Links in GEOMETOR
 * **Arthur Cayley & Projective Subsumption:** Klein's opening paragraph builds directly upon :person:`Cayley's <cayley>` :cite:`*Sixth Memoir upon Quantics* (1859) <cayley:1859>`, :ref:`Euclid's Elements <euclid:book-i>`, and Klein's own :cite:`1871–1873 memoirs on Non-Euclidean Geometry <klein:1871:noneuclid>`.
 * **Philosophical Reception (:person:`Russell <russell>` & :person:`Hoenen <hoenen>`):** Compare :person:`Bertrand Russell's <russell>` analysis of projective vs. metrical axioms in :cite:`*An Essay on the Foundations of Geometry* (1897) <russell:1897>` (``geometor/bertrand-russell``) and :person:`P. H. J. Hoenen's <hoenen>` critique of Klein's remark on "stripping away the mathematically non-essential spatial image" in :cite:`*De Noetica Geometriae* (1954) <hoenen:1954>` (``geometor/hoenen``), balanced by Klein's own nuanced defense of spatial intuition in :ref:`Note III <ep-note_03-en>`.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0005 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0005.png>`__
-     - [3]
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0005.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0005.notes.rst>`__)
-   * - `0006 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0006.png>`__
-     - 4
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0006.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0006.notes.rst>`__)
-   * - `0007 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.png>`__
-     - 5
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.notes.rst>`__)
+   **Archival Provenance:** Folios ``0005``–``0007`` (pp. [3]–5) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/prefatory-intro>`_.

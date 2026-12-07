@@ -2,7 +2,7 @@
 .. _ep-sec-10-haskell:
 
 § 10. On Manifoldnesses of Any Number of Dimensions
----------------------------------------------------
+===================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 10 & Concluding Remarks (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 239–242)
 
@@ -12,17 +12,17 @@ We have already repeatedly laid stress on the fact that in connecting the exposi
 We will here touch, and that very briefly, only on the following three methods:
 
 1. The Projective Method or Modern Algebra (Theory of Invariants)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------------------------------
 
 Its group consists of the totality of linear and dualistic transformations of the variables employed to represent individual configurations in the manifoldness; it is the generalization of projective geometry. We have already noticed the application of this method in the discussion of infinitesimals in a manifoldness of one more dimension. It includes the two other methods to be mentioned, in so far as its group includes the groups upon which those methods are based.
 
 2. The Manifoldness of Constant Curvature
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-----------------------------------------
 
 The notion of such a manifoldness arose in :person:`Riemann's <riemann>` theory (:cite:`1854/1867 <riemann:1854>`) from the more general idea of a manifoldness in which a differential expression in the variables is given. In his theory the group consists of the totality of those transformations of the variables which leave the given expression unchanged. On the other hand, the idea of a manifoldness of constant curvature presents itself when a projective measurement is based upon a given quadratic equation between the variables (:person:`Cayley <cayley>`, :cite:`1859 <cayley:1859>`; :person:`Klein <klein>`, :cite:`1871 <klein:1871:noneuclid>`). From this point of view as compared with Riemann's the extension arises that the variables are regarded as complex; the variability can be limited to the real domain afterwards. Under this head belong the long series of investigations touched on in §§ 5, 6, 7.
 
 3. The Plane Manifoldness
-~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------
 
 :person:`Riemann <riemann>` designates as a plane manifoldness one of constant zero curvature. Its theory is the immediate generalization of elementary geometry. Its group can, like the principal group of geometry, be separated from out the group of the projective method by supposing a configuration to remain fixed which is defined by two equations, a linear and a quadratic equation. We have then to distinguish between real and imaginary if we wish to adhere to the form in which the theory is usually presented. Under this head are to be counted, in the first place, elementary geometry itself, then for instance the recent generalizations of the ordinary theory of curvature, etc.
 

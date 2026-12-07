@@ -3,7 +3,7 @@
 .. _ep-sec-01-02-principal-hierarchy-haskell:
 
 § 1. Groups of Space-Transformations. Principal Group. Formulation of a General Problem
----------------------------------------------------------------------------------------
+=======================================================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 1 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 217–219)
 

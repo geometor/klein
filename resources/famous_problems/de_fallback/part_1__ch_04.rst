@@ -3,8 +3,8 @@
 .. _fp-ch_04-de:
 .. _fp-part1-ch4-heptadecagon-de:
 
-I. Teil, IV. Kapitel — Die Konstruktion des regulären 17-Ecks
-=============================================================
+IV. Kapitel. Die Construction des regulären 17-Ecks
+===================================================
 
 .. rubric:: I. Abschnitt, IV. Kapitel (§§ 1–9; :cite:`B. G. Teubner, 1895, S. 19–32 <klein:1895>`)
 

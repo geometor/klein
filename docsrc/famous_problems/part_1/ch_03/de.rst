@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. III
-:breadcrumb_title: Ch. III
+:breadcrumb_title: III. Kapitel
 :order: 3
 :folios: 0025, 0026, 0027, 0028, 0029, 0030, 0031
 :page: 13–19
@@ -13,8 +13,8 @@
 .. _fp-ch_03-de:
 .. _fp-part1-ch3-cyclotomy-de:
 
-Erster Abschnitt, III. Kapitel — Die Kreisteilung
-=================================================
+III. Kapitel. Die Kreisteilung
+==============================
 
 .. rubric:: Erster Abschnitt, III. Kapitel (§§ 1–8; :cite:`B. G. Teubner, 1895, S. 13–19 <klein:1895>`)
 

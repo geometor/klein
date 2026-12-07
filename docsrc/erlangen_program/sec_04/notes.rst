@@ -9,8 +9,8 @@
 .. _ep-sec_04-notes:
 .. _ep-sec-04-notes:
 
-§ 4: Representation & Lie Group Isomorphisms — Critical & Symbolic Notes
-========================================================================
+§ 4 — Notes
+===========
 
 .. rubric:: The Isomorphism :math:`\operatorname{PGL}_2(\mathbb{C}) \cong \operatorname{PO}_3(\mathbb{C})` and Geometric Transfer
 
@@ -30,28 +30,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **Reference to Klein (1872) on Line & Metric Geometry (p. 15 fn. 1, folio ``0017``):**
   Klein cites his own *Math. Annalen*, vol. V, 2 (:cite:`*Über Liniengeometrie und metrische Geometrie* <klein:1872:linien>`) and the forthcoming works of :person:`Sophus Lie <lie>` for higher-dimensional generalizations of stereographic transference. The 1872 German text and :person:`Haskell <haskell>`'s 1893 translation match closely throughout § 4 without bracketed 1893 revisions.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0015 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.png>`__
-     - 13
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.notes.rst>`__)
-   * - `0016 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0016.png>`__
-     - 14
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0016.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0016.notes.rst>`__)
-   * - `0017 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0017.png>`__
-     - 15
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0017.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0017.notes.rst>`__)
+   **Archival Provenance:** Folios ``0015``–``0017`` (pp. 13–15) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_04>`_.

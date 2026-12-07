@@ -2,7 +2,7 @@
 .. _ep-sec-07-haskell:
 
 § 7. Extension of the Preceding Considerations. Lie's Sphere Geometry
----------------------------------------------------------------------
+=====================================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 7 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 228–232)
 

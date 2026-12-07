@@ -11,8 +11,8 @@
 .. _fp-ch_05-summary:
 .. _fp-part1-ch5-higher-constructions-summary:
 
-Part I, Chapter V — Analytical Summary
-======================================
+Part I, Chapter V — Summary
+===========================
 
 .. rubric:: Beyond Compass and Straightedge: Origami, Conics, Cissoid, Conchoid, and Linkages (§§ 1–5)
 

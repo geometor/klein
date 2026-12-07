@@ -2,7 +2,7 @@
 .. _ep-sec-05-haskell:
 
 § 5. On the Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry
---------------------------------------------------------------------------------------------------------------
+==============================================================================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 5 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 224–226)
 

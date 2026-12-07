@@ -14,8 +14,8 @@
 .. _fp-ch_04-en:
 .. _fp-part1-ch4-heptadecagon-en:
 
-Part I, Chapter IV — The Construction of the Regular Polygon of 17 Sides
-========================================================================
+Chapter IV. The Construction of the Regular Polygon of 17 Sides
+===============================================================
 
 .. rubric:: Part I, Chapter IV (§§ 1–9; :cite:`Ginn & Co., 1897, pp. 24–41 <klein:1897>`)
 

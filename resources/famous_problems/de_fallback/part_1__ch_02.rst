@@ -3,8 +3,8 @@
 .. _fp-ch_02-de:
 .. _fp-part1-ch2-delian-trisection-de:
 
-Erster Abschnitt, II. Kapitel — Das Delische Problem und die Dreiteilung des Winkels
-====================================================================================
+II. Kapitel. Das Delische Problem und die Drittteilung des Winkels
+==================================================================
 
 .. rubric:: Erster Abschnitt, II. Kapitel (§§ 1–3; :cite:`B. G. Teubner, 1895, S. 10–12 <klein:1895>`)
 

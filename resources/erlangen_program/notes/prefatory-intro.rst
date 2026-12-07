@@ -1,7 +1,7 @@
 .. _ep-prefatory-intro-notes:
 
-Introduction — Critical & Symbolic Notes
-========================================
+Introduction — Notes
+====================
 
 .. rubric:: Philological Collation (1872 Deichert vs. 1893 Haskell) and Reception Across the GEOMETOR Canon
 

@@ -8,8 +8,8 @@
 
 .. _fp-intro-summary:
 
-Prefaces & Introduction — Analytical Summary
-============================================
+Prefaces & Introduction — Summary
+=================================
 
 .. rubric:: Structural Synopsis of Klein's Göttingen Easter 1895 Programme and Algebraic Criterion
 

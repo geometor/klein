@@ -3,8 +3,8 @@
 .. _fp-ch_03-de:
 .. _fp-part1-ch3-cyclotomy-de:
 
-Erster Abschnitt, III. Kapitel — Die Kreisteilung
-=================================================
+III. Kapitel. Die Kreisteilung
+==============================
 
 .. rubric:: Erster Abschnitt, III. Kapitel (§§ 1–8; :cite:`B. G. Teubner, 1895, S. 13–19 <klein:1895>`)
 

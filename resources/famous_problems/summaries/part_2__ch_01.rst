@@ -3,8 +3,8 @@
 .. _fp-ch_01-summary:
 .. _fp-part2-ch1-cantor-summary:
 
-Part II, Chapter I — Analytical Summary
-=======================================
+Part II, Chapter I — Summary
+============================
 
 .. rubric:: Countability of :math:`\overline{\mathbb{Q}} \cap \mathbb{R}` vs. Uncountability of :math:`\mathbb{R}` (§§ 1–3)
 

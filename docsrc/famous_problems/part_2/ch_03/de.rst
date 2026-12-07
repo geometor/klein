@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. III
-:breadcrumb_title: Ch. III
+:breadcrumb_title: III. Kapitel
 :order: 3
 :folios: 0059, 0060, 0061, 0062, 0063, 0064, 0065
 :page: 47–53
@@ -12,13 +12,10 @@
 .. _fp-part2-ch_03-de:
 .. _fp-part2-ch3-hermite-e-de:
 
-III. Kapitel — Die Transcendenz der Zahl e
-==========================================
+III. Kapitel. Die Transcendenz der Zahl e
+=========================================
 
 .. rst-class:: german-source
-
-III. Kapitel. Die Transcendenz der Zahl :math:`e`.
---------------------------------------------------
 
 1. An die Spitze unserer Untersuchung stellen wir die bekannte
 Reihe

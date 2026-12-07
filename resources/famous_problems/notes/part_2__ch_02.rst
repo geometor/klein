@@ -3,8 +3,8 @@
 .. _fp-ch_02-notes:
 .. _fp-part2-ch2-history-pi-notes:
 
-Part II, Chapter II — Critical & Symbolic Notes
-===============================================
+Part II, Chapter II — Notes
+===========================
 
 .. rubric:: Textual Collation of Two Slips in the 1895/1897 Editions and Pappus's Critique of the Quadratrix
 

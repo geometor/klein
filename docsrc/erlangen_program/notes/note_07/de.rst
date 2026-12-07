@@ -12,13 +12,10 @@
 .. _ep-note-07-de:
 .. _ep-notes-note_07-de:
 
-Note VII. Ueber die Interpretation der binären Formen.
-======================================================
+Note VII. Zur Interpretation der binären Formen
+===============================================
 
 .. rst-class:: german-source
-
-VII. Zur Interpretation der binären Formen.
--------------------------------------------
 
 Es mag hier der übersichtlichen Gestalt gedacht werden, welche, unter Zugrundelegung der Interpretation von :math:`x+iy` auf der Kugelfläche, dem Formensysteme der cubischen und der biquadratischen binären Form ertheilt werden kann.
 

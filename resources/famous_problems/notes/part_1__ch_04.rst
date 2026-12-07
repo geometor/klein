@@ -3,8 +3,8 @@
 .. _fp-ch_04-notes:
 .. _fp-part1-ch4-heptadecagon-notes:
 
-Part I, Chapter IV — Critical & Symbolic Notes
-==============================================
+Part I, Chapter IV — Notes
+==========================
 
 .. rubric:: Textual Collation (1895 vs. 1897), Exact Single-Circle Model in ``geometor.klein.heptadecagon``, and Sister Corpora
 

@@ -3,8 +3,8 @@
 .. _fp-ch_01-de:
 .. _fp-part2-ch1-cantor-de:
 
-II. Teil, I. Kapitel — Der Cantor'sche Beweis von der Existenz transzendenter Zahlen
-====================================================================================
+I. Kapitel. Der Cantor'sche Beweis von der Existenz transcendenter Zahlen
+=========================================================================
 
 .. rubric:: Zweiter Abschnitt: Die transzendenten Zahlen und die Quadratur des Kreises — I. Kapitel (§§ 1–3; :cite:`B. G. Teubner, 1895, S. 38–43 <klein:1895>`)
 

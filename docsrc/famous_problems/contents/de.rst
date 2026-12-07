@@ -1,8 +1,8 @@
 :layout: book
 :type: de
 :language: de
-:canonical_id: Inhaltsverzeichnis (1895)
-:breadcrumb_title: Inhaltsverzeichnis (1895)
+:canonical_id: Contents
+:breadcrumb_title: Inhaltsverzeichnis
 :order: 0
 :historical_toc: true
 :folios: 0010, 0011
@@ -11,13 +11,10 @@
 
 .. _fp-contents-de:
 
-Inhaltsverzeichnis (1895)
-=========================
+Inhaltsverzeichnis
+==================
 
 .. rst-class:: german-source
-
-Inhaltsverzeichnis.
--------------------
 
 Einleitung.
 -----------

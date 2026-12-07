@@ -10,8 +10,8 @@
 .. _ep-sec-06-notes:
 .. _ep-sec-06-07-inversion-lie-spheres-notes:
 
-§ 6: Conformal Inversion & Riemann's :math:`x + iy` — Critical & Symbolic Notes
-===============================================================================
+§ 6 — Notes
+===========
 
 .. rubric:: Conformal Möbius Geometry, Anti-Conformal Conjugation & 1872 vs. 1893 Collation
 
@@ -32,32 +32,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **Minor 1893 Clarifications:**
   On p. 23 (folio ``0025``), the 1872 text refers anonymously to interpreting a complex variable on a sphere (*„wie man das zur Interpretation einer complexen Veränderlichen auch sonst thut“*); :person:`Haskell <haskell>`'s 1893 translation adds ``(Riemann)`` in parentheses. Similarly, on p. 22 (folio ``0024``), the 1872 print already reads *„vermöge der Liniengeometrie“* (matching Haskell's bracketed ``[line]`` restoration of a slip in the intermediate reprint).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0022 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.png>`__
-     - 20
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.notes.rst>`__)
-   * - `0023 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0023.png>`__
-     - 21
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0023.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0023.notes.rst>`__)
-   * - `0024 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0024.png>`__
-     - 22
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0024.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0024.notes.rst>`__)
-   * - `0025 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.png>`__
-     - 23
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.notes.rst>`__)
+   **Archival Provenance:** Folios ``0022``–``0025`` (pp. 20–23) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_06>`_.

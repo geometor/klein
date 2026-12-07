@@ -2,8 +2,8 @@
 .. _ep-sec-03-notes:
 .. _ep-sec-03-05-projective-transference-notes:
 
-§ 3: Projective Geometry & The Absolute Conic — Critical & Symbolic Notes
-=========================================================================
+§ 3 — Notes
+===========
 
 .. rubric:: Group Extensions, The Conic at Infinity, and 1872 vs. 1893 Collation
 

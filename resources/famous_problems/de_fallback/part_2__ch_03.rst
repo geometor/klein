@@ -3,8 +3,8 @@
 .. _fp-ch_03-de:
 .. _fp-part2-ch3-hermite-e-de:
 
-II. Teil, III. Kapitel — Die Transzendenz der Zahl e
-====================================================
+III. Kapitel. Die Transcendenz der Zahl e
+=========================================
 
 .. rubric:: II. Abschnitt, III. Kapitel (§§ 1–3; :cite:`B. G. Teubner, 1895, S. 47–53 <klein:1895>`)
 

@@ -11,8 +11,8 @@
 .. _ep-notes-note_01-summary:
 .. _ep-notes-i-vii-summary:
 
-Note I: Summary
-===============
+Note I — Summary
+================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note I
 

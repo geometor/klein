@@ -2,8 +2,8 @@
 .. _ep-note-05-summary:
 .. _ep-notes-note_05-summary:
 
-Note V: Summary
-===============
+Note V — Summary
+================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note V
 

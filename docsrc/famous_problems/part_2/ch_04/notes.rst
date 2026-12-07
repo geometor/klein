@@ -1,6 +1,6 @@
 :layout: book
 :type: notes
-:canonical_id: Ch. IV (Notes)
+:canonical_id: Ch. IV–V (Notes)
 :breadcrumb_title: Notes
 :order: 4
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
@@ -10,8 +10,8 @@
 .. _fp-part2-ch_04-notes:
 .. _fp-part2-ch4-lindemann-pi-notes:
 
-Part II, Chapters IV–V — Critical & Symbolic Notes
-==================================================
+Part II, Chapters IV–V — Notes
+==============================
 
 .. rubric:: Structural Collation (*Anhang* vs. *Chapter V*), Non-Zero Leading Terms in Galois Products, and Non-Holonomic Kinematics
 
@@ -23,72 +23,6 @@ Textual & Mathematical Notes
 * **Why the Integraph Succeeds Where Algebraic Linkages Fail:** By Kempe's Universality Theorem (1876), any planar pin-jointed bar linkage (holonomic algebraic constraint) can trace only *algebraic* curves, and therefore by Ch. V § 1 can **never** construct :math:`\pi`. :person:`Abdank-Abakanowicz's <abakanowicz>` integraph (:cite:`1889 <abakanowicz:1889>`) transcends algebraic linkages precisely because its weighted knife-edge roller imposes a **non-holonomic differential constraint** :math:`dY - y\,dX = 0`, physically integrating areas into ordinates!
 * **Bridge to Book 2 (*The Erlangen Program*) and ``geometor/wildberger``:** Klein closes *Famous Problems* by showing that transcendental functions (:math:`e^x, \arcsin x`) completely avoid the algebraic lattice :math:`\overline{\mathbb{Q}}^2` save at :math:`(0, 1)` and :math:`(0, 0)`. In :person:`Norman Wildberger's <wildberger>` *Divine Proportions* (:cite:`2005 <wildberger:2005>`, `geometor/wildberger`), replacing transcendental angle measure :math:`\theta = \arcsin s` and distance :math:`\sqrt{Q}` by purely algebraic **quadrance** :math:`Q` and **spread** :math:`s` keeps trigonometry entirely inside the exact algebraic domain :math:`\mathbb{Q}` and its radical extensions—the very invariant arena organized globally by transformation groups in Book 2 (:ref:`The Erlangen Program <ep-index>`).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0065 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0065.png>`__
-     - 53
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0065.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0065.notes.rst>`__)
-   * - `0066 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0066.png>`__
-     - 54
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0066.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0066.notes.rst>`__)
-   * - `0067 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0067.png>`__
-     - 55
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0067.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0067.notes.rst>`__)
-   * - `0068 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0068.png>`__
-     - 56
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0068.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0068.notes.rst>`__)
-   * - `0069 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0069.png>`__
-     - 57
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0069.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0069.notes.rst>`__)
-   * - `0070 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0070.png>`__
-     - 58
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0070.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0070.notes.rst>`__)
-   * - `0071 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0071.png>`__
-     - 59
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0071.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0071.notes.rst>`__)
-   * - `0072 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0072.png>`__
-     - 60
-     - —
-     - 1. Both displays of the finite exponential sum print ``e^{\varkappa_\nu}\varphi(h)`` (Greek ``\nu`` instead of ``N``) as the final term; preserved verbatim. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0072.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0072.notes.rst>`__)
-   * - `0073 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0073.png>`__
-     - 61
-     - —
-     - Part II Ch. IV Art. 4 (Lindemann's Corollary for unrelated algebraic exponents). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0073.notes.rst>`__)
-   * - `0074 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0074.png>`__
-     - 62
-     - —
-     - Part II Ch. IV Art. 4 cont. (Lindemann's Corollary for arbitrary algebraic coefficients and exponents). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0074.notes.rst>`__)
-   * - `0075 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0075.png>`__
-     - 63
-     - —
-     - Part II Ch. IV Arts. 5–7 (transcendence of pi via 1 + e^(i*pi) = 0; algebraic-point avoidance of y = e^x and y = arcsin x). Verbatim German folio transcription pending manual vetting in publ (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0075.notes.rst>`__)
-   * - `0076 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0076.png>`__
-     - 64
-     - —
-     - Part II Ch. IV Art. 7 conclusion and Anhang (Der Integraph von Abdank-Abakanowicz). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0076.notes.rst>`__)
-   * - `0077 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0077.png>`__
-     - 65
-     - Fig. 10. (``0077.g1.svg``)
-     - Anhang (Der Integraph) cont., geometric construction of pi with calibrated Fig. 10 (0077.g1.svg). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0077.notes.rst>`__)
-   * - `0078 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0078.png>`__
-     - 66
-     - —
-     - Anhang closing page (constructive quadrature of the circle via the integraph; BSB library stamp below closing rule). Verbatim German folio transcription pending manual vetting in publish fol (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0078.notes.rst>`__)
+   **Archival Provenance:** Folios ``0065``–``0078`` (pp. 53–66) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/famous_problems/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/famous_problems/part_2/ch_04>`_.

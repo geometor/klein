@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.1 (2026-12-06)
+------------------
+
+- Enforced primary-source title, track-language, and heading parity across both ``erlangen_program`` (1872 Deichert BSB ``bsb11112449`` scans) and ``famous_problems`` (1895 Teubner BSB ``bsb11651203`` scans / 1897 Beman–Smith), restoring verbatim 1872/1895 German headings and track-language ``:breadcrumb_title:`` values, fixing ``Part II`` to *Transcendental Numbers and the Quadrature of the Circle*, removing ``:math:`` and editorial parentheticals from H1s, and promoting all ``haskell.rst`` H1s cleanly.
+- Migrated ``geometor.klein.assemble`` to compact ``.. container:: provenance-colophon`` via ``render_provenance_colophon``, eliminated stacked duplicate leading H2 headings on ``de.rst`` tracks, and preserved clean ``docsrc/sources/`` without legacy ``_stats.rst.inc`` files.
+- Added ``test_dual_codex_title_parity_track_language_and_provenance_colophons`` regression coverage in ``tests/test_assemble.py``.
+
 0.2.0 (2026-12-03)
 ------------------
 

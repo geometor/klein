@@ -2,8 +2,8 @@
 .. _ep-sec-03-summary:
 .. _ep-sec-03-05-projective-transference-summary:
 
-§ 3. Projective Geometry, Duality, and Imaginary Elements — Summary
-===================================================================
+§ 3 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Projective Invariance and the Spherical Circle at Infinity
 

@@ -2,8 +2,8 @@
 .. _ep-sec-06-haskell:
 .. _ep-sec-06-07-inversion-lie-spheres-haskell:
 
-§ 6. The Geometry of Reciprocal Radii. Interpretation of :math:`x + iy`
------------------------------------------------------------------------
+§ 6. The Geometry of Reciprocal Radii. Interpretation of x + iy
+===============================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 6 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 226–228)
 

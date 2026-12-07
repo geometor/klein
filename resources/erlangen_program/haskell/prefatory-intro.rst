@@ -1,7 +1,7 @@
 .. _ep-prefatory-intro-haskell:
 
-A Comparative Review of Recent Researches in Geometry — Prefatory Note & Introduction
-=====================================================================================
+Prefatory Note & Introduction
+=============================
 
 .. rubric:: Programme on Entering the Philosophical Faculty and the Senate of the University of Erlangen in 1872 — By Prof. :person:`Felix Klein <klein>` (Translated by :person:`Dr. M. W. Haskell <haskell>`, *Bull. New York Math. Soc.* 2, July 1893, pp. 215–217) [#ep_u1_en1]_
 

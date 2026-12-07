@@ -10,8 +10,8 @@
 .. _fp-part2-ch_01-notes:
 .. _fp-part2-ch1-cantor-notes:
 
-Part II, Chapter I — Critical & Symbolic Notes
-==============================================
+Part II, Chapter I — Notes
+==========================
 
 .. rubric:: Cantor's 1874 vs. 1891 Proofs, Golden Section at Height :math:`N = 4`, and Foundational Impact
 
@@ -22,36 +22,6 @@ Historical & Sister-Corpus Notes
 * **Golden Ratio and Root-Two at Height** :math:`N = 4` (**`geometor/divine` & `geometor/fundamentals`**): Notice that the very first irrational numbers to appear in Cantor's height hierarchy occur at :math:`N = 4` (:math:`n = 2`, :math:`|a_0| + |a_1| + |a_2| = 3`), consisting of **precisely two families**: the diagonal of the unit square :math:`\pm\sqrt{2}, \pm\frac{1}{\sqrt{2}}` (:math:`\omega^2 - 2 = 0`, :math:`2\omega^2 - 1 = 0`) and the **golden section** :math:`\phi = \frac{1 + \sqrt{5}}{2}` with its conjugates :math:`\frac{\pm 1 \pm \sqrt{5}}{2}` (:math:`\omega^2 \mp \omega - 1 = 0`)!
 * **Continuum & Foundations (`geometor/hilbert`, `geometor/bertrand-russell`, `geometor/hoenen`):** Klein's contrast between countable algebraic point-fields (such as Hilbert's constructible pythagorean/quadratic fields :math:`\Omega` in :cite:`*Grundlagen der Geometrie*, 1899 <hilbert:1899>`) and the full Dedekind–Cantor continuum informs both :person:`Bertrand Russell's <russell>` analysis of continuity (:cite:`1897 <russell:1897>`) and :person:`P. H. J. Hoenen's <hoenen>` epistemological critique of geometric intelligibility vs. arithmetic set constructions (:cite:`1954 <hoenen:1954>`).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0050 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0050.png>`__
-     - 38
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0050.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0050.notes.rst>`__)
-   * - `0051 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0051.png>`__
-     - 39
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0051.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0051.notes.rst>`__)
-   * - `0052 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0052.png>`__
-     - 40
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0052.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0052.notes.rst>`__)
-   * - `0053 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0053.png>`__
-     - 41
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0053.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0053.notes.rst>`__)
-   * - `0054 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0054.png>`__
-     - 42
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0054.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0054.notes.rst>`__)
+   **Archival Provenance:** Folios ``0050``–``0054`` (pp. 38–42) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/famous_problems/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/famous_problems/part_2/ch_01>`_.

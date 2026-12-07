@@ -9,7 +9,7 @@ directly from ``resources/<edition>/`` on every ``publish assemble`` run:
   Synchronized 5-track Codex (``index.rst`` GEOMETOR semantic English translated directly
   from the 1872 *editio princeps*, ``de.rst`` compiled directly from ``folios/0005.rst``–``0050.rst``,
   ``haskell.rst`` M. W. Haskell 1893 historical companion, ``summary.rst``, and ``notes.rst``
-  with deterministic GitHub folio provenance tables), plus declarative ``.. collection::``
+  with deterministic archival provenance colophons), plus declarative ``.. collection::``
   containers, ``title-de.rst``, and container summaries.
 
 - **Edition 2 — ``famous_problems``** (*Vorträge über ausgewählte Fragen der
@@ -42,6 +42,7 @@ try:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 except ModuleNotFoundError:
@@ -54,6 +55,7 @@ except ModuleNotFoundError:
         audit_edition_structure,
         invert_archival_plate,
         parse_folio_rst,
+        render_provenance_colophon,
         sync_collection_containers,
     )
 
@@ -280,84 +282,59 @@ def _partition_folios_by_unit(
     return by_unit
 
 
-def _summarize_folio_note(notes_path: Path, fmeta: dict[str, Any]) -> str:
-    if fmeta.get("transcription_status") == "pending_manual_review":
-        base = str(fmeta.get("note") or "Pending manual vetting in publish folio.")
-        return base[:190]
-    if not notes_path.is_file():
-        return "Visually verified archival scan."
-    txt = notes_path.read_text(encoding="utf-8", errors="ignore")
-    for ln in txt.splitlines():
-        s = ln.strip()
-        if (
-            not s
-            or s.startswith((":", "..", "=", "-", "~", "^", "+"))
-            or re.match(r"^[=\-~^\"+#*]{3,}$", s)
-        ):
-            continue
-        if s.startswith(("* ", "- ")):
-            s = s[2:].strip()
-        if s.startswith(("**Printed page**", "**Unit**")):
-            continue
-        if len(s) >= 18 and not s.lower().startswith(("philological audit", "folio ")):
-            return s[:180]
-    return "Visually verified archival scan."
-
-
-def _render_provenance_table(
-    edition_slug: str,
+def _build_unit_folio_records(
     folios: list[str],
     smap_folios: dict[str, Any],
     folios_dir: Path,
-    unit_figures: list[dict[str, Any]],
-) -> str:
-    ed_cfg = EDITIONS[edition_slug]
-    gh_base = ed_cfg["github_base"]
-    figs_by_folio: dict[str, list[str]] = {}
-    for fg in unit_figures:
-        target = fg.get("svg") or fg.get("png") or ""
-        figs_by_folio.setdefault(str(fg.get("folio") or ""), []).append(
-            f"{fg.get('label', fg.get('id', ''))} (``{target}``)"
-        )
-
-    lines = [
-        "Folio Audit Trail & Scholarly Provenance",
-        "----------------------------------------",
-        "",
-        f"Primary source witness: {ed_cfg['witness']}",
-        "",
-        ".. list-table::",
-        "   :header-rows: 1",
-        "   :widths: 12 10 24 54",
-        "",
-        "   * - Folio",
-        "     - Page",
-        "     - Figures",
-        "     - Witness Notes & Archival Links",
-    ]
+) -> list[FolioRecord]:
+    """Construct lightweight ``FolioRecord`` instances for ``render_provenance_colophon``."""
+    records: list[FolioRecord] = []
     for fid in folios:
-        fmeta = smap_folios.get(fid, {})
-        pp = str(fmeta.get("printed_page") or "—")
-        fig_cell = "; ".join(figs_by_folio.get(fid, [])) or "—"
-        note_summary = _summarize_folio_note(folios_dir / f"{fid}.notes.rst", fmeta).replace("\n", " ").strip()
-        scan_url = f"{gh_base}/{fid}.png"
-        notes_url = f"{gh_base}/{fid}.notes.rst"
-        rst_exists = (folios_dir / f"{fid}.rst").is_file()
-        if rst_exists:
-            rst_url = f"{gh_base}/{fid}.rst"
-            links = f"`folio <{rst_url}>`__ · `notes <{notes_url}>`__"
-        else:
-            links = f"*folio pending manual review* · `notes <{notes_url}>`__"
-        lines.extend(
-            [
-                f"   * - `{fid} <{scan_url}>`__",
-                f"     - {pp}",
-                f"     - {fig_cell}",
-                f"     - {note_summary} ({links})",
-            ]
+        fmeta = smap_folios.get(fid) or {}
+        rst_p = folios_dir / f"{fid}.rst"
+        png_p = folios_dir / f"{fid}.png"
+        notes_p = folios_dir / f"{fid}.notes.rst"
+        json_p = folios_dir / f"{fid}.json"
+        records.append(
+            FolioRecord(
+                folio_id=fid,
+                rst_path=rst_p if rst_p.is_file() else None,
+                png_path=png_p if png_p.is_file() else None,
+                notes_path=notes_p if notes_p.is_file() else None,
+                json_path=json_p if json_p.is_file() else None,
+                page=str(fmeta.get("printed_page") or ""),
+            )
         )
-    lines.append("")
-    return "\n".join(lines)
+    return records
+
+
+def _promote_tilde_subheadings(rst_body: str) -> str:
+    """Promote ``~~~`` subheadings to ``---`` when no ``---`` subheading remains after stripping leading H2s."""
+    lines = rst_body.splitlines()
+    has_dash = any(
+        i > 0 and lines[i - 1].strip() and re.fullmatch(r"-{3,}", ln.strip())
+        for i, ln in enumerate(lines)
+    )
+    if has_dash:
+        return rst_body
+    out: list[str] = []
+    for i, ln in enumerate(lines):
+        if i > 0 and lines[i - 1].strip() and re.fullmatch(r"~{3,}", ln.strip()):
+            out.append("-" * len(ln.strip()))
+        else:
+            out.append(ln)
+    return "\n".join(out)
+
+
+def _strip_single_leading_heading(recs: list[FolioRecord]) -> list[FolioRecord]:
+    """Drop only the single top-level title block (e.g. ``Inhaltsverzeichnis.``) on the first folio."""
+    if not recs or not recs[0].body_blocks:
+        return recs
+    first_blk = recs[0].body_blocks[0].strip()
+    flines = [ln.rstrip() for ln in first_blk.splitlines() if ln.strip()]
+    if len(flines) == 2 and re.fullmatch(r"[=\-~^\"+#*`]{3,}", flines[1].strip()):
+        return [replace(recs[0], body_blocks=recs[0].body_blocks[1:]), *recs[1:]]
+    return recs
 
 
 def _render_erlangen_title_de(book_docsrc: Path, *, write: bool) -> list[str]:
@@ -365,13 +342,14 @@ def _render_erlangen_title_de(book_docsrc: Path, *, write: bool) -> list[str]:
         ":layout: book\n"
         ":type: book_title\n"
         ":language: de\n"
+        ":breadcrumb_title: Titelblatt\n"
         ":folios: 0003, 0004\n"
         ":page: [1]–[2]\n"
         ":tracks: English: index | German (1872): title-de | Summary: summary\n"
         ":excerpt: Original 1872 Erlangen editio princeps title page for Felix Klein's Vergleichende Betrachtungen über neuere geometrische Forschungen.\n\n"
         ".. _ep-title-de:\n\n"
-        "Vergleichende Betrachtungen über neuere geometrische Forschungen (1872)\n"
-        "=======================================================================\n\n"
+        "Vergleichende Betrachtungen über neuere geometrische Forschungen\n"
+        "================================================================\n\n"
         ".. rubric:: *Das Erlanger Programm* — Felix Klein (Erlangen: Andreas Deichert, 1872)\n\n"
         ".. container:: title-page\n\n"
         "   | **Vergleichende Betrachtungen**\n"
@@ -401,13 +379,14 @@ def _render_famous_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool)
         ":layout: book\n"
         ":type: book_title\n"
         ":language: de\n"
+        ":breadcrumb_title: Titelblatt\n"
         ":folios: 0007, 0008\n"
         ":page: [I]–[II]\n"
         ":tracks: English: index | German (1895): title-de | Summary: summary\n"
         ":excerpt: Original 1895 Leipzig B. G. Teubner title page and publisher monogram for Felix Klein's Vorträge über ausgewählte Fragen der Elementargeometrie.\n\n"
         ".. _fp-title-de:\n\n"
-        "Vorträge über ausgewählte Fragen der Elementargeometrie (1895)\n"
-        "==============================================================\n\n"
+        "Vorträge über ausgewählte Fragen der Elementargeometrie\n"
+        "=======================================================\n\n"
         ".. rubric:: Ausgearbeitet von :person:`F. Tägert <taegert>` — Leipzig: B. G. Teubner, 1895\n\n"
         ".. container:: title-page\n\n"
         "   | **VORTRÄGE**\n"
@@ -507,6 +486,7 @@ def assemble_edition(
         hdr = [
             ":layout: book",
             ":type: summary",
+            ":breadcrumb_title: Summary",
             f":tracks: {tracks_str}",
         ]
         if f_list:
@@ -535,6 +515,8 @@ def assemble_edition(
         pages_str = str(umeta.get("pages") or "")
         order_val = umeta.get("order", 1)
         canon_id = str(umeta.get("canonical_id") or unit_path)
+        bc_en = str(umeta.get("breadcrumb_en") or canon_id)
+        bc_de = str(umeta.get("breadcrumb_de") or canon_id)
         title_de = str(umeta.get("title_de") or umeta.get("title_en") or unit_path)
         unit_figures: list[dict[str, Any]] = list(umeta.get("figures") or [])
         changed_files: list[str] = []
@@ -582,7 +564,7 @@ def assemble_edition(
             fm = [
                 ":layout: book",
                 f":canonical_id: {canon_id}",
-                f":breadcrumb_title: {canon_id}",
+                f":breadcrumb_title: {bc_en}",
                 f":order: {order_val}",
             ]
             if is_contents:
@@ -611,19 +593,29 @@ def assemble_edition(
         u_recs = folios_by_unit.get(unit_path) or []
         de_body = ""
         if de_source_mode == "folios" and u_recs:
+            if unit_path == "plates":
+                skip_hdrs = False
+                eff_recs = u_recs
+            elif is_contents:
+                skip_hdrs = False
+                eff_recs = _strip_single_leading_heading(u_recs)
+            else:
+                skip_hdrs = True
+                eff_recs = u_recs
             raw_de = assemble_unit_folios(
-                u_recs,
+                eff_recs,
                 edition_slug="",
                 heading=title_de,
                 canonical_id=canon_id,
                 order=int(order_val),
                 track_type="de",
                 rst_class="german-source",
-                skip_leading_headings=False,
+                skip_leading_headings=skip_hdrs,
                 strip_superseded_pngs=True,
                 emit_inline_folios=False,
             )
             _, de_body = _split_source_meta_and_body(raw_de)
+            de_body = _promote_tilde_subheadings(de_body)
         elif (de_fallback_dir / slug_fn).is_file():
             _, de_body = _split_source_meta_and_body((de_fallback_dir / slug_fn).read_text(encoding="utf-8"))
 
@@ -635,7 +627,7 @@ def assemble_edition(
                 ":type: de",
                 ":language: de",
                 f":canonical_id: {canon_id}",
-                f":breadcrumb_title: {canon_id}",
+                f":breadcrumb_title: {bc_de}",
                 f":order: {order_val}",
             ]
             if is_contents:
@@ -657,7 +649,7 @@ def assemble_edition(
                 ":type: translation",
                 ":language: en",
                 f":canonical_id: {canon_id} (Haskell 1893)",
-                f":breadcrumb_title: {canon_id} (1893)",
+                f":breadcrumb_title: {bc_en} (1893)",
                 f":order: {order_val}",
             ]
             if folios_csv:
@@ -688,7 +680,7 @@ def assemble_edition(
             if _write_if_changed(unit_dir / "summary.rst", rendered_sum, write=write):
                 changed_files.append("summary.rst")
 
-        # Track 5: Notes + deterministic GitHub provenance table -> notes.rst
+        # Track 5: Notes + deterministic archival provenance colophon -> notes.rst
         not_src = notes_dir / slug_fn
         if not_src.is_file():
             _, not_body = _split_source_meta_and_body(not_src.read_text(encoding="utf-8"))
@@ -696,8 +688,18 @@ def assemble_edition(
         else:
             not_title = f"{umeta.get('title_en', unit_path)} — Notes"
             not_body = f"{not_title}\n{'=' * len(not_title)}"
-        not_body = re.split(r"\n+Folio Audit Trail & Scholarly Provenance\n-+", not_body)[0].strip()
-        prov_table = _render_provenance_table(edition_slug, folios, smap_folios, folios_dir, unit_figures)
+        not_body = re.split(
+            r"\n+(?:Folio Audit Trail & Scholarly Provenance\n-+|\.\.\s+container::\s+provenance-colophon)",
+            not_body,
+        )[0].strip()
+        folio_records = _build_unit_folio_records(folios, smap_folios, folios_dir)
+        prov_colophon = render_provenance_colophon(
+            folio_records,
+            repo_root=root,
+            gh_org="geometor",
+            gh_repo="klein",
+            unit_rel_docsrc=f"{edition_slug}/{unit_path}",
+        )
         fm_not = [
             ":layout: book",
             ":type: notes",
@@ -708,7 +710,12 @@ def assemble_edition(
         if folios_csv:
             fm_not.append(f":folios: {folios_csv}")
         fm_not.append(f":tracks: {tracks_val}")
-        rendered_not = "\n".join(fm_not) + "\n\n" + not_body + "\n\n" + prov_table
+        rendered_not = (
+            "\n".join(fm_not)
+            + "\n\n"
+            + not_body
+            + ("\n\n" + prov_colophon if prov_colophon else "\n")
+        )
         if _write_if_changed(unit_dir / "notes.rst", rendered_not, write=write):
             changed_files.append("notes.rst")
 

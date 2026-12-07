@@ -2,8 +2,8 @@
 .. _ep-note-07-summary:
 .. _ep-notes-note_07-summary:
 
-Note VII: Summary
-=================
+Note VII — Summary
+==================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note VII
 

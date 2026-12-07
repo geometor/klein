@@ -11,13 +11,10 @@
 .. _ep-sec_05-de:
 .. _ep-sec-05-de:
 
-§ 5. Ueber die Willkürlichkeit in der Wahl des Raumelementes. Das Uebertragungsprincip von Hesse. Die Liniengeometrie.
-======================================================================================================================
+§ 5. Von der Willkürlichkeit in der Wahl des Raumelements. Das Hesse'sche Uebertragungsprincip. Die Liniengeometrie
+===================================================================================================================
 
 .. rst-class:: german-source
-
-§. 5. Von der Willkürlichkeit in der Wahl des Raumelements. Das Hesse'sche Uebertragungsprincip. Die Liniengeometrie.
-----------------------------------------------------------------------------------------------------------------------
 
 Als Element der geraden Linie, der Ebene, des Raumes, überhaupt einer zu untersuchenden Mannigfaltigkeit kann statt des Punctes jedes in der Mannigfaltigkeit enthaltene Gebilde: die Punctgruppe, ev. die Curve, die Fläche u. s. w. verwandt werden\ [#f0018-1]_. Indem über die Zahl willkürlicher Parameter, von denen man diese Gebilde abhängig setzen will, von Vornherein gar Nichts fest steht, erscheinen Linie, Ebene, Raum etc. je nach der Wahl des Elementes mit beliebig vielen Dimensionen behaftet. *Aber so lange wir der geometrischen Untersuchung dieselbe Gruppe von Aenderungen zu Grunde legen, bleibt der Inhalt der Geometrie unverändert*, das heisst, jeder Satz, der bei einer Annahme des Raumelements sich ergab, ist auch ein Satz bei beliebiger anderer Annahme, nur die Anordnung und Verknüpfung der Sätze ist geändert.
 

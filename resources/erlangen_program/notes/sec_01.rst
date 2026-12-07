@@ -2,8 +2,8 @@
 .. _ep-sec-01-notes:
 .. _ep-sec-01-02-principal-hierarchy-notes:
 
-§ 1: Principal Group & The Group Concept — Critical & Symbolic Notes
-====================================================================
+§ 1 — Notes
+===========
 
 .. rubric:: Invariant Characterization of Geometry, The Axiom of Group Inverses & 1872 Collation
 

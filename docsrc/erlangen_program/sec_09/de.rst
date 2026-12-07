@@ -11,13 +11,10 @@
 .. _ep-sec_09-de:
 .. _ep-sec-09-de:
 
-§ 9. Ueber die Gruppe aller Berührungstransformationen.
-=======================================================
+§ 9. Von der Gruppe aller Berührungstransformationen
+====================================================
 
 .. rst-class:: german-source
-
-§. 9. Von der Gruppe aller Berührungstransformationen.
-------------------------------------------------------
 
 Berührungstransformationen sind zwar in einzelnen Fällen schon lange betrachtet; auch hat *Jacobi* bei analytischen Untersuchungen bereits von den allgemeinsten Berührungstransformationen Gebrauch gemacht; aber in die lebendige geometrische Anschauung wurden sie erst durch neuere Arbeiten von *Lie* eingeführt [#f0034-1]_. Es ist daher wohl nicht überflüssig, hier ausdrücklich auseinanderzusetzen, was eine Berührungstransformation ist, wobei wir uns, wie immer, auf den Punctraum mit seinen drei Dimensionen beschränken.
 

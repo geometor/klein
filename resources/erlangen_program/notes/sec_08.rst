@@ -2,8 +2,8 @@
 .. _ep-sec-08-notes:
 .. _ep-sec-08-10-higher-groups-manifolds-notes:
 
-§ 8: Birational Geometry & Analysis Situs — Critical & Symbolic Notes
-=====================================================================
+§ 8 — Notes
+===========
 
 .. rubric:: Infinite Continuous Transformation Groups, Algebraic Curve Invariants, and 1872 vs. 1893 Collation
 

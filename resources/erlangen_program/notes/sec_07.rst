@@ -1,8 +1,8 @@
 .. _ep-sec_07-notes:
 .. _ep-sec-07-notes:
 
-§ 7: Lie's Sphere Geometry & Contact Transformations — Critical & Symbolic Notes
-================================================================================
+§ 7 — Notes
+===========
 
 .. rubric:: Pentaspherical Coordinates, Lie Line-Sphere Duality, and 1872 vs. 1893 Collation
 

@@ -12,13 +12,10 @@
 .. _ep-note-03-de:
 .. _ep-notes-note_03-de:
 
-Note III. Ueber den Werth räumlicher Anschauung.
-================================================
+Note III. Ueber den Werth räumlicher Anschauung
+===============================================
 
 .. rst-class:: german-source
-
-III. Ueber den Werth räumlicher Anschauung.
--------------------------------------------
 
 Wenn wir im Texte die räumliche Anschauung als etwas Beiläufiges bezeichnen, so ist dies mit Bezug auf den rein mathematischen Inhalt der zu formulirenden Betrachtungen gemeint. Die Anschauung hat für ihn nur den Werth der Veranschaulichung, der allerdings in pädagogischer Beziehung sehr hoch anzuschlagen ist. Ein geometrisches Modell z. B. ist auf diesem Standpuncte sehr lehrreich und interessant.
 

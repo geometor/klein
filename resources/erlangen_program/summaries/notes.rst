@@ -1,7 +1,7 @@
 .. _ep-notes-summary:
 
-Notes I–VII: Historical & Foundational Appendices — Summary
-===========================================================
+Notes I–VII — Summary
+=====================
 
 .. rubric:: Overview of Klein's Seven Authorial Appendices (1872 pp. 41–48 · Haskell 1893 pp. 242–249)
 

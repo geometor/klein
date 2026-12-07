@@ -2,8 +2,8 @@
 .. _ep-note-03-notes:
 .. _ep-notes-note_03-notes:
 
-Note III: Value of Spatial Intuition (*Anschauung*) — Critical Notes
-====================================================================
+Note III — Notes
+================
 
 .. rubric:: The Autonomous Epistemic Value of Spatial Models and Intuition
 

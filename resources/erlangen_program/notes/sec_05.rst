@@ -1,8 +1,8 @@
 .. _ep-sec_05-notes:
 .. _ep-sec-05-notes:
 
-§ 5: Choice of Space-Element & Plücker Quadric — Critical & Symbolic Notes
-==========================================================================
+§ 5 — Notes
+===========
 
 .. rubric:: Plücker's Line Geometry, the Klein Quadric in :math:`\mathbb{P}^5`, and Dedekind Bodies
 

@@ -9,8 +9,8 @@
 .. _ep-sec_02-summary:
 .. _ep-sec-02-summary:
 
-§ 2. Adjoined Transformation Hierarchy & Stabilizer Subgroups — Summary
-=======================================================================
+§ 2 — Summary
+=============
 
 .. rubric:: Analytical Structure of Group Containment and Distinguished Fundamental Loci
 

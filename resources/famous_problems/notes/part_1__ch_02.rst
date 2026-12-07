@@ -3,8 +3,8 @@
 .. _fp-ch_02-notes:
 .. _fp-part1-ch2-delian-trisection-notes:
 
-Part I, Chapter II — Critical & Symbolic Notes
-==============================================
+Part I, Chapter II — Notes
+==========================
 
 .. rubric:: Klein's Monodromy Method vs. Wantzel's Real Cubic :math:`4u^3 - 3u = \cos\varphi`
 

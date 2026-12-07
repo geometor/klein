@@ -2,8 +2,8 @@
 .. _ep-sec-06-notes:
 .. _ep-sec-06-07-inversion-lie-spheres-notes:
 
-§ 6: Conformal Inversion & Riemann's :math:`x + iy` — Critical & Symbolic Notes
-===============================================================================
+§ 6 — Notes
+===========
 
 .. rubric:: Conformal Möbius Geometry, Anti-Conformal Conjugation & 1872 vs. 1893 Collation
 

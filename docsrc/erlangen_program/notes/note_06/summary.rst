@@ -10,8 +10,8 @@
 .. _ep-note-06-summary:
 .. _ep-notes-note_06-summary:
 
-Note VI: Summary
-================
+Note VI — Summary
+=================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note VI
 
