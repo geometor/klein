@@ -12,13 +12,10 @@
 .. _ep-sec-06-de:
 .. _ep-sec-06-07-inversion-lie-spheres-de:
 
-§ 6. Die Geometrie der reciproken Radien. Die Deutung von x + iy.
-=================================================================
+§ 6. Die Geometrie der reciproken Radien. Die Interpretation von x + iy
+=======================================================================
 
 .. rst-class:: german-source
-
-§. 6. Die Geometrie der reciproken Radien. Die Interpretation von :math:`x+iy`.
--------------------------------------------------------------------------------
 
 Wir kehren mit diesem Paragraphen zur Besprechung der verschiedenen Richtungen der geometrischen Forschung zurück, wie sie in §§. 2. 3 begonnen wurde.
 

@@ -14,8 +14,8 @@
 .. _fp-ch_02-en:
 .. _fp-part1-ch2-delian-trisection-en:
 
-Part I, Chapter II — The Delian Problem and the Trisection of the Angle
-=======================================================================
+Chapter II. The Delian Problem and the Trisection of the Angle
+==============================================================
 
 .. rubric:: Part I, Chapter II (§§ 1–3; :cite:`Ginn & Co., 1897, pp. 13–15 <klein:1897>`)
 

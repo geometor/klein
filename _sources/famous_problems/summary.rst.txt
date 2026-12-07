@@ -1,5 +1,6 @@
 :layout: book
 :type: summary
+:breadcrumb_title: Summary
 :tracks: English: index | German (1895): title-de | Summary: summary
 :folios: 0007, 0008
 

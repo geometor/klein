@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Intro
-:breadcrumb_title: Intro
+:breadcrumb_title: Vorwort & Einleitung
 :order: 1
 :folios: 0009, 0013, 0014, 0015
 :page: [III]–3
@@ -10,8 +10,8 @@
 
 .. _fp-intro-de:
 
-Vorträge über ausgewählte Fragen der Elementargeometrie — Vorwort & Einleitung
-==============================================================================
+Vorwort & Einleitung
+====================
 
 .. rubric:: Ausgearbeitet von :person:`F. Tägert <taegert>`, Oberlehrer am Realprogymnasium zu Ems — Eine Festschrift zu der Pfingsten 1895 in Göttingen stattfindenden dritten Versammlung des Vereins zur Förderung des mathematischen und naturwissenschaftlichen Unterrichts (:cite:`Leipzig: B. G. Teubner, 1895, S. iii–v, 1–3 <klein:1895>`)
 

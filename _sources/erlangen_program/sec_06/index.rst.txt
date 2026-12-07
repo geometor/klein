@@ -13,8 +13,8 @@
 .. _ep-sec-06-en:
 .. _ep-sec-06-07-inversion-lie-spheres-en:
 
-§ 6. The Geometry of Reciprocal Radii. The Interpretation of :math:`x + iy`
-===========================================================================
+§ 6. The Geometry of Reciprocal Radii. The Interpretation of x + iy
+===================================================================
 
 .. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 20–23)
 

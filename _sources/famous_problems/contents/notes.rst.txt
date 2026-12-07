@@ -1,6 +1,6 @@
 :layout: book
 :type: notes
-:canonical_id: Inhaltsverzeichnis (1895) (Notes)
+:canonical_id: Contents (Notes)
 :breadcrumb_title: Notes
 :order: 0
 :folios: 0010, 0011
@@ -8,29 +8,13 @@
 
 .. _fp-contents-notes:
 
-Contents (1895 Editio Princeps) — Notes
-=======================================
+Contents — Notes
+================
+
+.. rubric:: Structural Collation of the 1895 *Inhaltsverzeichnis* and 1897 Table of Contents
 
 The 1895 German *Editio Princeps* prints the integraph section as an *Anhang* (pp. 64–66); Beman and Smith's 1897 English translation elevated this appendix into Part II, Chapter V.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0010 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0010.png>`__
-     - [IV]
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0010.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0010.notes.rst>`__)
-   * - `0011 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0011.png>`__
-     - V
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0011.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0011.notes.rst>`__)
+   **Archival Provenance:** Folios ``0010``–``0011`` (pp. [IV]–V) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/famous_problems/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/famous_problems/contents>`_.

@@ -16,7 +16,7 @@
 Part I: The Possibility of the Construction of Algebraic Expressions
 ====================================================================
 
-.. rubric:: *Vorträge über ausgewählte Fragen der Elementargeometrie* — I. Abschnitt: Die Möglichkeit der Construction algebraischer Ausdrücke (1895, S. 4–37)
+.. rubric:: *Vorträge über ausgewählte Fragen der Elementargeometrie* — Erster Abschnitt: Die Möglichkeit der Construction algebraischer Ausdrücke (1895, S. 4–37)
 
 .. collection::
    :sort: order

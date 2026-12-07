@@ -11,13 +11,10 @@
 .. _ep-sec_04-de:
 .. _ep-sec-04-de:
 
-§ 4. Uebertragung durch Abbildung.
-==================================
+§ 4. Uebertragung durch Abbildung
+=================================
 
 .. rst-class:: german-source
-
-§. 4. Uebertragung durch Abbildung.
------------------------------------
 
 Ehe wir in der Besprechung der geometrischen Methoden, die sich neben die elementare und die projectivische Geometrie stellen, weiter gehen, mögen allgemein einige Betrachtungen entwickelt werden, die im Folgenden immer wieder vorkommen und zu denen die bisher berührten Dinge bereits hinreichend viele Beispiele liefern. Auf diese Erörterungen bezieht sich der gegenwärtige und der nächstfolgende Paragraph.
 

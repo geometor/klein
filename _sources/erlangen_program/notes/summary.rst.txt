@@ -1,12 +1,13 @@
 :layout: book
 :type: summary
+:breadcrumb_title: Summary
 :tracks: English: index | Summary: summary
 :folios: 0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050
 
 .. _ep-notes-summary:
 
-Notes I–VII: Historical & Foundational Appendices — Summary
-===========================================================
+Notes I–VII — Summary
+=====================
 
 .. rubric:: Overview of Klein's Seven Authorial Appendices (1872 pp. 41–48 · Haskell 1893 pp. 242–249)
 

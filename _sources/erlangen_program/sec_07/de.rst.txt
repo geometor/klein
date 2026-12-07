@@ -11,13 +11,10 @@
 .. _ep-sec_07-de:
 .. _ep-sec-07-de:
 
-§ 7. Erweiterung des Vorhergehenden. Lie's Kugelgeometrie.
+§ 7. Erweiterungen des Vorangehenden. Lie's Kugelgeometrie
 ==========================================================
 
 .. rst-class:: german-source
-
-§. 7. Erweiterungen des Vorangehenden. Lie's Kugelgeometrie.
-------------------------------------------------------------
 
 An die Theorie der binären Formen, die Geometrie der reciproken Radien und die Liniengeometrie, welche im Vorstehenden coordinirt und nur durch die Zahl der Veränderlichen unterschieden scheinen, lassen sich gewisse Erweiterungen knüpfen, die nun auseinandergesetzt werden mögen. Dieselben sollen einmal dazu beitragen, den Gedanken, dass die Gruppe, welche die Behandlungsweise gegebener Gebiete bestimmt, beliebig erweitert werden kann, an neuen Beispielen zu erläutern; dann aber ist namentlieh die Absicht gewesen, Betrachtungen, welche Lie in einer neueren Abhandlung niedergelegt hat\ [#f0025-2]_, in ihrer Beziehung zu den hier vorgetragenen Ueberlegungen darzulegen. Der Weg, auf welchem wir zu Lie's Kugelgeometrie gelangen, weicht insofern von dem von Lie eingeschlagenen ab, als Lie an liniengeometrische Vorstellungen anknüpft, während wir, um uns mehr der gewöhnlichen geometrischen Anschauung anzuschliessen und im Zusammenhange mit dem Vorhergehenden zu bleiben, bei den bez. Auseinandersetzungen eine geringere Zahl von Veränderlichen voraussetzen. Die Betrachtungen sind, wie bereits Lie selbst hervorgehoben hat (Göttinger Nachrichten 1871. N. 7, 22) von der Zahl der Variabeln unabhängig. Sie gehören dem grossen Kreise von Untersuchungen an, welche sich mit der projectivischen Untersuchung quadratischer Gleichungen zwischen beliebig vielen Veränderlichen beschäftigen, Untersuchungen, die wir bereits öfter berührt haben und die uns noch wiederholt begegnen werden (vergl. §. 10 u. a.)
 

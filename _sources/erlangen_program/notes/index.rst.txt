@@ -2,7 +2,7 @@
 :type: section
 :order: 12
 :breadcrumb_title: Notes I–VII
-:title: Notes I–VII: Historical & Foundational Appendices
+:title: Notes I–VII
 :tracks: English: index | Summary: summary
 :folios: 0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :excerpt: Klein's seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.
@@ -13,10 +13,10 @@
 .. _ep-notes-index:
 .. _ep-notes-i-vii:
 
-Notes I–VII: Historical & Foundational Appendices
-=================================================
+Notes I–VII
+===========
 
-.. rubric:: *Vergleichende Betrachtungen über neuere geometrische Forschungen* — Author's Appendix Notes I–VII (1872, S. 41–48 · Haskell 1893, pp. 242–249)
+.. rubric:: *Noten* — Felix Klein (Erlangen, 1872, pp. 41–48 · tr. M. W. Haskell, 1893, pp. 242–249)
 
 .. collection::
    :sort: order

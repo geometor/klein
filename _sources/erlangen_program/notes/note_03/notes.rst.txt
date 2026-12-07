@@ -10,8 +10,8 @@
 .. _ep-note-03-notes:
 .. _ep-notes-note_03-notes:
 
-Note III: Value of Spatial Intuition (*Anschauung*) — Critical Notes
-====================================================================
+Note III — Notes
+================
 
 .. rubric:: The Autonomous Epistemic Value of Spatial Models and Intuition
 
@@ -24,24 +24,6 @@ While abstract mathematics treats spatial figures merely as illustrative diagram
 * **Intuition as Primary Subject:** A vividly visualized or physically constructed model is not merely a pedagogical aid, but the direct subject (*die Sache selbst*) of geometric knowledge apprehended in its full configural reality (*gestaltliche Wirklichkeit*).
 * **Philosophical Dialogue:** Note III's explicit defense of autonomous spatial intuition alongside abstract group theory is a key reference point in :person:`P. H. J. Hoenen's <hoenen>` :cite:`*De Noetica Geometriae* (1954) <hoenen:1954>`, distinguishing formal transformation-group isomorphism from intuitive spatial abstraction.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0043 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.png>`__
-     - 41
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0043.notes.rst>`__)
-   * - `0044 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0044.png>`__
-     - 42
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0044.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0044.notes.rst>`__)
+   **Archival Provenance:** Folios ``0043``–``0044`` (pp. 41–42) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/notes/note_03>`_.

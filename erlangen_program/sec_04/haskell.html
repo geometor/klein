@@ -7,14 +7,14 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation (Abbildung) — The Erlangen Program • GEOMETOR</title>
+  <title>§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation — The Erlangen Program • GEOMETOR</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/klein/erlangen_program/sec_04/haskell.html" />
   <meta name="description" content="Before going further in the discussion of the geometrical methods which present themselves beside the elementary and the projective geometry, let us develop in a general form certain…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation (Abbildung) — The Erlangen Program • GEOMETOR" />
+  <meta property="og:title" content="§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation — The Erlangen Program • GEOMETOR" />
   <meta property="og:description" content="Before going further in the discussion of the geometrical methods which present themselves beside the elementary and the projective geometry, let us develop in a general form certain…" />
   <meta property="og:url" content="https://geometor.github.io/klein/erlangen_program/sec_04/haskell.html" />
   <meta property="og:image" content="https://geometor.github.io/klein/_static/social/erlangen_program.png" />
@@ -23,7 +23,7 @@
   <meta property="og:image:height" content="640" />
   <meta property="og:image:alt" content="Felix Klein — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation (Abbildung) — The Erlangen Program • GEOMETOR" />
+  <meta name="twitter:title" content="§ 4 (Haskell 1893): § 4. Transfer of Properties by Representation — The Erlangen Program • GEOMETOR" />
   <meta name="twitter:description" content="Before going further in the discussion of the geometrical methods which present themselves beside the elementary and the projective geometry, let us develop in a general form certain…" />
   <meta name="twitter:image" content="https://geometor.github.io/klein/_static/social/erlangen_program.png" />
   <meta name="twitter:image:alt" content="Felix Klein — GEOMETOR" />
@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="../../_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="../../_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="../../_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="../../_static/css/print.css" type="text/css" media="print" />
@@ -122,8 +122,8 @@
         </div>
       </header>
       <div class="content body book-content folio-book-page" role="main">
-        <section class="level-2" id="transfer-of-properties-by-representation-abbildung">
-        <span id="id1"></span><span id="ep-sec-04-haskell"></span><h2>§ 4. Transfer of Properties by Representation (<em>Abbildung</em>)<a class="headerlink" href="#transfer-of-properties-by-representation-abbildung" title="Link to this heading">¶</a></h2>
+        <section class="level-1" id="transfer-of-properties-by-representation">
+        <span id="id1"></span><span id="ep-sec-04-haskell"></span><h1>§ 4. Transfer of Properties by Representation<a class="headerlink" href="#transfer-of-properties-by-representation" title="Link to this heading">¶</a></h1>
         <p class="rubric"><em>A Comparative Review of Recent Researches in Geometry</em> — § 4 (Trans. <a class="person-ref" id="occ-person-haskell-1" href="../../people/haskell.html" data-person="haskell" title="Mellen Woodman Haskell (1863 – 1948): American Mathematician (UC Berkeley) &amp; Doctoral Student of Klein">M. W. Haskell</a>, 1893, pp. 222–224)</p>
         <p>Before going further in the discussion of the geometrical methods which present themselves beside the elementary and the projective geometry, let us develop in a general form certain considerations which will continually recur in the course of the work, and for which a sufficient number of examples are already furnished by the subjects touched upon up to this point. The present section and the following one will be devoted to these discussions.</p>
         <p>Suppose a <a class="term-ref glossary-term" id="occ-term-manifold-1" href="../../glossary.html#term-manifold" data-term="manifold" title="Glossary: This lexicon defines 25 foundational bilingual concepts across Klein’s Famous Problems (1895/1897) and Erlangen Program (1872/1893). Every…">manifoldness</a> <span class="math notranslate nohighlight">\(A\)</span> has been investigated with reference to a group <span class="math notranslate nohighlight">\(B\)</span>. If, by any transformation whatever, <span class="math notranslate nohighlight">\(A\)</span> be then converted into a second manifoldness <span class="math notranslate nohighlight">\(A'\)</span>, the group <span class="math notranslate nohighlight">\(B\)</span> of transformations, which transformed <span class="math notranslate nohighlight">\(A\)</span> into itself, will become a group <span class="math notranslate nohighlight">\(B'\)</span>, whose transformations are performed upon <span class="math notranslate nohighlight">\(A'\)</span>. It is then a self-evident principle that <em>the method of treating</em> <span class="math notranslate nohighlight">\(A\)</span> <em>with reference to</em> <span class="math notranslate nohighlight">\(B\)</span> <em>at once furnishes the method of treating</em> <span class="math notranslate nohighlight">\(A'\)</span> <em>with reference to</em> <span class="math notranslate nohighlight">\(B'\)</span>, i.e., every property of a configuration contained in <span class="math notranslate nohighlight">\(A\)</span> obtained by means of the group <span class="math notranslate nohighlight">\(B\)</span> furnishes a property of the corresponding configuration in <span class="math notranslate nohighlight">\(A'\)</span> to be obtained by the group <span class="math notranslate nohighlight">\(B'\)</span>.</p>
@@ -257,13 +257,14 @@
 
   <script src="../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../_static/documentation_options.js?v=37f418d5"></script>
   <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../_static/js/collection_controls.js?v=aec22690"></script>
   <script src="../../_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="../../_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="../../_static/js/book_outline.js?v=aca1ae7c"></script>
   <script>window.MathJax = {"options": {"ignoreHtmlClass": ".*|etc-lazy-math", "processHtmlClass": "math|arithmatex", "enableComplexity": true, "makeCollapsible": true, "menuOptions": {"settings": {"zoom": "Click", "zscale": "200%", "collapsible": true, "enrich": true, "speech": false, "braille": false, "assistiveMml": false}}}, "output": {"displayOverflow": "linebreak", "linebreaks": {"inline": true}}}</script>
   <script defer="defer" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script>

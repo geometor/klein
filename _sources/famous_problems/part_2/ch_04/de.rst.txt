@@ -1,8 +1,8 @@
 :layout: book
 :type: de
 :language: de
-:canonical_id: Ch. IV
-:breadcrumb_title: Ch. IV
+:canonical_id: Ch. IV–V
+:breadcrumb_title: IV. Kapitel & Anhang
 :order: 4
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
 :page: 53–66
@@ -12,8 +12,8 @@
 .. _fp-part2-ch_04-de:
 .. _fp-part2-ch4-lindemann-pi-de:
 
-II. Teil, IV. Kapitel & Anhang — Die Transzendenz der Zahl π und der Integraph
-==============================================================================
+IV. Kapitel & Anhang. Die Transcendenz der Zahl π und der Integraph
+===================================================================
 
 .. rubric:: II. Abschnitt, IV. Kapitel (§§ 1–7, S. 53–64) & Anhang (§§ 1–3, S. 64–66; :cite:`B. G. Teubner, 1895 <klein:1895>`)
 

@@ -11,8 +11,8 @@
 .. _fp-ch_03-summary:
 .. _fp-part1-ch3-cyclotomy-summary:
 
-Part I, Chapter III — Analytical Summary
-========================================
+Part I, Chapter III — Summary
+=============================
 
 .. rubric:: Gauss–Wantzel Necessity Proof via Gauss's Lemma and Eisenstein's Criterion (§§ 1–8)
 

@@ -10,8 +10,8 @@
 .. _ep-sec-03-notes:
 .. _ep-sec-03-05-projective-transference-notes:
 
-§ 3: Projective Geometry & The Absolute Conic — Critical & Symbolic Notes
-=========================================================================
+§ 3 — Notes
+===========
 
 .. rubric:: Group Extensions, The Conic at Infinity, and 1872 vs. 1893 Collation
 
@@ -36,32 +36,6 @@ Cross-Corpus Links in GEOMETOR
 
 * **Pappus & Projective Cross-Ratio (``geometor/pappus``):** See :cite:`Pappus, *Collection* Book VII <pappus:collection>` for the ancient root of projective cross-ratio invariance and :person:`von Staudt's <staudt>` *Geometrie der Lage* (1847) and *Beiträge zur Geometrie der Lage* (1856–1860) discussed in § 3.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0012 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.png>`__
-     - 10
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.notes.rst>`__)
-   * - `0013 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.png>`__
-     - 11
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0013.notes.rst>`__)
-   * - `0014 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.png>`__
-     - 12
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0014.notes.rst>`__)
-   * - `0015 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.png>`__
-     - 13
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0015.notes.rst>`__)
+   **Archival Provenance:** Folios ``0012``–``0015`` (pp. 10–13) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_03>`_.

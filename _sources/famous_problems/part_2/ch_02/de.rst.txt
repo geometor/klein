@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. II
-:breadcrumb_title: Ch. II
+:breadcrumb_title: II. Kapitel
 :order: 2
 :folios: 0055, 0056, 0057, 0058, 0059
 :page: 43–47
@@ -12,13 +12,10 @@
 .. _fp-part2-ch_02-de:
 .. _fp-part2-ch2-history-pi-de:
 
-II. Kapitel — Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von π
-================================================================================================
+II. Kapitel. Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von π
+===============================================================================================
 
 .. rst-class:: german-source
-
-II. Kapitel. Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von :math:`\pi`.
-----------------------------------------------------------------------------------------------------------
 
 Es soll im Folgenden der Beweis geführt werden, dass die Zahl
 :math:`\pi` zu den transcendenten Zahlen gehört, deren Existenz im

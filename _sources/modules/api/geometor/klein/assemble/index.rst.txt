@@ -16,7 +16,7 @@ geometor.klein.assemble
      Synchronized 5-track Codex (``index.rst`` GEOMETOR semantic English translated directly
      from the 1872 *editio princeps*, ``de.rst`` compiled directly from ``folios/0005.rst``–``0050.rst``,
      ``haskell.rst`` M. W. Haskell 1893 historical companion, ``summary.rst``, and ``notes.rst``
-     with deterministic GitHub folio provenance tables), plus declarative ``.. collection::``
+     with deterministic archival provenance colophons), plus declarative ``.. collection::``
      containers, ``title-de.rst``, and container summaries.
 
    - **Edition 2 — ``famous_problems``** (*Vorträge über ausgewählte Fragen der

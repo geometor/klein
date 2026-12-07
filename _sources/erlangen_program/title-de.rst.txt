@@ -1,6 +1,7 @@
 :layout: book
 :type: book_title
 :language: de
+:breadcrumb_title: Titelblatt
 :folios: 0003, 0004
 :page: [1]–[2]
 :tracks: English: index | German (1872): title-de | Summary: summary
@@ -8,8 +9,8 @@
 
 .. _ep-title-de:
 
-Vergleichende Betrachtungen über neuere geometrische Forschungen (1872)
-=======================================================================
+Vergleichende Betrachtungen über neuere geometrische Forschungen
+================================================================
 
 .. rubric:: *Das Erlanger Programm* — Felix Klein (Erlangen: Andreas Deichert, 1872)
 

@@ -9,8 +9,8 @@
 .. _ep-sec_02-notes:
 .. _ep-sec-02-notes:
 
-§ 2: Erlangen Subsumption Ladder — Critical & Symbolic Notes
-============================================================
+§ 2 — Notes
+===========
 
 .. rubric:: Exact Symbolic Verification of Invariant Shedding in ``geometor.klein.erlangen``
 
@@ -81,28 +81,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **1872 Qualifier** *„ob auch nur formal“* **(p. 8, folio** ``0010``\ **):**
   In the second sentence of § 2, the 1872 Deichert text reads *„Diese Fragestellung wird indess berechtigt, ob auch nur formal, wenn wir die räumlichen Gebilde in ihrer Beziehung zu fest gedachten Elementen untersuchen.“* :person:`Haskell <haskell>`'s 1893 translation silently omits the parenthetical *„ob auch nur formal“* ("even if only formally"), which is restored on the GEOMETOR English track.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0010 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.png>`__
-     - 8
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.notes.rst>`__)
-   * - `0011 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.png>`__
-     - 9
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0011.notes.rst>`__)
-   * - `0012 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.png>`__
-     - 10
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0012.notes.rst>`__)
+   **Archival Provenance:** Folios ``0010``–``0012`` (pp. 8–10) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_02>`_.

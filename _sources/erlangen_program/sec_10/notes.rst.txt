@@ -9,8 +9,8 @@
 .. _ep-sec_10-notes:
 .. _ep-sec-10-notes:
 
-§ 10 & Concluding Remarks — Critical & Symbolic Notes
-=====================================================
+§ 10 — Notes
+============
 
 .. rubric:: The Galois–Erlangen Bridge Uniting Both Book Codices of Felix Klein, and 1872 vs. 1893 Collation
 
@@ -33,36 +33,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **Minor Bibliographic Correction (p. 39, folio ``0041``):**
   The 1872 text prints ``Serret's Traité d'Algèbre supérieure`` (corrected in 1893 to *Cours d'Algèbre supérieure*, 1866).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0038 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0038.png>`__
-     - 36
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0038.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0038.notes.rst>`__)
-   * - `0039 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0039.png>`__
-     - 37
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0039.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0039.notes.rst>`__)
-   * - `0040 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0040.png>`__
-     - 38
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0040.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0040.notes.rst>`__)
-   * - `0041 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0041.png>`__
-     - 39
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0041.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0041.notes.rst>`__)
-   * - `0042 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0042.png>`__
-     - 40
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0042.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0042.notes.rst>`__)
+   **Archival Provenance:** Folios ``0038``–``0042`` (pp. 36–40) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_10>`_.

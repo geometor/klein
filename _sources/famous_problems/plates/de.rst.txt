@@ -1,7 +1,7 @@
 :layout: book
 :type: de
 :language: de
-:canonical_id: Tafel I–II
+:canonical_id: Plates I–II
 :breadcrumb_title: Tafel I–II
 :order: 4
 :folios: 0079, 0081
@@ -10,8 +10,8 @@
 
 .. _fp-plates-de:
 
-Tafel I & Tafel II (Lithographierte Figurentafeln)
-==================================================
+Tafel I & Tafel II
+==================
 
 .. rst-class:: german-source
 

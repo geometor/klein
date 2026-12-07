@@ -9,8 +9,8 @@
 .. _ep-sec_10-summary:
 .. _ep-sec-10-summary:
 
-§ 10 & Concluding Remarks: Manifolds & Continuous Galois Theory — Summary
-=========================================================================
+§ 10 — Summary
+==============
 
 .. rubric:: Analytical Synopsis of Arbitrary-Dimensional Manifolds and the Continuous–Discrete Galois Bridge
 

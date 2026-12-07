@@ -11,35 +11,32 @@
 .. _ep-sec_10-de:
 .. _ep-sec-10-de:
 
-§ 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten.
-====================================================
+§ 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten
+===================================================
 
 .. rst-class:: german-source
-
-§. 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten.
------------------------------------------------------
 
 Es wurde bereits wiederholt hervorgehoben, wie bei der Anknüpfung der bisherigen Auseinandersetzungen an die räumliche Vorstellung nur der Wunsch massgebend war, die abstracten Begriffe durch Anlehnung an anschauliche Beispiele leichter entwickeln zu können. An und für sich sind die Betrachtungen von dem sinnlichen Bilde unabhängig und gehören dem allgemeinen Gebiete mathematischer Forschung an, das man als die Lehre von den ausgedehnten Mannigfaltigkeiten, oder (nach *Grassmann*) kurz als *Ausdehnungslehre* bezeichnet. Wie man die Uebertragung des Vorhergehenden vom Raume auf den blossen Mannigfaltigkeitsbegriff zu bewerkstelligen hat, ist ersichtlich. Es sei dabei nur noch einmal bemerkt, dass wir bei der abstracten Untersuchung, der Geometrie gegenüber, den Vortheil haben, die Gruppe von Transformationen, welche wir zu Grunde legen wollen, ganz willkürlich wählen zu können, während in der Geometrie eine kleinste Gruppe, die Hauptgruppe, von Vornherein gegeben war.
 
 Wir mögen hier nur die folgenden drei Behandlungsweisen, und auch diese ganz kurz berühren.
 
 1. Die projectivische Behandlungsweise oder die moderne Algebra (Invariantentheorie).
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------------------------------------------------------------
 
 Ihre Gruppe besteht in der Gesammtheit der linearen und dualistischen Transformationen der zur Darstellung des Einzelnen in der Mannigfaltigkeit verwendeten Veränderlichen; sie ist die Verallgemeinerung der projectivischen Geometrie. Es wurde bereits hervorgehoben wie diese Behandlungsweise bei der Discussion des unendlich Kleinen in einer um eine Dimension mehr ausgedehnten Mannigfaltigkeit zur Verwendung kommt. Sie schliesst die beiden noch zu nennenden Behandlungsweisen in dem Sinne ein, als ihre Gruppe die bei jenen zu Grunde zu legende Gruppe umfasst.
 
 2. Die Mannigfaltigkeit von constantem Krümmungsmasse.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------
 
 Die Vorstellung einer solchen erwuchs bei *Riemann* aus der allgemeineren einer Mannigfaltigkeit, in der ein Differentialausdruck der Veränderlichen gegeben ist. Die Gruppe besteht bei ihm aus der Gesammtheit der Transformationen der Variabeln, welche den gegebenen Ausdruck ungeändert lassen. Von einer andern Seite kommt man zur Vorstellung einer Mannigfaltigkeit von constanter Krümmung, wenn man im projectivischen Sinne auf eine zwischen den Veränderlichen gegebene quadratische Gleichung eine Massbestimmung gründet. Bei dieser Weise tritt gegenüber der *Riemann*\ 'schen die Erweiterung ein, dass die Variabeln als complex gedacht werden; man mag hinterher die Veränderlichkeit auf das reelle Gebiet beschränken. Hierher gehören die grosse Reihe von Untersuchungen, die wir in §§. 5, 6, 7 berührt haben.
 
 3. Die ebene Mannigfaltigkeit.
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+-------------------------------
 
 Als ebene Mannigfaltigkeit bezeichnet *Riemann* die Mannigfaltigkeit von constantem verschwindenden Krümmungsmasse. Ihre Theorie ist die unmittelbare Verallgemeinerung der elementaren Geometrie. Ihre Gruppe kann, — wie die Hauptgruppe der Geometrie — aus der Gruppe der projectivischen dadurch ausgeschieden werden, dass man ein Gebilde fest hält, welches durch zwei Gleichungen, eine lineare und eine quadratische, dargestellt wird. Dabei hat man zwischen Reellem und Imaginärem zu unterscheiden, wenn man sich der Form, unter der die Theorie gewöhnlich dargestellt wird, anschliessen will. Hierher zu rechnen sind vor Allem die elementare Geometrie selbst, dann z. B. die in neuerer Zeit entwickelten Verallgemeinerungen der gewöhnlichen Krümmungstheorie u. s. w.
 
 Schlussbemerkungen.
-~~~~~~~~~~~~~~~~~~~
+-------------------
 
 Zum Schlusse mögen noch zwei Bemerkungen ihre Stelle finden, die mit dem bisher Vorgetragenen in enger Beziehung stehen; die eine betrifft den Formalismus, durch welche man die begrifflichen Entwickelungen den Vorangehenden repräsentiren will, die andere soll einige Probleme kennzeichnen, deren Inangriffnahme nach den hier gegebenen Auseinandersetzungen als wichtig und lohnend erscheint.
 

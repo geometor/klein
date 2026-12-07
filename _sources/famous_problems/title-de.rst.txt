@@ -1,6 +1,7 @@
 :layout: book
 :type: book_title
 :language: de
+:breadcrumb_title: Titelblatt
 :folios: 0007, 0008
 :page: [I]–[II]
 :tracks: English: index | German (1895): title-de | Summary: summary
@@ -8,8 +9,8 @@
 
 .. _fp-title-de:
 
-Vorträge über ausgewählte Fragen der Elementargeometrie (1895)
-==============================================================
+Vorträge über ausgewählte Fragen der Elementargeometrie
+=======================================================
 
 .. rubric:: Ausgearbeitet von :person:`F. Tägert <taegert>` — Leipzig: B. G. Teubner, 1895
 

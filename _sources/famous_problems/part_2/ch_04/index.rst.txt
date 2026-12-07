@@ -1,6 +1,6 @@
 :layout: book
-:canonical_id: Ch. IV
-:breadcrumb_title: Ch. IV
+:canonical_id: Ch. IV–V
+:breadcrumb_title: Ch. IV–V
 :order: 4
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
 :page: 53–66
@@ -13,8 +13,8 @@
 .. _fp-part2-ch_04-en:
 .. _fp-part2-ch4-lindemann-pi-en:
 
-Part II, Chapters IV–V — The Transcendence of π and the Integraph
-=================================================================
+Chapters IV–V. The Transcendence of the Number π and the Integraph
+==================================================================
 
 .. rubric:: Part II, Chapter IV (§§ 1–7, pp. 68–77) & Chapter V (§§ 1–3, pp. 78–80; :cite:`Ginn & Co., 1897 <klein:1897>`)
 

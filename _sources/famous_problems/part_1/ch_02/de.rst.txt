@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. II
-:breadcrumb_title: Ch. II
+:breadcrumb_title: II. Kapitel
 :order: 2
 :folios: 0022, 0023, 0024
 :page: 10–12
@@ -13,8 +13,8 @@
 .. _fp-ch_02-de:
 .. _fp-part1-ch2-delian-trisection-de:
 
-Erster Abschnitt, II. Kapitel — Das Delische Problem und die Dreiteilung des Winkels
-====================================================================================
+II. Kapitel. Das Delische Problem und die Drittteilung des Winkels
+==================================================================
 
 .. rubric:: Erster Abschnitt, II. Kapitel (§§ 1–3; :cite:`B. G. Teubner, 1895, S. 10–12 <klein:1895>`)
 

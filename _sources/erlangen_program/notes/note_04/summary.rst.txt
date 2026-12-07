@@ -10,8 +10,8 @@
 .. _ep-note-04-summary:
 .. _ep-notes-note_04-summary:
 
-Note IV: Summary
-================
+Note IV — Summary
+=================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note IV
 

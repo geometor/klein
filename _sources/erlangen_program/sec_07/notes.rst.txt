@@ -9,8 +9,8 @@
 .. _ep-sec_07-notes:
 .. _ep-sec-07-notes:
 
-§ 7: Lie's Sphere Geometry & Contact Transformations — Critical & Symbolic Notes
-================================================================================
+§ 7 — Notes
+===========
 
 .. rubric:: Pentaspherical Coordinates, Lie Line-Sphere Duality, and 1872 vs. 1893 Collation
 
@@ -30,40 +30,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **1872 Grammar Slip & Anonymous Theorem Citation (p. 26, folio ``0028``):**
   Paragraph 2 on p. 26 prints *„gilt es zunächst die Frage nach der Art der bez. Transformationsgruppe erledigen.“* (omitting *„zu“* before *„erledigen“*, preserved verbatim on the German witness track). In footnote 1 on the same page, the 1872 text states the higher-dimensional conformal rigidity theorem anonymously (*„erhält man den bekannten Satz“*), where :person:`Haskell <haskell>`'s 1893 edition supplies ``(Liouville)`` explicitly.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0025 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.png>`__
-     - 23
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0025.notes.rst>`__)
-   * - `0026 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0026.png>`__
-     - 24
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0026.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0026.notes.rst>`__)
-   * - `0027 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0027.png>`__
-     - 25
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0027.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0027.notes.rst>`__)
-   * - `0028 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0028.png>`__
-     - 26
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0028.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0028.notes.rst>`__)
-   * - `0029 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0029.png>`__
-     - 27
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0029.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0029.notes.rst>`__)
-   * - `0030 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.png>`__
-     - 28
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.notes.rst>`__)
+   **Archival Provenance:** Folios ``0025``–``0030`` (pp. 23–28) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_07>`_.

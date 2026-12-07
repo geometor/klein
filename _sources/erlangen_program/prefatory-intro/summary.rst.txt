@@ -8,8 +8,8 @@
 
 .. _ep-prefatory-intro-summary:
 
-Introduction — Analytical Summary
-=================================
+Introduction — Summary
+======================
 
 .. rubric:: Structural Synopsis of Klein's 1872 Inaugural Manifesto and Its 1893 Retrospect
 

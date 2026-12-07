@@ -10,8 +10,8 @@
 .. _ep-note-07-notes:
 .. _ep-notes-note_07-notes:
 
-Note VII: Spherical Binary Forms & Resolvent Symmetries — Critical Notes
-========================================================================
+Note VII — Notes
+================
 
 .. rubric:: Binary Forms on the Riemann Sphere, Quartic Resolvent Constructibility, and 1872 vs. 1893 Collation
 
@@ -30,24 +30,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **Closing Dateline (p. 48, folio ``0050``):**
   The 1872 pamphlet concludes with *„*Erlangen* im October 1872.“* above a centered closing rule, marking Klein's formal entry into the Erlangen Philosophical Faculty and Senate.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0049 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.png>`__
-     - 47
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.notes.rst>`__)
-   * - `0050 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0050.png>`__
-     - 48
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0050.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0050.notes.rst>`__)
+   **Archival Provenance:** Folios ``0049``–``0050`` (pp. 47–48) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/notes/note_07>`_.
