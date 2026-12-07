@@ -3,8 +3,8 @@
 .. _fp-ch_01-summary:
 .. _fp-part1-ch1-square-roots-summary:
 
-Part I, Chapter I — Analytical Summary
-======================================
+Part I, Chapter I — Summary
+===========================
 
 .. rubric:: Step-by-Step Logical Architecture of Klein's Degree-:math:`2^h` Theorem (§§ 1–15)
 

@@ -12,13 +12,10 @@
 .. _ep-note-05-de:
 .. _ep-notes-note_05-de:
 
-Note V. Ueber die sogenannte Nicht-Euklidische Geometrie.
-=========================================================
+Note V. Ueber die sogenannte Nicht-Euklidische Geometrie
+========================================================
 
 .. rst-class:: german-source
-
-V. Ueber die sogenannte Nicht-Euklidische Geometrie.
------------------------------------------------------
 
 Die im Texte gemeinte projectivische Massgeometrie coïncidirt, wie neuere Untersuchungen gelehrt haben, dem Wesen nach mit der Massgeometrie, welche unter Nicht-Annahme des Parallelen-Axiom's entworfen werden kann und die zur Zeit unter dem Namen der Nicht-Euklidischen Geometrie vielfach besprochen und disputirt wird. Wenn wir im Texte diesen Namen überhaupt nicht berührt haben, so geschah es aus einem Grunde, der mit den in der vorstehenden Note gegebenen Auseinandersetzungen verwandt ist. Man verknüpft mit dem Namen Nicht-Euklidische Geometrie eine Menge unmathematischer Vorstellungen, die auf der einen Seite mit eben so viel Eifer gepflegt als auf der anderen perhorrescirt werden, mit denen aber unsere rein mathematischen Betrachtungen gar Nichts zu schaffen haben. Der Wunsch, in dieser Richtung etwas zur Klärung der Begriffe beizutragen, mag die folgenden Auseinandersetzungen motiviren.
 

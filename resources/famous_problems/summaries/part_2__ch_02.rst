@@ -3,8 +3,8 @@
 .. _fp-ch_02-summary:
 .. _fp-part2-ch2-history-pi-summary:
 
-Part II, Chapter II — Analytical Summary
-========================================
+Part II, Chapter II — Summary
+=============================
 
 .. rubric:: Five Epochs of Circle Measurement from Ahmes to Gordan (§§ 1–5)
 

@@ -5,8 +5,8 @@
 .. _fp-ch_03-en:
 .. _fp-part1-ch3-cyclotomy-en:
 
-Part I, Chapter III — The Division of the Circle into Equal Parts
-=================================================================
+Chapter III. The Division of the Circle into Equal Parts
+========================================================
 
 .. rubric:: Part I, Chapter III (§§ 1–8; :cite:`Ginn & Co., 1897, pp. 16–23 <klein:1897>`)
 

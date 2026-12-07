@@ -2,8 +2,8 @@
 .. _ep-note-07-notes:
 .. _ep-notes-note_07-notes:
 
-Note VII: Spherical Binary Forms & Resolvent Symmetries — Critical Notes
-========================================================================
+Note VII — Notes
+================
 
 .. rubric:: Binary Forms on the Riemann Sphere, Quartic Resolvent Constructibility, and 1872 vs. 1893 Collation
 

@@ -5,8 +5,8 @@
 .. _fp-ch_01-en:
 .. _fp-part1-ch1-square-roots-en:
 
-Part I, Chapter I — Algebraic Equations Solvable by Square Roots
-================================================================
+Chapter I. Algebraic Equations Solvable by Square Roots
+=======================================================
 
 .. rubric:: Part I: The Possibility of the Construction of Algebraic Expressions — Chapter I (§§ 1–15; :cite:`Ginn & Co., 1897, pp. 5–12 <klein:1897>`)
 

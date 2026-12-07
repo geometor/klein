@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. V
-:breadcrumb_title: Ch. V
+:breadcrumb_title: V. Kapitel
 :order: 5
 :folios: 0044, 0045, 0046, 0047, 0048, 0049
 :page: 32–37
@@ -12,13 +12,10 @@
 .. _fp-part1-ch_05-de:
 .. _fp-part1-ch5-higher-constructions-de:
 
-V. Kapitel — Allgemeines über algebraische Constructionen
-=========================================================
+V. Kapitel. Allgemeines über algebraische Constructionen
+========================================================
 
 .. rst-class:: german-source
-
-V. Kapitel. Allgemeines über algebraische Constructionen.
----------------------------------------------------------
 
 1. Indem wir die Constructionen mit Zirkel und Lineal nunmehr
 verlassen, wollen wir noch der Merkwürdigkeit halber erwähnen,

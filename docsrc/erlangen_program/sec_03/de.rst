@@ -12,13 +12,10 @@
 .. _ep-sec-03-de:
 .. _ep-sec-03-05-projective-transference-de:
 
-§ 3. Die projectivische Geometrie.
-==================================
+§ 3. Die projectivische Geometrie
+=================================
 
 .. rst-class:: german-source
-
-§. 3. Die projectivische Geometrie.
------------------------------------
 
 Jede räumliche Umformung, die nicht gerade der Hauptgruppe angehört, kann dazu benutzt werden, um Eigenschaften bekannter Gebilde auf neue Gebilde zu übertragen. So verwerthen wir die Geometrie der Ebene für die Geometrie der Flächen, die sich auf die Ebene abbilden lassen; so schloss man schon lange vor dem Entstehen einer eigentlichen projectivischen Geometrie von den Eigenschaften einer gegebenen Figur auf Eigenschaften anderer, die durch Projection aus ihr hervorgingen. Aber die projectivische Geometrie erwuchs erst, als man sich gewöhnte, die ursprüngliche Figur mit allen aus ihr projectivisch ableitbaren als wesentlich identisch zu erachten und die Eigenschaften, welche sich beim Projiciren übertragen, so auszusprechen, dass ihre Unabhängigkeit von der mit dem Projiciren verknüpften Aenderung in Evidenz tritt. Hiermit war denn der Behandlung im Sinne von §. 1 die *Gruppe aller projectivischen Umformungen zu Grunde gelegt und dadurch eben der Gegensatz zwischen projectivischer und gewöhnlicher Geometrie geschaffen.*
 

@@ -11,13 +11,10 @@
 .. _ep-sec_02-de:
 .. _ep-sec-02-de:
 
-§ 2. Transformationsgruppen, deren eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihre Beziehung zu einander.
-===========================================================================================================================================================================
+§ 2. Transformationsgruppen, von denen die eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihr gegenseitiges Verhältniss
+=====================================================================================================================================================================================
 
 .. rst-class:: german-source
-
-§. 2. Transformationsgruppen, von denen die eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihr gegenseitiges Verhältniss.
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 Da die geometrischen Eigenschaften räumlicher Dinge durch alle Transformationen der Hauptgruppe ungeändert bleiben, so ist es an und für sich absurd, nach solchen Eigenschaften derselben zu fragen, bei denen dies nur gegenüber einem Theile dieser Transformationen der Fall ist. Diese Fragestellung wird indess berechtigt, ob auch nur formal, wenn wir die räumlichen Gebilde in ihrer Beziehung zu fest gedachten Elementen untersuchen. Betrachten wir z. B., wie in der sphärischen Trigonometrie, die räumlichen Dinge unter Auszeichnung eines Punctes. Dann ist zunächst die Forderung: die unter Adjunction der Hauptgruppe invarianten Eigenschaften nicht mehr der räumlichen Dinge an sich sondern des von ihnen mit dem gegebenen Puncte gebildeten System's zu entwickeln. Aber dieser Forderung können wir die andere Form ertheilen: Man untersuche die räumlichen Gebilde an sich hinsichtlich solcher Eigenschaften, welche ungeändert bleiben durch diejenigen Transformationen der Hauptgruppe, welche noch stattfinden können, wenn wir den Punct fest halten. Mit anderen Worten: Es ist dasselbe, ob wir die räumlichen Gebilde im Sinne der Hauptgruppe untersuchen und ihnen den gegebenen Punct hinzufügen, oder ob wir, ohne ihnen irgend ein Gegebenes hinzuzufügen, die Hauptgruppe durch die in ihr enthaltene Gruppe ersetzen, deren Transformationen den bez. Punct ungeändert lassen.
 

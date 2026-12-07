@@ -2,8 +2,8 @@
 .. _ep-note-04-notes:
 .. _ep-notes-note_04-notes:
 
-Note IV: Manifolds of Any Number of Dimensions — Critical Notes
-===============================================================
+Note IV — Notes
+===============
 
 .. rubric:: Mathematical Manifolds vs. Higher-Dimensional Speculation
 

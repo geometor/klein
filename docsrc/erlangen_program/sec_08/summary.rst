@@ -10,8 +10,8 @@
 .. _ep-sec-08-summary:
 .. _ep-sec-08-10-higher-groups-manifolds-summary:
 
-§ 8. Infinite-Dimensional Point-Transformation Groups — Summary
-===============================================================
+§ 8 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Birational Invariants, Analysis Situs, and Diffeomorphisms
 

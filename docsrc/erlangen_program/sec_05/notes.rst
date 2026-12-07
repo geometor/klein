@@ -9,8 +9,8 @@
 .. _ep-sec_05-notes:
 .. _ep-sec-05-notes:
 
-§ 5: Choice of Space-Element & Plücker Quadric — Critical & Symbolic Notes
-==========================================================================
+§ 5 — Notes
+===========
 
 .. rubric:: Plücker's Line Geometry, the Klein Quadric in :math:`\mathbb{P}^5`, and Dedekind Bodies
 
@@ -39,36 +39,6 @@ Cross-Corpus Links in GEOMETOR
 
 * **Bertrand Russell on Dimension & Space-Elements (``geometor/bertrand-russell``):** In :cite:`*An Essay on the Foundations of Geometry* (1897) <russell:1897>`, :person:`Russell <russell>` directly engages Klein's § 5 thesis that dimensionality is relative to the chosen :term:`space-element <space-element>` (*Raumelement*).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0018 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0018.png>`__
-     - 16
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0018.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0018.notes.rst>`__)
-   * - `0019 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0019.png>`__
-     - 17
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0019.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0019.notes.rst>`__)
-   * - `0020 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0020.png>`__
-     - 18
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0020.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0020.notes.rst>`__)
-   * - `0021 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0021.png>`__
-     - 19
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0021.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0021.notes.rst>`__)
-   * - `0022 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.png>`__
-     - 20
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0022.notes.rst>`__)
+   **Archival Provenance:** Folios ``0018``–``0022`` (pp. 16–20) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_05>`_.

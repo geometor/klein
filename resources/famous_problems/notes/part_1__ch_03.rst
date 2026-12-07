@@ -3,8 +3,8 @@
 .. _fp-ch_03-notes:
 .. _fp-part1-ch3-cyclotomy-notes:
 
-Part I, Chapter III — Critical & Symbolic Notes
-===============================================
+Part I, Chapter III — Notes
+===========================
 
 .. rubric:: Real Cyclotomic Minimal Polynomials, Kepler's Heptagon, and Fermat Number Status
 

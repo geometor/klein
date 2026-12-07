@@ -10,8 +10,8 @@
 .. _ep-sec-01-summary:
 .. _ep-sec-01-02-principal-hierarchy-summary:
 
-§ 1. Groups of Transformations, Principal Group & The General Problem — Summary
-===============================================================================
+§ 1 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Klein's Foundational Invariant Definition of Geometry
 

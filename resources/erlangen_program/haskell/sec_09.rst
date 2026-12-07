@@ -2,7 +2,7 @@
 .. _ep-sec-09-haskell:
 
 § 9. On the Group of All Contact-Transformations
-------------------------------------------------
+================================================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 9 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 234–239)
 

@@ -46,8 +46,8 @@
     },
     {
       "path": "notes",
-      "title": "Notes I–VII: Historical & Foundational Appendices",
-      "rubric": "*Vergleichende Betrachtungen über neuere geometrische Forschungen* — Author's Appendix Notes I–VII (1872, S. 41–48 · Haskell 1893, pp. 242–249)",
+      "title": "Notes I–VII",
+      "rubric": "*Noten* — Felix Klein (Erlangen, 1872, pp. 41–48 · tr. M. W. Haskell, 1893, pp. 242–249)",
       "anchors": [
         "ep-notes-index",
         "ep-notes-i-vii"
@@ -58,7 +58,7 @@
         "order": 12,
         "canonical_id": "Notes",
         "breadcrumb_title": "Notes I–VII",
-        "title": "Notes I–VII: Historical & Foundational Appendices",
+        "title": "Notes I–VII",
         "folios": "0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050",
         "tracks": "English: index | Summary: summary",
         "excerpt": "Klein's seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.",
@@ -386,6 +386,8 @@
     "prefatory-intro": {
       "order": 1,
       "canonical_id": "Intro",
+      "breadcrumb_en": "Introduction",
+      "breadcrumb_de": "Einleitung",
       "title_en": "Introduction",
       "title_de": "Einleitung",
       "folios": [
@@ -399,8 +401,8 @@
     "sec_01": {
       "order": 2,
       "canonical_id": "§ 1",
-      "title_en": "§ 1. Groups of Space-Transformations. Principal Group. Formulation of a General Problem",
-      "title_de": "§ 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems.",
+      "title_en": "§ 1. Groups of Spatial Transformations. Principal Group. Statement of a General Problem",
+      "title_de": "§ 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems",
       "folios": [
         "0007",
         "0008",
@@ -413,8 +415,8 @@
     "sec_02": {
       "order": 3,
       "canonical_id": "§ 2",
-      "title_en": "§ 2. Groups of Transformations, One Including the Other, Are Successively Adjoined. Different Types of Geometrical Investigation and Their Relation to One Another",
-      "title_de": "§ 2. Transformationsgruppen, deren eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihre Beziehung zu einander.",
+      "title_en": "§ 2. Transformation Groups, One Containing Another, Adjoined in Succession. The Different Types of Geometrical Research and Their Mutual Relation",
+      "title_de": "§ 2. Transformationsgruppen, von denen die eine die andere umfasst, werden nach einander adjungirt. Die verschiedenen Typen geometrischer Forschung und ihr gegenseitiges Verhältniss",
       "folios": [
         "0010",
         "0011",
@@ -427,7 +429,7 @@
       "order": 4,
       "canonical_id": "§ 3",
       "title_en": "§ 3. Projective Geometry",
-      "title_de": "§ 3. Die projectivische Geometrie.",
+      "title_de": "§ 3. Die projectivische Geometrie",
       "folios": [
         "0012",
         "0013",
@@ -440,8 +442,8 @@
     "sec_04": {
       "order": 5,
       "canonical_id": "§ 4",
-      "title_en": "§ 4. Transfer by Representation",
-      "title_de": "§ 4. Uebertragung durch Abbildung.",
+      "title_en": "§ 4. Transference Through Representation",
+      "title_de": "§ 4. Uebertragung durch Abbildung",
       "folios": [
         "0015",
         "0016",
@@ -453,8 +455,8 @@
     "sec_05": {
       "order": 6,
       "canonical_id": "§ 5",
-      "title_en": "§ 5. On the Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry",
-      "title_de": "§ 5. Ueber die Willkürlichkeit in der Wahl des Raumelementes. Das Uebertragungsprincip von Hesse. Die Liniengeometrie.",
+      "title_en": "§ 5. On Arbitrariness in the Choice of the Space-Element. Hesse's Principle of Transference. Line Geometry",
+      "title_de": "§ 5. Von der Willkürlichkeit in der Wahl des Raumelements. Das Hesse'sche Uebertragungsprincip. Die Liniengeometrie",
       "folios": [
         "0018",
         "0019",
@@ -468,8 +470,8 @@
     "sec_06": {
       "order": 7,
       "canonical_id": "§ 6",
-      "title_en": "§ 6. Geometry of Reciprocal Radii. Interpretation of x + iy",
-      "title_de": "§ 6. Die Geometrie der reciproken Radien. Die Deutung von x + iy.",
+      "title_en": "§ 6. The Geometry of Reciprocal Radii. The Interpretation of x + iy",
+      "title_de": "§ 6. Die Geometrie der reciproken Radien. Die Interpretation von x + iy",
       "folios": [
         "0022",
         "0023",
@@ -482,8 +484,8 @@
     "sec_07": {
       "order": 8,
       "canonical_id": "§ 7",
-      "title_en": "§ 7. Extension of the Preceding Considerations. Lie's Sphere Geometry",
-      "title_de": "§ 7. Erweiterung des Vorhergehenden. Lie's Kugelgeometrie.",
+      "title_en": "§ 7. Extensions of the Foregoing. Lie's Sphere Geometry",
+      "title_de": "§ 7. Erweiterungen des Vorangehenden. Lie's Kugelgeometrie",
       "folios": [
         "0025",
         "0026",
@@ -499,7 +501,7 @@
       "order": 9,
       "canonical_id": "§ 8",
       "title_en": "§ 8. Enumeration of Other Methods Based on a Group of Point-Transformations",
-      "title_de": "§ 8. Aufzählung weiterer Methoden, denen eine Gruppe von Puncttransformationen zu Grunde liegt.",
+      "title_de": "§ 8. Aufzählung weiterer Methoden, denen eine Gruppe von Puncttransformationen zu Grunde liegt",
       "folios": [
         "0030",
         "0031",
@@ -514,7 +516,7 @@
       "order": 10,
       "canonical_id": "§ 9",
       "title_en": "§ 9. On the Group of All Contact-Transformations",
-      "title_de": "§ 9. Ueber die Gruppe aller Berührungstransformationen.",
+      "title_de": "§ 9. Von der Gruppe aller Berührungstransformationen",
       "folios": [
         "0034",
         "0035",
@@ -529,7 +531,7 @@
       "order": 11,
       "canonical_id": "§ 10",
       "title_en": "§ 10. On Manifolds of Any Number of Dimensions",
-      "title_de": "§ 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten.",
+      "title_de": "§ 10. Ueber beliebig ausgedehnte Mannigfaltigkeiten",
       "folios": [
         "0038",
         "0039",
@@ -544,7 +546,7 @@
       "order": 1,
       "canonical_id": "Note I",
       "title_en": "Note I. On the Antithesis Between the Synthetic and the Analytic Method in Modern Geometry",
-      "title_de": "Note I. Ueber den Gegensatz der synthetischen und der analytischen Richtung in der neueren Geometrie.",
+      "title_de": "Note I. Ueber den Gegensatz der synthetischen und analytischen Richtung in der neueren Geometrie",
       "folios": [
         "0043"
       ],
@@ -554,8 +556,8 @@
     "notes/note_02": {
       "order": 2,
       "canonical_id": "Note II",
-      "title_en": "Note II. Division of Modern Geometry into Disciplines",
-      "title_de": "Note II. Abtheilung der neueren Geometrie nach Disciplinen.",
+      "title_en": "Note II. Division of Present-Day Geometry into Disciplines",
+      "title_de": "Note II. Trennung der heutigen Geometrie in Disciplinen",
       "folios": [
         "0043"
       ],
@@ -566,7 +568,7 @@
       "order": 3,
       "canonical_id": "Note III",
       "title_en": "Note III. On the Value of Spatial Intuition",
-      "title_de": "Note III. Ueber den Werth räumlicher Anschauung.",
+      "title_de": "Note III. Ueber den Werth räumlicher Anschauung",
       "folios": [
         "0043",
         "0044"
@@ -578,7 +580,7 @@
       "order": 4,
       "canonical_id": "Note IV",
       "title_en": "Note IV. On Manifolds of Any Number of Dimensions",
-      "title_de": "Note IV. Ueber beliebig ausgedehnte Mannigfaltigkeiten.",
+      "title_de": "Note IV. Ueber Mannigfaltigkeiten von beliebig vielen Dimensionen",
       "folios": [
         "0044",
         "0045"
@@ -590,7 +592,7 @@
       "order": 5,
       "canonical_id": "Note V",
       "title_en": "Note V. On the So-Called Non-Euclidean Geometry",
-      "title_de": "Note V. Ueber die sogenannte Nicht-Euklidische Geometrie.",
+      "title_de": "Note V. Ueber die sogenannte Nicht-Euklidische Geometrie",
       "folios": [
         "0045",
         "0046",
@@ -603,7 +605,7 @@
       "order": 6,
       "canonical_id": "Note VI",
       "title_en": "Note VI. Line Geometry as the Investigation of a Manifold of Constant Curvature",
-      "title_de": "Note VI. Die Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constanter Krümmung.",
+      "title_de": "Note VI. Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constantem Krümmungsmasse",
       "folios": [
         "0047",
         "0048",
@@ -616,7 +618,7 @@
       "order": 7,
       "canonical_id": "Note VII",
       "title_en": "Note VII. On the Interpretation of Binary Forms",
-      "title_de": "Note VII. Ueber die Interpretation der binären Formen.",
+      "title_de": "Note VII. Zur Interpretation der binären Formen",
       "folios": [
         "0049",
         "0050"

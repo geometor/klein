@@ -3,8 +3,8 @@
 .. _fp-ch_03-summary:
 .. _fp-part2-ch3-hermite-e-summary:
 
-Part II, Chapter III — Analytical Summary
-=========================================
+Part II, Chapter III — Summary
+==============================
 
 .. rubric:: Gordan's Elementary Umbral Proof of Hermite's Theorem (§§ 1–3)
 

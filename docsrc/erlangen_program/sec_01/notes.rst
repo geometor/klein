@@ -10,8 +10,8 @@
 .. _ep-sec-01-notes:
 .. _ep-sec-01-02-principal-hierarchy-notes:
 
-§ 1: Principal Group & The Group Concept — Critical & Symbolic Notes
-====================================================================
+§ 1 — Notes
+===========
 
 .. rubric:: Invariant Characterization of Geometry, The Axiom of Group Inverses & 1872 Collation
 
@@ -35,32 +35,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **1872 Printer's Slip (p. 7, folio ``0009``):**
   Line 1 of paragraph 2 on p. 7 prints *„Streifen wird jetzt...“* for *„Streifen wir jetzt...“* ("Let us now strip away..."), preserved verbatim on the German witness track and rendered naturally as first-person plural in the GEOMETOR English translation.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0007 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.png>`__
-     - 5
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0007.notes.rst>`__)
-   * - `0008 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0008.png>`__
-     - 6
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0008.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0008.notes.rst>`__)
-   * - `0009 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0009.png>`__
-     - 7
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0009.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0009.notes.rst>`__)
-   * - `0010 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.png>`__
-     - 8
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0010.notes.rst>`__)
+   **Archival Provenance:** Folios ``0007``–``0010`` (pp. 5–8) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_01>`_.

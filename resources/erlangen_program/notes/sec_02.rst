@@ -1,8 +1,8 @@
 .. _ep-sec_02-notes:
 .. _ep-sec-02-notes:
 
-§ 2: Erlangen Subsumption Ladder — Critical & Symbolic Notes
-============================================================
+§ 2 — Notes
+===========
 
 .. rubric:: Exact Symbolic Verification of Invariant Shedding in ``geometor.klein.erlangen``
 

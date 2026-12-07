@@ -3,7 +3,7 @@
 .. _ep-sec-03-05-projective-transference-haskell:
 
 § 3. Projective Geometry
-------------------------
+========================
 
 .. rubric:: *A Comparative Review of Recent Researches in Geometry* — § 3 (Trans. :person:`M. W. Haskell <haskell>`, 1893, pp. 221–222)
 

@@ -10,8 +10,8 @@
 .. _ep-sec-08-notes:
 .. _ep-sec-08-10-higher-groups-manifolds-notes:
 
-§ 8: Birational Geometry & Analysis Situs — Critical & Symbolic Notes
-=====================================================================
+§ 8 — Notes
+===========
 
 .. rubric:: Infinite Continuous Transformation Groups, Algebraic Curve Invariants, and 1872 vs. 1893 Collation
 
@@ -35,36 +35,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **Inline 1893 Amplifications (pp. 30 & 32, folios ``0032`` & ``0034``):**
   On p. 30, the 1893 edition inserts the bracketed clause ``[with reference to the totality of rational transformations]`` after *plane curves*; on p. 32, 1893 supplies the parenthetical bibliographic reference ``(Crelle's Journal 44, 1852, 1–25)`` to :person:`Grassmann <grassmann>`'s lineal generation of algebraic curves, absent in 1872.
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0030 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.png>`__
-     - 28
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0030.notes.rst>`__)
-   * - `0031 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0031.png>`__
-     - 29
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0031.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0031.notes.rst>`__)
-   * - `0032 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0032.png>`__
-     - 30
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0032.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0032.notes.rst>`__)
-   * - `0033 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0033.png>`__
-     - 31
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0033.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0033.notes.rst>`__)
-   * - `0034 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0034.png>`__
-     - 32
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0034.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0034.notes.rst>`__)
+   **Archival Provenance:** Folios ``0030``–``0034`` (pp. 28–32) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/sec_08>`_.

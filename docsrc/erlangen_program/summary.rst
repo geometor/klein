@@ -1,12 +1,13 @@
 :layout: book
 :type: summary
+:breadcrumb_title: Summary
 :tracks: English: index | German (1872): title-de | Summary: summary
 :folios: 0003, 0004
 
 .. _ep-summary:
 
-The Erlangen Program — Book Summary
-===================================
+The Erlangen Program — Summary
+==============================
 
 .. rubric:: Architectural & Mathematical Synopsis — *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Felix Klein, Erlangen 1872)
 

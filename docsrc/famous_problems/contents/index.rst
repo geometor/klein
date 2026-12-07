@@ -1,6 +1,6 @@
 :layout: book
-:canonical_id: Inhaltsverzeichnis (1895)
-:breadcrumb_title: Inhaltsverzeichnis (1895)
+:canonical_id: Contents
+:breadcrumb_title: Contents
 :order: 0
 :type: contents
 :historical_toc: true
@@ -13,8 +13,8 @@
 
 .. _fp-contents-en:
 
-Contents (1895 Editio Princeps)
-===============================
+Contents
+========
 
 .. rubric:: *Inhaltsverzeichnis* — B. G. Teubner, Leipzig, 1895 (pp. IV–V)
 

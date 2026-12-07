@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Intro
-:breadcrumb_title: Intro
+:breadcrumb_title: Einleitung
 :order: 1
 :folios: 0005, 0006, 0007
 :page: [3]–5

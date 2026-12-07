@@ -12,13 +12,10 @@
 .. _ep-sec-01-de:
 .. _ep-sec-01-02-principal-hierarchy-de:
 
-§ 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems.
-==================================================================================================
+§ 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems
+=================================================================================================
 
 .. rst-class:: german-source
-
-§. 1. Gruppen von räumlichen Transformationen. Hauptgruppe. Aufstellung eines allgemeinen Problems.
----------------------------------------------------------------------------------------------------
 
 Der wesentlichste Begriff, der bei den folgenden Auseinandersetzungen nothwendig ist, ist der einer *Gruppe* von räumlichen Aenderungen.
 

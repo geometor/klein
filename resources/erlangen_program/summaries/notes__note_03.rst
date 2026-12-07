@@ -2,8 +2,8 @@
 .. _ep-note-03-summary:
 .. _ep-notes-note_03-summary:
 
-Note III: Summary
-=================
+Note III — Summary
+==================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note III
 

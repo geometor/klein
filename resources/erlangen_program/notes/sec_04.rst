@@ -1,8 +1,8 @@
 .. _ep-sec_04-notes:
 .. _ep-sec-04-notes:
 
-§ 4: Representation & Lie Group Isomorphisms — Critical & Symbolic Notes
-========================================================================
+§ 4 — Notes
+===========
 
 .. rubric:: The Isomorphism :math:`\operatorname{PGL}_2(\mathbb{C}) \cong \operatorname{PO}_3(\mathbb{C})` and Geometric Transfer
 

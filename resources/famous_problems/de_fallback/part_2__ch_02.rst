@@ -3,8 +3,8 @@
 .. _fp-ch_02-de:
 .. _fp-part2-ch2-history-pi-de:
 
-II. Teil, II. Kapitel — Geschichtlicher Überblick über die Versuche zur Berechnung und Konstruktion von π
-=========================================================================================================
+II. Kapitel. Geschichtlicher Ueberblick über die Versuche zur Berechnung und Construction von π
+===============================================================================================
 
 .. rubric:: II. Abschnitt, II. Kapitel (§§ 1–5; :cite:`B. G. Teubner, 1895, S. 43–47 <klein:1895>`)
 

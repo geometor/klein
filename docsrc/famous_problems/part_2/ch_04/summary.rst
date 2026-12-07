@@ -1,6 +1,6 @@
 :layout: book
 :type: summary
-:canonical_id: Ch. IV (Summary)
+:canonical_id: Ch. IV–V (Summary)
 :breadcrumb_title: Summary
 :order: 4
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078
@@ -10,8 +10,8 @@
 .. _fp-part2-ch_04-summary:
 .. _fp-part2-ch4-lindemann-pi-summary:
 
-Part II, Chapters IV–V — Analytical Summary
-===========================================
+Part II, Chapters IV–V — Summary
+================================
 
 .. rubric:: From Symmetric Conjugate Sums to :math:`1 + e^{i\pi} = 0` and Continuous Mechanical Quadrature
 

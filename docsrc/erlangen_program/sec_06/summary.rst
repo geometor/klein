@@ -10,8 +10,8 @@
 .. _ep-sec-06-summary:
 .. _ep-sec-06-07-inversion-lie-spheres-summary:
 
-§ 6. Geometry of Reciprocal Radii (Möbius Inversion) & Complex Variables — Summary
-==================================================================================
+§ 6 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Conformal Möbius Geometry, Quadric Models & Complex Binary Forms
 

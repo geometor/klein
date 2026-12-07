@@ -2,8 +2,8 @@
 .. _ep-note-05-notes:
 .. _ep-notes-note_05-notes:
 
-Note V: Non-Euclidean Metrics & Hilbert's Axioms — Critical & Symbolic Notes
-============================================================================
+Note V — Notes
+==============
 
 .. rubric:: Exact Symbolic Cayley–Klein Additivity (``geometor.klein.erlangen``), Sister-Corpus Concordance, and 1872 vs. 1893 Collation
 

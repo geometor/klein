@@ -3,8 +3,8 @@
 .. _fp-ch_03-notes:
 .. _fp-part2-ch3-hermite-e-notes:
 
-Part II, Chapter III — Critical & Symbolic Notes
-================================================
+Part II, Chapter III — Notes
+============================
 
 .. rubric:: Equivalence of Hilbert's Gamma Integral and Gordan's Umbral Calculus, and Exact Verification
 

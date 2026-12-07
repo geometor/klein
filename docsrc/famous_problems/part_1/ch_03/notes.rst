@@ -11,8 +11,8 @@
 .. _fp-ch_03-notes:
 .. _fp-part1-ch3-cyclotomy-notes:
 
-Part I, Chapter III — Critical & Symbolic Notes
-===============================================
+Part I, Chapter III — Notes
+===========================
 
 .. rubric:: Real Cyclotomic Minimal Polynomials, Kepler's Heptagon, and Fermat Number Status
 
@@ -60,44 +60,6 @@ Historical & Sister-Corpus Notes
 * **Kepler's *Inscibilis* Heptagon (`geometor/kepler`):** Nearly two centuries before :person:`Gauss <gauss>` and :person:`Wantzel <wantzel>`, :person:`Johannes Kepler <kepler>` argued in :cite:`*Harmonices Mundi*, Liber I, Props. XLV–XLVII (1619) <kepler:1619>` that the regular heptagon (:math:`n = 7`) is *inscibilis* ("unknowable" by plane geometry) because its chord determination leads to an irreducible solid/cubic problem (:math:`u^3 + u^2 - 2u - 1 = 0`) possessing no prior ground in planar bisections.
 * **Status of** :math:`F_\mu = 2^{2^\mu} + 1` **After 1895**: In § 1, Klein notes that in 1895 :math:`F_5, F_6, F_7` were known to be composite while :math:`F_8` remained open (:math:`F_7` and :math:`F_8` were proved composite by Morehead and Western in 1905 and 1909; today :math:`F_5` through :math:`F_{32}` are all known to be composite, leaving Klein's prophetic remark that :math:`\mu = 4` *may be the last prime case* completely unrefuted!).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von F. Tägert (Leipzig: B. G. Teubner, 1895; Bayerische Staatsbibliothek München, MDZ ``bsb11651203``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0025 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0025.png>`__
-     - 13
-     - —
-     - Part I Ch. III opening (cyclotomy historical survey: Richelot, Hermes). Verbatim German folio transcription pending manual vetting in publish folio. (*folio pending manual review* · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0025.notes.rst>`__)
-   * - `0026 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0026.png>`__
-     - 14
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0026.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0026.notes.rst>`__)
-   * - `0027 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0027.png>`__
-     - 15
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0027.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0027.notes.rst>`__)
-   * - `0028 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0028.png>`__
-     - 16
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0028.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0028.notes.rst>`__)
-   * - `0029 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0029.png>`__
-     - 17
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0029.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0029.notes.rst>`__)
-   * - `0030 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0030.png>`__
-     - 18
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0030.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0030.notes.rst>`__)
-   * - `0031 <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.png>`__
-     - 19
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/famous_problems/folios/0031.notes.rst>`__)
+   **Archival Provenance:** Folios ``0025``–``0031`` (pp. 13–19) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/famous_problems/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/famous_problems/part_1/ch_03>`_.

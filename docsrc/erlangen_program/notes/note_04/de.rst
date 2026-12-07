@@ -12,13 +12,10 @@
 .. _ep-note-04-de:
 .. _ep-notes-note_04-de:
 
-Note IV. Ueber beliebig ausgedehnte Mannigfaltigkeiten.
-=======================================================
+Note IV. Ueber Mannigfaltigkeiten von beliebig vielen Dimensionen
+=================================================================
 
 .. rst-class:: german-source
-
-IV. Ueber Mannigfaltigkeiten von beliebig vielen Dimensionen.
--------------------------------------------------------------
 
 Dass der Raum, als Ort für Puncte aufgefasst, nur drei Dimensionen hat, braucht vom mathematischen Standpuncte aus nicht discutirt zu werden; ebenso wenig kann man aber vom mathematischen Standpuncte aus Jemanden hindern, zu behaupten, der Raum habe eigentlich vier, oder unbegränzt viele Dimensionen, wir seien aber nur im Stande, drei wahrzunehmen. Die Theorie der mehrfach ausgedehnten Mannigfaltigkeiten, wie sie je länger je mehr in den Vordergrund neuerer mathematischer Forschung tritt, ist, ihrem Wesen nach, von einer solchen Behauptung vollkommen unabhängig. Es hat sich in ihr aber eine Redeweise eingebürgert, die allerdings dieser Vorstellung entflossen ist. Man spricht, statt von den Individuen einer Mannigfaltigkeit, von den Puncten eines höheren Raumes etc. An und für sich hat diese Redeweise manches Gute, insofern sie durch Erinnern an die geometrischen Anschauungen das Verständniss erleichtert. Sie hat aber die nachtheilige Folge gehabt, dass in ausgedehnten Kreisen die Untersuchungen über Mannigfaltigkeiten mit beliebig vielen Dimensionen als solidarisch erachtet werden mit der erwähnten Vorstellung von der Beschaffenheit des Raumes. Nichts ist grundloser als diese Auffassung. Die betr. mathematischen Untersuchungen würden allerdings sofort geometrische Verwendung finden, wenn die Vorstellung richtig wäre, — aber ihr Werth und ihre Absicht ruht, gänzlich unabhängig von dieser Vorstellung, in ihrem eigenen mathematischen Inhalte.
 

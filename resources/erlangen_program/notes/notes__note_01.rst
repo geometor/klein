@@ -3,8 +3,8 @@
 .. _ep-note-01-notes:
 .. _ep-notes-note_01-notes:
 
-Note I: Synthetic vs. Analytic Method — Critical Notes
-======================================================
+Note I — Notes
+==============
 
 .. rubric:: The Synthesis of Poncelet, Steiner, Plücker, and Clebsch, and 1872 vs. 1893 Collation
 

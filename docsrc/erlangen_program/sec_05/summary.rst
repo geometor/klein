@@ -9,8 +9,8 @@
 .. _ep-sec_05-summary:
 .. _ep-sec-05-summary:
 
-§ 5. Choice of Space-Element & Hesse's Principle — Summary
-==========================================================
+§ 5 — Summary
+=============
 
 .. rubric:: Dimensionality as Relative to the Space-Element, Plücker's Quadric & Dedekind Bodies
 

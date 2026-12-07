@@ -12,13 +12,10 @@
 .. _ep-note-06-de:
 .. _ep-notes-note_06-de:
 
-Note VI. Die Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constanter Krümmung.
-=============================================================================================
+Note VI. Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constantem Krümmungsmasse
+==============================================================================================
 
 .. rst-class:: german-source
-
-VI. Liniengeometrie als Untersuchung einer Mannigfaltigkeit von constantem Krümmungsmasse.
-------------------------------------------------------------------------------------------
 
 Wenn wir Liniengeometrie mit der projectivischen Massbestimmung in einer fünffach ausgedehnten Mannigfaltigkeit in Verbindung setzen, müssen wir beachten, dass wir in den geraden Linien nur die (im Sinne der Massbestimmung) unendlich fernen Elemente der Mannigfaltigkeit vor uns haben. Es wird daher nöthig, zu überlegen, welchen Werth eine projectivische Massbestimmung für ihre unendlich fernen Elemente hat, und das mag hier etwas auseinandergesetzt werden, um Schwierigkeiten, die sich sonst der Auffassung der Liniengeometrie als einer Massgeometrie entgegen stellen, zu entfernen. Wir knüpfen diese Auseinandersetzungen an das anschauliche Beispiel, welches die auf eine Fläche zweiten Grades gegründete projectivische Massbestimmung ergibt.
 

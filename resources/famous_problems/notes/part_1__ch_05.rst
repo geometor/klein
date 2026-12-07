@@ -3,8 +3,8 @@
 .. _fp-ch_05-notes:
 .. _fp-part1-ch5-higher-constructions-notes:
 
-Part I, Chapter V — Critical & Symbolic Notes
-=============================================
+Part I, Chapter V — Notes
+=========================
 
 .. rubric:: Bibliographic Variants (Sundara Row 1893), Circular Points at Infinity, and Origami Cubics
 

@@ -1,8 +1,8 @@
 .. _ep-sec_04-summary:
 .. _ep-sec-04-summary:
 
-§ 4. Transference Through Representation (*Abbildung*) — Summary
-================================================================
+§ 4 — Summary
+=============
 
 .. rubric:: Group Isomorphisms Inducing Structural Geometric Equivalences
 

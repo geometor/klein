@@ -4,8 +4,8 @@
 .. _ep-note-02-en:
 .. _ep-notes-note_02-en:
 
-Note II. Division of Modern Geometry into Disciplines
-=====================================================
+Note II. Division of Present-Day Geometry into Disciplines
+==========================================================
 
 .. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, p. 41)
 

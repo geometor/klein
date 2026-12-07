@@ -10,8 +10,8 @@
 .. _ep-note-02-summary:
 .. _ep-notes-note_02-summary:
 
-Note II: Summary
-================
+Note II — Summary
+=================
 
 .. rubric:: Analytical Synopsis of Klein's Appendix Note II
 

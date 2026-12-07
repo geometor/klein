@@ -2,12 +2,12 @@
 
 .. _fp-plates-en:
 
-Plates (Tafel I & Tafel II)
-===========================
+Plates I–II
+===========
 
-.. rubric:: Fold-out Lithograph Plates — Lith. u. Druck v. Eschbach & Schaefer, Leipzig (1895)
+.. rubric:: Fold-out Lithograph Plates (*Tafel I* & *Tafel II*) — Lith. u. Druck v. Eschbach & Schaefer, Leipzig (1895)
 
-Tafel I (Figures I–VI)
+Plate I (Figures I–VI)
 ----------------------
 
 .. picture:: 0079.g0.png
@@ -39,7 +39,7 @@ Tafel I (Figures I–VI)
    :alt: Fig. VI — Cube duplication using the cissoid of Diocles
    :caption: **Fig. VI.** Duplication of the cube (:math:`\lambda \mapsto \lambda^3`) constructed by intersecting the cissoid with a secant line (Part I, Ch. V, § 3).
 
-Tafel II (Figures VII–XII)
+Plate II (Figures VII–XII)
 --------------------------
 
 .. picture:: 0081.g0.png

@@ -2,8 +2,8 @@
 
 .. _fp-intro-en:
 
-Famous Problems of Elementary Geometry — Prefaces & Introduction
-================================================================
+Prefaces & Introduction
+=======================
 
 .. rubric:: *The Duplication of the Cube, The Trisection of an Angle, The Quadrature of the Circle* — Authorized Translation of :person:`F. Klein's <klein>` *Vorträge über ausgewählte Fragen der Elementargeometrie*, ausgearbeitet von :person:`F. Tägert <taegert>`, by :person:`W. W. Beman <beman>` and :person:`D. E. Smith <smith>` (:cite:`Boston & London: Ginn & Co., 1897, pp. iii–ix, 1–4 <klein:1897>`)
 

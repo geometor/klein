@@ -3,8 +3,8 @@
 .. _ep-sec_04-en:
 .. _ep-sec-04-en:
 
-§ 4. Transference Through Representation (*Abbildung*)
-======================================================
+§ 4. Transference Through Representation
+========================================
 
 .. rubric:: Felix Klein — *Erlangen Program* (GEOMETOR Semantic Translation from the 1872 Deichert Edition, pp. 13–15)
 

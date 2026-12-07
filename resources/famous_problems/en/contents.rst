@@ -2,8 +2,8 @@
 
 .. _fp-contents-en:
 
-Contents (1895 Editio Princeps)
-===============================
+Contents
+========
 
 .. rubric:: *Inhaltsverzeichnis* — B. G. Teubner, Leipzig, 1895 (pp. IV–V)
 

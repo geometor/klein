@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. IV
-:breadcrumb_title: Ch. IV
+:breadcrumb_title: IV. Kapitel
 :order: 4
 :folios: 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044
 :page: 19–32
@@ -12,13 +12,10 @@
 .. _fp-part1-ch_04-de:
 .. _fp-part1-ch4-heptadecagon-de:
 
-IV. Kapitel — Die Construction des regulären 17-Ecks
-====================================================
+IV. Kapitel. Die Construction des regulären 17-Ecks
+===================================================
 
 .. rst-class:: german-source
-
-IV. Kapitel. Die Construction des regulären 17-Ecks.
-----------------------------------------------------
 
 1. Nachdem wir somit eingesehen haben, dass nur für die oben angegebenen Gauss’schen Primzahlen die Kreisteilung durch Zirkel und Lineal möglich sein kann, wird es von Interesse sein, zu erfahren, dass sich und wie sich im Einzelnen die Construction wirklich ausführen lässt. So soll es denn Aufgabe dieses Kapitels sein, in elementarer Weise die Methode auseinanderzulegen, nach der sich speciell das reguläre Siebzehneck in den Kreis einzeichnen lässt.
 

@@ -5,8 +5,8 @@
 .. _fp-ch_05-en:
 .. _fp-part1-ch5-higher-constructions-en:
 
-Part I, Chapter V — General Considerations on Algebraic Constructions
-=====================================================================
+Chapter V. General Considerations on Algebraic Constructions
+============================================================
 
 .. rubric:: Part I, Chapter V (§§ 1–5; :cite:`Ginn & Co., 1897, pp. 42–48 <klein:1897>`)
 

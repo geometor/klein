@@ -5,8 +5,8 @@
 .. _fp-ch_01-en:
 .. _fp-part2-ch1-cantor-en:
 
-Part II, Chapter I — Cantor's Demonstration of the Existence of Transcendental Numbers
-======================================================================================
+Chapter I. Cantor's Demonstration of the Existence of Transcendental Numbers
+============================================================================
 
 .. rubric:: Part II: Transcendental Numbers and the Quadrature of the Circle — Chapter I (§§ 1–3; :cite:`Ginn & Co., 1897, pp. 49–54 <klein:1897>`)
 

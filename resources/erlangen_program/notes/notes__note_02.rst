@@ -2,8 +2,8 @@
 .. _ep-note-02-notes:
 .. _ep-notes-note_02-notes:
 
-Note II: Division of Modern Geometry into Theories — Critical Notes
-===================================================================
+Note II — Notes
+===============
 
 .. rubric:: Overcoming Fragmentation Between Mathematical Physics and Geometry
 

@@ -2,7 +2,7 @@
 :type: de
 :language: de
 :canonical_id: Ch. I
-:breadcrumb_title: Ch. I
+:breadcrumb_title: I. Kapitel
 :order: 1
 :folios: 0050, 0051, 0052, 0053, 0054
 :page: 38–42
@@ -12,16 +12,10 @@
 .. _fp-part2-ch_01-de:
 .. _fp-part2-ch1-cantor-de:
 
-I. Kapitel — Der Cantor'sche Beweis von der Existenz transcendenter Zahlen
-==========================================================================
+I. Kapitel. Der Cantor'sche Beweis von der Existenz transcendenter Zahlen
+=========================================================================
 
 .. rst-class:: german-source
-
-Zweiter Abschnitt. Die transcendenten Zahlen und die Quadratur des Kreises.
----------------------------------------------------------------------------
-
-I. Kapitel. Der Cantor’sche Beweis von der Existenz transcendenter Zahlen.
---------------------------------------------------------------------------
 
 1. Trägt man, wie üblich, die Zahlen als Punkte auf der
 Abscissenaxe auf, und beschränkt man sich dabei auf die rationalen

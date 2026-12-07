@@ -1,7 +1,7 @@
 .. _fp-intro-notes:
 
-Prefaces & Introduction — Critical & Symbolic Notes
-===================================================
+Prefaces & Introduction — Notes
+===============================
 
 .. rubric:: Philological Provenance, Field-Theoretic Formalization, and Sister-Corpus Concordance
 

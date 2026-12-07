@@ -1,7 +1,7 @@
 .. _ep-summary:
 
-The Erlangen Program — Book Summary
-===================================
+The Erlangen Program — Summary
+==============================
 
 .. rubric:: Architectural & Mathematical Synopsis — *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Felix Klein, Erlangen 1872)
 

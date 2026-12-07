@@ -9,8 +9,8 @@
 .. _ep-sec_09-summary:
 .. _ep-sec-09-summary:
 
-§ 9. Sophus Lie's Group of All Contact-Transformations — Summary
-================================================================
+§ 9 — Summary
+=============
 
 .. rubric:: Analytical Synopsis of Contact Geometry, First-Order PDEs, and Clebsch's Connexes
 

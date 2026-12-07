@@ -3,8 +3,8 @@
 .. _fp-ch_04-summary:
 .. _fp-part2-ch4-lindemann-pi-summary:
 
-Part II, Chapters IV–V — Analytical Summary
-===========================================
+Part II, Chapters IV–V — Summary
+================================
 
 .. rubric:: From Symmetric Conjugate Sums to :math:`1 + e^{i\pi} = 0` and Continuous Mechanical Quadrature
 

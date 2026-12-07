@@ -1,8 +1,8 @@
 .. _ep-sec_10-notes:
 .. _ep-sec-10-notes:
 
-§ 10 & Concluding Remarks — Critical & Symbolic Notes
-=====================================================
+§ 10 — Notes
+============
 
 .. rubric:: The Galois–Erlangen Bridge Uniting Both Book Codices of Felix Klein, and 1872 vs. 1893 Collation
 

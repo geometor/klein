@@ -2,8 +2,8 @@
 .. _ep-note-06-notes:
 .. _ep-notes-note_06-notes:
 
-Note VI: Line Geometry as Manifold of Constant Curvature — Critical Notes
-=========================================================================
+Note VI — Notes
+===============
 
 .. rubric:: Projective Metric Geometry on Quadric Hypersurfaces, Line Complexes, and 1872 vs. 1893 Collation
 

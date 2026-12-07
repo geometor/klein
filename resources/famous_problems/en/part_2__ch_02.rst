@@ -5,8 +5,8 @@
 .. _fp-ch_02-en:
 .. _fp-part2-ch2-history-pi-en:
 
-Part II, Chapter II — Historical Survey of the Attempts at the Computation and Construction of π
-================================================================================================
+Chapter II. Historical Survey of the Attempts at the Computation and Construction of π
+======================================================================================
 
 .. rubric:: Part II, Chapter II (§§ 1–5; :cite:`Ginn & Co., 1897, pp. 55–60 <klein:1897>`)
 

@@ -3,8 +3,8 @@
 .. _fp-ch_04-summary:
 .. _fp-part1-ch4-heptadecagon-summary:
 
-Part I, Chapter IV — Analytical Summary
-=======================================
+Part I, Chapter IV — Summary
+============================
 
 .. rubric:: Architecture of the Gauss–von Staudt–Schröter–Klein Regular Heptadecagon (§§ 1–9)
 

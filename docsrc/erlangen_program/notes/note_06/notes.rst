@@ -10,8 +10,8 @@
 .. _ep-note-06-notes:
 .. _ep-notes-note_06-notes:
 
-Note VI: Line Geometry as Manifold of Constant Curvature — Critical Notes
-=========================================================================
+Note VI — Notes
+===============
 
 .. rubric:: Projective Metric Geometry on Quadric Hypersurfaces, Line Complexes, and 1872 vs. 1893 Collation
 
@@ -32,28 +32,6 @@ Philological Collation (1872 Deichert vs. 1893 Haskell)
 * **1872 Emphasis & Punctuation (p. 46, folio ``0048``):**
   Paragraph 2 on p. 46 sets *„**auf**“* in boldface (*„Will man **auf** der Fläche selbst eine Massbestimmung haben“*) to contrast geometry *on* the quadric against ambient spatial geometry; paragraph 4 omits the period after *„verschwindender Länge“* before *„Der Ausdruck“* (preserved verbatim on the German witness track).
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Primary source witness: Felix Klein, *Vergleichende Betrachtungen über neuere geometrische Forschungen* (Erlangen: Verlag von Andreas Deichert, 1872; Bayerische Staatsbibliothek München, MDZ ``bsb11112449``).
-
-.. list-table::
-   :header-rows: 1
-   :widths: 12 10 24 54
-
-   * - Folio
-     - Page
-     - Figures
-     - Witness Notes & Archival Links
-   * - `0047 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.png>`__
-     - 45
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0047.notes.rst>`__)
-   * - `0048 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0048.png>`__
-     - 46
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0048.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0048.notes.rst>`__)
-   * - `0049 <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.png>`__
-     - 47
-     - —
-     - Visually verified archival scan. (`folio <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.rst>`__ · `notes <https://github.com/geometor/klein/blob/main/resources/erlangen_program/folios/0049.notes.rst>`__)
+   **Archival Provenance:** Folios ``0047``–``0049`` (pp. 45–47) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/klein/tree/main/resources/erlangen_program/folios>`_ · `Edit this unit <https://github.com/geometor/klein/tree/main/docsrc/erlangen_program/notes/note_06>`_.
