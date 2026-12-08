@@ -6,7 +6,7 @@
 :page: 32–36
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein presents Sophus Lie's group of all contact-transformations on the five-dimensional manifold of surface-elements preserving the Pfaffian incidence relation dz - p dx - q dy = 0, and unifies contact, point, and projective groups via united consecutive elements.
-:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_09-en:

@@ -6,7 +6,7 @@
 :page: 43–45
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein clarifies the two permanent mathematical contributions of non-Euclidean geometry—proving the independence of the parallel axiom and revealing constant-curvature projective metrics—while separating them from philosophical debates over physical space.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_05-en:

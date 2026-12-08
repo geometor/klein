@@ -6,7 +6,7 @@
 :page: 36–40
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein extends the group-theoretic program to manifolds of arbitrary dimension—projective, constant-curvature, and flat—advocates coordinate-free invariant formalisms, and draws a foundational parallel between continuous transformation groups and Galois's theory of equations.
-:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_10-en:
