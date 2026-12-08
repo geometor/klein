@@ -6,7 +6,7 @@
 :page: 41
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein argues that the distinction between modern synthetic and analytic geometry is no longer essential, uniting both under projective geometry while affirming that formal calculation must culminate in conceptual clarity.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_01-en:

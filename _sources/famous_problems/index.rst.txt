@@ -10,7 +10,7 @@
 :author: Felix Klein
 :year: 1895
 :edition_year: 1897
-:tracks: English: index | German (1895): title-de | Summary: summary
+:tracks: English: index | German: title-de | Summary: summary
 :folios: 0007, 0008
 :kicker: Editio Princeps · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II + Tafel I–II · 4 Tracks
 :description: Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon, and the transcendence of e and pi.

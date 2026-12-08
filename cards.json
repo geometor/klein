@@ -904,7 +904,7 @@
       "description": "Klein’s seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Notes I–VII",
       "media_style": "vector",
       "facets": {
@@ -975,7 +975,7 @@
       "description": "Klein argues that the distinction between modern synthetic and analytic geometry is no longer essential, uniting both under projective geometry while affirming that formal calculation must culminate in conceptual clarity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note I. On the Antithesis Between the Synthetic and the Analytic Method in Modern Geometry",
       "media_style": "vector",
       "facets": {
@@ -1095,7 +1095,7 @@
       "description": "Klein critiques the artificial separation of mathematical physics, projective geometry, and differential surface curvature as an incomplete and hopefully temporary fragmentation of geometric knowledge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note II. Division of Present-Day Geometry into Disciplines",
       "media_style": "vector",
       "facets": {
@@ -1212,7 +1212,7 @@
       "description": "Klein defends an autonomous intuitive geometry alongside pure abstract mathematics, in which physical or vividly imagined spatial models are not merely pedagogical illustrations but the direct object of study.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note III. On the Value of Spatial Intuition",
       "media_style": "vector",
       "facets": {
@@ -1329,7 +1329,7 @@
       "description": "Klein decouples the mathematical theory of n-dimensional manifolds founded by Grassmann and Plücker from speculative claims about higher physical dimensions of space.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note IV. On Manifolds of Any Number of Dimensions",
       "media_style": "vector",
       "facets": {
@@ -1448,7 +1448,7 @@
       "description": "Klein clarifies the two permanent mathematical contributions of non-Euclidean geometry—proving the independence of the parallel axiom and revealing constant-curvature projective metrics—while separating them from philosophical debates…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note V. On the So-Called Non-Euclidean Geometry",
       "media_style": "vector",
       "facets": {
@@ -1567,7 +1567,7 @@
       "description": "Klein shows that an ambient projective metric founded on a quadric vanishes identically on the quadric itself, so inducing a constant- or zero-curvature metric on a quadric or in Plücker’s line-space requires fixing an external point or a…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note VI. Line Geometry as the Investigation of a Manifold of Constant Curvature",
       "media_style": "vector",
       "facets": {
@@ -1684,7 +1684,7 @@
       "description": "Klein visualizes the invariant and covariant systems of binary cubics and quartics on the Riemann sphere, exhibiting the octahedral axes of the sextic covariant T as the bisectors of the opposite edges of symmetric quartic tetrahedra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Note VII. On the Interpretation of Binary Forms",
       "media_style": "vector",
       "facets": {
@@ -1817,7 +1817,7 @@
       "description": "Klein frames the rapid diversification of nineteenth-century geometry—projective, metric, inversion, and birational methods alongside higher-dimensional manifolds—as demanding a single unifying principle developed jointly with Sophus Lie.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "Introduction",
       "media_style": "vector",
       "facets": {
@@ -1928,7 +1928,7 @@
       "description": "Klein defines transformation groups and the Principal Group of spatial similarities, formulating the general Erlangen problem of geometry as the invariant theory of an arbitrarily chosen group acting on a manifold.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 1. Groups of Spatial Transformations. Principal Group. Statement of a General Problem",
       "media_style": "vector",
       "facets": {
@@ -2045,7 +2045,7 @@
       "description": "Klein establishes the general duality between restricting a transformation group to a stabilizer subgroup and adjoining a distinguished fixed configuration, revealing how supergroups subsume elementary geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 2. Transformation Groups, One Containing Another, Adjoined in Succession. The Different Types of Geometrical Research and Their Mutual Relation",
       "media_style": "vector",
       "facets": {
@@ -2161,7 +2161,7 @@
       "description": "Klein characterizes projective geometry as the invariant theory of all collineations, extended by dualities and imaginary elements, recovering real elementary geometry by fixing both the spherical circle at infinity and the real point…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 3. Projective Geometry",
       "media_style": "vector",
       "facets": {
@@ -2276,7 +2276,7 @@
       "description": "Klein formulates the general principle of transference under bijective representation, proving the structural equivalence of binary invariant theory with projective conic geometry and of elementary plane geometry with projective geometry…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 4. Transference Through Representation",
       "media_style": "vector",
       "facets": {
@@ -2388,7 +2388,7 @@
       "description": "Klein shows that dimensionality depends on the chosen space-element while the transformation group fixes geometric content, unifying Hesse’s transference principle, Plücker’s line geometry, and Dedekind-inspired group bodies.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 5. On Arbitrariness in the Choice of the Space-Element. Hesse’s Principle of Transference. Line Geometry",
       "media_style": "vector",
       "facets": {
@@ -2502,7 +2502,7 @@
       "description": "Klein systematizes the geometry of reciprocal radii as an invariant theory parallel to projective geometry, identifying planar and spatial inversion with projective geometry on quadrics and complex binary forms on the sphere.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 6. The Geometry of Reciprocal Radii. The Interpretation of x + iy",
       "media_style": "vector",
       "facets": {
@@ -2617,7 +2617,7 @@
       "description": "Klein extends planar reciprocal-radii geometry via stereographic sphere-plane duality in two directions—to projective circle geometry and to Lie’s contact-preserving circle and sphere geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 7. Extensions of the Foregoing. Lie’s Sphere Geometry",
       "media_style": "vector",
       "facets": {
@@ -2731,7 +2731,7 @@
       "description": "Klein surveys three infinite-dimensional point-transformation geometries—birational Cremona geometry, analysis situs (topology), and all smooth point-transformations—and shows how projective geometry governs the infinitesimal and arises…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 8. Enumeration of Other Methods Based on a Group of Point-Transformations",
       "media_style": "vector",
       "facets": {
@@ -2846,7 +2846,7 @@
       "description": "Klein presents Sophus Lie’s group of all contact-transformations on the five-dimensional manifold of surface-elements preserving the Pfaffian incidence relation dz - p dx - q dy = 0, and unifies contact, point, and projective groups via…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 9. On the Group of All Contact-Transformations",
       "media_style": "vector",
       "facets": {
@@ -2958,7 +2958,7 @@
       "description": "Klein extends the group-theoretic program to manifolds of arbitrary dimension—projective, constant-curvature, and flat—advocates coordinate-free invariant formalisms, and draws a foundational parallel between continuous transformation…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/_static/figures/fig_cayley_klein_metric.svg",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
       "image_alt": "§ 10. On Manifolds of Any Number of Dimensions",
       "media_style": "vector",
       "facets": {
@@ -3089,7 +3089,7 @@
       "description": "Original 1895 B. G. Teubner Inhaltsverzeichnis listing the Introduction, Part I (Chapters I–V), Part II (Chapters I–IV), and the Integraph Appendix.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/klein/_images/0032.g1.svg",
+      "image": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/0032.g1.svg",
       "image_alt": "Contents",
       "media_style": "vector",
       "facets": {
@@ -3205,7 +3205,7 @@
       "description": "Klein distinguishes practical drawing from theoretical straightedge-and-compass constructibility and states the fundamental theorem reducing constructions to rational operations and square roots.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/klein/_images/0079.g2.svg",
+      "image": "https://geometor.github.io/klein/famous_problems/part_1/ch_04/0079.g2.svg",
       "image_alt": "Prefaces & Introduction",
       "media_style": "vector",
       "facets": {

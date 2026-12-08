@@ -6,7 +6,7 @@
 :page: [III]–3
 :tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 :excerpt: Klein distinguishes practical drawing from theoretical straightedge-and-compass constructibility and states the fundamental theorem reducing constructions to rational operations and square roots.
-:card_image: part_1/ch_04/0079.g2.svg
+:card_image: ../part_1/ch_04/0079.g2.svg
 :media_style: vector
 
 .. _fp-intro-en:

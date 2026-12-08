@@ -6,7 +6,7 @@
 :page: [3]–5
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein frames the rapid diversification of nineteenth-century geometry—projective, metric, inversion, and birational methods alongside higher-dimensional manifolds—as demanding a single unifying principle developed jointly with Sophus Lie.
-:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-prefatory-intro-en:

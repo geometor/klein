@@ -6,7 +6,7 @@
 :page: 23–28
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein extends planar reciprocal-radii geometry via stereographic sphere-plane duality in two directions—to projective circle geometry and to Lie's contact-preserving circle and sphere geometry.
-:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_07-en:

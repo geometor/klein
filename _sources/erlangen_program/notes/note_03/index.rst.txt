@@ -6,7 +6,7 @@
 :page: 41–42
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein defends an autonomous intuitive geometry alongside pure abstract mathematics, in which physical or vividly imagined spatial models are not merely pedagogical illustrations but the direct object of study.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_03-en:

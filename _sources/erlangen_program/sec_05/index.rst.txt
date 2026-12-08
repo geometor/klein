@@ -6,7 +6,7 @@
 :page: 16–20
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein shows that dimensionality depends on the chosen space-element while the transformation group fixes geometric content, unifying Hesse's transference principle, Plücker's line geometry, and Dedekind-inspired group bodies.
-:card_image: ../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_05-en:
