@@ -6,7 +6,7 @@
 :page: 13–15
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein formulates the general principle of transference under bijective representation, proving the structural equivalence of binary invariant theory with projective conic geometry and of elementary plane geometry with projective geometry on a punctured quadric surface.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_04-en:

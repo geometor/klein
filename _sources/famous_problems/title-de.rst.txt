@@ -35,4 +35,4 @@ Vorträge über ausgewählte Fragen der Elementargeometrie
 .. picture:: 0007.g1.png
    :class: archival-plate
    :alt: B. G. Teubner publisher monogram (BGT) from the 1895 Leipzig title page.
-   :caption: **B. G. Teubner Monogram (1895 Title Page, Folio 0007).** Archival publisher emblem inverted for the Nocturnal Codex.
+   :caption: **B. G. Teubner Monogram (1895 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.

@@ -6,7 +6,7 @@
 :page: 10–13
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein characterizes projective geometry as the invariant theory of all collineations, extended by dualities and imaginary elements, recovering real elementary geometry by fixing both the spherical circle at infinity and the real point system.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_03-en:

@@ -6,7 +6,7 @@
 :page: 41
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein critiques the artificial separation of mathematical physics, projective geometry, and differential surface curvature as an incomplete and hopefully temporary fragmentation of geometric knowledge.
-:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_02-en:

@@ -6,7 +6,7 @@
 :page: 8–10
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein establishes the general duality between restricting a transformation group to a stabilizer subgroup and adjoining a distinguished fixed configuration, revealing how supergroups subsume elementary geometry.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_02-en:

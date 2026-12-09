@@ -6,7 +6,7 @@
 :page: 20–23
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein systematizes the geometry of reciprocal radii as an invariant theory parallel to projective geometry, identifying planar and spatial inversion with projective geometry on quadrics and complex binary forms on the sphere.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_06-en:

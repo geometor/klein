@@ -6,7 +6,7 @@
 :page: 28–32
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein surveys three infinite-dimensional point-transformation geometries—birational Cremona geometry, analysis situs (topology), and all smooth point-transformations—and shows how projective geometry governs the infinitesimal and arises by adjoining the manifold of planes.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_08-en:

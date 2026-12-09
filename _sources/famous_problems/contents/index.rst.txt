@@ -8,7 +8,7 @@
 :page: [IV]–V
 :tracks: English: index | German (1895): de | Summary: summary | Notes: notes
 :excerpt: Original 1895 B. G. Teubner Inhaltsverzeichnis listing the Introduction, Part I (Chapters I–V), Part II (Chapters I–IV), and the Integraph Appendix.
-:card_image: ../part_1/ch_04/0032.g1.svg
+:card_image: part_1/ch_04/0032.g1.svg
 :media_style: vector
 
 .. _fp-contents-en:

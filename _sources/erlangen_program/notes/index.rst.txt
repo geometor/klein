@@ -6,7 +6,7 @@
 :tracks: English: index | Summary: summary
 :folios: 0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050
 :excerpt: Klein's seven foundational appendices on synthetic vs. analytic geometry, spatial intuition, higher dimensions, non-Euclidean geometry, line geometry, and binary forms.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 :canonical_id: Notes
 

@@ -10,7 +10,7 @@
 :author: Felix Klein
 :year: 1872
 :edition_year: 1893
-:tracks: English: index | German: title-de | Summary: summary
+:tracks: English: index | German (1872): title-de | Summary: summary
 :folios: 0003, 0004
 :kicker: Editio Princeps · 1872 (Deichert) / tr. Haskell 1893 · §§ 1–10 & Notes I–VII · 5 Tracks
 :description: Klein's 1872 program classifying Euclidean, affine, projective, conformal (Möbius), and Cayley–Klein geometries via transformation-group invariants.

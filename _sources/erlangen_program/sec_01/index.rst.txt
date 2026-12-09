@@ -6,7 +6,7 @@
 :page: 5–8
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein defines transformation groups and the Principal Group of spatial similarities, formulating the general Erlangen problem of geometry as the invariant theory of an arbitrarily chosen group acting on a manifold.
-:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-sec_01-en:
