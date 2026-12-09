@@ -6,7 +6,7 @@
 :page: 45–47
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein shows that an ambient projective metric founded on a quadric vanishes identically on the quadric itself, so inducing a constant- or zero-curvature metric on a quadric or in Plücker's line-space requires fixing an external point or a linear line complex.
-:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_06-en:

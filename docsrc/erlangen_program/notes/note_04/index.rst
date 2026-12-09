@@ -6,7 +6,7 @@
 :page: 42–43
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein decouples the mathematical theory of n-dimensional manifolds founded by Grassmann and Plücker from speculative claims about higher physical dimensions of space.
-:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_04-en:

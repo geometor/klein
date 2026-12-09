@@ -36,6 +36,7 @@
       },
       "collection_heading": "Parts & Plates",
       "intro": [
+        ".. picture:: 0007.g1.png\n   :class: archival-plate\n   :alt: B. G. Teubner publisher monogram (BGT) from the 1895 Leipzig title page.\n   :caption: **B. G. Teubner Monogram (1895 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.",
         ".. container:: title-page\n\n   | **Felix Klein**\n   | *Famous Problems of Elementary Geometry* (1897)\n   | *Vorträge über ausgewählte Fragen der Elementargeometrie* (1895)\n   |\n   | The Duplication of the Cube, Trisection of an Angle, and Quadrature of the Circle\n   |\n   | **Editio Princeps (1895):** Ausgearbeitet von :person:`F. Tägert <taegert>`, Leipzig: B. G. Teubner, 1895 (BSB MDZ ``bsb11651203``, 88 folios, 22 calibrated diagrams + Tafel I–II)\n   | **Authorized English Edition (1897):** Translated by :person:`W. W. Beman <beman>` and :person:`D. E. Smith <smith>`, Boston & London: Ginn & Company, 1897\n   | **Digital Edition:** Synchronized 4-Track Codex (*English · German 1895 · Summary · Notes*) with exact symbolic verifiers",
         ".. epigraph::\n\n   “An analytic expression is constructible with straightedge and compasses if, and only if, it can be derived from the known quantities by a finite number of rational operations and square roots.”\n\n   — :person:`Felix Klein <klein>`, *Introduction* (1895, S. 3 · 1897, p. 4)"
       ],

@@ -10,7 +10,7 @@
 :author: Felix Klein
 :year: 1895
 :edition_year: 1897
-:tracks: English: index | German: title-de | Summary: summary
+:tracks: English: index | German (1895): title-de | Summary: summary
 :folios: 0007, 0008
 :kicker: Editio Princeps · 1895 (Teubner) / tr. Beman & Smith 1897 · Parts I & II + Tafel I–II · 4 Tracks
 :description: Klein's Göttingen holiday lectures resolving cube duplication, angle trisection, Gauss's constructible 17-gon, and the transcendence of e and pi.
@@ -24,6 +24,11 @@ Famous Problems of Elementary Geometry
 ======================================
 
 .. rubric:: *Vorträge über ausgewählte Fragen der Elementargeometrie* — Felix Klein (Leipzig, 1895 / tr. W. W. Beman & D. E. Smith, 1897)
+
+.. picture:: 0007.g1.png
+   :class: archival-plate
+   :alt: B. G. Teubner publisher monogram (BGT) from the 1895 Leipzig title page.
+   :caption: **B. G. Teubner Monogram (1895 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.
 
 .. container:: title-page
 

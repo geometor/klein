@@ -407,7 +407,7 @@ def _render_famous_title_de(folios_dir: Path, book_docsrc: Path, *, write: bool)
         ".. picture:: 0007.g1.png\n"
         "   :class: archival-plate\n"
         "   :alt: B. G. Teubner publisher monogram (BGT) from the 1895 Leipzig title page.\n"
-        "   :caption: **B. G. Teubner Monogram (1895 Title Page, Folio 0007).** Archival publisher emblem inverted for the Nocturnal Codex.\n"
+        "   :caption: **B. G. Teubner Monogram (1895 Title Page).** Archival publisher emblem inverted for the Nocturnal Codex.\n"
     )
     if _write_if_changed(book_docsrc / "title-de.rst", content, write=write):
         changed.append("title-de.rst")

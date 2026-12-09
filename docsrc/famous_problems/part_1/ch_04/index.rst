@@ -106,6 +106,10 @@ in which **each root is the cube of its predecessor** (:math:`\varepsilon_{r'} =
 
 with :math:`y_1 = z_1 + z_2`, :math:`y_2 = z_3 + z_4`, :math:`y_3 = z_5 + z_6`, :math:`y_4 = z_7 + z_8`, :math:`x_1 = y_1 + y_2`, and :math:`x_2 = y_3 + y_4`.
 
+.. picture:: 0034.g1.svg
+   :alt: Semicircle chord construction of the quadratic extension periods (Klein Part I, Ch. IV, Fig. 4)
+   :caption: **Fig. 4.** Semicircle divided into 17 equal arcs establishing the exact signs and relative magnitudes of the periods :math:`S_k`.
+
 **5.** To determine unambiguously which sign belongs to each square root in our quadratic equations, we establish the **relative magnitudes** of the periods by an elementary geometric artifice. Divide the upper semicircle of unit radius into :math:`17` equal arcs at :math:`A_1, A_2, \dots, A_{17}` starting from :math:`O_{\text{arc}} = A_0`, and denote the chord lengths :math:`A_0 A_k` by :math:`S_1, S_2, \dots, S_{17}` (with diameter :math:`S_{17} = 2`):
 
 .. math::
@@ -246,11 +250,30 @@ Setting :math:`y = 2` gives :math:`x = \frac{4}{p}`, and setting :math:`y = 0` g
    \text{Lower tangent } (y = 0): & +4, & -\dfrac{1}{x_1}, & -\dfrac{1}{x_2}, & \dfrac{y_4}{y_1}.
    \end{array}
 
-* **Step 1 — Solving** :math:`(\xi): x^2 + x - 4 = 0` (:math:`p = -1, q = -4`): Connect :math:`(+4, 0)` below with :math:`(-4, 2)` above (which passes directly through the circle center :math:`(0, 1)`). Projecting its two intersections with the fixed circle from :math:`A(0, 2)` cuts off :math:`x_1 > 0` and :math:`x_2 < 0` on the :math:`X`-axis.
-* **Projective Inversion** :math:`x' = \frac{4}{x}` (**Fig. 5**): For any abscissa :math:`x` on :math:`y = 0`, the ray from :math:`A(0, 2)` to :math:`(x, 0)` meets the circle again at :math:`\left(\frac{4x}{x^2 + 4}, \frac{2x^2}{x^2 + 4}\right)`, and projecting that circle point from :math:`O(0, 0)` onto the upper tangent :math:`y = 2` cuts off :math:`x' = \frac{4}{x}`! Projectively, :math:`x \mapsto x'` is a perspective one-to-one correspondence sending :math:`x = \infty \leftrightarrow x' = 0` and fixing :math:`x = x' = 2`, whence :math:`x' = \frac{4}{x}`. Thus projecting the circle points already belonging to :math:`x_1` and :math:`x_2` from :math:`O(0, 0)` onto :math:`y = 2` immediately yields :math:`\frac{4}{x_1}` and :math:`\frac{4}{x_2}`!
-* **Step 2 — Solving** :math:`(\eta): y^2 - x_1 y - 1 = 0` (**Fig. 6**): Join :math:`(-4, 2)` above to :math:`(+1, 0)` below (:math:`5y + 2x = 2`), cutting the vertical diameter :math:`OA` at the fixed division point :math:`H = \left(0, \frac{2}{5}\right)`. Joining :math:`\left(\frac{4}{x_1}, 2\right)` through :math:`\left(0, \frac{2}{5}\right)` (:math:`5y - 2x_1 x = 2`) meets :math:`y = 0` at :math:`-\frac{1}{x_1}`! Now connect :math:`\left(-\frac{1}{x_1}, 0\right)` to :math:`\left(\frac{4}{x_1}, 2\right)` and project the upper circle intersection from :math:`A(0, 2)` onto :math:`y = 0` to obtain :math:`y_1`.
-* **Step 3 — Solving** :math:`(\eta'): y^2 - x_2 y - 1 = 0` (**Fig. 7**): Likewise join :math:`\left(\frac{4}{x_2}, 2\right)` through the same division point :math:`\left(0, \frac{2}{5}\right)` to cut off :math:`-\frac{1}{x_2}` on :math:`y = 0`. Connect :math:`\left(-\frac{1}{x_2}, 0\right)` to :math:`\left(\frac{4}{x_2}, 2\right)` and project the positive-quadrant circle intersection from :math:`A(0, 2)` onto :math:`y = 0` to obtain :math:`y_4`.
-* **Step 4 — Solving** :math:`(\zeta): z^2 - y_1 z + y_4 = 0` **and Inscribing the** :math:`17`-**Gon (Figs. 8–9**): Project the circle intersection on ray :math:`A y_1` from :math:`O(0, 0)` onto :math:`y = 2` to get :math:`\frac{4}{y_1}`. Join :math:`(+4, 2)` above to :math:`(y_4, 0)` below, meeting the vertical axis :math:`x = 0` at :math:`\left(0, \frac{2y_4}{y_4 - 4}\right)`; then join that axial point to :math:`\left(\frac{4}{y_1}, 2\right)` (:math:`2y_1 x + (y_4 - 4)y = 2y_4`) to cut off :math:`\frac{y_4}{y_1}` on :math:`y = 0`! Connecting :math:`\left(\frac{y_4}{y_1}, 0\right)` to :math:`\left(\frac{4}{y_1}, 2\right)` and projecting the upper circle intersection from :math:`A(0, 2)` cuts off :math:`z_1 = 2\cos\frac{2\pi}{17}` on :math:`y = 0`, and simultaneously cuts off :math:`\cos\frac{2\pi}{17}` **directly on the horizontal diameter** :math:`y = 1`! Erecting the perpendicular chord at :math:`x = \cos\frac{2\pi}{17}` immediately marks the **first and sixteenth vertices** :math:`V_1, V_{16}` of the regular :math:`17`-gon on the fixed circle!
+**Step 1 — Solving** :math:`(\xi): x^2 + x - 4 = 0` (:math:`p = -1, q = -4`): Connect :math:`(+4, 0)` below with :math:`(-4, 2)` above (which passes directly through the circle center :math:`(0, 1)`). Projecting its two intersections with the fixed circle from :math:`A(0, 2)` cuts off :math:`x_1 > 0` and :math:`x_2 < 0` on the :math:`X`-axis.
+**Projective Inversion** :math:`x' = \frac{4}{x}` (**Fig. 5**): For any abscissa :math:`x` on :math:`y = 0`, the ray from :math:`A(0, 2)` to :math:`(x, 0)` meets the circle again at :math:`\left(\frac{4x}{x^2 + 4}, \frac{2x^2}{x^2 + 4}\right)`, and projecting that circle point from :math:`O(0, 0)` onto the upper tangent :math:`y = 2` cuts off :math:`x' = \frac{4}{x}`! Projectively, :math:`x \mapsto x'` is a perspective one-to-one correspondence sending :math:`x = \infty \leftrightarrow x' = 0` and fixing :math:`x = x' = 2`, whence :math:`x' = \frac{4}{x}`. Thus projecting the circle points already belonging to :math:`x_1` and :math:`x_2` from :math:`O(0, 0)` onto :math:`y = 2` immediately yields :math:`\frac{4}{x_1}` and :math:`\frac{4}{x_2}`!
+
+.. picture:: 0041.g1.svg
+   :alt: Projective inversion x' = 4/x along the fixed circle tangents (Klein Part I, Ch. IV, Fig. 5)
+   :caption: **Fig. 5.** Projective inversion mapping :math:`x` on :math:`y = 0` to :math:`4/x` on the upper tangent :math:`y = 2`.
+
+**Step 2 — Solving** :math:`(\eta): y^2 - x_1 y - 1 = 0` (**Fig. 6**): Join :math:`(-4, 2)` above to :math:`(+1, 0)` below (:math:`5y + 2x = 2`), cutting the vertical diameter :math:`OA` at the fixed division point :math:`H = \left(0, \frac{2}{5}\right)`. Joining :math:`\left(\frac{4}{x_1}, 2\right)` through :math:`\left(0, \frac{2}{5}\right)` (:math:`5y - 2x_1 x = 2`) meets :math:`y = 0` at :math:`-\frac{1}{x_1}`! Now connect :math:`\left(-\frac{1}{x_1}, 0\right)` to :math:`\left(\frac{4}{x_1}, 2\right)` and project the upper circle intersection from :math:`A(0, 2)` onto :math:`y = 0` to obtain :math:`y_1`.
+
+.. picture:: 0043.g1.svg
+   :alt: Single-circle construction of the period y_1 from (eta) (Klein Part I, Ch. IV, Fig. 6)
+   :caption: **Fig. 6.** Determining the period :math:`y_1` via the fixed division point :math:`H = (0, \frac{2}{5})`.
+
+**Step 3 — Solving** :math:`(\eta'): y^2 - x_2 y - 1 = 0` (**Fig. 7**): Likewise join :math:`\left(\frac{4}{x_2}, 2\right)` through the same division point :math:`\left(0, \frac{2}{5}\right)` to cut off :math:`-\frac{1}{x_2}` on :math:`y = 0`. Connect :math:`\left(-\frac{1}{x_2}, 0\right)` to :math:`\left(\frac{4}{x_2}, 2\right)` and project the positive-quadrant circle intersection from :math:`A(0, 2)` onto :math:`y = 0` to obtain :math:`y_4`.
+
+.. picture:: 0043.g2.svg
+   :alt: Single-circle construction of the period y_4 from (eta') (Klein Part I, Ch. IV, Fig. 7)
+   :caption: **Fig. 7.** Determining the period :math:`y_4` on the lower tangent from :math:`\frac{4}{x_2}`.
+
+**Step 4 — Solving** :math:`(\zeta): z^2 - y_1 z + y_4 = 0` **and Inscribing the** :math:`17`-**Gon (Figs. 8–9**): Project the circle intersection on ray :math:`A y_1` from :math:`O(0, 0)` onto :math:`y = 2` to get :math:`\frac{4}{y_1}`. Join :math:`(+4, 2)` above to :math:`(y_4, 0)` below, meeting the vertical axis :math:`x = 0` at :math:`\left(0, \frac{2y_4}{y_4 - 4}\right)`; then join that axial point to :math:`\left(\frac{4}{y_1}, 2\right)` (:math:`2y_1 x + (y_4 - 4)y = 2y_4`) to cut off :math:`\frac{y_4}{y_1}` on :math:`y = 0`! Connecting :math:`\left(\frac{y_4}{y_1}, 0\right)` to :math:`\left(\frac{4}{y_1}, 2\right)` and projecting the upper circle intersection from :math:`A(0, 2)` cuts off :math:`z_1 = 2\cos\frac{2\pi}{17}` on :math:`y = 0`, and simultaneously cuts off :math:`\cos\frac{2\pi}{17}` **directly on the horizontal diameter** :math:`y = 1`! Erecting the perpendicular chord at :math:`x = \cos\frac{2\pi}{17}` immediately marks the **first and sixteenth vertices** :math:`V_1, V_{16}` of the regular :math:`17`-gon on the fixed circle!
+
+.. picture:: 0044.g1.svg
+   :alt: Final step constructing z_1 and vertices V_1, V_16 of the regular 17-gon (Klein Part I, Ch. IV, Fig. 8)
+   :caption: **Fig. 8.** Constructing :math:`z_1 = 2\cos\frac{2\pi}{17}` and marking the first and sixteenth vertices on the fixed circle.
 
 .. picture:: 0079.g2.svg
    :alt: Complete Single-Circle Construction of the Regular Heptadecagon (17-Gon) in geometor.model

@@ -6,7 +6,7 @@
 :page: 47–48
 :tracks: English: index | German (1872): de | Haskell (1893): haskell | Summary: summary | Notes: notes
 :excerpt: Klein visualizes the invariant and covariant systems of binary cubics and quartics on the Riemann sphere, exhibiting the octahedral axes of the sextic covariant T as the bisectors of the opposite edges of symmetric quartic tetrahedra.
-:card_image: ../../../_static/figures/fig_cayley_klein_metric.svg
+:card_image: ../../_static/figures/fig_cayley_klein_metric.svg
 :media_style: vector
 
 .. _ep-note_07-en:

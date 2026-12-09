@@ -2,6 +2,12 @@
 changelog
 =========
 
+
+0.2.2 (2026-12-08)
+------------------
+
+- **fixed**: Aligned missing geometric diagrams (``0034.g1.svg``, ``0041.g1.svg``, ``0043.g1.svg``, ``0043.g2.svg``, ``0044.g1.svg``) into ``en/part_1__ch_04.rst``, added intro plate ``0007.g1.png``, and scrubbed reading-track ``Folio 0079``/``0081`` leaks in ``en/plates.rst``; verified clean Sphinx HTML.
+
 0.2.1 (2026-12-06)
 ------------------
 

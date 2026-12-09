@@ -22,7 +22,7 @@ Plate I (Figures I–VI)
 .. picture:: 0079.g0.png
    :class: archival-plate
    :alt: Full archival lithograph plate Tafel I from Klein's 1895 Vorträge (Figs. I–VI)
-   :caption: **Tafel I (1895, Folio 0079).** Complete fold-out lithograph plate inverted for dark mode, presenting Figs. I–VI.
+   :caption: **Tafel I (1895).** Complete fold-out lithograph plate inverted for dark mode, presenting Figs. I–VI.
 
 .. picture:: 0079.g1.svg
    :alt: Fig. I — Von Staudt–Schröter fixed-circle quadratic root construction
@@ -54,7 +54,7 @@ Plate II (Figures VII–XII)
 .. picture:: 0081.g0.png
    :class: archival-plate
    :alt: Full archival lithograph plate Tafel II from Klein's 1895 Vorträge (Figs. VII–XII)
-   :caption: **Tafel II (1895, Folio 0081).** Complete fold-out lithograph plate inverted for dark mode, presenting Figs. VII–XII.
+   :caption: **Tafel II (1895).** Complete fold-out lithograph plate inverted for dark mode, presenting Figs. VII–XII.
 
 .. picture:: 0081.g1.svg
    :alt: Fig. VII — Looped Conchoid of Nicomedes (b > a)
