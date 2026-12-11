@@ -1400,8 +1400,7 @@
       "description": "Die im Texte gemeinte projectivische Massgeometrie coïncidirt, wie neuere Untersuchungen gelehrt haben, dem Wesen nach mit der Massgeometrie, welche unter Nicht-Annahme des Parallelen-Axiom’s entworfen werden kann und die zur Zeit unter…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
-      "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "image_alt": "Note V. Ueber die sogenannte Nicht-Euklidische Geometrie",
       "facets": {
         "languages": [
           "English",
@@ -1424,8 +1423,7 @@
       "description": "The projective metrical geometry alluded to in the text (Cayley 1859, Klein 1871) is essentially coincident, as recent investigations have shown, with the metrical geometry which can be developed under non-acceptance of the axiom of…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
-      "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "image_alt": "V. On the So-Called Non-Euclidean Geometry",
       "facets": {
         "languages": [
           "English",
@@ -1497,8 +1495,7 @@
       "description": "Note V — Non-Euclidean Geometry & Axiom Independence: Explains why the main text avoided the polemical label non-Euclidean geometry, then highlights its two permanent mathematical achievements:",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
-      "image_alt": "Cayley-Klein Projective Metric Inside the Absolute Conic",
+      "image_alt": "Note V — Summary",
       "facets": {
         "languages": [
           "English",
@@ -5917,7 +5914,8 @@
       "description": "German HTML transcription of Felix Klein’s 1872 Erlangen Program.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/klein/_static/medallion.svg",
-      "image_alt": "Vergleichende Betrachtungen über neuere geometrische Forschungen (Erlangen Program, 1872)",
+      "image": "https://geometor.github.io/klein/_static/figures/fig_cayley_klein_metric.svg",
+      "image_alt": "The Erlangen Program — Sources & Build",
       "facets": {
         "author": "Felix Klein",
         "year": "1872",
